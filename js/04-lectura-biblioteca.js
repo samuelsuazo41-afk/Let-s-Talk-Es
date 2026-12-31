@@ -16,17 +16,17 @@ H.renderMissions=function(){
 };
 let readingIndex=0;
 H.renderReading=function(){
- const lecturas=H.data.lectura.a1.lecturas,r=lecturas[readingIndex%lecturas.length];
+ const lecturas=['a1','a2','b1'].flatMap(b=>(H.data.lectura[b].lecturas||[]).map(r=>({...r,bloque:b.toUpperCase()}))),r=lecturas[readingIndex%lecturas.length];
  H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn active" aria-pressed="true">📚 Reading</button><button class="sub-tab-btn" onclick="Hablemos.renderVocab()">🃏 Vocabulary</button><button class="sub-tab-btn" onclick="Hablemos.renderGrammar()">📝 Grammar</button></div>
- <article class="card"><p class="eyebrow">${r.id} · levels ${r.niveles.join('-')} · A1</p><h3 lang="es">${H.esc(r.titulo)}</h3><p class="muted" lang="en">${H.esc(r.glosa_puente)}</p>
+ <article class="card"><p class="eyebrow">${r.id} · levels ${r.niveles.join('-')} · ${r.bloque}</p><h3 lang="es">${H.esc(r.titulo)}</h3><p class="muted" lang="en">${H.esc(r.glosa_puente)}</p>
  <p class="reading-texto" lang="es">${H.esc(r.texto)}</p>
  ${r.nota_en?`<p class="notice" lang="en">💡 ${H.esc(r.nota_en)}</p>`:''}<h4>Key vocabulary</h4><div class="vocab-grid">${r.vocabulario.map(v=>`<div class="vocab-card"><div class="emoji-large">${v.emoji}</div><b lang="es">${H.esc(v.es)}</b><br><span lang="en">${H.esc(v.glosa_puente)}</span></div>`).join('')}</div>
  <h4>Check understanding</h4>${r.preguntas.map((q,i)=>`<fieldset class="question"><legend lang="es">${H.esc(q.pregunta)} <small lang="en">(${H.esc(q.glosa_puente)})</small></legend>${q.opciones.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> <span lang="es">${H.esc(o)}</span></label>`).join('')}</fieldset>`).join('')}
  <div class="row"><button class="btn btn-primary" onclick="Hablemos.checkReading()">Check answers</button><button class="btn btn-sec" onclick="Hablemos.nextReading()">🔄 New reading</button><button class="btn btn-sec" onclick="Hablemos.speak(document.querySelector('.reading-texto').textContent)">🔊 Listen</button></div><div id="reading-feedback" aria-live="polite"></div></article>`;
 };
-H.nextReading=function(){readingIndex=(readingIndex+1)%H.data.lectura.a1.lecturas.length;H.renderReading()};
+H.nextReading=function(){readingIndex++;H.renderReading()};
 H.checkReading=function(){
- const r=H.data.lectura.a1.lecturas[readingIndex%H.data.lectura.a1.lecturas.length];let ok=0;
+ const lecturas=['a1','a2','b1'].flatMap(b=>H.data.lectura[b].lecturas||[]),r=lecturas[readingIndex%lecturas.length];let ok=0;
  r.preguntas.forEach((q,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);if(sel&&+sel.value===q.correcta)ok++});
  H.$('#reading-feedback').innerHTML=`<p class="${ok===3?'ok':'notice'}">${ok}/3 correct.</p>`;H.recordMetric('attempt',{level:r.niveles[0],ok:ok===3});
 };
@@ -73,13 +73,13 @@ H.renderLibrary=function(filter,cat){
 };
 let tipIndex=0;
 H.renderTips=function(){
- const tips=H.data.consejos.a1,t=tips[tipIndex%tips.length];
- H.$('#tips').innerHTML=`<div class="tips-card"><p class="eyebrow">A1 tip ${tipIndex%tips.length+1}/${tips.length}</p><h3 lang="en">${H.esc(t.titulo_en)}</h3><p lang="en">${H.esc(t.explicacion_en)}</p><p class="sentence" lang="es">${H.esc(t.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(t.glosa_puente)}</p><div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(t.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button><button class="btn btn-primary" onclick="Hablemos.nextTip()">Next tip ➡</button></div></div>`;
+ const tips=['a1','a2','b1'].flatMap(b=>(H.data.consejos[b]||[]).map(t=>({...t,bloque:b.toUpperCase()}))),t=tips[tipIndex%tips.length];
+ H.$('#tips').innerHTML=`<div class="tips-card"><p class="eyebrow">${t.bloque} tip ${tipIndex%tips.length+1}/${tips.length}</p><h3 lang="en">${H.esc(t.titulo_en)}</h3><p lang="en">${H.esc(t.explicacion_en)}</p><p class="sentence" lang="es">${H.esc(t.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(t.glosa_puente)}</p><div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(t.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button><button class="btn btn-primary" onclick="Hablemos.nextTip()">Next tip ➡</button></div></div>`;
 };
 H.nextTip=function(){tipIndex++;H.renderTips()};
 H.renderProduct=function(){
  H.$('#product').innerHTML=`<div class="card"><h3>🦁 Let's Talk Spanish — Hablemos</h3><p>Learn Spanish, step by step. Spanish content, English support that fades: gloss always in A1, tap in A2, hidden by default in B1.</p>
- <p><b>Phase 1 real content:</b> A1 levels 1-33 playable, 25 sentences per level, 22 worlds rotating 8, ${H.data.lectura.a1.lecturas.length} A1 readings with 3 questions each, ${H.data.consejos.a1.length} A1 tips, ${H.data.biblioteca.length} library words in ${Object.keys(H.data.categorias).length} categories (${Object.values(H.data.categorias).reduce((a,v)=>a+v.length,0)} category entries), ${H.data.tienda.length} shop packs and a ${Object.keys(H.data.diccionario.palabras).length}-word emoji dictionary aligned with the library. Levels 34-100 keep the 100-topic spine structure; A2/B1 content is pending, not promised as finished.</p>
+ <p><b>Phase 1 real content:</b> A1 levels 1-33 playable, 25 sentences per level, 22 worlds rotating 8, ${['a1','a2','b1'].reduce((a,b)=>a+H.data.lectura[b].lecturas.length,0)} readings (A1 ${H.data.lectura.a1.lecturas.length} · A2 ${H.data.lectura.a2.lecturas.length} · B1 ${H.data.lectura.b1.lecturas.length}) with 3 questions each; A1 sentences playable now, A2/B1 readings linked to their levels while their sentence content is pending, ${['a1','a2','b1'].reduce((a,b)=>a+(H.data.consejos[b]||[]).length,0)} tips (A1 ${H.data.consejos.a1.length} · A2 ${H.data.consejos.a2.length} · B1 ${H.data.consejos.b1.length}), ${H.data.biblioteca.length} library words in ${Object.keys(H.data.categorias).length} categories (${Object.values(H.data.categorias).reduce((a,v)=>a+v.length,0)} category entries), ${H.data.tienda.length} shop packs and a ${Object.keys(H.data.diccionario.palabras).length}-word emoji dictionary aligned with the library. Levels 34-100 keep the 100-topic spine structure; A2/B1 content is pending, not promised as finished.</p>
  <p>Spain Spanish: vosotros recognition in A1 fixed phrases, guided production planned in A2; subjunctive stays in spine levels 75-84.</p>
  <p>🛡️ No account, no backend, no external analytics. Progress and metrics stay on this device unless exported. Free testing is on in phase 1.</p></div>`;
 };

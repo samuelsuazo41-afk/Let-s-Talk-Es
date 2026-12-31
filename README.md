@@ -18,9 +18,13 @@ repository: `hablemos-es` (not yet created); nothing has been uploaded.
   solution in sentence order, A1 ceiling of 5 emojis.
 - A1 grammar generated in simulation: ser/estar/hay, gender and agreement,
   gustar from level 8, negation, porque/pero, ir a + infinitive, modals.
-- **17 A1 readings** with 3 comprehension questions each, vocabulary and
-  grammar in English, prepositions and rule-based production feedback.
-- **47 A1 tips** for English speakers (including biblioteca ≠ librería),
+- **50 readings in spine order** (A1 17, A2 17, B1 16; one per two levels)
+  with 3 comprehension questions each, key vocabulary and an EN→ES contrast
+  note; size grows by block (A1 ~142, A2 ~164, B1 ~196 words). A1 sentence
+  content is playable now; A2/B1 readings are linked to their levels while
+  their sentence content is pending.
+- **241 tips in spine order** (A1 71, A2 100, B1 70; study order first)
+  for English speakers (including biblioteca ≠ librería),
   full emoji structure from Parlem translated: **36 categories / 685
   entries**, **726 library words** with article, gender, plural and English
   gloss, **65 shop packs** and a **1,365-word emoji dictionary** aligned
@@ -46,7 +50,7 @@ repository: `hablemos-es` (not yet created); nothing has been uploaded.
 ## What is not finished
 
 - Levels **34-100** are present as the 100-topic spine structure. A2/B1
-  sentence content, readings and tips are **pending**; opening those levels
+  sentence content is **pending** (readings and tips already generated in spine order); opening those levels
   in free testing shows an honest pending notice with A1 review sentences,
   so the app does not break, but that is not A2/B1 content.
 - Production correction is rule-based for common EN→ES errors, not free

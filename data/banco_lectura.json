@@ -1,217 +1,1608 @@
 {
- "version": "Hablemos A1 fase 1: 17 lecturas A1; A2/B1 pendientes",
+ "version": "Hablemos: 50 lecturas en orden de la espina (A1 17, A2 17, B1 16); frases jugables A1, lecturas A2/B1 enlazadas a sus niveles",
  "personajes": [
-  "Samuel",
+  "Ava",
+  "Chloe",
+  "Emma",
+  "Ethan",
+  "Grace",
+  "Henry",
+  "Isla",
+  "Jack",
+  "Leo",
+  "Liam",
+  "Lucas",
   "Marta",
-  "Luis",
-  "Ana"
+  "Mia",
+  "Noah",
+  "Oliver",
+  "Olivia",
+  "Ruby",
+  "Samuel",
+  "Sophie"
  ],
  "a1": {
   "lecturas": [
    {
+    "glosa_puente": "Emma, new in Valencia",
+    "gramatica_en": "Ser, estar and hay; basic present tense; articles; simple reflexives; ir a + infinitive as a chunk.",
     "id": "L1",
-    "titulo": "Nuevo en la ciudad",
-    "glosa_puente": "New in the city",
     "niveles": [
      1,
      2
     ],
-    "texto": "Samuel es nuevo en la ciudad. Vive en un piso pequeño cerca del mar y trabaja en una oficina tranquila. Por la mañana toma café, revisa el correo y camina al trabajo. En el barrio hay una plaza con árboles, una panadería y un mercado. Samuel estudia español cada día porque quiere hablar con vecinos y amigos sin miedo. Hoy compra pan, queso y fruta. Está contento: la ciudad es nueva, pero la gente es amable.",
-    "vocabulario": [
-     {
-      "es": "el barrio",
-      "glosa_puente": "neighbourhood",
-      "emoji": "🏘️"
-     },
-     {
-      "es": "cerca de",
-      "glosa_puente": "near",
-      "emoji": "📍"
-     },
-     {
-      "es": "contento",
-      "glosa_puente": "happy (m)",
-      "emoji": "😊"
-     },
-     {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
-     }
-    ],
+    "nota_en": "English uses one verb, be; Spanish splits it: es inglesa (ser), está contenta (estar) and hay una plaza (there is).",
     "preguntas": [
      {
-      "pregunta": "¿Dónde vive Samuel?",
-      "opciones": [
-       "Cerca del mar",
-       "En la montaña",
-       "En un hotel"
-      ],
       "correcta": 0,
-      "glosa_puente": "Where does Samuel live?"
+      "glosa_puente": "Where does Emma live?",
+      "opciones": [
+       "En Valencia, cerca del mar",
+       "En Londres, en un hotel",
+       "En la montaña"
+      ],
+      "pregunta": "¿Dónde vive Emma?"
      },
      {
-      "pregunta": "¿Qué compra hoy?",
-      "opciones": [
-       "Un coche",
-       "Pan, queso y fruta",
-       "Un libro"
-      ],
       "correcta": 1,
-      "glosa_puente": "What does he buy today?"
+      "glosa_puente": "What does Emma do in the morning?",
+      "opciones": [
+       "Duerme hasta tarde",
+       "Se levanta temprano y toma café",
+       "Va en tren al centro"
+      ],
+      "pregunta": "¿Qué hace Emma por la mañana?"
      },
      {
-      "pregunta": "¿Por qué estudia español?",
+      "correcta": 2,
+      "glosa_puente": "What is she going to do tomorrow?",
       "opciones": [
-       "Para hablar con vecinos y amigos",
-       "Para dormir",
-       "Para ver la tele"
+       "Trabajar en una oficina",
+       "Viajar en avión",
+       "Caminar cerca del mar y comprar flores"
       ],
-      "correcta": 0,
-      "glosa_puente": "Why does he study Spanish?"
+      "pregunta": "¿Qué va a hacer mañana?"
      }
     ],
-    "nota_en": "Notice: ser for identity, estar for place and feelings."
+    "tema_en": "Levels 1-2: introducing yourself, your home and your daily routine in a new city.",
+    "texto": "Emma es inglesa. Vive en Valencia, en un piso pequeño cerca del mar. El piso es tranquilo y tiene mucha luz. En la calle hay una plaza, una panadería y un café. Emma trabaja en casa con el ordenador. Por la mañana se levanta temprano, toma café y lee el correo. Después camina en la plaza y compra pan y fruta. Por la tarde trabaja, escucha música y habla español con una vecina. La vecina es amable y paciente. Emma habla despacio y usa palabras nuevas cada día. Por la noche cena en casa, ve una serie corta y lee un libro. Mañana va a caminar cerca del mar. Va a comprar flores en el mercado y va a tomar café en la plaza. Emma está contenta en Valencia. La ciudad es nueva y la vida es sencilla y tranquila.",
+    "titulo": "Emma, nueva en Valencia",
+    "vocabulario": [
+     {
+      "emoji": "🌊",
+      "es": "cerca del mar",
+      "glosa_puente": "near the sea"
+     },
+     {
+      "emoji": "🥐",
+      "es": "una panadería",
+      "glosa_puente": "bakery"
+     },
+     {
+      "emoji": "🌅",
+      "es": "se levanta",
+      "glosa_puente": "she gets up"
+     },
+     {
+      "emoji": "⏰",
+      "es": "temprano",
+      "glosa_puente": "early"
+     },
+     {
+      "emoji": "👩",
+      "es": "la vecina",
+      "glosa_puente": "neighbour (f)"
+     },
+     {
+      "emoji": "😊",
+      "es": "amable",
+      "glosa_puente": "kind, friendly"
+     },
+     {
+      "emoji": "🐢",
+      "es": "despacio",
+      "glosa_puente": "slowly"
+     },
+     {
+      "emoji": "😄",
+      "es": "contenta",
+      "glosa_puente": "happy (f)"
+     }
+    ]
    },
    {
+    "glosa_puente": "Jack and Grace in the neighbourhood",
+    "gramatica_en": "Hay and está for places; este/ese; possessives (su, mi); ser de for origin.",
     "id": "L2",
-    "titulo": "Mi rutina en España",
-    "glosa_puente": "My routine in Spain",
     "niveles": [
      3,
      4
     ],
-    "texto": "Marta se levanta temprano. Desayuna en casa, lee las noticias y sale a correr cerca del río. Después trabaja desde casa y tiene dos llamadas con su equipo. Por la tarde compra verduras en el mercado y cocina con música. Los viernes ve una película con amigos. Marta quiere pensar en español, no traducir cada palabra. Su rutina es sencilla, pero cada día habla un poco más.",
-    "vocabulario": [
-     {
-      "es": "temprano",
-      "glosa_puente": "early",
-      "emoji": "🌅"
-     },
-     {
-      "es": "desayunar",
-      "glosa_puente": "to have breakfast",
-      "emoji": "☕"
-     },
-     {
-      "es": "sencillo",
-      "glosa_puente": "simple",
-      "emoji": "🌿"
-     },
-     {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
-     }
-    ],
+    "nota_en": "Hay says something exists (hay una plaza); está says where it is (la farmacia está a la izquierda).",
     "preguntas": [
      {
-      "pregunta": "¿Qué hace Marta por la mañana?",
+      "correcta": 1,
+      "glosa_puente": "Who does Jack live with?",
       "opciones": [
-       "Corre cerca del río",
-       "Duerme hasta tarde",
-       "Viaja en avión"
+       "Con su madre",
+       "Con su hermana Grace",
+       "Solo, en un hotel"
       ],
+      "pregunta": "¿Con quién vive Jack?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "Where is the pharmacy?",
+      "opciones": [
+       "En el mercado",
+       "Lejos del barrio",
+       "A la izquierda de la plaza"
+      ],
+      "pregunta": "¿Dónde está la farmacia?"
+     },
+     {
       "correcta": 0,
-      "glosa_puente": "What does Marta do in the morning?"
-     },
-     {
-      "pregunta": "¿Dónde trabaja hoy?",
+      "glosa_puente": "What is Milo like?",
       "opciones": [
-       "En un banco",
-       "Desde casa",
-       "En un hospital"
+       "Pequeño, alegre y sociable",
+       "Grande y tranquilo",
+       "Viejo y cansado"
       ],
-      "correcta": 1,
-      "glosa_puente": "Where does she work today?"
-     },
-     {
-      "pregunta": "¿Qué quiere Marta?",
-      "opciones": [
-       "Traducir todo",
-       "Pensar en español",
-       "Cambiar de ciudad"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What does Marta want?"
+      "pregunta": "¿Cómo es Milo?"
      }
     ],
-    "nota_en": "Watch the article travelling with every noun: la casa, el barrio."
+    "tema_en": "Levels 3-4: the neighbourhood, family and home.",
+    "texto": "Jack es de Chicago y vive ahora en Sevilla con su hermana Grace. Su piso está en un barrio tranquilo cerca del río. En este barrio hay una plaza grande, una biblioteca y cafeterías pequeñas. Esa farmacia de la esquina está a la izquierda de la plaza y el mercado está a la derecha. La casa de Jack y Grace es pequeña y tiene un balcón con plantas. Su cocina es clara y su salón tiene una mesa grande. Grace trabaja en una escuela y Jack trabaja en casa. Por la mañana pasean con su perro Milo en el parque. Milo es pequeño, alegre y muy sociable. Por la tarde Jack compra verduras en el mercado y Grace cocina en casa. Los vecinos saludan en la calle y hablan despacio. Jack y Grace están contentos en este barrio.",
+    "titulo": "Jack y Grace en el barrio",
+    "vocabulario": [
+     {
+      "emoji": "🏘️",
+      "es": "este barrio",
+      "glosa_puente": "neighbourhood"
+     },
+     {
+      "emoji": "📚",
+      "es": "una biblioteca",
+      "glosa_puente": "library"
+     },
+     {
+      "emoji": "📍",
+      "es": "la esquina",
+      "glosa_puente": "corner"
+     },
+     {
+      "emoji": "⬅️",
+      "es": "a la izquierda",
+      "glosa_puente": "on the left"
+     },
+     {
+      "emoji": "➡️",
+      "es": "a la derecha",
+      "glosa_puente": "on the right"
+     },
+     {
+      "emoji": "🌤️",
+      "es": "un balcón",
+      "glosa_puente": "balcony"
+     },
+     {
+      "emoji": "🐶",
+      "es": "su perro",
+      "glosa_puente": "dog"
+     },
+     {
+      "emoji": "👋",
+      "es": "saludan",
+      "glosa_puente": "they greet / say hello"
+     }
+    ]
    },
    {
+    "glosa_puente": "Sophie works and shops in Málaga",
+    "gramatica_en": "Ser + profession with no article; present -ar/-er/-ir verbs; ¿cuánto cuesta? and numbers.",
     "id": "L3",
-    "titulo": "El barrio de Marta",
-    "glosa_puente": "Marta's neighbourhood",
     "niveles": [
      5,
      6
     ],
-    "texto": "En el barrio de Marta hay una plaza tranquila, una biblioteca y dos cafeterías. La farmacia está a la izquierda de la plaza y el mercado está a la derecha. Marta conoce a los vecinos y saluda cada mañana. Su piso es pequeño, pero tiene mucha luz. Cerca hay un parque para pasear y una parada de autobús. Para Marta, el barrio es práctico y amable.",
-    "vocabulario": [
-     {
-      "es": "la parada",
-      "glosa_puente": "stop",
-      "emoji": "🚏"
-     },
-     {
-      "es": "saludar",
-      "glosa_puente": "to greet",
-      "emoji": "👋"
-     },
-     {
-      "es": "práctico",
-      "glosa_puente": "practical",
-      "emoji": "🧭"
-     },
-     {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
-     }
-    ],
+    "nota_en": "No article with professions: es diseñadora, not es una diseñadora — unlike English 'she is a designer'.",
     "preguntas": [
      {
-      "pregunta": "¿Qué hay en el barrio?",
+      "correcta": 2,
+      "glosa_puente": "What is Sophie's job?",
       "opciones": [
-       "Una plaza y una biblioteca",
-       "Un aeropuerto",
-       "Una playa grande"
+       "Profesora",
+       "Médica",
+       "Diseñadora"
       ],
+      "pregunta": "¿Qué es Sophie?"
+     },
+     {
       "correcta": 0,
-      "glosa_puente": "What is in the neighbourhood?"
+      "glosa_puente": "How much does the cheese cost?",
+      "opciones": [
+       "Ocho euros",
+       "Tres euros",
+       "Veinte euros"
+      ],
+      "pregunta": "¿Cuánto cuesta el queso?"
      },
      {
-      "pregunta": "¿Dónde está la farmacia?",
-      "opciones": [
-       "A la derecha",
-       "A la izquierda de la plaza",
-       "En el mercado"
-      ],
       "correcta": 1,
-      "glosa_puente": "Where is the pharmacy?"
-     },
-     {
-      "pregunta": "¿Cómo es el piso?",
+      "glosa_puente": "What does Sophie cook at home?",
       "opciones": [
-       "Grande y oscuro",
-       "Pequeño con mucha luz",
-       "Nuevo y caro"
+       "Una sopa caliente",
+       "Una ensalada con tomate, aguacate y queso",
+       "Pasta con carne"
       ],
-      "correcta": 1,
-      "glosa_puente": "What is the flat like?"
+      "pregunta": "¿Qué cocina Sophie en casa?"
      }
     ],
-    "nota_en": "Porque gives the reason; pero contrasts. Both appear in real speech constantly."
+    "tema_en": "Levels 5-6: work and jobs, food and the market.",
+    "texto": "Sophie es diseñadora y trabaja en casa en Málaga. Trabaja con clientes de Londres y escribe correos en inglés y en español. Su oficina es una mesa pequeña cerca de la ventana. Por la mañana bebe café, abre el ordenador y lee mensajes. Después camina al mercado del barrio. Allí compra tomates, queso, pan y fruta fresca. Sophie pregunta: «¿Cuánto cuesta el queso?». El vendedor responde despacio: «Cuesta ocho euros». Ella compra medio kilo y paga con tarjeta. En casa cocina una ensalada con tomate, aguacate y queso. Come en el balcón y escucha música tranquila. Por la tarde trabaja otra vez y habla con su equipo en una llamada corta. Sophie vive bien en Málaga: trabaja en casa, come comida fresca y habla español cada día en el mercado.",
+    "titulo": "Sophie trabaja y compra en Málaga",
+    "vocabulario": [
+     {
+      "emoji": "🎨",
+      "es": "diseñadora",
+      "glosa_puente": "designer (f)"
+     },
+     {
+      "emoji": "👥",
+      "es": "clientes",
+      "glosa_puente": "clients"
+     },
+     {
+      "emoji": "🪟",
+      "es": "la ventana",
+      "glosa_puente": "window"
+     },
+     {
+      "emoji": "🧺",
+      "es": "el mercado",
+      "glosa_puente": "market"
+     },
+     {
+      "emoji": "💶",
+      "es": "¿Cuánto cuesta el queso?",
+      "glosa_puente": "How much does it cost?"
+     },
+     {
+      "emoji": "🧑",
+      "es": "el vendedor",
+      "glosa_puente": "seller, stallholder (m)"
+     },
+     {
+      "emoji": "⚖️",
+      "es": "medio kilo",
+      "glosa_puente": "half a kilo"
+     },
+     {
+      "emoji": "💳",
+      "es": "paga con tarjeta",
+      "glosa_puente": "she pays by card"
+     }
+    ]
    },
    {
+    "glosa_puente": "Noah likes football",
+    "gramatica_en": "Telling the time (a las siete); days in lower case; gustar/encantar; también/tampoco.",
     "id": "L4",
-    "titulo": "Una casa con luz",
-    "glosa_puente": "A house with light",
     "niveles": [
      7,
      8
     ],
-    "texto": "Luis busca una casa con luz cerca del centro. Hoy visita un piso con dos habitaciones, una cocina grande y un balcón tranquilo. El alquiler no es barato, pero el barrio tiene mercado, parque y transporte. Luis pregunta por el precio, la hora de visita y los gastos. La casa está cerca de su trabajo. Luis está nervioso y contento: quiere vivir allí.",
+    "nota_en": "Gustar flips the sentence: le gusta el fútbol = football pleases him. Days stay lower case: lunes, sábado.",
+    "preguntas": [
+     {
+      "correcta": 0,
+      "glosa_puente": "What time does Noah get up?",
+      "opciones": [
+       "A las siete",
+       "A las ocho",
+       "A las nueve"
+      ],
+      "pregunta": "¿A qué hora se levanta Noah?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "What does Noah love?",
+      "opciones": [
+       "Correr temprano",
+       "La música en directo",
+       "El frío"
+      ],
+      "pregunta": "¿Qué le encanta a Noah?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "What does he do on Sundays?",
+      "opciones": [
+       "Trabaja en la oficina",
+       "Ve el fútbol en un bar",
+       "Toca la guitarra y cocina con Carmen"
+      ],
+      "pregunta": "¿Qué hace los domingos?"
+     }
+    ],
+    "tema_en": "Levels 7-8: time and days of the week; likes and hobbies.",
+    "texto": "Noah es de Toronto y vive en Granada. Los lunes, miércoles y viernes trabaja en una oficina pequeña. Se levanta a las siete y desayuna a las siete y media. A las ocho camina al trabajo con su mochila. A Noah le gusta mucho el fútbol y le encanta la música en directo. También le gustan los libros de viajes y el cine español. No le gusta correr temprano y tampoco le gusta el frío. Los sábados ve el fútbol con amigos en un bar del barrio. Los domingos toca la guitarra en casa y cocina con su novia Carmen. A Carmen le gusta bailar y a Noah también. A las nueve de la noche cenan juntos y hablan de la semana. Noah está contento: tiene trabajo, amigos, música y fútbol en Granada.",
+    "titulo": "A Noah le gusta el fútbol",
+    "vocabulario": [
+     {
+      "emoji": "🕖",
+      "es": "a las siete",
+      "glosa_puente": "at seven o'clock"
+     },
+     {
+      "emoji": "🎒",
+      "es": "su mochila",
+      "glosa_puente": "backpack"
+     },
+     {
+      "emoji": "👍",
+      "es": "le gusta",
+      "glosa_puente": "he likes (it pleases him)"
+     },
+     {
+      "emoji": "❤️",
+      "es": "le encanta",
+      "glosa_puente": "he loves"
+     },
+     {
+      "emoji": "🎸",
+      "es": "la música en directo",
+      "glosa_puente": "live music"
+     },
+     {
+      "emoji": "🚫",
+      "es": "tampoco",
+      "glosa_puente": "neither / not either"
+     },
+     {
+      "emoji": "🎸",
+      "es": "la guitarra",
+      "glosa_puente": "guitar"
+     },
+     {
+      "emoji": "👫",
+      "es": "juntos",
+      "glosa_puente": "together"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Olivia goes by metro",
+    "gramatica_en": "Ir en/a and prepositions a/en/de; estar + state; me duele; tener que + infinitive.",
+    "id": "L5",
+    "niveles": [
+     9,
+     10
+    ],
+    "nota_en": "Transport takes en, not con: en metro, en bicicleta. Feelings take estar: está cansada, not es cansada.",
+    "preguntas": [
+     {
+      "correcta": 1,
+      "glosa_puente": "How does Olivia get to the office?",
+      "opciones": [
+       "En coche",
+       "En metro",
+       "En tren"
+      ],
+      "pregunta": "¿Cómo va Olivia a la oficina?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "What hurts today?",
+      "opciones": [
+       "La pierna",
+       "La espalda",
+       "La cabeza"
+      ],
+      "pregunta": "¿Qué le duele hoy?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "What does she have to do today?",
+      "opciones": [
+       "Descansar y beber agua",
+       "Correr en la playa",
+       "Trabajar en la oficina"
+      ],
+      "pregunta": "¿Qué tiene que hacer hoy?"
+     }
+    ],
+    "tema_en": "Levels 9-10: city transport and basic health.",
+    "texto": "Olivia es de Sídney y vive en Barcelona. Cada mañana va en metro a su oficina en el centro. La parada está cerca de su casa y el viaje es corto. Olivia no tiene coche. Va en bicicleta los viernes y camina por la playa los domingos. Hoy Olivia está cansada y le duele la cabeza. Tiene que descansar y beber agua. No va a la oficina hoy; trabaja en casa en el sofá. A las once llama a su jefa y habla despacio. Su jefa es comprensiva y amable. Olivia come sopa caliente, duerme una siesta corta y pasea cerca del mar por la tarde. Por la noche está bien y cena fruta y yogur. Mañana va en metro otra vez y va a comer con amigos en el centro de la ciudad.",
+    "titulo": "Olivia va en metro",
+    "vocabulario": [
+     {
+      "emoji": "🚇",
+      "es": "va en metro",
+      "glosa_puente": "she goes by metro"
+     },
+     {
+      "emoji": "🚏",
+      "es": "la parada",
+      "glosa_puente": "stop (bus/metro)"
+     },
+     {
+      "emoji": "🚲",
+      "es": "en bicicleta",
+      "glosa_puente": "by bicycle"
+     },
+     {
+      "emoji": "😴",
+      "es": "cansada",
+      "glosa_puente": "tired (f)"
+     },
+     {
+      "emoji": "🤕",
+      "es": "le duele la cabeza",
+      "glosa_puente": "her head hurts"
+     },
+     {
+      "emoji": "🛋️",
+      "es": "tiene que descansar",
+      "glosa_puente": "she has to rest"
+     },
+     {
+      "emoji": "👩‍💼",
+      "es": "su jefa",
+      "glosa_puente": "boss (f)"
+     },
+     {
+      "emoji": "😴",
+      "es": "una siesta",
+      "glosa_puente": "nap"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Liam buys a phone",
+    "gramatica_en": "Querer/poder; comparatives with más…que; irregular present: hacer, decir, salir.",
+    "id": "L6",
+    "niveles": [
+     11,
+     12
+    ],
+    "nota_en": "Cheaper is más barato, not 'baratero': Spanish comparatives use más + adjective + que.",
+    "preguntas": [
+     {
+      "correcta": 2,
+      "glosa_puente": "How much is the phone in the cheaper shop?",
+      "opciones": [
+       "300 euros",
+       "100 euros",
+       "250 euros"
+      ],
+      "pregunta": "¿Cuánto cuesta el móvil en la tienda barata?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "What does the seller say about the camera?",
+      "opciones": [
+       "Es muy buena",
+       "Es muy mala",
+       "Es pequeña"
+      ],
+      "pregunta": "¿Qué dice el vendedor de la cámara?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "What does Liam want to do this month?",
+      "opciones": [
+       "Comprar un coche",
+       "Ahorrar dinero",
+       "Viajar a Dublín"
+      ],
+      "pregunta": "¿Qué quiere hacer Liam este mes?"
+     }
+    ],
+    "tema_en": "Levels 11-12: money and shopping; everyday technology.",
+    "texto": "Liam es de Dublín y vive en Madrid. Hoy quiere comprar un móvil nuevo y puede pagar con tarjeta. Compara dos tiendas en su barrio. En esta tienda el móvil cuesta 300 euros. En esa tienda cuesta 250 euros y es más barato. Liam pregunta por la cámara y el vendedor dice: «La cámara es muy buena». Liam hace fotos en la tienda y prueba el móvil nuevo. También compra unos auriculares pequeños para escuchar música. Los auriculares son más caros en esta tienda y Liam no compra los auriculares hoy. Sale de la tienda contento con su móvil nuevo. En casa hace una llamada a su madre y dice: «Mamá, tengo un móvil nuevo». Después escucha música, mira el mapa de Madrid y escribe mensajes a sus amigos. Liam quiere ahorrar dinero este mes y cocina en casa tres días.",
+    "titulo": "Liam compra un móvil",
+    "vocabulario": [
+     {
+      "emoji": "🛍️",
+      "es": "quiere comprar",
+      "glosa_puente": "he wants to buy"
+     },
+     {
+      "emoji": "💳",
+      "es": "puede pagar",
+      "glosa_puente": "he can pay"
+     },
+     {
+      "emoji": "⚖️",
+      "es": "compara",
+      "glosa_puente": "he compares"
+     },
+     {
+      "emoji": "💶",
+      "es": "más barato",
+      "glosa_puente": "cheaper"
+     },
+     {
+      "emoji": "📷",
+      "es": "la cámara",
+      "glosa_puente": "camera"
+     },
+     {
+      "emoji": "🎧",
+      "es": "los auriculares",
+      "glosa_puente": "headphones / earbuds"
+     },
+     {
+      "emoji": "💸",
+      "es": "más caros",
+      "glosa_puente": "more expensive"
+     },
+     {
+      "emoji": "🐷",
+      "es": "ahorrar dinero",
+      "glosa_puente": "to save money"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Grace and the weekend at the beach",
+    "gramatica_en": "Weather with hace/hay/está; ir a + infinitive for plans; querer + infinitive.",
+    "id": "L7",
+    "niveles": [
+     13,
+     14
+    ],
+    "nota_en": "Weather uses hacer, not ser: hace calor, hace viento — literally 'it makes heat/wind'.",
+    "preguntas": [
+     {
+      "correcta": 0,
+      "glosa_puente": "What is the weather like today?",
+      "opciones": [
+       "Hace sol y calor",
+       "Llueve mucho",
+       "Hace frío"
+      ],
+      "pregunta": "¿Qué tiempo hace hoy?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "What are Grace and Lucía going to do on Saturday?",
+      "opciones": [
+       "Nadar en la playa",
+       "Visitar un museo y ver una película",
+       "Trabajar en casa"
+      ],
+      "pregunta": "¿Qué van a hacer Grace y Lucía el sábado?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "Where are they going to have a picnic on Sunday?",
+      "opciones": [
+       "En la playa",
+       "En el museo",
+       "En el parque"
+      ],
+      "pregunta": "¿Dónde van a hacer un picnic el domingo?"
+     }
+    ],
+    "tema_en": "Levels 13-14: weather and weekend plans.",
+    "texto": "Grace es de Nueva York y vive en Alicante, cerca de la playa. Hoy hace sol y hace calor. El cielo está azul y hay mucha gente en la playa. Grace quiere nadar por la mañana y va a llevar agua, fruta y una toalla grande. Su amiga Lucía va a ir con ella a la playa. Van a caminar por la arena y van a comer en un chiringuito cerca del mar. El sábado va a hacer viento y va a estar nublado. Grace y Lucía no van a ir a la playa el sábado. Quieren visitar un museo y ver una película en casa. El domingo va a hacer buen tiempo otra vez. Van a hacer un picnic en el parque con amigos, música y comida fresca. Grace está contenta con el clima de Alicante y con su fin de semana.",
+    "titulo": "Grace y el fin de semana en la playa",
+    "vocabulario": [
+     {
+      "emoji": "☀️",
+      "es": "hace sol",
+      "glosa_puente": "it is sunny"
+     },
+     {
+      "emoji": "🌡️",
+      "es": "hace calor",
+      "glosa_puente": "it is hot"
+     },
+     {
+      "emoji": "🏖️",
+      "es": "una toalla",
+      "glosa_puente": "towel"
+     },
+     {
+      "emoji": "🏝️",
+      "es": "la arena",
+      "glosa_puente": "sand"
+     },
+     {
+      "emoji": "🍹",
+      "es": "un chiringuito",
+      "glosa_puente": "beach bar"
+     },
+     {
+      "emoji": "🌬️",
+      "es": "hacer viento",
+      "glosa_puente": "to be windy"
+     },
+     {
+      "emoji": "☁️",
+      "es": "nublado",
+      "glosa_puente": "cloudy"
+     },
+     {
+      "emoji": "🧺",
+      "es": "un picnic",
+      "glosa_puente": "a picnic"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Ethan and Oliver on the terrace",
+    "gramatica_en": "Pedir, para mí, la cuenta por favor; ir/venir; llegar a and salir de.",
+    "id": "L8",
+    "niveles": [
+     15,
+     16
+    ],
+    "nota_en": "Arrive takes a (llega a Valencia) and leave takes de (sale de Londres) — the opposite of what English suggests.",
+    "preguntas": [
+     {
+      "correcta": 1,
+      "glosa_puente": "What time does Oliver arrive in Valencia?",
+      "opciones": [
+       "A las diez",
+       "A las doce",
+       "A las tres"
+      ],
+      "pregunta": "¿A qué hora llega Oliver a Valencia?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "What does Ethan order to share?",
+      "opciones": [
+       "Ensalada",
+       "Pescado",
+       "Paella"
+      ],
+      "pregunta": "¿Qué pide Ethan para compartir?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "Where are the brothers going to travel tomorrow?",
+      "opciones": [
+       "A Gandía, en tren",
+       "A Londres, en avión",
+       "A Madrid, en coche"
+      ],
+      "pregunta": "¿Adónde van a viajar mañana los hermanos?"
+     }
+    ],
+    "tema_en": "Levels 15-16: ordering in a restaurant; travelling around Spain.",
+    "texto": "Ethan es de Londres y vive en Valencia. Hoy viene su hermano Oliver de visita. Oliver sale de Londres por la mañana y llega a Valencia a las doce. Ethan va al aeropuerto en metro y saluda a su hermano con un abrazo. Por la tarde van a un restaurante cerca del mar. La camarera es amable y pregunta: «¿Qué piden?». Ethan pide paella para compartir y Oliver pide ensalada y pescado. «Para mí, agua», dice Ethan. «Para Oliver, una cerveza pequeña». La comida está rica y la terraza está tranquila. Al final Ethan pide la cuenta, por favor, y paga con tarjeta. Oliver dice gracias y hasta luego a la camarera. Mañana los hermanos van a viajar en tren a Gandía y van a pasar el día en la playa con amigos.",
+    "titulo": "Ethan y Oliver en la terraza",
+    "vocabulario": [
+     {
+      "emoji": "✈️",
+      "es": "viene",
+      "glosa_puente": "he comes / is coming"
+     },
+     {
+      "emoji": "🛫",
+      "es": "sale de Londres",
+      "glosa_puente": "he leaves London"
+     },
+     {
+      "emoji": "🛬",
+      "es": "llega a Valencia",
+      "glosa_puente": "he arrives in Valencia"
+     },
+     {
+      "emoji": "🤗",
+      "es": "un abrazo",
+      "glosa_puente": "a hug"
+     },
+     {
+      "emoji": "👩‍🍳",
+      "es": "la camarera",
+      "glosa_puente": "waitress"
+     },
+     {
+      "emoji": "🥘",
+      "es": "pide paella",
+      "glosa_puente": "he orders paella"
+     },
+     {
+      "emoji": "🙋",
+      "es": "para mí",
+      "glosa_puente": "for me"
+     },
+     {
+      "emoji": "🧾",
+      "es": "la cuenta",
+      "glosa_puente": "the bill"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Chloe looks for a flat in Palma",
+    "gramatica_en": "Hay/está and comparatives for flats; ¿cuánto es el alquiler?; jugar a; reflexives; doler.",
+    "id": "L9",
+    "niveles": [
+     17,
+     18
+    ],
+    "nota_en": "Play a sport takes a: juega al tenis, juega al fútbol — English has no preposition there.",
+    "preguntas": [
+     {
+      "correcta": 2,
+      "glosa_puente": "What is the market flat like?",
+      "opciones": [
+       "Oscuro y lejos",
+       "Pequeño y caro",
+       "Con balcón y más luminoso"
+      ],
+      "pregunta": "¿Cómo es el piso del mercado?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "How much is the rent?",
+      "opciones": [
+       "700 euros al mes",
+       "500 euros al mes",
+       "1000 euros al mes"
+      ],
+      "pregunta": "¿Cuánto es el alquiler?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "What sport does Chloe do on Tuesdays?",
+      "opciones": [
+       "Fútbol",
+       "Tenis",
+       "Natación"
+      ],
+      "pregunta": "¿Qué deporte hace Chloe los martes?"
+     }
+    ],
+    "tema_en": "Levels 17-18: home and renting; sport and the body.",
+    "texto": "Chloe es de Melbourne y busca un piso en Palma. Hoy visita pisos con una agencia del barrio. Este piso es barato y oscuro. Ese piso es más bonito y está lejos del centro. El piso del mercado está cerca de las tiendas, tiene balcón y es más luminoso. Chloe pregunta: «¿Cuánto es el alquiler?». La agente dice: «Son 700 euros al mes». Chloe tiene que pensar y hablar con su pareja en casa. Chloe juega al tenis los martes y corre en el parque los jueves. Se levanta temprano, se ducha y desayuna fruta y yogur. Hoy le duelen las piernas después del tenis. Descansa en casa con su gata Nala y lee un libro tranquilo. Nala duerme en el sofá y mira por la ventana. Chloe quiere un piso con luz cerca del mercado y cerca del parque. Mañana va a visitar el piso del mercado otra vez con su pareja.",
+    "titulo": "Chloe busca piso en Palma",
+    "vocabulario": [
+     {
+      "emoji": "🏠",
+      "es": "busca un piso",
+      "glosa_puente": "she is looking for a flat"
+     },
+     {
+      "emoji": "🏢",
+      "es": "una agencia",
+      "glosa_puente": "agency"
+     },
+     {
+      "emoji": "🌑",
+      "es": "oscuro",
+      "glosa_puente": "dark"
+     },
+     {
+      "emoji": "📍",
+      "es": "lejos del centro",
+      "glosa_puente": "far from the centre"
+     },
+     {
+      "emoji": "☀️",
+      "es": "luminoso",
+      "glosa_puente": "bright, full of light"
+     },
+     {
+      "emoji": "🔑",
+      "es": "el alquiler",
+      "glosa_puente": "rent"
+     },
+     {
+      "emoji": "🎾",
+      "es": "juega al tenis",
+      "glosa_puente": "she plays tennis"
+     },
+     {
+      "emoji": "🦵",
+      "es": "le duelen las piernas",
+      "glosa_puente": "her legs hurt"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Lucas, series and his team",
+    "gramatica_en": "Gustar + infinitive; preferir; tener que / hay que; poder; saber vs conocer.",
+    "id": "L10",
+    "niveles": [
+     19,
+     20
+    ],
+    "nota_en": "Saber is know-how or facts (sabe cocinar); conocer is know people and places (conoce su barrio).",
+    "preguntas": [
+     {
+      "correcta": 0,
+      "glosa_puente": "What does Lucas like watching?",
+      "opciones": [
+       "Series en español",
+       "Partidos de golf",
+       "Noticias en inglés"
+      ],
+      "pregunta": "¿Qué le gusta ver a Lucas?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "What must be prepared this week?",
+      "opciones": [
+       "Una fiesta",
+       "Un proyecto",
+       "Un viaje"
+      ],
+      "pregunta": "¿Qué hay que preparar esta semana?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "What does Marta know a lot about?",
+      "opciones": [
+       "Cocinar tortilla",
+       "Bailar flamenco",
+       "Mucho de tecnología"
+      ],
+      "pregunta": "¿Qué sabe Marta?"
+     }
+    ],
+    "tema_en": "Levels 19-20: culture and leisure; working in a team.",
+    "texto": "Lucas es de Austin y vive en Sevilla. Trabaja en un equipo pequeño de diseño en el centro. A Lucas le gusta ver series en español y le encanta escuchar música en directo. Prefiere el cine español y prefiere leer libros cortos en el autobús. Conoce bien su barrio y sabe cocinar tortilla y ensalada. En el trabajo tiene que hablar con clientes y hay que preparar un proyecto esta semana. Lucas puede ayudar a su compañera Marta con el diseño. Marta sabe mucho de tecnología y conoce a clientes de tres ciudades. Por la tarde Lucas va a un concierto pequeño con amigos del barrio. Le gusta bailar y le gusta cantar canciones en español. Mañana tiene que trabajar temprano y va a dormir pronto. Lucas está contento con su vida cultural y con su equipo en Sevilla.",
+    "titulo": "Lucas, las series y su equipo",
+    "vocabulario": [
+     {
+      "emoji": "👥",
+      "es": "un equipo",
+      "glosa_puente": "team"
+     },
+     {
+      "emoji": "📺",
+      "es": "le gusta ver series",
+      "glosa_puente": "he likes watching series"
+     },
+     {
+      "emoji": "⭐",
+      "es": "prefiere",
+      "glosa_puente": "he prefers"
+     },
+     {
+      "emoji": "🏘️",
+      "es": "conoce bien su barrio",
+      "glosa_puente": "he knows his neighbourhood well"
+     },
+     {
+      "emoji": "🍳",
+      "es": "sabe cocinar",
+      "glosa_puente": "he knows how to cook"
+     },
+     {
+      "emoji": "📋",
+      "es": "hay que preparar",
+      "glosa_puente": "we/one must prepare"
+     },
+     {
+      "emoji": "👩‍💻",
+      "es": "su compañera",
+      "glosa_puente": "colleague (f)"
+     },
+     {
+      "emoji": "🎤",
+      "es": "cantar canciones",
+      "glosa_puente": "to sing songs"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Mia, Rocky and the beach in Cádiz",
+    "gramatica_en": "Estar + place and place prepositions; demonstratives; adjective agreement after the noun.",
+    "id": "L11",
+    "niveles": [
+     21,
+     22
+    ],
+    "nota_en": "Adjectives follow the noun and agree with it: vestido verde, sandalias cómodas — colour after the thing.",
+    "preguntas": [
+     {
+      "correcta": 1,
+      "glosa_puente": "Where is Mia's flat?",
+      "opciones": [
+       "Debajo de una tienda",
+       "Encima de una panadería",
+       "Lejos del mar"
+      ],
+      "pregunta": "¿Dónde está el piso de Mia?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "What does Rocky do at the beach?",
+      "opciones": [
+       "Duerme en casa",
+       "Juega al fútbol",
+       "Corre, nada y duerme bajo la sombrilla"
+      ],
+      "pregunta": "¿Qué hace Rocky en la playa?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "What does Mia buy in the shop?",
+      "opciones": [
+       "El vestido y unas sandalias",
+       "La chaqueta roja",
+       "Un sombrero nuevo"
+      ],
+      "pregunta": "¿Qué compra Mia en la tienda?"
+     }
+    ],
+    "tema_en": "Levels 21-22: nature and the sea; shopping and clothes.",
+    "texto": "Mia es de Los Ángeles y vive en Cádiz, entre el mar y la plaza vieja. Su piso está encima de una panadería y enfrente de un parque pequeño. Debajo de su balcón hay flores de colores y al lado de la puerta hay una bicicleta azul. Los domingos Mia camina por la playa con su perro Rocky. Rocky corre en la arena, nada en el mar y duerme bajo una sombrilla grande. Mia lleva una camiseta blanca, un sombrero amarillo y gafas de sol. En una tienda del barrio compra este vestido verde y mira esa chaqueta roja. La chaqueta es más cara y el vestido es más barato. Mia compra el vestido y unas sandalias cómodas para la playa. Por la tarde come pescado en una terraza frente al mar. Mia conoce la playa, el parque y las tiendas de su barrio y está muy contenta en Cádiz.",
+    "titulo": "Mia, Rocky y la playa de Cádiz",
+    "vocabulario": [
+     {
+      "emoji": "🌊",
+      "es": "entre el mar",
+      "glosa_puente": "between the sea"
+     },
+     {
+      "emoji": "⬆️",
+      "es": "encima de",
+      "glosa_puente": "above, on top of"
+     },
+     {
+      "emoji": "🏠",
+      "es": "enfrente de",
+      "glosa_puente": "opposite, in front of"
+     },
+     {
+      "emoji": "⬇️",
+      "es": "debajo de",
+      "glosa_puente": "under, below"
+     },
+     {
+      "emoji": "↔️",
+      "es": "al lado de",
+      "glosa_puente": "next to, beside"
+     },
+     {
+      "emoji": "⛱️",
+      "es": "una sombrilla",
+      "glosa_puente": "beach umbrella"
+     },
+     {
+      "emoji": "👗",
+      "es": "este vestido verde",
+      "glosa_puente": "this green dress"
+     },
+     {
+      "emoji": "🩴",
+      "es": "sandalias cómodas",
+      "glosa_puente": "comfortable sandals"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Oliver looks for the festival",
+    "gramatica_en": "Survival imperatives as chunks (sigue, gira, mira); question words qué/dónde/cuándo/cuánto/cómo with ¿…?",
+    "id": "L12",
+    "niveles": [
+     23,
+     24
+    ],
+    "nota_en": "Questions open with ¿ and need no 'do': ¿dónde está…?, ¿cuánto cuesta…? Word order stays simple.",
+    "preguntas": [
+     {
+      "correcta": 2,
+      "glosa_puente": "Where is the main square?",
+      "opciones": [
+       "A la izquierda de la farmacia",
+       "En el mercado",
+       "A la derecha del puente"
+      ],
+      "pregunta": "¿Dónde está la plaza mayor?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "When is the concert?",
+      "opciones": [
+       "A las ocho",
+       "A las cinco",
+       "Mañana"
+      ],
+      "pregunta": "¿Cuándo es el concierto?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "How much does the juice cost?",
+      "opciones": [
+       "Cinco euros",
+       "Tres euros",
+       "Un euro"
+      ],
+      "pregunta": "¿Cuánto cuesta el zumo?"
+     }
+    ],
+    "tema_en": "Levels 23-24: asking directions in the street; questions and answers.",
+    "texto": "Oliver es de Manchester y visita a su amiga Sara en Girona. Hoy hay una fiesta en la plaza mayor y Oliver quiere ir a la fiesta. En la calle pregunta a una vecina: «Perdone, ¿dónde está la plaza mayor?». La vecina dice: «Sigue recto, gira a la izquierda en la farmacia y mira el río. La plaza está a la derecha del puente». Oliver pregunta otra vez: «¿Cuándo es el concierto?». «El concierto es a las ocho», dice la vecina. «¿Cómo se llama la calle del puente?». «Se llama calle del Puente». Oliver sigue recto, gira a la izquierda y ve la plaza con música y luces de colores. En la plaza hay gente, comida y un grupo de música. Sara saluda a Oliver y bailan juntos en la plaza. Oliver pregunta: «¿Cuánto cuesta el zumo?». Cuesta tres euros. Oliver paga, bebe el zumo y disfruta la fiesta con Sara.",
+    "titulo": "Oliver busca la fiesta",
+    "vocabulario": [
+     {
+      "emoji": "🎉",
+      "es": "una fiesta",
+      "glosa_puente": "a festival / party"
+     },
+     {
+      "emoji": "🏛️",
+      "es": "la plaza mayor",
+      "glosa_puente": "main square"
+     },
+     {
+      "emoji": "🙏",
+      "es": "perdone",
+      "glosa_puente": "excuse me (formal)"
+     },
+     {
+      "emoji": "⬆️",
+      "es": "sigue recto",
+      "glosa_puente": "go straight on"
+     },
+     {
+      "emoji": "⬅️",
+      "es": "gira a la izquierda",
+      "glosa_puente": "turn left"
+     },
+     {
+      "emoji": "🌉",
+      "es": "el puente",
+      "glosa_puente": "bridge"
+     },
+     {
+      "emoji": "🧃",
+      "es": "el zumo",
+      "glosa_puente": "juice"
+     },
+     {
+      "emoji": "😄",
+      "es": "disfruta",
+      "glosa_puente": "he enjoys"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Ava and the family birthday",
+    "gramatica_en": "Dates and para + person (a gift for her); bigger numbers; por teléfono; para mañana.",
+    "id": "L13",
+    "niveles": [
+     25,
+     26
+    ],
+    "nota_en": "Para points to the receiver or deadline: un regalo para ella, la tarjeta es para mañana.",
+    "preguntas": [
+     {
+      "correcta": 0,
+      "glosa_puente": "Whose birthday is it?",
+      "opciones": [
+       "De la madre de Diego",
+       "De Ava",
+       "De la hermana de Diego"
+      ],
+      "pregunta": "¿De quién es el cumpleaños?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "How much does Ava pay in total?",
+      "opciones": [
+       "Quince euros",
+       "Cuarenta euros",
+       "Veinticinco euros"
+      ],
+      "pregunta": "¿Cuánto paga Ava en total?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "When is the new card for?",
+      "opciones": [
+       "Para hoy",
+       "Para el sábado",
+       "Para mañana"
+      ],
+      "pregunta": "¿Cuándo es la tarjeta nueva?"
+     }
+    ],
+    "tema_en": "Levels 25-26: family celebrations; money and basic banking.",
+    "texto": "Ava es de Boston y vive en Bilbao con su marido Diego. El sábado es el cumpleaños de la madre de Diego. Ava compra un regalo para ella: un libro de cocina y flores amarillas. También prepara una tarta de chocolate para la familia. Diego llama por teléfono a su hermana y dice: «La cena es el sábado a las nueve en casa». Ava quiere pagar el regalo con tarjeta. El libro cuesta veinticinco euros y las flores cuestan quince euros. En el banco Ava pregunta por su cuenta y por una tarjeta nueva. La empleada dice: «La tarjeta es para mañana». Ava paga cuarenta euros en total y guarda el recibo en su bolso. El sábado la familia cena junta en casa, canta canciones y come tarta de chocolate. La madre de Diego está muy contenta con su regalo y con la fiesta familiar.",
+    "titulo": "Ava y el cumpleaños familiar",
+    "vocabulario": [
+     {
+      "emoji": "🎂",
+      "es": "el cumpleaños",
+      "glosa_puente": "birthday"
+     },
+     {
+      "emoji": "🎁",
+      "es": "un regalo para ella",
+      "glosa_puente": "a gift for her"
+     },
+     {
+      "emoji": "🍰",
+      "es": "una tarta de chocolate",
+      "glosa_puente": "a chocolate cake"
+     },
+     {
+      "emoji": "📞",
+      "es": "por teléfono",
+      "glosa_puente": "by phone"
+     },
+     {
+      "emoji": "💶",
+      "es": "veinticinco euros",
+      "glosa_puente": "twenty-five euros"
+     },
+     {
+      "emoji": "🏦",
+      "es": "el banco",
+      "glosa_puente": "bank"
+     },
+     {
+      "emoji": "📅",
+      "es": "para mañana",
+      "glosa_puente": "for tomorrow"
+     },
+     {
+      "emoji": "🧾",
+      "es": "el recibo",
+      "glosa_puente": "receipt"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Henry is ill and practises Spanish",
+    "gramatica_en": "Necesitar; tener fiebre/dolor; hay que; aprender a + infinitive; practicar; porque and pero.",
+    "id": "L14",
+    "niveles": [
+     27,
+     28
+    ],
+    "nota_en": "Porque gives the reason, pero contrasts: está mejor, pero tiene que dormir. Aprender needs a: aprender a hablar.",
+    "preguntas": [
+     {
+      "correcta": 1,
+      "glosa_puente": "What does Henry have today?",
+      "opciones": [
+       "Hambre y sueño",
+       "Fiebre y dolor de garganta",
+       "Dolor de piernas"
+      ],
+      "pregunta": "¿Qué tiene Henry hoy?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "Why does Carmen cook soup?",
+      "opciones": [
+       "Porque tiene hambre",
+       "Porque es sábado",
+       "Porque Henry está enfermo"
+      ],
+      "pregunta": "¿Por qué cocina sopa Carmen?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "How long does Henry practise each day?",
+      "opciones": [
+       "Diez minutos",
+       "Una hora",
+       "Tres horas"
+      ],
+      "pregunta": "¿Cuánto practica Henry cada día?"
+     }
+    ],
+    "tema_en": "Levels 27-28: health and pharmacy; learning Spanish.",
+    "texto": "Henry es de Chicago y vive en Zaragoza. Hoy está enfermo y tiene fiebre y dolor de garganta. Necesita descansar, pero también necesita medicina. Va a la farmacia del barrio y dice: «Tengo fiebre y me duele la garganta». La farmacéutica es amable y pregunta: «¿Tiene tos?». Henry dice que sí y compra medicina y pastillas. En casa bebe agua caliente con limón y duerme en el sofá. Su vecina Carmen cocina sopa en su casa porque Henry está enfermo. Henry come la sopa caliente y está contento. Henry quiere aprender a hablar español con más confianza. Practica diez minutos cada día con una aplicación y habla con Carmen en la escalera. Aprende palabras nuevas porque quiere hablar con vecinos y médicos con calma. Hoy descansa y mañana va a practicar otra vez. Henry está mejor por la noche, pero tiene que dormir temprano.",
+    "titulo": "Henry está enfermo y practica español",
+    "vocabulario": [
+     {
+      "emoji": "🤒",
+      "es": "está enfermo",
+      "glosa_puente": "he is ill"
+     },
+     {
+      "emoji": "🌡️",
+      "es": "tiene fiebre",
+      "glosa_puente": "he has a fever"
+     },
+     {
+      "emoji": "😷",
+      "es": "dolor de garganta",
+      "glosa_puente": "sore throat"
+     },
+     {
+      "emoji": "💊",
+      "es": "la farmacia",
+      "glosa_puente": "pharmacy"
+     },
+     {
+      "emoji": "👩‍⚕️",
+      "es": "la farmacéutica",
+      "glosa_puente": "pharmacist (f)"
+     },
+     {
+      "emoji": "💊",
+      "es": "pastillas",
+      "glosa_puente": "tablets / pills"
+     },
+     {
+      "emoji": "🗣️",
+      "es": "aprender a hablar",
+      "glosa_puente": "to learn to speak"
+     },
+     {
+      "emoji": "💪",
+      "es": "más confianza",
+      "glosa_puente": "confidence"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Isla and the food of San Sebastián",
+    "gramatica_en": "Comparatives and basic superlatives (la más bonita); gustar; ingredients with con/sin.",
+    "id": "L15",
+    "niveles": [
+     29,
+     30
+    ],
+    "nota_en": "Superlatives reuse the comparative: la más bonita = the prettiest. Con = with, sin = without.",
+    "preguntas": [
+     {
+      "correcta": 2,
+      "glosa_puente": "What is San Sebastián like for Isla?",
+      "opciones": [
+       "Grande y ruidosa",
+       "Lejos del mar",
+       "Más pequeña que Madrid y más tranquila que Barcelona"
+      ],
+      "pregunta": "¿Cómo es San Sebastián para Isla?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "How does Ane prefer the omelette?",
+      "opciones": [
+       "Sin cebolla",
+       "Con cebolla",
+       "Con queso"
+      ],
+      "pregunta": "¿Cómo prefiere Ane la tortilla?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "What does Isla order in the bar?",
+      "opciones": [
+       "Sopa sin patata",
+       "Una ensalada con tomate, aceitunas y aceite de oliva",
+       "Solo café"
+      ],
+      "pregunta": "¿Qué pide Isla en el bar?"
+     }
+    ],
+    "tema_en": "Levels 29-30: the ideal city; food from Spain.",
+    "texto": "Isla es de Edimburgo y vive en San Sebastián. Para Isla, San Sebastián es una ciudad ideal porque tiene mar, montañas y comida muy buena. Es más pequeña que Madrid y más tranquila que Barcelona. La playa de la Concha es la más bonita de la ciudad, dice Isla. A Isla le gustan los pintxos y le encanta la tortilla con cebolla. Su amiga Ane prefiere la tortilla sin cebolla. En un bar del centro piden pintxos de queso, pescado y jamón. Isla pide una ensalada con tomate, aceitunas y aceite de oliva. Ane pide sopa sin patata. La comida está rica y el bar está lleno de gente alegre. Después caminan por el puerto y miran los barcos grandes y pequeños. Isla quiere vivir en San Sebastián mucho tiempo porque la ciudad es bonita, la comida es excelente y la gente es amable.",
+    "titulo": "Isla y la comida de San Sebastián",
+    "vocabulario": [
+     {
+      "emoji": "🌆",
+      "es": "una ciudad ideal",
+      "glosa_puente": "an ideal city"
+     },
+     {
+      "emoji": "🏙️",
+      "es": "más pequeña que",
+      "glosa_puente": "smaller than"
+     },
+     {
+      "emoji": "⭐",
+      "es": "la más bonita",
+      "glosa_puente": "the prettiest"
+     },
+     {
+      "emoji": "🍢",
+      "es": "los pintxos",
+      "glosa_puente": "pintxos (Basque tapas)"
+     },
+     {
+      "emoji": "🍳",
+      "es": "la tortilla con cebolla",
+      "glosa_puente": "omelette with onion"
+     },
+     {
+      "emoji": "🧅",
+      "es": "sin cebolla",
+      "glosa_puente": "without onion"
+     },
+     {
+      "emoji": "🫒",
+      "es": "aceite de oliva",
+      "glosa_puente": "olive oil"
+     },
+     {
+      "emoji": "⚓",
+      "es": "el puerto",
+      "glosa_puente": "harbour / port"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Leo works remotely and dreams of travelling",
+    "gramatica_en": "Desde/hasta; empezar a and terminar de; quiero + infinitive; me gustaría as a polite chunk.",
+    "id": "L16",
+    "niveles": [
+     31,
+     32
+    ],
+    "nota_en": "Me gustaría is a polite chunk for 'I would like' — learn it whole before the conditional arrives in B1.",
+    "preguntas": [
+     {
+      "correcta": 0,
+      "glosa_puente": "What time does Leo's working day start?",
+      "opciones": [
+       "A las nueve",
+       "A las siete",
+       "A las dos"
+      ],
+      "pregunta": "¿A qué hora empieza la jornada de Leo?"
+     },
+     {
+      "correcta": 1,
+      "glosa_puente": "What does Leo want to learn in the afternoon?",
+      "opciones": [
+       "A cocinar paella",
+       "A tocar la guitarra",
+       "A bailar"
+      ],
+      "pregunta": "¿Qué quiere aprender Leo por la tarde?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "What would he like to visit in May?",
+      "opciones": [
+       "Madrid y Toledo",
+       "La playa de Cádiz",
+       "Córdoba y Sevilla"
+      ],
+      "pregunta": "¿Qué le gustaría visitar en mayo?"
+     }
+    ],
+    "tema_en": "Levels 31-32: work and schedules; plans and wishes.",
+    "texto": "Leo es de Denver y vive en Granada. Trabaja en casa de lunes a viernes. Su jornada empieza a las nueve y termina a las cinco. Trabaja desde casa y hace llamadas con su equipo de Estados Unidos. Empieza a trabajar con café y música tranquila en su mesa. A las dos come en casa y camina por el barrio hasta el parque. Termina de trabajar a las cinco y cierra el ordenador. Por la tarde Leo quiere aprender a tocar la guitarra y practica en una escuela de música. También quiere viajar por Andalucía en mayo. «Me gustaría visitar Córdoba y Sevilla», dice Leo. «Me gustaría comer bien, ver patios con flores y hablar español con gente nueva». El fin de semana va a descansar, va a cocinar con amigos y va a planear su viaje con un mapa y un cuaderno.",
+    "titulo": "Leo trabaja en remoto y sueña con viajar",
+    "vocabulario": [
+     {
+      "emoji": "🗓️",
+      "es": "su jornada",
+      "glosa_puente": "his working day"
+     },
+     {
+      "emoji": "🏠",
+      "es": "desde casa",
+      "glosa_puente": "from home"
+     },
+     {
+      "emoji": "▶️",
+      "es": "empieza a trabajar",
+      "glosa_puente": "he starts working"
+     },
+     {
+      "emoji": "🌳",
+      "es": "hasta el parque",
+      "glosa_puente": "as far as the park"
+     },
+     {
+      "emoji": "⏹️",
+      "es": "termina de trabajar",
+      "glosa_puente": "he finishes working"
+     },
+     {
+      "emoji": "✨",
+      "es": "me gustaría visitar",
+      "glosa_puente": "I would like to visit"
+     },
+     {
+      "emoji": "🌸",
+      "es": "patios con flores",
+      "glosa_puente": "courtyards with flowers"
+     },
+     {
+      "emoji": "🗺️",
+      "es": "planear su viaje",
+      "glosa_puente": "to plan his trip"
+     }
+    ]
+   },
+   {
+    "glosa_puente": "Ruby and her life in Girona",
+    "gramatica_en": "A1 review: present, ser/estar/hay, ir a; bridge to level 34: he/ha + participle (ha hecho, ha comprado).",
+    "id": "L17",
+    "niveles": [
+     33,
+     34
+    ],
+    "nota_en": "Ha hecho, ha comprado = she has done, she has bought. This present perfect opens A2 at level 34.",
+    "preguntas": [
+     {
+      "correcta": 1,
+      "glosa_puente": "What has Ruby done this week?",
+      "opciones": [
+       "Ha dormido en un hotel",
+       "Ha comprado verduras, ha cocinado paella y ha visitado el barrio viejo",
+       "Ha viajado a Sídney"
+      ],
+      "pregunta": "¿Qué ha hecho Ruby esta semana?"
+     },
+     {
+      "correcta": 0,
+      "glosa_puente": "Why does she like life in Girona?",
+      "opciones": [
+       "Porque hay río, parques, cafeterías y gente amable",
+       "Porque hace mucho frío",
+       "Porque no hay gente"
+      ],
+      "pregunta": "¿Por qué le gusta la vida en Girona?"
+     },
+     {
+      "correcta": 2,
+      "glosa_puente": "What is she going to do at the weekend?",
+      "opciones": [
+       "Trabajar en la oficina",
+       "Viajar a Mallorca",
+       "Un picnic en el parque con amigos"
+      ],
+      "pregunta": "¿Qué va a hacer el fin de semana?"
+     }
+    ],
+    "tema_en": "Levels 33-34: A1 review — my life in Spain; first step into A2 with what I have done this week.",
+    "texto": "Ruby es de Sídney y vive en Girona. Esta semana ha hecho muchas cosas en español. Ha comprado verduras en el mercado, ha cocinado paella con amigos y ha visitado el barrio viejo. También ha trabajado en casa, ha corrido junto al río y ha practicado español con su vecino Samuel. Ruby conoce su barrio, sabe pedir comida en un restaurante y puede hablar con vecinos sin miedo. Le gusta la vida en Girona porque hay río, parques, cafeterías y gente amable. Tiene un jardín pequeño con tomates, flores y una mesa para cenar con amigos. Su gata Luna duerme en el jardín y mira las plantas verdes. El fin de semana Ruby va a hacer un picnic en el parque y va a invitar a Samuel y a otros amigos. Quiere aprender más español y dice: «Me gustaría viajar a Mallorca en verano». Ruby está contenta: su vida en España es sencilla, activa y feliz.",
+    "titulo": "Ruby y su vida en Girona",
+    "vocabulario": [
+     {
+      "emoji": "🗓️",
+      "es": "esta semana",
+      "glosa_puente": "this week"
+     },
+     {
+      "emoji": "✅",
+      "es": "ha hecho",
+      "glosa_puente": "she has done"
+     },
+     {
+      "emoji": "🛍️",
+      "es": "ha comprado",
+      "glosa_puente": "she has bought"
+     },
+     {
+      "emoji": "🗣️",
+      "es": "ha practicado español",
+      "glosa_puente": "she has practised Spanish"
+     },
+     {
+      "emoji": "💪",
+      "es": "sin miedo",
+      "glosa_puente": "without fear"
+     },
+     {
+      "emoji": "🌻",
+      "es": "un jardín pequeño",
+      "glosa_puente": "a small garden"
+     },
+     {
+      "emoji": "🐱",
+      "es": "su gata Luna",
+      "glosa_puente": "her cat Luna"
+     },
+     {
+      "emoji": "💌",
+      "es": "invitar a Samuel",
+      "glosa_puente": "to invite Samuel"
+     }
+    ]
+   }
+  ],
+  "estado": "jugable"
+ },
+ "a2": {
+  "lecturas": [
+   {
+    "id": "L18",
+    "titulo": "Una mudanza a Valencia",
+    "glosa_puente": "A move to Valencia",
+    "niveles": [
+     34,
+     35
+    ],
+    "texto": "Emma ha llegado a Valencia esta semana con dos maletas grandes y una caja de libros. Ha encontrado un piso luminoso cerca del mercado y ya ha hablado con la propietaria por teléfono. Todavía no ha comprado muebles, pero ha puesto una mesa pequeña en la cocina y una planta junto a la ventana. Su vecino Andrés le ha ayudado con las cajas y le ha enseñado la panadería del barrio. Emma ha dormido bien la primera noche porque la calle es tranquila y el dormitorio tiene mucha luz por la mañana. Hoy va a comprar sillas, una lámpara y cortinas nuevas para el salón. Mañana va a ordenar la ropa y va a colgar fotos de su familia en la pared. El sábado va a invitar a Andrés a cenar para darle las gracias por su ayuda. Emma está cansada, pero también está ilusionada: ha empezado una vida nueva y quiere conocer la ciudad poco a poco, sin prisa y con mucha curiosidad cada día.",
+    "vocabulario": [
+     {
+      "es": "la mudanza",
+      "glosa_puente": "the move",
+      "emoji": "📦"
+     },
+     {
+      "es": "la maleta",
+      "glosa_puente": "suitcase",
+      "emoji": "🧳"
+     },
+     {
+      "es": "la propietaria",
+      "glosa_puente": "landlady / owner",
+      "emoji": "🔑"
+     },
+     {
+      "es": "los muebles",
+      "glosa_puente": "furniture",
+      "emoji": "🛋️"
+     },
+     {
+      "es": "la caja",
+      "glosa_puente": "box",
+      "emoji": "📦"
+     },
+     {
+      "es": "la cortina",
+      "glosa_puente": "curtain",
+      "emoji": "🪟"
+     },
+     {
+      "es": "colgar",
+      "glosa_puente": "to hang",
+      "emoji": "🖼️"
+     },
+     {
+      "es": "ilusionada",
+      "glosa_puente": "excited / hopeful",
+      "emoji": "✨"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué ha encontrado Emma?",
+      "opciones": [
+       "Un hotel caro",
+       "Un piso luminoso",
+       "Una oficina"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What has Emma found?"
+     },
+     {
+      "pregunta": "¿Quién le ha ayudado con las cajas?",
+      "opciones": [
+       "Andrés",
+       "Su hermana",
+       "La propietaria"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Who has helped her with the boxes?"
+     },
+     {
+      "pregunta": "¿Qué va a hacer el sábado?",
+      "opciones": [
+       "Viajar a Madrid",
+       "Comprar un coche",
+       "Invitar a Andrés a cenar"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What is she going to do on Saturday?"
+     }
+    ],
+    "nota_en": "Ha llegado / ha encontrado shows recent completed actions; va a + infinitive shows plans.",
+    "tema_en": "Moving to a new city in Spain",
+    "gramatica_en": "Present perfect and ir a + infinitive for plans"
+   },
+   {
+    "id": "L19",
+    "titulo": "El alquiler del piso",
+    "glosa_puente": "Renting the flat",
+    "niveles": [
+     36,
+     37
+    ],
+    "texto": "James ha buscado piso en Sevilla durante dos semanas y por fin ha visto uno perfecto cerca del río. El alquiler cuesta ochocientos euros al mes e incluye el agua, pero no incluye la luz ni internet. La agente le ha enseñado el contrato y James lo ha leído con calma en casa. Ha pagado una fianza de un mes y ha firmado los papeles esta mañana. Todavía no ha recibido las llaves, pero la agente va a dárselas el viernes por la tarde. James va a compartir el piso con su amiga Lucía, una profesora de Córdoba muy ordenada y tranquila. Entre los dos van a pagar los gastos y van a limpiar las zonas comunes cada semana. El domingo van a hacer una lista de compras para la cocina y el baño. James está contento porque el piso tiene balcón, aire acondicionado y una cocina grande para cocinar con amigos los fines de semana.",
     "vocabulario": [
      {
       "es": "el alquiler",
@@ -219,134 +1610,372 @@
       "emoji": "🏠"
      },
      {
-      "es": "el balcón",
-      "glosa_puente": "balcony",
-      "emoji": "🌤️"
+      "es": "la fianza",
+      "glosa_puente": "deposit",
+      "emoji": "💶"
      },
      {
-      "es": "los gastos",
-      "glosa_puente": "expenses",
-      "emoji": "🧾"
+      "es": "el contrato",
+      "glosa_puente": "contract",
+      "emoji": "📄"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
-     }
-    ],
-    "preguntas": [
-     {
-      "pregunta": "¿Qué busca Luis?",
-      "opciones": [
-       "Una casa con luz",
-       "Un coche",
-       "Un hotel"
-      ],
-      "correcta": 0,
-      "glosa_puente": "What is Luis looking for?"
+      "es": "firmar",
+      "glosa_puente": "to sign",
+      "emoji": "✍️"
      },
      {
-      "pregunta": "¿Cómo es la cocina?",
-      "opciones": [
-       "Pequeña",
-       "Grande",
-       "Oscura"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What is the kitchen like?"
+      "es": "las llaves",
+      "glosa_puente": "keys",
+      "emoji": "🔑"
      },
      {
-      "pregunta": "¿Cómo está Luis?",
-      "opciones": [
-       "Cansado",
-       "Nervioso y contento",
-       "Enfermo"
-      ],
-      "correcta": 1,
-      "glosa_puente": "How does Luis feel?"
-     }
-    ],
-    "nota_en": "Times use las + number: a las diez. La una is the exception."
-   },
-   {
-    "id": "L5",
-    "titulo": "Trabajar en Girona",
-    "glosa_puente": "Working in Girona",
-    "niveles": [
-     9,
-     10
-    ],
-    "texto": "Ana trabaja en Girona, en una empresa pequeña de tecnología. Dirige un equipo de cinco personas y prepara reuniones cada semana. Usa el ordenador, revisa correos y habla con clientes. A la una come con compañeros cerca de la oficina. Ana es organizada y paciente. Quiere mejorar su español para trabajar con más confianza y conocer mejor la ciudad.",
-    "vocabulario": [
-     {
-      "es": "el cliente",
-      "glosa_puente": "client",
-      "emoji": "👤"
-     },
-     {
-      "es": "organizado",
-      "glosa_puente": "organised",
-      "emoji": "📋"
-     },
-     {
-      "es": "la confianza",
-      "glosa_puente": "confidence/trust",
+      "es": "compartir",
+      "glosa_puente": "to share",
       "emoji": "🤝"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "los gastos",
+      "glosa_puente": "expenses / bills",
+      "emoji": "🧾"
+     },
+     {
+      "es": "el balcón",
+      "glosa_puente": "balcony",
+      "emoji": "🌿"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Dónde trabaja Ana?",
+      "pregunta": "¿Cuánto cuesta el alquiler?",
       "opciones": [
-       "En Girona",
-       "En Madrid",
-       "En casa siempre"
+       "Seiscientos euros",
+       "Mil euros",
+       "Ochocientos euros"
+      ],
+      "correcta": 2,
+      "glosa_puente": "How much is the rent?"
+     },
+     {
+      "pregunta": "¿Qué no incluye el alquiler?",
+      "opciones": [
+       "El agua",
+       "La luz e internet",
+       "El balcón"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What does the rent not include?"
+     },
+     {
+      "pregunta": "¿Con quién va a compartir el piso James?",
+      "opciones": [
+       "Con Lucía",
+       "Con su hermano",
+       "Con la agente"
       ],
       "correcta": 0,
-      "glosa_puente": "Where does Ana work?"
-     },
-     {
-      "pregunta": "¿Cuántas personas hay en su equipo?",
-      "opciones": [
-       "Dos",
-       "Cinco",
-       "Diez"
-      ],
-      "correcta": 1,
-      "glosa_puente": "How many people are in her team?"
-     },
-     {
-      "pregunta": "¿A qué hora come?",
-      "opciones": [
-       "A las doce",
-       "A la una",
-       "A las tres"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What time does she eat?"
+      "glosa_puente": "Who is James going to share the flat with?"
      }
     ],
-    "nota_en": "Gustar flips the sentence: me gusta el café = coffee pleases me."
+    "nota_en": "Watch incluido vs no incluido in rental adverts; la fianza is usually one month.",
+    "tema_en": "Renting a flat and sharing costs",
+    "gramatica_en": "Present perfect, plans, and rental vocabulary"
    },
    {
-    "id": "L6",
-    "titulo": "El mercado del sábado",
-    "glosa_puente": "Saturday market",
+    "id": "L20",
+    "titulo": "Papeles en la oficina",
+    "glosa_puente": "Paperwork at the office",
     "niveles": [
-     11,
-     12
+     38,
+     39
     ],
-    "texto": "El sábado por la mañana, el mercado está lleno de gente. Samuel compra tomates, aguacates, pan y queso. Pregunta cuánto cuesta el pescado y compara precios. La vendedora es amable y habla despacio. Samuel paga con tarjeta y guarda la compra en una bolsa grande. En casa cocina una ensalada fresca. Comprar en el mercado es una buena práctica de español.",
+    "texto": "Ayer Sophie fue a la oficina de extranjería en Málaga porque necesitaba un certificado para su trabajo. Llegó temprano, cogió un número y esperó casi una hora en una sala grande con mucha gente. Cuando llegó su turno, la funcionaria le pidió el pasaporte, el contrato de alquiler y una foto reciente. Sophie entregó los documentos y firmó un formulario con su dirección nueva. La funcionaria revisó todo con calma y le dio un resguardo con una fecha para recoger la tarjeta. Sophie salió tranquila y llamó a su jefe desde la calle. La semana pasada también abrió una cuenta en el banco y consiguió una tarjeta de transporte para moverse por la ciudad. Fueron días de papeles y colas, pero aprendió palabras útiles y perdió el miedo a hablar en las oficinas. Ahora guarda copias de todo en una carpeta azul y anota las fechas importantes en su calendario.",
     "vocabulario": [
      {
-      "es": "lleno",
-      "glosa_puente": "full",
+      "es": "el trámite",
+      "glosa_puente": "procedure / paperwork",
+      "emoji": "🗂️"
+     },
+     {
+      "es": "el certificado",
+      "glosa_puente": "certificate",
+      "emoji": "📜"
+     },
+     {
+      "es": "la funcionaria",
+      "glosa_puente": "official (f)",
+      "emoji": "🧑‍💼"
+     },
+     {
+      "es": "el turno",
+      "glosa_puente": "turn / appointment slot",
+      "emoji": "🎟️"
+     },
+     {
+      "es": "el formulario",
+      "glosa_puente": "form",
+      "emoji": "📝"
+     },
+     {
+      "es": "el resguardo",
+      "glosa_puente": "receipt / proof",
+      "emoji": "🧾"
+     },
+     {
+      "es": "la cola",
+      "glosa_puente": "queue",
+      "emoji": "🚶"
+     },
+     {
+      "es": "la carpeta",
+      "glosa_puente": "folder",
+      "emoji": "📁"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Adónde fue Sophie ayer?",
+      "opciones": [
+       "A la oficina de extranjería",
+       "Al banco",
+       "A la estación"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Where did Sophie go yesterday?"
+     },
+     {
+      "pregunta": "¿Qué le pidió la funcionaria?",
+      "opciones": [
+       "Dinero en efectivo",
+       "Un billete de tren",
+       "El pasaporte y otros documentos"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What did the official ask her for?"
+     },
+     {
+      "pregunta": "¿Qué hizo la semana pasada?",
+      "opciones": [
+       "Viajó a Francia",
+       "Abrió una cuenta en el banco",
+       "Compró un piso"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What did she do last week?"
+     }
+    ],
+    "nota_en": "Ayer and la semana pasada signal finished past actions: fue, llegó, entregó.",
+    "tema_en": "Official paperwork and appointments",
+    "gramatica_en": "Preterite with time markers ayer / la semana pasada"
+   },
+   {
+    "id": "L21",
+    "titulo": "Trabajo remoto con vistas",
+    "glosa_puente": "Remote work with a view",
+    "niveles": [
+     40,
+     41
+    ],
+    "texto": "La semana pasada, Ben empezó a trabajar desde su piso en Granada para una empresa de Londres. El lunes compró una silla cómoda y puso su escritorio junto a la ventana, con vistas a la Alhambra. Cada mañana encendió el ordenador a las nueve, revisó los mensajes y participó en reuniones por vídeo con su equipo. El miércoles tuvo un problema con internet y trabajó dos horas en una cafetería tranquila del barrio. Allí conoció a Marta, una diseñadora que también trabaja en remoto y vive cerca de su calle. El viernes terminaron un proyecto importante y celebraron el resultado con un café y una tostada con tomate. Ben descubrió que en España la pausa para comer es más larga y que la gente sale a pasear por la tarde. Ahora organiza mejor su día: trabaja concentrado por la mañana, cocina en casa y reserva la tarde para estudiar español y caminar por el Albaicín con calma.",
+    "vocabulario": [
+     {
+      "es": "el trabajo remoto",
+      "glosa_puente": "remote work",
+      "emoji": "💻"
+     },
+     {
+      "es": "el escritorio",
+      "glosa_puente": "desk",
+      "emoji": "🪑"
+     },
+     {
+      "es": "la reunión",
+      "glosa_puente": "meeting",
       "emoji": "👥"
+     },
+     {
+      "es": "el equipo",
+      "glosa_puente": "team",
+      "emoji": "🧑‍🤝‍🧑"
+     },
+     {
+      "es": "la pausa",
+      "glosa_puente": "break",
+      "emoji": "☕"
+     },
+     {
+      "es": "concentrado",
+      "glosa_puente": "focused",
+      "emoji": "🎯"
+     },
+     {
+      "es": "la tostada",
+      "glosa_puente": "toast",
+      "emoji": "🍞"
+     },
+     {
+      "es": "descubrir",
+      "glosa_puente": "to discover",
+      "emoji": "🔍"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Desde dónde trabaja Ben?",
+      "opciones": [
+       "Desde una oficina en Londres",
+       "Desde su piso en Granada",
+       "Desde un hotel"
+      ],
+      "correcta": 1,
+      "glosa_puente": "Where does Ben work from?"
+     },
+     {
+      "pregunta": "¿Qué problema tuvo el miércoles?",
+      "opciones": [
+       "Perdió el ordenador",
+       "Llegó tarde al tren",
+       "No tuvo internet"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What problem did he have on Wednesday?"
+     },
+     {
+      "pregunta": "¿A quién conoció en la cafetería?",
+      "opciones": [
+       "A Marta",
+       "A su jefe",
+       "A una turista"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Who did he meet in the café?"
+     }
+    ],
+    "nota_en": "La semana pasada + preterite tells a finished story: empezó, compró, tuvo.",
+    "tema_en": "Remote work life in Spain",
+    "gramatica_en": "Preterite narration of a finished week"
+   },
+   {
+    "id": "L22",
+    "titulo": "Un viaje en tren",
+    "glosa_puente": "A train journey",
+    "niveles": [
+     42,
+     43
+    ],
+    "texto": "El sábado pasado, Hannah y Diego viajaron en tren desde Madrid hasta Zaragoza para visitar a unos amigos. Compraron los billetes por internet y llegaron a la estación de Atocha con media hora de antelación. Hannah llevaba una mochila pequeña y Diego llevaba una bolsa con libros y fruta para el viaje. El tren salió puntual y cruzó campos secos, pueblos pequeños y montañas lejanas bajo un cielo muy azul. Durante el viaje, Hannah leyó una novela en español y Diego escuchó música con los ojos cerrados. A mitad de camino compraron café en la cafetería del tren y hablaron de sus planes para el verano. Llegaron a Zaragoza a la hora de comer y sus amigos los esperaban en la puerta de la estación. Caminaron hasta el centro, comieron en una terraza y visitaron la basílica por la tarde. Fue un viaje corto, cómodo y barato, y Hannah decidió usar más el tren para conocer España.",
+    "vocabulario": [
+     {
+      "es": "el billete",
+      "glosa_puente": "ticket",
+      "emoji": "🎫"
+     },
+     {
+      "es": "la estación",
+      "glosa_puente": "station",
+      "emoji": "🚉"
+     },
+     {
+      "es": "la antelación",
+      "glosa_puente": "in advance",
+      "emoji": "⏰"
+     },
+     {
+      "es": "puntual",
+      "glosa_puente": "on time",
+      "emoji": "🕐"
+     },
+     {
+      "es": "la mochila",
+      "glosa_puente": "backpack",
+      "emoji": "🎒"
+     },
+     {
+      "es": "el camino",
+      "glosa_puente": "way / journey",
+      "emoji": "🛤️"
+     },
+     {
+      "es": "la terraza",
+      "glosa_puente": "terrace / outdoor café",
+      "emoji": "☀️"
+     },
+     {
+      "es": "barato",
+      "glosa_puente": "cheap",
+      "emoji": "💶"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Adónde viajaron Hannah y Diego?",
+      "opciones": [
+       "A Valencia",
+       "A Sevilla",
+       "A Zaragoza"
+      ],
+      "correcta": 2,
+      "glosa_puente": "Where did Hannah and Diego travel to?"
+     },
+     {
+      "pregunta": "¿Cómo compraron los billetes?",
+      "opciones": [
+       "Por internet",
+       "En la estación",
+       "En una agencia"
+      ],
+      "correcta": 0,
+      "glosa_puente": "How did they buy the tickets?"
+     },
+     {
+      "pregunta": "¿Qué hizo Hannah durante el viaje?",
+      "opciones": [
+       "Durmió todo el tiempo",
+       "Leyó una novela",
+       "Trabajó en el ordenador"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What did Hannah do during the journey?"
+     }
+    ],
+    "nota_en": "El sábado pasado frames the whole story in the preterite.",
+    "tema_en": "Travelling by train in Spain",
+    "gramatica_en": "Preterite for a completed trip"
+   },
+   {
+    "id": "L23",
+    "titulo": "La fiesta del barrio",
+    "glosa_puente": "The neighbourhood festival",
+    "niveles": [
+     44,
+     45
+    ],
+    "texto": "Cuando Liam era nuevo en Bilbao, no conocía a casi nadie en su calle. Cada tarde volvía del trabajo, compraba pan y cenaba solo en casa mientras escuchaba la radio. En agosto, el barrio organizaba una fiesta con música, comida y mesas largas en la plaza. Los vecinos decoraban los balcones con banderas de colores y los niños jugaban hasta tarde en la calle cerrada. Aquella semana, una vecina llamada Carmen invitó a Liam a probar tortilla y a sentarse con su familia. Liam hablaba español despacio, pero todos lo escuchaban con paciencia y le enseñaban palabras nuevas entre risas. Bailó un poco, ayudó a recoger las mesas y volvió a casa muy tarde, cansado pero feliz. Desde entonces, cada verano participa en la fiesta, prepara una ensalada grande y saluda a todo el mundo por su nombre. Para Liam, aquella noche cambió su vida en la ciudad: el barrio dejó de ser un lugar extraño y se convirtió en su casa.",
+    "vocabulario": [
+     {
+      "es": "la fiesta",
+      "glosa_puente": "festival / party",
+      "emoji": "🎉"
+     },
+     {
+      "es": "el vecino",
+      "glosa_puente": "neighbour",
+      "emoji": "🏘️"
+     },
+     {
+      "es": "decorar",
+      "glosa_puente": "to decorate",
+      "emoji": "🎈"
+     },
+     {
+      "es": "la bandera",
+      "glosa_puente": "flag",
+      "emoji": "🚩"
+     },
+     {
+      "es": "la tortilla",
+      "glosa_puente": "Spanish omelette",
+      "emoji": "🍳"
      },
      {
       "es": "despacio",
@@ -354,519 +1983,414 @@
       "emoji": "🐢"
      },
      {
-      "es": "la bolsa",
-      "glosa_puente": "bag",
-      "emoji": "🛍️"
+      "es": "recoger",
+      "glosa_puente": "to clear away",
+      "emoji": "🧹"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "extraño",
+      "glosa_puente": "strange / unfamiliar",
+      "emoji": "❓"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Cuándo va Samuel al mercado?",
+      "pregunta": "¿Cómo cenaba Liam al principio?",
       "opciones": [
-       "El sábado por la mañana",
-       "El lunes por la noche",
-       "El viernes"
+       "Solo en casa",
+       "Con muchos amigos",
+       "En restaurantes"
       ],
       "correcta": 0,
-      "glosa_puente": "When does Samuel go to the market?"
+      "glosa_puente": "How did Liam have dinner at first?"
      },
      {
-      "pregunta": "¿Cómo habla la vendedora?",
+      "pregunta": "¿Quién invitó a Liam?",
       "opciones": [
-       "Muy rápido",
-       "Despacio",
-       "En inglés"
+       "Su jefe",
+       "Carmen",
+       "Un turista"
       ],
       "correcta": 1,
-      "glosa_puente": "How does the seller speak?"
+      "glosa_puente": "Who invited Liam?"
      },
      {
-      "pregunta": "¿Qué cocina en casa?",
+      "pregunta": "¿Qué hace Liam cada verano ahora?",
       "opciones": [
-       "Una sopa",
-       "Una ensalada fresca",
-       "Pasta"
+       "Viaja a Irlanda",
+       "Trabaja de noche",
+       "Participa en la fiesta"
       ],
-      "correcta": 1,
-      "glosa_puente": "What does he cook at home?"
+      "correcta": 2,
+      "glosa_puente": "What does Liam do every summer now?"
      }
     ],
-    "nota_en": "In Spain you will hear vale for OK and vosotros for you all."
+    "nota_en": "Imperfect (era, volvía, organizaba) paints habits and background; preterite moves the story.",
+    "tema_en": "A neighbourhood festival and making friends",
+    "gramatica_en": "Imperfect for habits and descriptions"
    },
    {
-    "id": "L7",
-    "titulo": "Una semana tranquila",
-    "glosa_puente": "A quiet week",
+    "id": "L24",
+    "titulo": "Domingo de fútbol",
+    "glosa_puente": "Football Sunday",
     "niveles": [
-     13,
-     14
+     46,
+     47
     ],
-    "texto": "Esta semana Marta tiene un plan tranquilo. El lunes trabaja, el martes estudia español y el miércoles corre en el parque. El jueves cena con amigos y el viernes ve una película. El fin de semana visita a su familia. Marta no quiere una semana perfecta; quiere tiempo para descansar, aprender y estar con gente. Cada día escribe tres frases nuevas en su cuaderno.",
+    "texto": "Cuando era niña, Chloe vivía en Manchester y veía el fútbol con su padre cada domingo en el salón. Su padre preparaba té, ella llevaba la camiseta roja de su equipo y los dos gritaban mucho con cada gol. Ahora Chloe vive en Valencia y los domingos son diferentes: va al estadio con sus amigos españoles y come bocadillos en la grada. El ambiente es alegre, la gente canta, agita bufandas y saluda a los vecinos de asiento como si fueran familia. A Chloe le gusta el juego rápido y también la costumbre de tomar algo después del partido en un bar cercano. A veces echa de menos el té de su padre, pero disfruta del sol, de la paella del mediodía y de las conversaciones largas. Su amigo Pablo le explica las reglas, las rivalidades y las canciones de la afición con mucha paciencia. Para Chloe, el fútbol ya no es solo un deporte: es una manera de sentirse parte de la ciudad y de practicar español sin darse cuenta.",
     "vocabulario": [
      {
-      "es": "el cuaderno",
-      "glosa_puente": "notebook",
-      "emoji": "📓"
+      "es": "la camiseta",
+      "glosa_puente": "shirt / jersey",
+      "emoji": "👕"
      },
      {
-      "es": "descansar",
-      "glosa_puente": "to rest",
-      "emoji": "😴"
+      "es": "el gol",
+      "glosa_puente": "goal",
+      "emoji": "⚽"
      },
      {
-      "es": "perfecto",
-      "glosa_puente": "perfect",
-      "emoji": "✨"
+      "es": "la grada",
+      "glosa_puente": "stands",
+      "emoji": "🏟️"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
-     }
-    ],
-    "preguntas": [
-     {
-      "pregunta": "¿Qué hace el martes?",
-      "opciones": [
-       "Estudia español",
-       "Corre",
-       "Cena con amigos"
-      ],
-      "correcta": 0,
-      "glosa_puente": "What does she do on Tuesday?"
+      "es": "la bufanda",
+      "glosa_puente": "scarf",
+      "emoji": "🧣"
      },
      {
-      "pregunta": "¿Qué hace el fin de semana?",
-      "opciones": [
-       "Trabaja",
-       "Visita a su familia",
-       "Viaja sola"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What does she do at the weekend?"
+      "es": "el bocadillo",
+      "glosa_puente": "sandwich",
+      "emoji": "🥖"
      },
      {
-      "pregunta": "¿Cuántas frases escribe cada día?",
-      "opciones": [
-       "Una",
-       "Tres",
-       "Diez"
-      ],
-      "correcta": 1,
-      "glosa_puente": "How many sentences does she write each day?"
-     }
-    ],
-    "nota_en": "Notice: ser for identity, estar for place and feelings."
-   },
-   {
-    "id": "L8",
-    "titulo": "Lo que me gusta",
-    "glosa_puente": "What I like",
-    "niveles": [
-     15,
-     16
-    ],
-    "texto": "A Luis le gusta el mar, la música y cocinar con amigos. Le encanta la guitarra, pero no le gusta correr temprano. A su hermana le gustan los libros y el cine. Los domingos comen juntos y hablan de planes. Luis quiere aprender surf porque vive cerca de la playa. Dice una frase importante: me gusta mi vida aquí, pero quiero hablar mejor español.",
-    "vocabulario": [
-     {
-      "es": "encantar",
-      "glosa_puente": "to love (gustar type)",
-      "emoji": "❤️"
-     },
-     {
-      "es": "juntos",
-      "glosa_puente": "together",
-      "emoji": "👥"
-     },
-     {
-      "es": "mejor",
-      "glosa_puente": "better",
-      "emoji": "📈"
-     },
-     {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
-     }
-    ],
-    "preguntas": [
-     {
-      "pregunta": "¿Qué le gusta a Luis?",
-      "opciones": [
-       "El mar y la música",
-       "Correr temprano",
-       "El frío"
-      ],
-      "correcta": 0,
-      "glosa_puente": "What does Luis like?"
-     },
-     {
-      "pregunta": "¿Qué le gusta a su hermana?",
-      "opciones": [
-       "El surf",
-       "Los libros y el cine",
-       "La guitarra"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What does his sister like?"
-     },
-     {
-      "pregunta": "¿Por qué quiere aprender surf?",
-      "opciones": [
-       "Vive cerca de la playa",
-       "Trabaja en un barco",
-       "No le gusta el mar"
-      ],
-      "correcta": 0,
-      "glosa_puente": "Why does he want to learn surfing?"
-     }
-    ],
-    "nota_en": "Watch the article travelling with every noun: la casa, el barrio."
-   },
-   {
-    "id": "L9",
-    "titulo": "En tren al centro",
-    "glosa_puente": "By train into the centre",
-    "niveles": [
-     17,
-     18
-    ],
-    "texto": "Ana va en tren al centro porque no quiere conducir. Compra el billete en la estación y mira el mapa. El tren sale a las ocho y llega a las ocho y media. Ana escucha un pódcast en español y revisa mensajes. En el centro visita un museo, toma un café y camina por la plaza. Volver en tren es fácil y tranquilo.",
-    "vocabulario": [
-     {
-      "es": "conducir",
-      "glosa_puente": "to drive",
-      "emoji": "🚗"
-     },
-     {
-      "es": "llegar",
-      "glosa_puente": "to arrive",
-      "emoji": "📍"
-     },
-     {
-      "es": "volver",
-      "glosa_puente": "to return",
-      "emoji": "↩️"
-     },
-     {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
-     }
-    ],
-    "preguntas": [
-     {
-      "pregunta": "¿Por qué va Ana en tren?",
-      "opciones": [
-       "No quiere conducir",
-       "No hay autobús",
-       "Es gratis"
-      ],
-      "correcta": 0,
-      "glosa_puente": "Why does Ana go by train?"
-     },
-     {
-      "pregunta": "¿A qué hora sale el tren?",
-      "opciones": [
-       "A las siete",
-       "A las ocho",
-       "A las nueve"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What time does the train leave?"
-     },
-     {
-      "pregunta": "¿Qué visita en el centro?",
-      "opciones": [
-       "Un museo",
-       "Un hospital",
-       "Un mercado"
-      ],
-      "correcta": 0,
-      "glosa_puente": "What does she visit in the centre?"
-     }
-    ],
-    "nota_en": "Porque gives the reason; pero contrasts. Both appear in real speech constantly."
-   },
-   {
-    "id": "L10",
-    "titulo": "Un día de descanso",
-    "glosa_puente": "A day of rest",
-    "niveles": [
-     19,
-     20
-    ],
-    "texto": "Hoy Samuel está cansado y decide descansar. No trabaja, no revisa correos y deja el móvil en la cocina. Camina despacio por el parque, bebe agua y come fruta. Por la tarde lee un libro y duerme una siesta corta. Está mejor por la noche. Samuel aprende una cosa: descansar también es parte de aprender y de vivir bien.",
-    "vocabulario": [
-     {
-      "es": "decidir",
-      "glosa_puente": "to decide",
+      "es": "echar de menos",
+      "glosa_puente": "to miss",
       "emoji": "💭"
      },
      {
-      "es": "la siesta",
-      "glosa_puente": "nap",
-      "emoji": "😴"
+      "es": "la afición",
+      "glosa_puente": "fans",
+      "emoji": "📣"
      },
      {
-      "es": "también",
-      "glosa_puente": "also",
-      "emoji": "➕"
-     },
-     {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "sentirse parte de",
+      "glosa_puente": "to feel part of",
+      "emoji": "🤝"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Cómo está Samuel hoy?",
+      "pregunta": "¿Con quién veía Chloe el fútbol de niña?",
       "opciones": [
-       "Cansado",
-       "Enfermo grave",
-       "Nervioso"
-      ],
-      "correcta": 0,
-      "glosa_puente": "How is Samuel today?"
-     },
-     {
-      "pregunta": "¿Dónde deja el móvil?",
-      "opciones": [
-       "En el parque",
-       "En la cocina",
-       "En el coche"
+       "Con Pablo",
+       "Con su padre",
+       "Con sus vecinos"
       ],
       "correcta": 1,
-      "glosa_puente": "Where does he leave his phone?"
+      "glosa_puente": "Who did Chloe watch football with as a child?"
      },
      {
-      "pregunta": "¿Qué aprende?",
+      "pregunta": "¿Dónde ve los partidos ahora?",
       "opciones": [
-       "Descansar es parte de aprender",
-       "Trabajar más",
-       "No leer"
+       "En el estadio",
+       "En el salón",
+       "En el bar solamente"
       ],
       "correcta": 0,
-      "glosa_puente": "What does he learn?"
+      "glosa_puente": "Where does she watch matches now?"
+     },
+     {
+      "pregunta": "¿Qué le explica Pablo?",
+      "opciones": [
+       "Cómo cocinar paella",
+       "Cómo comprar billetes",
+       "Las reglas y las canciones"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Pablo explain to her?"
      }
     ],
-    "nota_en": "Times use las + number: a las diez. La una is the exception."
+    "nota_en": "Era / vivía / veía describe the past background; ahora switches to present habits.",
+    "tema_en": "Football culture in Spain",
+    "gramatica_en": "Imperfect vs present habits"
    },
    {
-    "id": "L11",
-    "titulo": "Comparar y ahorrar",
-    "glosa_puente": "Comparing and saving",
+    "id": "L25",
+    "titulo": "Un día en la playa",
+    "glosa_puente": "A day at the beach",
     "niveles": [
-     21,
-     22
+     48,
+     49
     ],
-    "texto": "Marta quiere ahorrar dinero este mes. Compara precios en dos tiendas, paga la factura del móvil y revisa su cuenta. No compra ropa nueva porque tiene suficiente. Cocina en casa tres días y lleva café de casa al trabajo. Ahorrar no es fácil, pero Marta tiene un objetivo claro: viajar a Mallorca en primavera con amigos.",
+    "texto": "El domingo pasado, Oliver y su amiga Nuria fueron a la playa de Sitges en tren desde Barcelona. Llevaban toallas, crema solar, fruta y un libro que Oliver quería terminar desde hacía semanas. Al llegar, el mar estaba tranquilo y había poca gente en la arena porque todavía era temprano. Oliver lo probó primero: el agua estaba fresca, pero no fría, y nadó hasta las boyas sin prisa. Nuria la llamó desde la orilla para comer sandía y después le prestó su sombrilla porque el sol apretaba mucho. Por la tarde, Oliver se la devolvió y le compró un helado de limón en el paseo marítimo. Caminaron junto a las casas blancas, miraron los barcos del puerto y hablaron de volver el próximo fin de semana. Oliver le dijo a Nuria que la playa le recordaba a sus vacaciones de niño en Cornualles, aunque allí el agua era mucho más fría y el cielo cambiaba cada hora.",
     "vocabulario": [
      {
-      "es": "suficiente",
-      "glosa_puente": "enough",
-      "emoji": "✅"
+      "es": "la toalla",
+      "glosa_puente": "towel",
+      "emoji": "🏖️"
      },
      {
-      "es": "llevar",
-      "glosa_puente": "to take/carry",
-      "emoji": "🎒"
+      "es": "la crema solar",
+      "glosa_puente": "sunscreen",
+      "emoji": "🧴"
      },
      {
-      "es": "la primavera",
-      "glosa_puente": "spring",
-      "emoji": "🌸"
+      "es": "la arena",
+      "glosa_puente": "sand",
+      "emoji": "⏳"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "la orilla",
+      "glosa_puente": "shore",
+      "emoji": "🌊"
+     },
+     {
+      "es": "la sombrilla",
+      "glosa_puente": "beach umbrella",
+      "emoji": "⛱️"
+     },
+     {
+      "es": "el paseo marítimo",
+      "glosa_puente": "seafront promenade",
+      "emoji": "🚶"
+     },
+     {
+      "es": "la boya",
+      "glosa_puente": "buoy",
+      "emoji": "🛟"
+     },
+     {
+      "es": "recordar a",
+      "glosa_puente": "to remind of",
+      "emoji": "💭"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Qué quiere Marta este mes?",
+      "pregunta": "¿Adónde fueron Oliver y Nuria?",
       "opciones": [
-       "Ahorrar dinero",
-       "Comprar ropa",
-       "Cambiar de trabajo"
+       "A Mallorca",
+       "A Cádiz",
+       "A Sitges"
       ],
-      "correcta": 0,
-      "glosa_puente": "What does Marta want this month?"
+      "correcta": 2,
+      "glosa_puente": "Where did Oliver and Nuria go?"
      },
      {
-      "pregunta": "¿Por qué no compra ropa nueva?",
+      "pregunta": "¿Qué le prestó Nuria a Oliver?",
       "opciones": [
-       "No le gusta",
-       "Tiene suficiente",
-       "La tienda está cerrada"
+       "Un libro",
+       "Su sombrilla",
+       "Una toalla"
       ],
       "correcta": 1,
-      "glosa_puente": "Why doesn't she buy new clothes?"
+      "glosa_puente": "What did Nuria lend Oliver?"
      },
      {
-      "pregunta": "¿Cuál es su objetivo?",
+      "pregunta": "¿Qué le compró Oliver a Nuria?",
       "opciones": [
-       "Viajar a Mallorca",
-       "Comprar un coche",
-       "Vivir en un hotel"
+       "Un helado de limón",
+       "Un café",
+       "Sandía"
       ],
       "correcta": 0,
-      "glosa_puente": "What is her goal?"
+      "glosa_puente": "What did Oliver buy Nuria?"
      }
     ],
-    "nota_en": "Gustar flips the sentence: me gusta el café = coffee pleases me."
+    "nota_en": "Lo probó, la llamó, se la devolvió: clitics replace nouns already mentioned.",
+    "tema_en": "A beach day near Barcelona",
+    "gramatica_en": "Direct and indirect object clitics lo/la/le/se lo"
    },
    {
-    "id": "L12",
-    "titulo": "Mi móvil y yo",
-    "glosa_puente": "My phone and me",
+    "id": "L26",
+    "titulo": "En el centro de salud",
+    "glosa_puente": "At the health centre",
     "niveles": [
-     23,
-     24
+     50,
+     51
     ],
-    "texto": "Luis usa el móvil para todo: mensajes, mapas, fotos y español. Tiene una aplicación para aprender palabras y otra para escuchar pódcast. Pero por la noche deja el móvil fuera de la habitación. Quiere dormir mejor y hablar más con su familia. La tecnología ayuda, dice Luis, pero la calma también es importante. Cada domingo revisa sus fotos y elige una favorita.",
+    "texto": "El martes, Grace se despertó con dolor de garganta y un poco de fiebre, así que llamó a su centro de salud en Alicante. La recepcionista le dio cita para las once y le pidió su tarjeta sanitaria. Grace llegó puntual, esperó en la sala y la médica la examinó con calma. Le miró la garganta, le tomó la temperatura y le recetó un jarabe y mucho descanso. Después, Grace fue a la farmacia de la esquina; la farmacéutica se lo explicó todo despacio y le escribió las horas en la caja. Grace se lo agradeció y volvió a casa caminando despacio porque se sentía débil. Su compañera de piso, Alba, le preparó una sopa caliente y le dejó té con miel en la mesilla. Grace durmió toda la tarde y al día siguiente ya se encontraba mejor. Aprendió que pedir cita, explicar los síntomas y seguir las instrucciones en español era posible y hasta tranquilo.",
     "vocabulario": [
      {
-      "es": "fuera de",
-      "glosa_puente": "outside",
-      "emoji": "🚪"
+      "es": "el dolor de garganta",
+      "glosa_puente": "sore throat",
+      "emoji": "🤒"
      },
      {
-      "es": "elegir",
-      "glosa_puente": "to choose",
-      "emoji": "👆"
+      "es": "la fiebre",
+      "glosa_puente": "fever",
+      "emoji": "🌡️"
      },
      {
-      "es": "favorito",
-      "glosa_puente": "favourite",
-      "emoji": "⭐"
+      "es": "la cita",
+      "glosa_puente": "appointment",
+      "emoji": "📅"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "la tarjeta sanitaria",
+      "glosa_puente": "health card",
+      "emoji": "💳"
+     },
+     {
+      "es": "recetar",
+      "glosa_puente": "to prescribe",
+      "emoji": "💊"
+     },
+     {
+      "es": "el jarabe",
+      "glosa_puente": "syrup / medicine",
+      "emoji": "🧴"
+     },
+     {
+      "es": "los síntomas",
+      "glosa_puente": "symptoms",
+      "emoji": "🩺"
+     },
+     {
+      "es": "débil",
+      "glosa_puente": "weak",
+      "emoji": "😮‍💨"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Para qué usa Luis el móvil?",
+      "pregunta": "¿Qué le dolía a Grace?",
       "opciones": [
-       "Solo para fotos",
-       "Mensajes, mapas, fotos y español",
-       "Para trabajar en un banco"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What does Luis use his phone for?"
-     },
-     {
-      "pregunta": "¿Dónde deja el móvil por la noche?",
-      "opciones": [
-       "En la cama",
-       "Fuera de la habitación",
-       "En el coche"
-      ],
-      "correcta": 1,
-      "glosa_puente": "Where does he leave his phone at night?"
-     },
-     {
-      "pregunta": "¿Qué elige el domingo?",
-      "opciones": [
-       "Una foto favorita",
-       "Un móvil nuevo",
-       "Una aplicación"
+       "La garganta",
+       "La cabeza",
+       "La espalda"
       ],
       "correcta": 0,
-      "glosa_puente": "What does he choose on Sunday?"
+      "glosa_puente": "What hurt Grace?"
+     },
+     {
+      "pregunta": "¿Qué le recetó la médica?",
+      "opciones": [
+       "Unas gafas",
+       "Una crema",
+       "Un jarabe"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What did the doctor prescribe?"
+     },
+     {
+      "pregunta": "¿Qué le preparó Alba?",
+      "opciones": [
+       "Una ensalada",
+       "Una sopa caliente",
+       "Un bocadillo"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What did Alba prepare for her?"
      }
     ],
-    "nota_en": "In Spain you will hear vale for OK and vosotros for you all."
+    "nota_en": "Le dio, la examinó, se lo explicó: le = to her, se lo = it to her.",
+    "tema_en": "Going to the doctor in Spain",
+    "gramatica_en": "Clitics le / la / se lo in a health visit"
    },
    {
-    "id": "L13",
-    "titulo": "Lluvia en la costa",
-    "glosa_puente": "Rain on the coast",
+    "id": "L27",
+    "titulo": "Compras en el mercado",
+    "glosa_puente": "Shopping at the market",
     "niveles": [
-     25,
-     26
+     52,
+     53
     ],
-    "texto": "Hoy llueve en la costa y hace viento. Ana no va a la playa; se queda en casa con un libro y una taza de té. Por la ventana mira el mar gris y escucha la lluvia. Después cocina sopa caliente y llama a su madre. Mañana va a hacer sol, según el tiempo. Ana sonríe: un día de lluvia también puede ser un buen día.",
+    "texto": "Para su primera cena con amigos en casa, Tom fue al mercado de San Miguel por la mañana con una lista larga. Compró tomates para la ensalada, pollo para el plato principal y pan recién hecho para acompañar la comida. Pasó por la pescadería porque quería gambas para un aperitivo sencillo, pero el precio era alto y cambió de idea. En la frutería eligió naranjas y fresas para el postre, y la vendedora le regaló un limón para la bebida. Tom también compró flores para la mesa y velas para crear un ambiente cálido en el salón. De vuelta a casa, paró en una tienda pequeña por hielo y por servilletas de papel. Cocinó durante dos horas, puso música tranquila y preparó la mesa con cuidado. Cuando llegaron sus amigos, todo olía de maravilla. Tom brindó por su nueva ciudad y pensó que cocinar para otros era la mejor manera de sentirse en casa lejos de casa.",
     "vocabulario": [
      {
-      "es": "el viento",
-      "glosa_puente": "wind",
-      "emoji": "🌬️"
+      "es": "el mercado",
+      "glosa_puente": "market",
+      "emoji": "🧺"
      },
      {
-      "es": "la ventana",
-      "glosa_puente": "window",
-      "emoji": "🪟"
+      "es": "recién hecho",
+      "glosa_puente": "freshly made",
+      "emoji": "🥖"
      },
      {
-      "es": "según",
-      "glosa_puente": "according to",
-      "emoji": "📰"
+      "es": "las gambas",
+      "glosa_puente": "prawns",
+      "emoji": "🦐"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "el aperitivo",
+      "glosa_puente": "starter / snack",
+      "emoji": "🍤"
+     },
+     {
+      "es": "la vendedora",
+      "glosa_puente": "seller (f)",
+      "emoji": "🧑‍🌾"
+     },
+     {
+      "es": "las velas",
+      "glosa_puente": "candles",
+      "emoji": "🕯️"
+     },
+     {
+      "es": "brindar por",
+      "glosa_puente": "to toast to",
+      "emoji": "🥂"
+     },
+     {
+      "es": "el ambiente",
+      "glosa_puente": "atmosphere",
+      "emoji": "✨"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Qué tiempo hace hoy?",
+      "pregunta": "¿Para qué compró Tom los tomates?",
       "opciones": [
-       "Sol",
-       "Lluvia y viento",
-       "Nieve"
+       "Para el postre",
+       "Para la ensalada",
+       "Para la bebida"
       ],
       "correcta": 1,
-      "glosa_puente": "What is the weather like today?"
+      "glosa_puente": "What did Tom buy the tomatoes for?"
      },
      {
-      "pregunta": "¿Qué hace Ana en casa?",
+      "pregunta": "¿Por qué no compró gambas?",
       "opciones": [
-       "Lee y toma té",
-       "Trabaja en la playa",
-       "Corre"
+       "No había",
+       "No le gustan",
+       "El precio era alto"
+      ],
+      "correcta": 2,
+      "glosa_puente": "Why didn't he buy prawns?"
+     },
+     {
+      "pregunta": "¿Qué le regaló la vendedora?",
+      "opciones": [
+       "Un limón",
+       "Flores",
+       "Fresas"
       ],
       "correcta": 0,
-      "glosa_puente": "What does Ana do at home?"
-     },
-     {
-      "pregunta": "¿Qué tiempo va a hacer mañana?",
-      "opciones": [
-       "Lluvia",
-       "Sol",
-       "Frío"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What will the weather be tomorrow?"
+      "glosa_puente": "What did the seller give him for free?"
      }
     ],
-    "nota_en": "Notice: ser for identity, estar for place and feelings."
+    "nota_en": "Para = purpose/destination (para la ensalada); por = reason/exchange (por hielo).",
+    "tema_en": "Shopping for a dinner with friends",
+    "gramatica_en": "Por vs para"
    },
    {
-    "id": "L14",
-    "titulo": "Planes con amigos",
-    "glosa_puente": "Plans with friends",
+    "id": "L28",
+    "titulo": "La familia viene de visita",
+    "glosa_puente": "The family comes to visit",
     "niveles": [
-     27,
-     28
+     54,
+     55
     ],
-    "texto": "El viernes, Samuel y Marta hacen planes con amigos. Quieren cenar en una terraza, pero primero miran el tiempo. Hace buen tiempo, así que reservan una mesa cerca de la plaza. Cada persona lleva algo: pan, queso, fruta o vino. Hablan de trabajo, viajes y español. Samuel practica frases nuevas y los amigos ayudan con paciencia. Es una noche sencilla y feliz.",
+    "texto": "Este mes, la familia de Megan viene de visita a Girona y ella está preparando todo con ilusión. Su madre quiere ver las casas de colores del río Onyar y su padre quiere probar la comida catalana en un restaurante tranquilo. Megan ha reservado un apartamento pequeño para sus padres cerca de su piso, porque su casa solo tiene un dormitorio. También ha comprado billetes de tren para una excursión a la costa y ha buscado un coche de alquiler para el fin de semana. Su hermano llega el viernes por la noche y duerme en el sofá; Megan ha comprado sábanas nuevas para él y una almohada cómoda. Por las mañanas, van a desayunar juntos en una cafetería del barrio y por las tardes van a pasear sin prisa por el casco antiguo. Megan quiere enseñarles su vida nueva: su trabajo, sus amigos y las calles que ya siente como suyas. Está un poco nerviosa, pero sobre todo está feliz de compartir su ciudad con las personas que más quiere.",
     "vocabulario": [
      {
-      "es": "la terraza",
-      "glosa_puente": "terrace",
-      "emoji": "🍷"
+      "es": "de visita",
+      "glosa_puente": "visiting",
+      "emoji": "🧳"
      },
      {
       "es": "reservar",
@@ -874,253 +2398,1992 @@
       "emoji": "📅"
      },
      {
-      "es": "feliz",
-      "glosa_puente": "happy",
+      "es": "la excursión",
+      "glosa_puente": "day trip",
+      "emoji": "🚌"
+     },
+     {
+      "es": "el coche de alquiler",
+      "glosa_puente": "rental car",
+      "emoji": "🚗"
+     },
+     {
+      "es": "las sábanas",
+      "glosa_puente": "sheets",
+      "emoji": "🛏️"
+     },
+     {
+      "es": "la almohada",
+      "glosa_puente": "pillow",
+      "emoji": "😴"
+     },
+     {
+      "es": "el casco antiguo",
+      "glosa_puente": "old town",
+      "emoji": "🏰"
+     },
+     {
+      "es": "compartir",
+      "glosa_puente": "to share",
+      "emoji": "🤝"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Quién viene de visita?",
+      "opciones": [
+       "Sus compañeros",
+       "Unos vecinos",
+       "La familia de Megan"
+      ],
+      "correcta": 2,
+      "glosa_puente": "Who is coming to visit?"
+     },
+     {
+      "pregunta": "¿Por qué ha reservado un apartamento?",
+      "opciones": [
+       "Su casa es pequeña",
+       "Es más barato",
+       "Está en la playa"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Why has she booked an apartment?"
+     },
+     {
+      "pregunta": "¿Dónde duerme su hermano?",
+      "opciones": [
+       "En un hotel",
+       "En el sofá",
+       "En casa de un amigo"
+      ],
+      "correcta": 1,
+      "glosa_puente": "Where does her brother sleep?"
+     }
+    ],
+    "nota_en": "Para sus padres / para él marks who benefits; por la mañana/tarde marks time of day.",
+    "tema_en": "Family visiting from abroad",
+    "gramatica_en": "Por vs para and family plans"
+   },
+   {
+    "id": "L29",
+    "titulo": "Un perro en casa",
+    "glosa_puente": "A dog at home",
+    "niveles": [
+     56,
+     57
+    ],
+    "texto": "Desde hace dos meses, Jack vive con Bruno, un perro adoptado de un refugio cerca de Sevilla. Bruno es más tranquilo que otros perros jóvenes, pero es más curioso que un gato y olfatea todo en la calle. Jack lo saca tres veces al día y cada paseo es más largo que el anterior porque Bruno conoce a muchos vecinos. En el parque, Bruno corre más rápido que los perros pequeños, aunque obedece mejor que al principio gracias a las clases de adiestramiento. Jack gasta menos dinero que antes en restaurantes porque prefiere cocinar en casa y ahorrar para el veterinario. A cambio, su vida es más activa y más alegre que cuando vivía solo. Por las noches, Bruno duerme en su cama junto al sofá y Jack lee o ve series con una taza de té. Los fines de semana hacen rutas por el campo, donde Bruno es el perro más feliz del mundo entre olivos y caminos de tierra. Jack dice que adoptar a Bruno fue la mejor decisión de su año en España.",
+    "vocabulario": [
+     {
+      "es": "adoptado",
+      "glosa_puente": "adopted",
+      "emoji": "🐾"
+     },
+     {
+      "es": "el refugio",
+      "glosa_puente": "shelter",
+      "emoji": "🏠"
+     },
+     {
+      "es": "olfatear",
+      "glosa_puente": "to sniff",
+      "emoji": "🐶"
+     },
+     {
+      "es": "el paseo",
+      "glosa_puente": "walk",
+      "emoji": "🚶"
+     },
+     {
+      "es": "obedecer",
+      "glosa_puente": "to obey",
+      "emoji": "🦮"
+     },
+     {
+      "es": "el veterinario",
+      "glosa_puente": "vet",
+      "emoji": "🩺"
+     },
+     {
+      "es": "ahorrar",
+      "glosa_puente": "to save money",
+      "emoji": "💶"
+     },
+     {
+      "es": "la ruta",
+      "glosa_puente": "route / hike",
+      "emoji": "🥾"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿De dónde viene Bruno?",
+      "opciones": [
+       "De un refugio",
+       "De una tienda",
+       "De casa de un amigo"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Where does Bruno come from?"
+     },
+     {
+      "pregunta": "¿Cuántas veces lo saca Jack?",
+      "opciones": [
+       "Una vez",
+       "Tres veces al día",
+       "Dos veces"
+      ],
+      "correcta": 1,
+      "glosa_puente": "How many times does Jack take him out?"
+     },
+     {
+      "pregunta": "¿En qué gasta Jack menos dinero?",
+      "opciones": [
+       "En el veterinario",
+       "En ropa",
+       "En restaurantes"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Jack spend less money on?"
+     }
+    ],
+    "nota_en": "Más tranquilo que, más rápido que, menos dinero que: comparatives with que.",
+    "tema_en": "Adopting a dog in Spain",
+    "gramatica_en": "Comparatives más/menos... que"
+   },
+   {
+    "id": "L30",
+    "titulo": "El jardín de la terraza",
+    "glosa_puente": "The terrace garden",
+    "niveles": [
+     58,
+     59
+    ],
+    "texto": "La terraza de Priya en Murcia es pequeña, pero es el rincón más bonito de su piso. Tiene tomates, albahaca, pimientos y un limonero joven que crece más rápido que todas las demás plantas. Priya riega cada mañana antes del trabajo porque el sol de mediodía es más fuerte que en su ciudad natal, Londres. Su vecina Rosa, que sabe mucho de plantas, le da consejos y a veces le regala semillas. El jardín de Rosa es más grande y más verde que el de Priya, con rosas, jazmín y una higuera enorme. Aun así, Priya está orgullosa: sus tomates son más dulces que los del supermercado y su albahaca huele mejor que ninguna. Los domingos desayuna en la terraza, escucha los pájaros y planifica qué plantar la próxima temporada. Quiere probar con fresas y con una planta de guindillas, aunque el espacio es limitado. Para Priya, cuidar plantas es la forma más tranquila de empezar el día y de sentirse en casa.",
+    "vocabulario": [
+     {
+      "es": "la terraza",
+      "glosa_puente": "terrace",
+      "emoji": "🌿"
+     },
+     {
+      "es": "la albahaca",
+      "glosa_puente": "basil",
+      "emoji": "🌱"
+     },
+     {
+      "es": "el limonero",
+      "glosa_puente": "lemon tree",
+      "emoji": "🍋"
+     },
+     {
+      "es": "regar",
+      "glosa_puente": "to water",
+      "emoji": "💧"
+     },
+     {
+      "es": "las semillas",
+      "glosa_puente": "seeds",
+      "emoji": "🌰"
+     },
+     {
+      "es": "orgullosa",
+      "glosa_puente": "proud (f)",
       "emoji": "😊"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "dulce",
+      "glosa_puente": "sweet",
+      "emoji": "🍅"
+     },
+     {
+      "es": "cuidar",
+      "glosa_puente": "to look after",
+      "emoji": "🤲"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Dónde quieren cenar?",
+      "pregunta": "¿Qué planta crece más rápido?",
       "opciones": [
-       "En una terraza",
-       "En un hospital",
-       "En el tren"
-      ],
-      "correcta": 0,
-      "glosa_puente": "Where do they want to have dinner?"
-     },
-     {
-      "pregunta": "¿Qué lleva cada persona?",
-      "opciones": [
-       "Un libro",
-       "Algo de comida o vino",
-       "Un mapa"
+       "La albahaca",
+       "El limonero",
+       "Los pimientos"
       ],
       "correcta": 1,
-      "glosa_puente": "What does each person bring?"
+      "glosa_puente": "Which plant grows fastest?"
      },
      {
-      "pregunta": "¿Cómo ayudan los amigos?",
+      "pregunta": "¿Quién le da consejos a Priya?",
       "opciones": [
-       "Con paciencia",
-       "Con prisa",
-       "En silencio"
+       "Rosa",
+       "Su madre",
+       "El vendedor"
       ],
       "correcta": 0,
-      "glosa_puente": "How do the friends help?"
+      "glosa_puente": "Who gives Priya advice?"
+     },
+     {
+      "pregunta": "¿Cómo son sus tomates?",
+      "opciones": [
+       "Más pequeños",
+       "Verdes",
+       "Más dulces que los del supermercado"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What are her tomatoes like?"
      }
     ],
-    "nota_en": "Watch the article travelling with every noun: la casa, el barrio."
+    "nota_en": "El rincón más bonito / la forma más tranquila: superlatives with el/la más.",
+    "tema_en": "Growing plants on a terrace",
+    "gramatica_en": "Comparatives and superlatives"
    },
    {
-    "id": "L15",
-    "titulo": "Cena en una terraza",
-    "glosa_puente": "Dinner on a terrace",
+    "id": "L31",
+    "titulo": "Noche de cine en casa",
+    "glosa_puente": "Film night at home",
     "niveles": [
-     29,
-     30
+     60,
+     61
     ],
-    "texto": "En el restaurante, la camarera saluda con una sonrisa. Marta pide ensalada y pescado; Samuel pide pasta y agua. Para compartir, piden pan con tomate. La comida está rica y la terraza está tranquila. Al final, Samuel pide la cuenta por favor y paga con tarjeta. Dice gracias y hasta luego. Pedir comida en español ya no da miedo.",
+    "texto": "«Venid a mi casa el viernes y traed algo de picar», escribió Lucía en el grupo de amigos. Sarah y Tom aceptaron enseguida: «Perfecto, llevamos palomitas y una botella de vino». Lucía preparó el salón, puso cojines en el suelo y eligió una película española con subtítulos en español para seguirla mejor entre todos. «Mirad, empieza», dijo cuando apagó la luz, y durante dos horas nadie miró el móvil. La historia era divertida y emotiva; Sarah lloró un poco al final y Tom repitió en voz alta sus frases favoritas para practicar la pronunciación. Después, Lucía les enseñó una serie corta que le encanta y les dijo: «Ved el primer capítulo este fin de semana, es buenísimo». Sarah apuntó el título en su libreta y prometió verla con subtítulos en español. Aquella noche, entre risas y palomitas, Sarah pensó que aprender un idioma también era eso: compartir historias, repetir frases y sentirse parte del grupo. Al salir, Lucía les gritó desde la puerta: «¡Volved pronto, la próxima película la elegís vosotros!».",
     "vocabulario": [
      {
-      "es": "pedir",
-      "glosa_puente": "to order/ask for",
-      "emoji": "🙋"
+      "es": "traed",
+      "glosa_puente": "bring (vosotros)",
+      "emoji": "🧺"
      },
      {
-      "es": "rico",
-      "glosa_puente": "delicious",
-      "emoji": "😋"
+      "es": "algo de picar",
+      "glosa_puente": "something to snack on",
+      "emoji": "🍿"
      },
      {
-      "es": "la cuenta",
-      "glosa_puente": "the bill",
-      "emoji": "🧾"
+      "es": "las palomitas",
+      "glosa_puente": "popcorn",
+      "emoji": "🍿"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "los cojines",
+      "glosa_puente": "cushions",
+      "emoji": "🛋️"
+     },
+     {
+      "es": "los subtítulos",
+      "glosa_puente": "subtitles",
+      "emoji": "💬"
+     },
+     {
+      "es": "apagar la luz",
+      "glosa_puente": "to turn off the light",
+      "emoji": "💡"
+     },
+     {
+      "es": "apuntar",
+      "glosa_puente": "to note down",
+      "emoji": "📝"
+     },
+     {
+      "es": "volved",
+      "glosa_puente": "come back (vosotros)",
+      "emoji": "↩️"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Qué pide Marta?",
+      "pregunta": "¿Qué llevaron Sarah y Tom?",
       "opciones": [
-       "Ensalada y pescado",
-       "Pasta y agua",
-       "Solo café"
+       "Una tarta",
+       "Flores",
+       "Palomitas y vino"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What did Sarah and Tom bring?"
+     },
+     {
+      "pregunta": "¿Cómo era la película?",
+      "opciones": [
+       "Aburrida",
+       "Divertida y emotiva",
+       "De terror"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What was the film like?"
+     },
+     {
+      "pregunta": "¿Quién elige la próxima película?",
+      "opciones": [
+       "Sarah y Tom",
+       "Lucía",
+       "Nadie"
       ],
       "correcta": 0,
-      "glosa_puente": "What does Marta order?"
-     },
-     {
-      "pregunta": "¿Qué piden para compartir?",
-      "opciones": [
-       "Queso",
-       "Pan con tomate",
-       "Fruta"
-      ],
-      "correcta": 1,
-      "glosa_puente": "What do they order to share?"
-     },
-     {
-      "pregunta": "¿Cómo paga Samuel?",
-      "opciones": [
-       "En efectivo",
-       "Con tarjeta",
-       "No paga"
-      ],
-      "correcta": 1,
-      "glosa_puente": "How does Samuel pay?"
+      "glosa_puente": "Who chooses the next film?"
      }
     ],
-    "nota_en": "Porque gives the reason; pero contrasts. Both appear in real speech constantly."
+    "nota_en": "Venid, traed, mirad, ved, volved: vosotros imperatives end in -d.",
+    "tema_en": "Film and series night with friends",
+    "gramatica_en": "Imperative and vosotros forms"
    },
    {
-    "id": "L16",
-    "titulo": "Viaje a Mallorca",
-    "glosa_puente": "Trip to Mallorca",
+    "id": "L32",
+    "titulo": "Deporte en el parque",
+    "glosa_puente": "Sport in the park",
     "niveles": [
-     31,
-     32
+     62,
+     63
     ],
-    "texto": "El mes que viene, Ana va a viajar a Mallorca con su hermana. Reservan un hotel pequeño cerca del mar y compran billetes de avión. Ana prepara la maleta con ropa ligera, un libro y gafas de sol. Quieren visitar pueblos, comer bien y nadar cada día. Ana practica frases para el hotel y el restaurante. Viajar también es una clase de español.",
+    "texto": "«¡Corred conmigo los martes y los jueves!», anunció Diego en el grupo del barrio, y varios vecinos aceptaron el reto. Kate, que nunca corría en Inglaterra, se apuntó la primera semana con unas zapatillas nuevas y mucha vergüenza. «No corráis tan rápido al principio», les aconsejó Diego, «calentad bien y bebed agua cada poco tiempo». El grupo sigue una ruta junto al río, hace ejercicios en el parque y termina con estiramientos en la hierba. Kate ha mejorado mucho: ahora corre cinco kilómetros sin parar y se siente más fuerte y con más energía. Los sábados, algunos juegan al pádel en las pistas municipales y después desayunan juntos en una cafetería. «Venid el sábado, traed la pala y probadlo», dice siempre Diego, que es el organizador oficial del grupo. Para Kate, el deporte se ha convertido en su manera favorita de conocer gente, practicar español y cuidar su salud sin aburrirse. Ya no concibe su semana en España sin aquellas mañanas de ejercicio, risas y café con amigos.",
     "vocabulario": [
      {
-      "es": "ligero",
-      "glosa_puente": "light",
-      "emoji": "🪶"
+      "es": "corred",
+      "glosa_puente": "run (vosotros)",
+      "emoji": "🏃"
      },
      {
-      "es": "nadar",
-      "glosa_puente": "to swim",
-      "emoji": "🏊"
+      "es": "el reto",
+      "glosa_puente": "challenge",
+      "emoji": "🎯"
      },
      {
-      "es": "las gafas de sol",
-      "glosa_puente": "sunglasses",
-      "emoji": "🕶️"
+      "es": "apuntarse",
+      "glosa_puente": "to sign up",
+      "emoji": "✍️"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "calentad",
+      "glosa_puente": "warm up (vosotros)",
+      "emoji": "🔥"
+     },
+     {
+      "es": "los estiramientos",
+      "glosa_puente": "stretching",
+      "emoji": "🧘"
+     },
+     {
+      "es": "la hierba",
+      "glosa_puente": "grass",
+      "emoji": "🌿"
+     },
+     {
+      "es": "el pádel",
+      "glosa_puente": "padel",
+      "emoji": "🎾"
+     },
+     {
+      "es": "la pala",
+      "glosa_puente": "padel racket",
+      "emoji": "🏓"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Con quién viaja Ana?",
+      "pregunta": "¿Qué días corre el grupo?",
       "opciones": [
-       "Con su hermana",
-       "Sola",
-       "Con su equipo"
+       "Martes y jueves",
+       "Lunes y miércoles",
+       "Solo los sábados"
       ],
       "correcta": 0,
-      "glosa_puente": "Who does Ana travel with?"
+      "glosa_puente": "Which days does the group run?"
      },
      {
-      "pregunta": "¿Dónde está el hotel?",
+      "pregunta": "¿Cuánto corre Kate ahora sin parar?",
       "opciones": [
-       "En la montaña",
-       "Cerca del mar",
-       "En el centro de Madrid"
+       "Dos kilómetros",
+       "Diez kilómetros",
+       "Cinco kilómetros"
+      ],
+      "correcta": 2,
+      "glosa_puente": "How far does Kate run now without stopping?"
+     },
+     {
+      "pregunta": "¿Qué hacen algunos los sábados?",
+      "opciones": [
+       "Van a la playa",
+       "Juegan al pádel",
+       "Trabajan"
       ],
       "correcta": 1,
-      "glosa_puente": "Where is the hotel?"
-     },
-     {
-      "pregunta": "¿Qué practica Ana?",
-      "opciones": [
-       "Frases para hotel y restaurante",
-       "Gramática difícil",
-       "Deporte"
-      ],
-      "correcta": 0,
-      "glosa_puente": "What does Ana practise?"
+      "glosa_puente": "What do some do on Saturdays?"
      }
     ],
-    "nota_en": "Times use las + number: a las diez. La una is the exception."
+    "nota_en": "Negative vosotros imperative: no corráis; positive: calentad, bebed, venid.",
+    "tema_en": "Sport and community in the park",
+    "gramatica_en": "Imperative with vosotros, positive and negative"
    },
    {
-    "id": "L17",
-    "titulo": "Buscar piso",
-    "glosa_puente": "Looking for a flat",
+    "id": "L33",
+    "titulo": "El tiempo cambia",
+    "glosa_puente": "The weather changes",
     "niveles": [
-     33,
-     34
+     64,
+     65
     ],
-    "texto": "Luis y Marta buscan un piso con luz y dos habitaciones. Visitan tres pisos en una semana. El primero es barato, pero oscuro. El segundo es bonito, pero está lejos del trabajo. El tercero está cerca del mercado y tiene balcón. El alquiler es un poco alto, pero el barrio es tranquilo. Deciden hablar con la agencia mañana. Buscar piso en español es difícil, pero posible.",
+    "texto": "Este año, el tiempo en la ciudad de Noah, en el norte de España, cambiará más de lo normal según los meteorólogos. En primavera habrá días de sol y también lluvias fuertes que llenarán los ríos y los embalses. Noah, que viene de Escocia, está acostumbrado a la lluvia, pero sus vecinos dicen que el verano será más caluroso que el anterior. Por eso, Noah comprará un ventilador nuevo y pondrá cortinas claras en su dormitorio antes de julio. También plantará plantas resistentes en el balcón y guardará agua para regarlas en los días secos. En otoño, las temperaturas bajarán poco a poco y volverán las tardes de paseo con chaqueta ligera. Noah hará planes para visitar la costa en los días de mar tranquilo y cielo despejado y llevará siempre un paraguas pequeño en la mochila, por si acaso. Aprenderá palabras nuevas del tiempo en las noticias y comentará el pronóstico con sus vecinos en el ascensor, como hace todo el mundo. Al final, Noah se adaptará: en España, hablar del tiempo es también una forma de hacer amigos.",
     "vocabulario": [
      {
-      "es": "oscuro",
-      "glosa_puente": "dark",
-      "emoji": "🌑"
+      "es": "el tiempo",
+      "glosa_puente": "weather",
+      "emoji": "🌤️"
      },
      {
-      "es": "lejos de",
-      "glosa_puente": "far from",
-      "emoji": "📍"
+      "es": "los meteorólogos",
+      "glosa_puente": "weather forecasters",
+      "emoji": "📺"
      },
      {
-      "es": "la agencia",
-      "glosa_puente": "agency",
-      "emoji": "🏢"
+      "es": "el embalse",
+      "glosa_puente": "reservoir",
+      "emoji": "💧"
      },
      {
-      "es": "sin miedo",
-      "glosa_puente": "without fear",
-      "emoji": "💪"
+      "es": "caluroso",
+      "glosa_puente": "hot (weather)",
+      "emoji": "🥵"
+     },
+     {
+      "es": "el ventilador",
+      "glosa_puente": "fan",
+      "emoji": "🌀"
+     },
+     {
+      "es": "seco",
+      "glosa_puente": "dry",
+      "emoji": "🏜️"
+     },
+     {
+      "es": "el pronóstico",
+      "glosa_puente": "forecast",
+      "emoji": "📊"
+     },
+     {
+      "es": "por si acaso",
+      "glosa_puente": "just in case",
+      "emoji": "☂️"
      }
     ],
     "preguntas": [
      {
-      "pregunta": "¿Cuántos pisos visitan?",
+      "pregunta": "¿Cómo será el verano según los vecinos?",
       "opciones": [
-       "Dos",
-       "Tres",
-       "Cinco"
+       "Más frío",
+       "Más caluroso",
+       "Igual"
       ],
       "correcta": 1,
-      "glosa_puente": "How many flats do they visit?"
+      "glosa_puente": "What will summer be like according to the neighbours?"
      },
      {
-      "pregunta": "¿Cómo es el primer piso?",
+      "pregunta": "¿Qué comprará Noah?",
       "opciones": [
-       "Barato pero oscuro",
-       "Bonito y lejos",
-       "Con balcón"
+       "Una estufa",
+       "Un coche",
+       "Un ventilador"
       ],
-      "correcta": 0,
-      "glosa_puente": "What is the first flat like?"
+      "correcta": 2,
+      "glosa_puente": "What will Noah buy?"
      },
      {
-      "pregunta": "¿Con quién deciden hablar mañana?",
+      "pregunta": "¿De dónde viene Noah?",
       "opciones": [
-       "Con la agencia",
-       "Con el médico",
-       "Con amigos"
+       "De Escocia",
+       "De Gales",
+       "De Irlanda"
       ],
       "correcta": 0,
-      "glosa_puente": "Who do they decide to talk to tomorrow?"
+      "glosa_puente": "Where does Noah come from?"
      }
     ],
-    "nota_en": "Gustar flips the sentence: me gusta el café = coffee pleases me."
+    "nota_en": "Habrá, será, comprará, hará: simple future for predictions and decided plans.",
+    "tema_en": "Weather and adapting to a new climate",
+    "gramatica_en": "Simple future for predictions and plans"
+   },
+   {
+    "id": "L34",
+    "titulo": "Amigos para siempre",
+    "glosa_puente": "Friends for good",
+    "niveles": [
+     65,
+     66
+    ],
+    "texto": "Dentro de un mes, Amy cumplirá un año viviendo en Córdoba y quiere celebrarlo con todos sus amigos. Organizará una cena en su terraza, cocinará platos de su país y pedirá a cada invitado que traiga una historia de su primer encuentro. Vendrán Carmen, su vecina, Pablo, su compañero de pádel, y Lucía, la amiga que le enseñó a hacer tortilla. Amy les dará las gracias en español, sin leer papeles, porque ya se siente segura hablando en grupo. Después de la cena, pasearán por el casco antiguo y tomarán un helado junto al puente romano. Amy sabe que el próximo año traerá cambios: quizá cambiará de trabajo, viajará más y visitará a su familia en Navidad. Pero también sabe que su vida en España seguirá creciendo, con más palabras, más confianza y más momentos compartidos. Aquella noche, mirando las luces de la ciudad, Amy pensará en la chica tímida que llegó con dos maletas y sonreirá: por fin tiene su lugar y su gente en esta ciudad.",
+    "vocabulario": [
+     {
+      "es": "cumplir un año",
+      "glosa_puente": "to reach one year",
+      "emoji": "🎂"
+     },
+     {
+      "es": "organizar",
+      "glosa_puente": "to organise",
+      "emoji": "🗓️"
+     },
+     {
+      "es": "el invitado",
+      "glosa_puente": "guest",
+      "emoji": "🧑‍🤝‍🧑"
+     },
+     {
+      "es": "segura",
+      "glosa_puente": "confident / sure (f)",
+      "emoji": "💪"
+     },
+     {
+      "es": "el puente",
+      "glosa_puente": "bridge",
+      "emoji": "🌉"
+     },
+     {
+      "es": "la confianza",
+      "glosa_puente": "confidence",
+      "emoji": "✨"
+     },
+     {
+      "es": "compartido",
+      "glosa_puente": "shared",
+      "emoji": "🤝"
+     },
+     {
+      "es": "sonreír",
+      "glosa_puente": "to smile",
+      "emoji": "😊"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué celebrará Amy?",
+      "opciones": [
+       "Su cumpleaños",
+       "Un trabajo nuevo",
+       "Un año en Córdoba"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What will Amy celebrate?"
+     },
+     {
+      "pregunta": "¿Qué pedirá a cada invitado?",
+      "opciones": [
+       "Una historia",
+       "Dinero",
+       "Un regalo caro"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What will she ask each guest for?"
+     },
+     {
+      "pregunta": "¿Cómo dará las gracias?",
+      "opciones": [
+       "Leyendo papeles",
+       "En español, sin papeles",
+       "En inglés"
+      ],
+      "correcta": 1,
+      "glosa_puente": "How will she say thank you?"
+     }
+    ],
+    "nota_en": "Cumplirá, organizará, vendrán, dará: future forms, some irregular (vendrán, dará).",
+    "tema_en": "Friendship and a year in Spain",
+    "gramatica_en": "Simple future, including irregular stems"
    }
-  ]
- },
- "a2": {
-  "lecturas": [],
-  "estado": "pendiente fase A2"
+  ],
+  "estado": "lecturas enlazadas; frases A2 pendientes"
  },
  "b1": {
-  "lecturas": [],
-  "estado": "pendiente fase B1"
+  "lecturas": [
+   {
+    "id": "L35",
+    "titulo": "El año que viene, cerca del mar",
+    "glosa_puente": "Next year, near the sea",
+    "niveles": [
+     67,
+     70
+    ],
+    "texto": "Emma es diseñadora y vive en Valencia desde hace dos años. Llegó desde Mánchester con una maleta, un ordenador y muchas ganas de aprender español. Ahora trabaja en una empresa pequeña y comparte piso con una amiga de Alicante. El año que viene tendrá una entrevista importante para un puesto nuevo. Será un trabajo con más responsabilidad, pero también con un horario más flexible. Emma preparará la entrevista durante varias semanas: practicará las respuestas en voz alta, hará preguntas sobre la empresa y revisará su currículum con calma. Dentro de unos meses, además, empezará un curso de español los martes por la tarde. Su objetivo es hablar con los clientes sin cambiar al inglés cada dos minutos. A Emma le gustaría vivir cerca del mar, en un barrio tranquilo con una cafetería y un mercado. También le gustaría trabajar desde casa dos días por semana y tener tiempo para nadar antes de cenar. No sabe si conseguirá el puesto, pero está tranquila. El próximo verano viajará a Mánchester para ver a su familia y les contará sus planes. Después volverá a Valencia, porque aquí ya tiene amigos, rutinas y una vida que le gusta mucho.",
+    "vocabulario": [
+     {
+      "es": "el año que viene",
+      "glosa_puente": "next year",
+      "emoji": "📅"
+     },
+     {
+      "es": "la entrevista",
+      "glosa_puente": "interview",
+      "emoji": "🎤"
+     },
+     {
+      "es": "el puesto",
+      "glosa_puente": "job / post",
+      "emoji": "💼"
+     },
+     {
+      "es": "flexible",
+      "glosa_puente": "flexible",
+      "emoji": "🕐"
+     },
+     {
+      "es": "el currículum",
+      "glosa_puente": "CV / résumé",
+      "emoji": "📄"
+     },
+     {
+      "es": "el objetivo",
+      "glosa_puente": "goal",
+      "emoji": "🎯"
+     },
+     {
+      "es": "cerca del mar",
+      "glosa_puente": "near the sea",
+      "emoji": "🌊"
+     },
+     {
+      "es": "conseguir",
+      "glosa_puente": "to get / achieve",
+      "emoji": "✅"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué tendrá Emma el año que viene?",
+      "opciones": [
+       "Una entrevista importante",
+       "Un examen de conducir",
+       "Una boda"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What will Emma have next year?"
+     },
+     {
+      "pregunta": "¿Cómo preparará la entrevista?",
+      "opciones": [
+       "Solo mirará vídeos",
+       "Practicará y revisará su currículum",
+       "No hará nada"
+      ],
+      "correcta": 1,
+      "glosa_puente": "How will she prepare for the interview?"
+     },
+     {
+      "pregunta": "¿Dónde le gustaría vivir?",
+      "opciones": [
+       "En el centro, junto a la estación",
+       "En Mánchester otra vez",
+       "Cerca del mar, en un barrio tranquilo"
+      ],
+      "correcta": 2,
+      "glosa_puente": "Where would she like to live?"
+     }
+    ],
+    "nota_en": "Future forms point forward (tendrá, preparará, viajará); me gustaría softens a wish, like 'I would like'.",
+    "tema_en": "Work, a future interview and life plans in Spain",
+    "gramatica_en": "Simple future for plans and predictions; me gustaría + infinitive for polite wishes"
+   },
+   {
+    "id": "L36",
+    "titulo": "Comprar con calma",
+    "glosa_puente": "Buying calmly",
+    "niveles": [
+     71,
+     72
+    ],
+    "texto": "James y Priya viven de alquiler en Sevilla y sueñan con comprar un piso pequeño. Tienen algunos ahorros, pero los precios del centro son altos. Su amiga Carmen, que trabaja en un banco, les da consejos muy claros. «Deberíais mirar barrios un poco más lejos del centro», dice. «Podríais encontrar una casa con más luz y pagar menos cada mes». También les recomienda comparar la hipoteca en dos o tres bancos antes de firmar nada. Si ahorran un poco más durante este año, tendrán una entrada mayor y el préstamo será más barato. Si compran en primavera, podrán mudarse en verano, con más tiempo y menos prisa. James quiere una cocina grande para cocinar los domingos; Priya prefiere un balcón para desayunar y leer. Los dos saben que no encontrarán la casa perfecta, pero sí una casa buena para su vida. Por eso visitarán pisos los sábados, harán preguntas sobre los gastos y no decidirán el primer día. Comprar una vivienda es una decisión importante, y ellos prefieren ir despacio. Al final, con paciencia y buenos consejos, elegirán un lugar donde estarán contentos durante muchos años.",
+    "vocabulario": [
+     {
+      "es": "de alquiler",
+      "glosa_puente": "renting",
+      "emoji": "🔑"
+     },
+     {
+      "es": "los ahorros",
+      "glosa_puente": "savings",
+      "emoji": "🐷"
+     },
+     {
+      "es": "la hipoteca",
+      "glosa_puente": "mortgage",
+      "emoji": "🏦"
+     },
+     {
+      "es": "firmar",
+      "glosa_puente": "to sign",
+      "emoji": "✍️"
+     },
+     {
+      "es": "la entrada",
+      "glosa_puente": "deposit (on a home)",
+      "emoji": "💶"
+     },
+     {
+      "es": "el préstamo",
+      "glosa_puente": "loan",
+      "emoji": "🤝"
+     },
+     {
+      "es": "mudarse",
+      "glosa_puente": "to move house",
+      "emoji": "📦"
+     },
+     {
+      "es": "la vivienda",
+      "glosa_puente": "housing / home",
+      "emoji": "🏠"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Dónde viven ahora James y Priya?",
+      "opciones": [
+       "En una casa propia",
+       "De alquiler en Sevilla",
+       "En un hotel"
+      ],
+      "correcta": 1,
+      "glosa_puente": "Where do James and Priya live now?"
+     },
+     {
+      "pregunta": "¿Qué les aconseja Carmen?",
+      "opciones": [
+       "Comprar el primer piso que vean",
+       "Pedir dinero a la familia",
+       "Mirar barrios más lejos del centro y comparar hipotecas"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Carmen advise them?"
+     },
+     {
+      "pregunta": "¿Cuándo podrán mudarse si compran en primavera?",
+      "opciones": [
+       "En verano",
+       "En invierno",
+       "El mismo día"
+      ],
+      "correcta": 0,
+      "glosa_puente": "When will they be able to move if they buy in spring?"
+     }
+    ],
+    "nota_en": "Deberíais and podríais give gentle advice: 'you should / you could'. Si + present looks at a real possibility.",
+    "tema_en": "Housing, saving and buying a flat in Spain",
+    "gramatica_en": "Conditional for advice (deberías, podrías); si + present for real conditions"
+   },
+   {
+    "id": "L37",
+    "titulo": "La tecnología que viene",
+    "glosa_puente": "The technology to come",
+    "niveles": [
+     73,
+     74
+    ],
+    "texto": "En una charla en Bilbao, la ingeniera escocesa Fiona habla sobre la tecnología de los próximos años. Cree que la inteligencia artificial cambiará muchas oficinas, pero no todas las profesiones. «Habrá programas que escribirán correos, organizarán reuniones y traducirán documentos en segundos», explica. «Sin embargo, hará falta gente que decida, que escuche a los clientes y que resuelva problemas nuevos». Fiona también piensa que los hospitales usarán datos para cuidar mejor a los pacientes y que las ciudades tendrán autobuses más limpios y silenciosos. En las escuelas, los alumnos practicarán idiomas con aplicaciones que hablarán como personas reales, pero los profesores seguirán siendo importantes. Para Fiona, el futuro no será solo máquinas: será una mezcla de tecnología y sentido común. Hará falta aprender cosas nuevas durante toda la vida, y las empresas que formen bien a sus equipos tendrán ventaja. Al final de la charla, un estudiante pregunta si los robots cocinarán en casa. Fiona sonríe y responde que algunos ya lo hacen, pero que la tortilla de su abuela seguirá ganando. El público ríe, y la conversación continúa con café y preguntas hasta tarde.",
+    "vocabulario": [
+     {
+      "es": "la charla",
+      "glosa_puente": "talk / lecture",
+      "emoji": "🎙️"
+     },
+     {
+      "es": "la inteligencia artificial",
+      "glosa_puente": "artificial intelligence",
+      "emoji": "🤖"
+     },
+     {
+      "es": "habrá",
+      "glosa_puente": "there will be",
+      "emoji": "🔮"
+     },
+     {
+      "es": "hará falta",
+      "glosa_puente": "it will be necessary",
+      "emoji": "🧩"
+     },
+     {
+      "es": "resolver",
+      "glosa_puente": "to solve",
+      "emoji": "💡"
+     },
+     {
+      "es": "los datos",
+      "glosa_puente": "data",
+      "emoji": "📊"
+     },
+     {
+      "es": "el sentido común",
+      "glosa_puente": "common sense",
+      "emoji": "🧠"
+     },
+     {
+      "es": "formar",
+      "glosa_puente": "to train (staff)",
+      "emoji": "🎓"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "Según Fiona, ¿qué harán algunos programas?",
+      "opciones": [
+       "Escribir correos y organizar reuniones",
+       "Cocinar tortillas perfectas",
+       "Cerrar las oficinas"
+      ],
+      "correcta": 0,
+      "glosa_puente": "According to Fiona, what will some programs do?"
+     },
+     {
+      "pregunta": "¿Qué seguirá haciendo falta en las empresas?",
+      "opciones": [
+       "Solo máquinas",
+       "Gente que decida y escuche a los clientes",
+       "Menos formación"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What will still be needed in companies?"
+     },
+     {
+      "pregunta": "¿Cómo termina la charla?",
+      "opciones": [
+       "Con un examen",
+       "En silencio",
+       "Con café y preguntas"
+      ],
+      "correcta": 2,
+      "glosa_puente": "How does the talk end?"
+     }
+    ],
+    "nota_en": "Habrá means 'there will be' and hará falta means 'it will be necessary' — two very useful future chunks.",
+    "tema_en": "Technology, AI and predictions about work and cities",
+    "gramatica_en": "Future for predictions; creo que + indicative; habrá / hará falta"
+   },
+   {
+    "id": "L38",
+    "titulo": "Quiero que descanses",
+    "glosa_puente": "I want you to rest",
+    "niveles": [
+     75,
+     76
+    ],
+    "texto": "Tom, un profesor de inglés de Leeds, vive en Granada y lleva meses durmiendo mal. Trabaja mucho, cena tarde y mira el móvil hasta la una de la madrugada. Su médica, la doctora Ruiz, lo escucha con atención y le habla claro: «Quiero que descanses de verdad. Es importante que duermas siete u ocho horas y que cenes más temprano». También quiere que Tom camine media hora cada día y que deje el café después de las cuatro. Tom al principio pone excusas: tiene clases, correos y un curso nuevo. Pero la doctora insiste en que la salud no espera. Es necesario que organice su semana y que pida ayuda si el trabajo crece demasiado. Esa misma tarde, Tom compra una libreta y escribe un plan sencillo. Quiere que su compañero de piso respete el silencio después de las once, y se lo pide con educación. Además, prepara la cena a las ocho y deja el móvil en la cocina. Las primeras noches son difíciles, pero poco a poco duerme mejor. Al cabo de un mes vuelve a la consulta con más energía. La doctora sonríe: a veces, el mejor consejo es también el más simple.",
+    "vocabulario": [
+     {
+      "es": "dormir mal",
+      "glosa_puente": "to sleep badly",
+      "emoji": "😴"
+     },
+     {
+      "es": "la madrugada",
+      "glosa_puente": "early hours / dawn",
+      "emoji": "🌙"
+     },
+     {
+      "es": "descansar",
+      "glosa_puente": "to rest",
+      "emoji": "🛋️"
+     },
+     {
+      "es": "la excusa",
+      "glosa_puente": "excuse",
+      "emoji": "🙄"
+     },
+     {
+      "es": "insistir en que",
+      "glosa_puente": "to insist that",
+      "emoji": "📌"
+     },
+     {
+      "es": "la libreta",
+      "glosa_puente": "notebook",
+      "emoji": "📓"
+     },
+     {
+      "es": "el silencio",
+      "glosa_puente": "silence",
+      "emoji": "🤫"
+     },
+     {
+      "es": "la consulta",
+      "glosa_puente": "doctor's appointment / surgery",
+      "emoji": "🩺"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Por qué duerme mal Tom?",
+      "opciones": [
+       "Trabaja mucho y mira el móvil hasta tarde",
+       "Su piso es muy ruidoso",
+       "Viaja cada semana"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Why does Tom sleep badly?"
+     },
+     {
+      "pregunta": "¿Qué quiere la doctora que haga Tom?",
+      "opciones": [
+       "Que trabaje más horas",
+       "Que duerma más y cene temprano",
+       "Que cambie de ciudad"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What does the doctor want Tom to do?"
+     },
+     {
+      "pregunta": "¿Qué hace Tom esa misma tarde?",
+      "opciones": [
+       "Cancela todas sus clases",
+       "Llama a su familia",
+       "Compra una libreta y escribe un plan"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Tom do that same afternoon?"
+     }
+    ],
+    "nota_en": "After quiero que and es importante que, the next verb changes: quiero que descanses, es importante que duermas.",
+    "tema_en": "Health, sleep and medical advice in Spain",
+    "gramatica_en": "Subjunctive after quiero que and es importante que with a change of subject"
+   },
+   {
+    "id": "L39",
+    "titulo": "Cuando llegue la familia",
+    "glosa_puente": "When the family arrives",
+    "niveles": [
+     77,
+     78
+    ],
+    "texto": "La familia de Hannah viene de visita a Alicante en agosto, justo para las fiestas del barrio. Hannah, que es de Bristol, vive allí desde hace tres años y está preparando todo con ilusión. Me alegra que estés aquí, le dice a su hermana por teléfono, porque quiero enseñarte mi vida nueva. Su madre llegará el viernes por la noche y su padre, el sábado por la mañana. Cuando llegue su madre, Hannah la esperará en la estación con agua fría y un bocadillo, porque el viaje será largo. Cuando todos estén en casa, cenarán en la terraza y mirarán los fuegos artificiales desde el balcón. El domingo irán a la playa temprano, antes del calor fuerte del mediodía, y por la tarde verán el desfile de las fiestas con los vecinos. Hannah está un poco nerviosa: quiere que su familia conozca a sus amigos y que pruebe la paella del restaurante de la esquina. También le alegra que sus padres quieran aprender algunas palabras en español. Cuando termine la visita, seguro que habrá fotos, risas y alguna lágrima. Para Hannah, compartir su barrio con su familia es la mejor manera de sentirse en casa en dos países a la vez.",
+    "vocabulario": [
+     {
+      "es": "las fiestas",
+      "glosa_puente": "festivals / local celebrations",
+      "emoji": "🎉"
+     },
+     {
+      "es": "con ilusión",
+      "glosa_puente": "with excitement / hope",
+      "emoji": "✨"
+     },
+     {
+      "es": "los fuegos artificiales",
+      "glosa_puente": "fireworks",
+      "emoji": "🎆"
+     },
+     {
+      "es": "el desfile",
+      "glosa_puente": "parade",
+      "emoji": "🥁"
+     },
+     {
+      "es": "los vecinos",
+      "glosa_puente": "neighbours",
+      "emoji": "🏘️"
+     },
+     {
+      "es": "probar",
+      "glosa_puente": "to try / taste",
+      "emoji": "🥘"
+     },
+     {
+      "es": "la lágrima",
+      "glosa_puente": "tear",
+      "emoji": "💧"
+     },
+     {
+      "es": "compartir",
+      "glosa_puente": "to share",
+      "emoji": "🤲"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Cuándo viene la familia de Hannah?",
+      "opciones": [
+       "En agosto, para las fiestas del barrio",
+       "En Navidad",
+       "El próximo invierno"
+      ],
+      "correcta": 0,
+      "glosa_puente": "When does Hannah's family come?"
+     },
+     {
+      "pregunta": "¿Dónde esperará Hannah a su madre?",
+      "opciones": [
+       "En la playa",
+       "En la estación",
+       "En el restaurante"
+      ],
+      "correcta": 1,
+      "glosa_puente": "Where will Hannah wait for her mother?"
+     },
+     {
+      "pregunta": "¿Qué quiere Hannah que pruebe su familia?",
+      "opciones": [
+       "La tortilla de su vecina",
+       "El café de la plaza",
+       "La paella del restaurante de la esquina"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Hannah want her family to try?"
+     }
+    ],
+    "nota_en": "Me alegra que + subjunctive shows emotion; cuando llegue looks to the future, so Spanish uses the subjunctive, not the future.",
+    "tema_en": "Family visits, local festivals and feeling at home in Spain",
+    "gramatica_en": "Subjunctive after me alegra que; cuando + subjunctive for future time"
+   },
+   {
+    "id": "L40",
+    "titulo": "Un jardín para todos",
+    "glosa_puente": "A garden for everyone",
+    "niveles": [
+     79,
+     80
+    ],
+    "texto": "Oliver y su pareja, Sam, buscan una casa en las afueras de Murcia. No necesitan una casa enorme, pero buscan una casa que tenga un jardín con sombra y una cocina luminosa. Sam trabaja desde casa y necesita un rincón tranquilo para sus llamadas; Oliver quiere plantar tomates, hierbas y un limonero. Visitan varias casas durante tres fines de semana. La primera tiene un jardín precioso, pero está lejos del autobús. La segunda está cerca del centro, pero el patio es pequeño y oscuro. La tercera, en cambio, tiene luz, espacio y vecinos amables. El dueño les explica que el jardín necesita agua dos veces por semana en verano. Oliver habla con una vecina para que le enseñe cómo cuidar las plantas con el calor. También quiere poner una mesa grande para que los amigos vengan a comer los domingos. Sam, por su parte, busca una habitación que sirva de oficina y que tenga una ventana grande. Al final deciden quedarse con la tercera casa. Firman el contrato un martes y celebran con limonada en el jardín. Para ellos, una casa no es solo un lugar para dormir: es un proyecto que crece, como las plantas, poco a poco.",
+    "vocabulario": [
+     {
+      "es": "las afueras",
+      "glosa_puente": "outskirts",
+      "emoji": "🌆"
+     },
+     {
+      "es": "la sombra",
+      "glosa_puente": "shade",
+      "emoji": "🌳"
+     },
+     {
+      "es": "luminoso",
+      "glosa_puente": "bright / full of light",
+      "emoji": "☀️"
+     },
+     {
+      "es": "el rincón",
+      "glosa_puente": "corner / nook",
+      "emoji": "🪑"
+     },
+     {
+      "es": "plantar",
+      "glosa_puente": "to plant",
+      "emoji": "🌱"
+     },
+     {
+      "es": "el limonero",
+      "glosa_puente": "lemon tree",
+      "emoji": "🍋"
+     },
+     {
+      "es": "el patio",
+      "glosa_puente": "courtyard / patio",
+      "emoji": "🪴"
+     },
+     {
+      "es": "el contrato",
+      "glosa_puente": "contract",
+      "emoji": "📝"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué buscan Oliver y Sam?",
+      "opciones": [
+       "Una casa que tenga jardín con sombra",
+       "Un piso en un rascacielos",
+       "Una casa sin cocina"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What are Oliver and Sam looking for?"
+     },
+     {
+      "pregunta": "¿Por qué no eligen la primera casa?",
+      "opciones": [
+       "Porque es demasiado cara",
+       "Porque está lejos del autobús",
+       "Porque no tiene jardín"
+      ],
+      "correcta": 1,
+      "glosa_puente": "Why don't they choose the first house?"
+     },
+     {
+      "pregunta": "¿Para qué quiere Oliver una mesa grande?",
+      "opciones": [
+       "Para trabajar en el jardín",
+       "Para guardar las plantas",
+       "Para que los amigos vengan a comer"
+      ],
+      "correcta": 2,
+      "glosa_puente": "Why does Oliver want a big table?"
+     }
+    ],
+    "nota_en": "Busco una casa que tenga... uses the subjunctive because the house is not identified yet; para que also takes the subjunctive.",
+    "tema_en": "Finding a home with a garden and settling in",
+    "gramatica_en": "Para que + subjunctive; subjunctive in indefinite relative clauses (que tenga)"
+   },
+   {
+    "id": "L41",
+    "titulo": "Quizá venga la banda",
+    "glosa_puente": "Maybe the band will come",
+    "niveles": [
+     81,
+     82
+    ],
+    "texto": "En un bar de música en directo de Zaragoza, Megan, una enfermera de Cardiff, habla con su amigo Diego sobre el concierto del mes que viene. Su banda favorita, un grupo pequeño de Gales, quizá venga a España en otoño. Megan ya ha mirado los trenes y los precios de las entradas dos veces. «Ojalá toquen en Zaragoza», dice. «Si no, viajaré a Barcelona para verlos». Diego sonríe, pero no cree que el grupo llene una sala grande; prefiere los conciertos pequeños, donde escuchas cada instrumento. Megan no está de acuerdo: cree que la banda tiene canciones preciosas y que cada año tiene más público. Tal vez graben un disco nuevo en invierno, y quizá vuelvan el año que viene con una gira más larga. Mientras tanto, los dos compran entradas para un concierto de jazz el viernes. A Megan le encanta descubrir música nueva en su ciudad adoptiva: hay salas pequeñas, festivales de verano y grupos que mezclan flamenco con rock. Diego le promete que, cuando salgan las entradas de su banda, la avisará el mismo día. Megan levanta su vaso y brinda: por la música, por los amigos y por las noches que todavía no conocemos.",
+    "vocabulario": [
+     {
+      "es": "en directo",
+      "glosa_puente": "live (music)",
+      "emoji": "🎸"
+     },
+     {
+      "es": "la banda",
+      "glosa_puente": "band",
+      "emoji": "🎤"
+     },
+     {
+      "es": "la entrada",
+      "glosa_puente": "ticket",
+      "emoji": "🎟️"
+     },
+     {
+      "es": "ojalá",
+      "glosa_puente": "hopefully / I hope",
+      "emoji": "🍀"
+     },
+     {
+      "es": "llenar",
+      "glosa_puente": "to fill (a venue)",
+      "emoji": "👥"
+     },
+     {
+      "es": "grabar",
+      "glosa_puente": "to record",
+      "emoji": "💿"
+     },
+     {
+      "es": "la gira",
+      "glosa_puente": "tour",
+      "emoji": "🚌"
+     },
+     {
+      "es": "brindar",
+      "glosa_puente": "to toast",
+      "emoji": "🥂"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿De dónde es la banda favorita de Megan?",
+      "opciones": [
+       "De Gales",
+       "De Zaragoza",
+       "De Barcelona"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Where is Megan's favourite band from?"
+     },
+     {
+      "pregunta": "¿Qué no cree Diego?",
+      "opciones": [
+       "Que Megan compre entradas",
+       "Que el grupo llene una sala grande",
+       "Que haya conciertos de jazz"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What does Diego not believe?"
+     },
+     {
+      "pregunta": "¿Qué promete Diego?",
+      "opciones": [
+       "Comprarle un disco",
+       "Viajar a Cardiff",
+       "Avisarla cuando salgan las entradas"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Diego promise?"
+     }
+    ],
+    "nota_en": "Quizá, tal vez, ojalá and no creo que all open the door to the subjunctive: quizá venga, ojalá toquen, no creo que llene.",
+    "tema_en": "Music, concerts and discovering a new city's culture",
+    "gramatica_en": "Subjunctive after quizá / tal vez, ojalá and no creo que"
+   },
+   {
+    "id": "L42",
+    "titulo": "Aunque llueva, entrenamos",
+    "glosa_puente": "Even if it rains, we train",
+    "niveles": [
+     83,
+     84
+    ],
+    "texto": "El equipo de fútbol sala de la oficina de Liam, un ingeniero de Dublín que vive en Madrid, se prepara para el torneo del barrio. Su entrenadora, Marta, es clara con el grupo: es necesario que todos lleguen puntuales y que traigan agua, porque el pabellón hace mucho calor. También recomienda que duerman bien la noche anterior y que no coman demasiado antes del partido. Liam tiene una pequeña molestia en la rodilla, así que Marta le aconseja que descanse dos días y que haga ejercicios suaves. Aunque llueva el sábado, el torneo se jugará igual, porque la pista es cubierta. Aunque Liam no juegue todos los minutos, quiere estar con el equipo y ayudar desde el banquillo. Es importante que el grupo se apoye: en este equipo nadie grita a nadie por un error. Los compañeros de Liam son de varios países, y en el vestuario mezclan el español, el inglés y muchas risas. El sábado pierden el primer partido, pero ganan el segundo y terminan terceros. Al final, Marta les dice que el resultado importa menos que el ambiente. Liam vuelve a casa cansado y contento: hacer deporte en español también es una manera de pertenecer a un lugar.",
+    "vocabulario": [
+     {
+      "es": "el torneo",
+      "glosa_puente": "tournament",
+      "emoji": "🏆"
+     },
+     {
+      "es": "puntual",
+      "glosa_puente": "on time",
+      "emoji": "⏰"
+     },
+     {
+      "es": "el pabellón",
+      "glosa_puente": "sports hall",
+      "emoji": "🏟️"
+     },
+     {
+      "es": "la molestia",
+      "glosa_puente": "discomfort / minor pain",
+      "emoji": "🦵"
+     },
+     {
+      "es": "la rodilla",
+      "glosa_puente": "knee",
+      "emoji": "🦿"
+     },
+     {
+      "es": "la pista cubierta",
+      "glosa_puente": "indoor court",
+      "emoji": "🏀"
+     },
+     {
+      "es": "el banquillo",
+      "glosa_puente": "bench (substitutes)",
+      "emoji": "🪑"
+     },
+     {
+      "es": "el ambiente",
+      "glosa_puente": "atmosphere",
+      "emoji": "😄"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué es necesario que hagan los jugadores?",
+      "opciones": [
+       "Llegar puntuales y traer agua",
+       "Entrenar todos los días",
+       "Comprar botas nuevas"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What do the players need to do?"
+     },
+     {
+      "pregunta": "¿Qué recomienda Marta a Liam?",
+      "opciones": [
+       "Que juegue todo el partido",
+       "Que descanse dos días por la rodilla",
+       "Que deje el equipo"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What does Marta recommend to Liam?"
+     },
+     {
+      "pregunta": "¿Cómo termina el equipo el torneo?",
+      "opciones": [
+       "Primero",
+       "Último",
+       "Tercero"
+      ],
+      "correcta": 2,
+      "glosa_puente": "Where does the team finish in the tournament?"
+     }
+    ],
+    "nota_en": "Es necesario que and recomienda que take the subjunctive; aunque llueva presents rain as a possibility, so the subjunctive appears too.",
+    "tema_en": "Sport, teamwork and health advice at work",
+    "gramatica_en": "Subjunctive after es necesario que / recomendar que; aunque + subjunctive"
+   },
+   {
+    "id": "L43",
+    "titulo": "El viaje que ya había empezado",
+    "glosa_puente": "The trip that had already begun",
+    "niveles": [
+     85,
+     86
+    ],
+    "texto": "Cuando Sophie llegó a la estación de Córdoba, el tren ya había salido. Había hecho la maleta la noche anterior, había preparado los billetes y había puesto la alarma a las seis, pero el autobús al centro tardó más de lo normal. En la ventanilla, una empleada muy amable le dijo que había otro tren a las once y que el billete servía igual. Sophie respiró tranquila y se sentó en una cafetería a desayunar. Su amigo Raúl le había enviado un mensaje la noche anterior: le dijo que la esperaría en Sevilla y que no se preocupara por la hora. Sophie le respondió que llegaría más tarde y que le llevaría dulces de Córdoba. Durante el viaje, miró por la ventana los campos de olivos y pensó en todo lo que había cambiado desde que llegó a España. Antes, un imprevisto así le arruinaba el día; ahora lo tomaba con calma y pedía ayuda en español sin miedo. Cuando el tren entró en Sevilla, Raúl estaba en el andén con una sonrisa. Le contó que había reservado mesa en un restaurante pequeño y que después irían a pasear junto al río. Sophie pensó que, a veces, perder un tren también forma parte del viaje.",
+    "vocabulario": [
+     {
+      "es": "ya había salido",
+      "glosa_puente": "had already left",
+      "emoji": "🚆"
+     },
+     {
+      "es": "la alarma",
+      "glosa_puente": "alarm",
+      "emoji": "⏰"
+     },
+     {
+      "es": "la ventanilla",
+      "glosa_puente": "ticket window",
+      "emoji": "🎫"
+     },
+     {
+      "es": "servir igual",
+      "glosa_puente": "to still be valid",
+      "emoji": "✔️"
+     },
+     {
+      "es": "el imprevisto",
+      "glosa_puente": "unexpected event",
+      "emoji": "😮"
+     },
+     {
+      "es": "arruinar",
+      "glosa_puente": "to ruin",
+      "emoji": "💥"
+     },
+     {
+      "es": "el andén",
+      "glosa_puente": "platform",
+      "emoji": "🚉"
+     },
+     {
+      "es": "reservar mesa",
+      "glosa_puente": "to book a table",
+      "emoji": "🍽️"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Por qué perdió Sophie el tren?",
+      "opciones": [
+       "Porque se durmió",
+       "Porque el autobús tardó más de lo normal",
+       "Porque olvidó la maleta"
+      ],
+      "correcta": 1,
+      "glosa_puente": "Why did Sophie miss the train?"
+     },
+     {
+      "pregunta": "¿Qué le dijo la empleada?",
+      "opciones": [
+       "Que había otro tren a las once",
+       "Que no había más trenes",
+       "Que tenía que comprar otro billete"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What did the employee tell her?"
+     },
+     {
+      "pregunta": "¿Qué había hecho Raúl?",
+      "opciones": [
+       "Había perdido su móvil",
+       "Había vuelto a Córdoba",
+       "Había reservado mesa en un restaurante"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What had Raúl done?"
+     }
+    ],
+    "nota_en": "Había salido / había hecho look back from a past moment ('had left / had done'); le dijo que... reports words without English-style backshift.",
+    "tema_en": "A long trip around Spain and coping with surprises",
+    "gramatica_en": "Pluperfect (había + participle); basic reported speech (dijo que...)"
+   },
+   {
+    "id": "L44",
+    "titulo": "El barrio donde se vive bien",
+    "glosa_puente": "The neighbourhood where life is good",
+    "niveles": [
+     87,
+     88
+    ],
+    "texto": "El barrio donde vive Grace, una traductora de Edimburgo, está en una colina de Málaga, lejos del ruido del centro. Es un barrio de calles estrechas, tiendas pequeñas y vecinos que se saludan por el nombre. En la plaza hay una fuente donde los niños juegan por la tarde y un quiosco donde se venden periódicos, chuches y helados. Grace dice que allí se vive bien: se come en terrazas tranquilas, se duerme sin ruido y se llega andando a casi todas partes. En su calle se alquilan dos pisos y se vende una casa antigua con patio. A Grace le gusta leer los carteles de las tiendas, porque aprende palabras nuevas cada semana: «Se hacen arreglos», «Se busca camarero», «Aquí se habla inglés». La panadera, que conoce a todo el mundo, le guarda el pan que le gusta. El cartero, que pasa a las diez, siempre le pregunta por su familia. Cuando Grace llegó, apenas conocía a nadie; ahora organiza una cena con los vecinos cada mes. Para ella, un barrio no es solo el lugar donde duermes: es la red de personas que te conocen, te ayudan y te hacen sentir en casa.",
+    "vocabulario": [
+     {
+      "es": "la colina",
+      "glosa_puente": "hill",
+      "emoji": "⛰️"
+     },
+     {
+      "es": "estrecho",
+      "glosa_puente": "narrow",
+      "emoji": "🛤️"
+     },
+     {
+      "es": "la fuente",
+      "glosa_puente": "fountain",
+      "emoji": "⛲"
+     },
+     {
+      "es": "el quiosco",
+      "glosa_puente": "kiosk",
+      "emoji": "🗞️"
+     },
+     {
+      "es": "se vive bien",
+      "glosa_puente": "life is good / people live well",
+      "emoji": "🏡"
+     },
+     {
+      "es": "se alquila",
+      "glosa_puente": "for rent",
+      "emoji": "🔑"
+     },
+     {
+      "es": "el arreglo",
+      "glosa_puente": "repair / alteration",
+      "emoji": "🧵"
+     },
+     {
+      "es": "la red",
+      "glosa_puente": "network",
+      "emoji": "🕸️"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Dónde está el barrio de Grace?",
+      "opciones": [
+       "Junto al puerto",
+       "En una colina de Málaga",
+       "En el centro, con mucho ruido"
+      ],
+      "correcta": 1,
+      "glosa_puente": "Where is Grace's neighbourhood?"
+     },
+     {
+      "pregunta": "¿Qué se vende en el quiosco?",
+      "opciones": [
+       "Solo libros",
+       "Ropa y zapatos",
+       "Periódicos, chuches y helados"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What is sold at the kiosk?"
+     },
+     {
+      "pregunta": "¿Qué organiza Grace cada mes?",
+      "opciones": [
+       "Una cena con los vecinos",
+       "Un mercado en la plaza",
+       "Clases de inglés"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What does Grace organise every month?"
+     }
+    ],
+    "nota_en": "Se vive bien, se venden periódicos, se alquilan pisos: impersonal se and the reflexive passive let Spanish avoid naming who acts.",
+    "tema_en": "Neighbourhood and community life in Spain",
+    "gramatica_en": "Relative clauses with que / donde; impersonal se and reflexive passive"
+   },
+   {
+    "id": "L45",
+    "titulo": "El río que vuelve",
+    "glosa_puente": "The river that returns",
+    "niveles": [
+     89,
+     90
+    ],
+    "texto": "En un pueblo de la provincia de Burgos, un grupo de vecinos trabaja para cuidar el río que pasa junto a sus casas. Durante años, el río estuvo sucio y casi sin peces. Sin embargo, desde que empezaron las jornadas de limpieza, el agua se ve más clara y han vuelto las libélulas. En el pueblo se dice que el río es la memoria del lugar: allí aprendieron a nadar los abuelos y allí juegan ahora los nietos. Por eso, cada primavera se organizan actividades para plantar árboles en la orilla y retirar plásticos. Ben, un biólogo de Norwich que vive en el pueblo, explica que los árboles dan sombra al agua y que, por eso, los peces encuentran un lugar fresco en verano. Además, las raíces sujetan la tierra cuando llueve mucho. No todo es fácil: a veces falta dinero y algunos vecinos piensan que el trabajo es lento. Sin embargo, los resultados se notan. Este año se han visto garzas otra vez, y la escuela ha creado un pequeño museo del río. Ben dice que cuidar la naturaleza no es solo una tarea de expertos: es algo que se hace entre todos, paso a paso, como se construye una comunidad.",
+    "vocabulario": [
+     {
+      "es": "la jornada de limpieza",
+      "glosa_puente": "clean-up day",
+      "emoji": "🧹"
+     },
+     {
+      "es": "la libélula",
+      "glosa_puente": "dragonfly",
+      "emoji": "🪰"
+     },
+     {
+      "es": "la orilla",
+      "glosa_puente": "riverbank",
+      "emoji": "🏞️"
+     },
+     {
+      "es": "retirar",
+      "glosa_puente": "to remove",
+      "emoji": "♻️"
+     },
+     {
+      "es": "la raíz",
+      "glosa_puente": "root",
+      "emoji": "🌳"
+     },
+     {
+      "es": "sujetar",
+      "glosa_puente": "to hold / secure",
+      "emoji": "🪢"
+     },
+     {
+      "es": "la garza",
+      "glosa_puente": "heron",
+      "emoji": "🦢"
+     },
+     {
+      "es": "paso a paso",
+      "glosa_puente": "step by step",
+      "emoji": "👣"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué ha pasado desde las jornadas de limpieza?",
+      "opciones": [
+       "El río está más sucio",
+       "Han vuelto las libélulas",
+       "Ya no hay vecinos"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What has happened since the clean-up days?"
+     },
+     {
+      "pregunta": "¿Por qué ayudan los árboles a los peces?",
+      "opciones": [
+       "Porque dan sombra y el agua está fresca",
+       "Porque hacen ruido",
+       "Porque tapan el río"
+      ],
+      "correcta": 0,
+      "glosa_puente": "Why do trees help the fish?"
+     },
+     {
+      "pregunta": "¿Qué ha creado la escuela?",
+      "opciones": [
+       "Un equipo de fútbol",
+       "Una piscina",
+       "Un pequeño museo del río"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What has the school created?"
+     }
+    ],
+    "nota_en": "Sin embargo contrasts, por eso gives a result, además adds: three connectors that make opinion and explanation flow.",
+    "tema_en": "Environment, rivers and community action",
+    "gramatica_en": "Impersonal se in general statements; connectors sin embargo, por eso, además"
+   },
+   {
+    "id": "L46",
+    "titulo": "No compartas tus datos",
+    "glosa_puente": "Don't share your data",
+    "niveles": [
+     91,
+     92
+    ],
+    "texto": "En la empresa de software donde trabaja Noah, un programador de Toronto que vive en Barcelona, hay un debate sobre la inteligencia artificial. La empresa quiere usar un programa nuevo para responder correos de clientes. Noah piensa que es justo que los clientes sepan cuándo les responde una máquina y cuándo una persona. También cree que es importante que los datos personales estén protegidos. Su jefa, Lucía, está de acuerdo y prepara una guía sencilla para el equipo: «No compartas contraseñas con nadie. No copies datos de clientes en aplicaciones desconocidas. No te preocupes si el programa se equivoca: avisa y lo corregimos entre todos». Noah añade otra idea: la tecnología debe ayudar a las personas, no sustituir su criterio. Por eso, el equipo decide probar el programa solo con correos simples y revisar siempre las respuestas importantes. Además, preparan un mensaje claro para los clientes que explique el cambio. Al final del mes, el programa ahorra tiempo y los clientes están contentos, porque reciben respuestas rápidas y honestas. Noah aprende que hablar de ética no es hablar de cosas lejanas: es decidir, cada día, cómo queremos trabajar con las herramientas que tenemos.",
+    "vocabulario": [
+     {
+      "es": "el debate",
+      "glosa_puente": "debate",
+      "emoji": "💬"
+     },
+     {
+      "es": "proteger",
+      "glosa_puente": "to protect",
+      "emoji": "🛡️"
+     },
+     {
+      "es": "la contraseña",
+      "glosa_puente": "password",
+      "emoji": "🔐"
+     },
+     {
+      "es": "desconocido",
+      "glosa_puente": "unknown",
+      "emoji": "❓"
+     },
+     {
+      "es": "equivocarse",
+      "glosa_puente": "to make a mistake",
+      "emoji": "⚠️"
+     },
+     {
+      "es": "sustituir",
+      "glosa_puente": "to replace",
+      "emoji": "🔁"
+     },
+     {
+      "es": "el criterio",
+      "glosa_puente": "judgement",
+      "emoji": "⚖️"
+     },
+     {
+      "es": "la herramienta",
+      "glosa_puente": "tool",
+      "emoji": "🧰"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué piensa Noah que es justo?",
+      "opciones": [
+       "Que los clientes sepan cuándo responde una máquina",
+       "Que nadie use correo",
+       "Que el programa trabaje solo"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What does Noah think is fair?"
+     },
+     {
+      "pregunta": "¿Qué dice la guía de Lucía?",
+      "opciones": [
+       "Comparte tu contraseña",
+       "No compartas contraseñas con nadie",
+       "Copia los datos en cualquier aplicación"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What does Lucía's guide say?"
+     },
+     {
+      "pregunta": "¿Cómo prueba el equipo el programa?",
+      "opciones": [
+       "Con todos los correos a la vez",
+       "Sin avisar a los clientes",
+       "Solo con correos simples y revisando las respuestas importantes"
+      ],
+      "correcta": 2,
+      "glosa_puente": "How does the team test the program?"
+     }
+    ],
+    "nota_en": "Es justo que + subjunctive judges a situation; no compartas / no te preocupes are negative commands built on subjunctive forms.",
+    "tema_en": "AI ethics, data and decisions at work",
+    "gramatica_en": "Subjunctive after es justo que; negative imperative (no + subjunctive)"
+   },
+   {
+    "id": "L47",
+    "titulo": "Si tuviera una terraza",
+    "glosa_puente": "If I had a terrace",
+    "niveles": [
+     93,
+     94
+    ],
+    "texto": "En un programa de radio local de Valencia, varios vecinos opinan sobre la vivienda. Chloe, una arquitecta de Sídney que vive en la ciudad desde hace cuatro años, participa con un español cada vez más seguro. En su opinión, el centro es precioso, pero los alquileres son demasiado altos para la gente joven. «Si tuviera más dinero, compraría un piso con terraza cerca del río», dice. «Si los precios fueran más bajos, muchos amigos no se irían a las afueras». Sin embargo, también reconoce que la ciudad ha mejorado: hay más carriles bici, más parques y bibliotecas abiertas hasta tarde. Una vecina mayor le da un consejo a su hijo en directo: «No lo hagas todo solo; pide ayuda y compara antes de firmar». Chloe sonríe, porque ese consejo vale para casi todo. Al final, el programa recoge propuestas: más vivienda pública, ayudas para reformar pisos vacíos y normas claras para el alquiler turístico. Chloe vuelve a casa en bicicleta pensando en su terraza imaginaria. Todavía no la tiene, pero ya tiene algo importante: una voz en la conversación de su ciudad, y la confianza para usarla en español.",
+    "vocabulario": [
+     {
+      "es": "opinar",
+      "glosa_puente": "to give an opinion",
+      "emoji": "🗣️"
+     },
+     {
+      "es": "en su opinión",
+      "glosa_puente": "in her opinion",
+      "emoji": "💭"
+     },
+     {
+      "es": "el carril bici",
+      "glosa_puente": "cycle lane",
+      "emoji": "🚲"
+     },
+     {
+      "es": "en directo",
+      "glosa_puente": "live (on air)",
+      "emoji": "📻"
+     },
+     {
+      "es": "la propuesta",
+      "glosa_puente": "proposal",
+      "emoji": "📋"
+     },
+     {
+      "es": "reformar",
+      "glosa_puente": "to renovate",
+      "emoji": "🔨"
+     },
+     {
+      "es": "vacío",
+      "glosa_puente": "empty",
+      "emoji": "🏚️"
+     },
+     {
+      "es": "la confianza",
+      "glosa_puente": "confidence / trust",
+      "emoji": "💪"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué compraría Chloe si tuviera más dinero?",
+      "opciones": [
+       "Una casa en Sídney",
+       "Un piso con terraza cerca del río",
+       "Un coche nuevo"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What would Chloe buy if she had more money?"
+     },
+     {
+      "pregunta": "¿Qué reconoce Chloe que ha mejorado?",
+      "opciones": [
+       "Los precios del centro",
+       "El tráfico",
+       "Los carriles bici, parques y bibliotecas"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Chloe acknowledge has improved?"
+     },
+     {
+      "pregunta": "¿Qué consejo da la vecina mayor?",
+      "opciones": [
+       "No lo hagas todo solo y compara antes de firmar",
+       "Firma el primer contrato",
+       "No pidas ayuda nunca"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What advice does the older neighbour give?"
+     }
+    ],
+    "nota_en": "Si tuviera..., compraría... imagines a different present: si + imperfect subjunctive, then the conditional. Never put the conditional after si.",
+    "tema_en": "Opinion about housing and city life",
+    "gramatica_en": "Negative imperative with pronouns (no lo hagas); hypothesis si + imperfect subjunctive + conditional; argument connectors"
+   },
+   {
+    "id": "L48",
+    "titulo": "El cine de los viernes",
+    "glosa_puente": "Friday cinema",
+    "niveles": [
+     95,
+     96
+    ],
+    "texto": "Cada viernes, un grupo de amigos se reúne en un cine pequeño de Logroño para ver una película en versión original. Entre ellos está Aisha, una médica de Birmingham que vive en España desde hace cinco años. Aisha cree que el cine es una ventana a otras vidas; en cambio, su amigo Pablo prefiere las series en casa, porque puede parar cuando quiere. Sin embargo, los dos están de acuerdo en algo: es importante que las salas pequeñas sigan abiertas, porque dan vida al barrio. Además, después de la película, el grupo cena junto y comenta la historia durante horas. Esta semana ven una película sobre una familia que cruza España en tren. Aisha no cree que sea una historia perfecta, pero le encantan los paisajes y la música. Pablo, en cambio, piensa que el final es demasiado rápido. La conversación se alarga hasta medianoche, entre risas y opiniones distintas. Para Aisha, esas noches son su clase de español favorita: escucha acentos, aprende expresiones y defiende sus ideas sin miedo. Cuando vuelve a casa, anota tres palabras nuevas en su libreta. El cine, además de contar historias, le está enseñando a contar la suya.",
+    "vocabulario": [
+     {
+      "es": "la versión original",
+      "glosa_puente": "original version (film)",
+      "emoji": "🎬"
+     },
+     {
+      "es": "la ventana",
+      "glosa_puente": "window",
+      "emoji": "🪟"
+     },
+     {
+      "es": "la sala",
+      "glosa_puente": "cinema screen / hall",
+      "emoji": "🍿"
+     },
+     {
+      "es": "comentar",
+      "glosa_puente": "to discuss / comment on",
+      "emoji": "💬"
+     },
+     {
+      "es": "el paisaje",
+      "glosa_puente": "landscape",
+      "emoji": "🏞️"
+     },
+     {
+      "es": "alargarse",
+      "glosa_puente": "to go on / stretch out",
+      "emoji": "🕛"
+     },
+     {
+      "es": "defender",
+      "glosa_puente": "to defend (an idea)",
+      "emoji": "🛡️"
+     },
+     {
+      "es": "anotar",
+      "glosa_puente": "to note down",
+      "emoji": "📝"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué hace el grupo cada viernes?",
+      "opciones": [
+       "Ve una película en versión original",
+       "Juega al fútbol",
+       "Cena en casa de Pablo"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What does the group do every Friday?"
+     },
+     {
+      "pregunta": "¿En qué están de acuerdo Aisha y Pablo?",
+      "opciones": [
+       "En que las series son mejores",
+       "En que es importante que las salas pequeñas sigan abiertas",
+       "En que el final es perfecto"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What do Aisha and Pablo agree on?"
+     },
+     {
+      "pregunta": "¿Qué hace Aisha al volver a casa?",
+      "opciones": [
+       "Ve otra película",
+       "Llama a su familia",
+       "Anota tres palabras nuevas"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Aisha do when she gets home?"
+     }
+    ],
+    "nota_en": "Creo que + indicative states a belief; no creo que + subjunctive doubts it. En cambio and además organise the argument.",
+    "tema_en": "Cinema, friendship and giving opinions",
+    "gramatica_en": "Connectors en cambio, además, sin embargo; creo que vs no creo que"
+   },
+   {
+    "id": "L49",
+    "titulo": "Un viaje largo, paso a paso",
+    "glosa_puente": "A long trip, step by step",
+    "niveles": [
+     97,
+     98
+    ],
+    "texto": "El próximo otoño, Daniel y su hermana Kate, que viven en Glasgow, harán un viaje largo por España con su madre. Empezarán en Santander, bajarán en tren hasta Burgos y terminarán en Granada, donde vive Daniel desde hace dos años. Daniel prepara la ruta con calma: cuando lleguen a cada ciudad, dejarán las maletas en el hotel y saldrán a pasear sin prisa. Espera que su madre descanse bien y que Kate pruebe la comida de cada lugar. También quiere que viajen ligeros, porque habrá escaleras, trenes y calles empedradas. Kate, que es fotógrafa, sueña con los paisajes del norte; su madre, en cambio, quiere visitar museos y mercados. Daniel les ha dicho que no hace falta verlo todo: es mejor disfrutar de pocas cosas con tiempo. Si el tiempo acompaña, harán una excursión a un pueblo blanco cerca de Granada. Cuando vuelvan a Glasgow, Kate preparará un álbum con las fotos del viaje. Daniel espera que ese álbum sea el principio de una tradición familiar: un viaje juntos cada año, en un país distinto, con la misma ilusión. Para él, viajar en familia es otra manera de decir «estamos cerca», aunque vivan lejos.",
+    "vocabulario": [
+     {
+      "es": "la ruta",
+      "glosa_puente": "route",
+      "emoji": "🗺️"
+     },
+     {
+      "es": "sin prisa",
+      "glosa_puente": "without rushing / unhurriedly",
+      "emoji": "🐌"
+     },
+     {
+      "es": "ligero",
+      "glosa_puente": "light (luggage)",
+      "emoji": "🎒"
+     },
+     {
+      "es": "empedrado",
+      "glosa_puente": "cobblestoned",
+      "emoji": "🧱"
+     },
+     {
+      "es": "la excursión",
+      "glosa_puente": "day trip / excursion",
+      "emoji": "🥾"
+     },
+     {
+      "es": "el pueblo blanco",
+      "glosa_puente": "white village",
+      "emoji": "🏘️"
+     },
+     {
+      "es": "el álbum",
+      "glosa_puente": "album",
+      "emoji": "📸"
+     },
+     {
+      "es": "la tradición",
+      "glosa_puente": "tradition",
+      "emoji": "🎄"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Dónde terminará el viaje de la familia?",
+      "opciones": [
+       "En Santander",
+       "En Burgos",
+       "En Granada"
+      ],
+      "correcta": 2,
+      "glosa_puente": "Where will the family's trip end?"
+     },
+     {
+      "pregunta": "¿Qué espera Daniel?",
+      "opciones": [
+       "Que su madre descanse bien y Kate pruebe la comida",
+       "Que llueva todos los días",
+       "Que viajen con muchas maletas"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What does Daniel hope?"
+     },
+     {
+      "pregunta": "¿Qué preparará Kate cuando vuelvan?",
+      "opciones": [
+       "Una cena para los vecinos",
+       "Un álbum con las fotos",
+       "Otro viaje en tren"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What will Kate prepare when they return?"
+     }
+    ],
+    "nota_en": "Cuando lleguen / cuando vuelvan look ahead with the subjunctive; espero que + subjunctive hopes for someone else.",
+    "tema_en": "A long family trip around Spain and hopes for the future",
+    "gramatica_en": "Future plans; cuando + subjunctive; espero que / quiero que + subjunctive"
+   },
+   {
+    "id": "L50",
+    "titulo": "Mi proyecto, en español",
+    "glosa_puente": "My project, in Spanish",
+    "niveles": [
+     99,
+     100
+    ],
+    "texto": "Al final del curso, los alumnos de una escuela de idiomas de Girona presentan un proyecto personal en español. Es una prueba interna de la escuela, sin certificado oficial, pero para muchos es el momento más importante del año. Ella, una diseñadora de Melbourne que vive en la ciudad, ha preparado una presentación sobre un taller de cerámica para vecinos. Explica que le gustaría abrir el taller el año que viene y que es importante que los precios sean accesibles. Cuenta que había empezado a hacer cerámica en Australia y que, al llegar a Girona, buscó un lugar donde seguir aprendiendo. Su profesora le dijo que su español había mejorado mucho y que confiara en su voz. En la sala se escucha con atención y se hacen preguntas al final: dónde estará el taller, cuánto costarán las clases, cuándo empezará el primer curso. Ella responde con calma, aunque a veces busca una palabra. Si tuviera un local mañana, empezaría con grupos pequeños y mucha paciencia. Cuando termina, sus compañeros aplauden. Ella sabe que todavía comete errores, pero también sabe que ya puede contar su historia, defender una idea y soñar en español. Y eso, para ella, ya es un gran paso.",
+    "vocabulario": [
+     {
+      "es": "la prueba interna",
+      "glosa_puente": "internal test",
+      "emoji": "📝"
+     },
+     {
+      "es": "sin certificado oficial",
+      "glosa_puente": "without an official certificate",
+      "emoji": "🎓"
+     },
+     {
+      "es": "el taller",
+      "glosa_puente": "workshop",
+      "emoji": "🏺"
+     },
+     {
+      "es": "la cerámica",
+      "glosa_puente": "ceramics / pottery",
+      "emoji": "🍶"
+     },
+     {
+      "es": "accesible",
+      "glosa_puente": "affordable / accessible",
+      "emoji": "💶"
+     },
+     {
+      "es": "el local",
+      "glosa_puente": "premises",
+      "emoji": "🏪"
+     },
+     {
+      "es": "aplaudir",
+      "glosa_puente": "to applaud",
+      "emoji": "👏"
+     },
+     {
+      "es": "cometer errores",
+      "glosa_puente": "to make mistakes",
+      "emoji": "✏️"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué es la presentación de Ella?",
+      "opciones": [
+       "Un examen oficial con certificado",
+       "Una prueba interna de la escuela, sin certificado oficial",
+       "Una entrevista de trabajo"
+      ],
+      "correcta": 1,
+      "glosa_puente": "What is Ella's presentation?"
+     },
+     {
+      "pregunta": "¿Qué proyecto presenta Ella?",
+      "opciones": [
+       "Un taller de cerámica para vecinos",
+       "Una aplicación de idiomas",
+       "Un restaurante"
+      ],
+      "correcta": 0,
+      "glosa_puente": "What project does Ella present?"
+     },
+     {
+      "pregunta": "¿Qué sabe Ella al terminar?",
+      "opciones": [
+       "Que ya no comete errores",
+       "Que quiere dejar el español",
+       "Que ya puede contar su historia y defender una idea en español"
+      ],
+      "correcta": 2,
+      "glosa_puente": "What does Ella know at the end?"
+     }
+    ],
+    "nota_en": "This final reading mixes the whole B1 toolkit: future, conditional, subjunctive triggers, pluperfect, reported speech, impersonal se and si tuviera... It is an internal school test, not an official certificate.",
+    "tema_en": "Final interview-style project and internal B1 exam, with no certificate promise",
+    "gramatica_en": "Full B1 review: future, conditional, subjunctive, pluperfect, reported speech, impersonal se, hypothesis"
+   }
+  ],
+  "estado": "lecturas enlazadas; frases B1 pendientes"
  }
 }

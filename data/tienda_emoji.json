@@ -592,21 +592,21 @@
   "pack": "pack_oficios",
   "emojis": [
    {
-    "emoji": "👨‍🍳",
-    "es": "la chef estrella",
-    "nombre": "la chef estrella",
-    "glosa_puente": "star chef",
-    "genero": "f",
-    "plural": "las chefs estrella",
+    "emoji": "👨‍⚕️",
+    "es": "el médico",
+    "nombre": "el médico",
+    "glosa_puente": "doctor",
+    "genero": "m",
+    "plural": "los médicos",
     "categoria": "profesion"
    },
    {
-    "emoji": "👩‍🍳",
-    "es": "la chef estrella",
-    "nombre": "la chef estrella",
-    "glosa_puente": "star chef",
+    "emoji": "👩‍⚕️",
+    "es": "la médica",
+    "nombre": "la médica",
+    "glosa_puente": "female doctor",
     "genero": "f",
-    "plural": "las chefs estrella",
+    "plural": "las médicas",
     "categoria": "profesion"
    },
    {
@@ -619,48 +619,48 @@
     "categoria": "profesion"
    },
    {
-    "emoji": "👩‍💼",
-    "es": "la directora general",
-    "nombre": "la directora general",
-    "glosa_puente": "general manager",
+    "emoji": "👨‍🚒",
+    "es": "el bombero",
+    "nombre": "el bombero",
+    "glosa_puente": "firefighter",
+    "genero": "m",
+    "plural": "los bomberos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🚒",
+    "es": "la bombera",
+    "nombre": "la bombera",
+    "glosa_puente": "female firefighter",
     "genero": "f",
-    "plural": "las directoras generales",
+    "plural": "las bomberas",
     "categoria": "profesion"
    },
    {
     "emoji": "👨‍⚖️",
-    "es": "el abogado",
-    "nombre": "el abogado",
-    "glosa_puente": "lawyer",
+    "es": "el juez",
+    "nombre": "el juez",
+    "glosa_puente": "judge",
     "genero": "m",
-    "plural": "los abogados",
+    "plural": "los jueces",
     "categoria": "profesion"
    },
    {
     "emoji": "👩‍⚖️",
-    "es": "la abogada",
-    "nombre": "la abogada",
-    "glosa_puente": "lawyer",
+    "es": "la jueza",
+    "nombre": "la jueza",
+    "glosa_puente": "female judge",
     "genero": "f",
-    "plural": "las abogadas",
+    "plural": "las juezas",
     "categoria": "profesion"
    },
    {
-    "emoji": "👨‍🎨",
-    "es": "el diseñador de moda",
-    "nombre": "el diseñador de moda",
-    "glosa_puente": "fashion designer",
+    "emoji": "👨‍🏫",
+    "es": "el profesor",
+    "nombre": "el profesor",
+    "glosa_puente": "teacher",
     "genero": "m",
-    "plural": "los diseñadores de moda",
-    "categoria": "profesion"
-   },
-   {
-    "emoji": "👩‍🎨",
-    "es": "la diseñadora de moda",
-    "nombre": "la diseñadora de moda",
-    "glosa_puente": "fashion designer",
-    "genero": "f",
-    "plural": "las diseñadoras de moda",
+    "plural": "los profesores",
     "categoria": "profesion"
    }
   ]

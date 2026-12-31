@@ -59,10 +59,21 @@ ok('language package, config, gloss schema and UI English',()=>{
  assert.ok(!Object.values(textos).some(v=>typeof v==='string'&&v.startsWith('TODO')));
  assert.ok(esquema.muestra.every(x=>x.glosa_puente));
 });
-ok('reading/tips/library initial A1 content real counts',()=>{
+ok('50 readings and 241 tips in spine order, library counts',()=>{
  const lectura=readJson('data/banco_lectura.json'),tips=readJson('data/consejos.json'),bib=readJson('data/biblioteca_emoji.json');
- assert.strictEqual(lectura.a1.lecturas.length,17);assert.ok(lectura.a1.lecturas.every(r=>r.preguntas.length===3&&r.texto.length>250));
- assert.ok(tips.a1.length>=47,'tips '+tips.a1.length);assert.strictEqual(bib.length,726);assert.ok(bib.every(x=>x.glosa_puente&&x.genero&&x.plural));assert.ok(tips.a1.some(t=>/biblioteca/i.test(t.titulo_en)&&/librería/i.test(t.explicacion_en)),'biblioteca/libreria false friend');
+ assert.strictEqual(lectura.a1.lecturas.length,17);assert.strictEqual(lectura.a2.lecturas.length,17);assert.strictEqual(lectura.b1.lecturas.length,16);
+ const todas=[...lectura.a1.lecturas,...lectura.a2.lecturas,...lectura.b1.lecturas];
+ assert.strictEqual(todas.length,50);assert.ok(todas.every(r=>r.preguntas.length===3&&r.vocabulario.length===8&&r.nota_en&&r.glosa_puente));
+ const media=b=>lectura[b].lecturas.reduce((a,r)=>a+r.texto.split(/\s+/).length,0)/lectura[b].lecturas.length;
+ assert.ok(media('a1')>=130&&media('a2')>media('a1')&&media('b1')>media('a2'),'reading size grows by block');
+ assert.ok(todas.every((r,i)=>i===0||r.niveles[0]>=todas[i-1].niveles[0]),'readings in spine order');
+ assert.strictEqual(tips.a1.length,71);assert.strictEqual(tips.a2.length,100);assert.strictEqual(tips.b1.length,70);
+ const alltips=[...tips.a1,...tips.a2,...tips.b1];assert.strictEqual(alltips.length,241);
+ assert.strictEqual(alltips[0].titulo_en,'Study order');
+ assert.strictEqual(new Set(alltips.map(t=>t.titulo_en)).size,241,'unique tip titles');
+ assert.strictEqual(new Set(alltips.map(t=>t.ejemplo_es)).size,241,'unique tip examples');
+ assert.ok(alltips.every(t=>t.nivel&&t.tema_en&&t.explicacion_en&&t.ejemplo_es&&t.glosa_puente));
+ for(const b of ['a1','a2','b1'])assert.ok(tips[b].every((t,i)=>i===0||t.nivel>=tips[b][i-1].nivel),'tips ordered '+b);assert.strictEqual(bib.length,726);assert.ok(bib.every(x=>x.glosa_puente&&x.genero&&x.plural));assert.ok(tips.a1.some(t=>/biblioteca/i.test(t.titulo_en)&&/librería/i.test(t.explicacion_en)),'biblioteca/libreria false friend');
 });
 ok('pronunciation comparator alternatives and EN tolerances',()=>{
  const exact=prod.comparePronunciation('Hola, soy nuevo en la ciudad.',['ola soy nuevo en la ciudad','Hola soy nuevo en la ciudad'],'A1');
@@ -120,6 +131,26 @@ ok('EN->ES help at the error: false friends, gender traps, dropped subject, phon
  assert.ok(prod.phoneticGuide('Hola, el perro corre').some(x=>/silent/i.test(x)));
  assert.ok(prod.phoneticGuide('El perro corre').some(x=>/RR rolls/i.test(x)));
  assert.ok(prod.phoneticGuide('La calle es larga').some(x=>/LL/i.test(x)));
+});
+
+ok('coherence of quantities across files: shop/categories/library/dictionary/readings/tips/spine/worlds',()=>{
+ const cats=readJson('data/categorias_emoji.json'),bib=readJson('data/biblioteca_emoji.json'),
+ tienda=readJson('data/tienda_emoji.json'),dic=readJson('data/diccionario_emoji.json'),
+ lectura=readJson('data/banco_lectura.json'),tips=readJson('data/consejos.json');
+ const catflat=Object.values(cats).flat();
+ assert.strictEqual(Object.keys(cats).length,36);assert.strictEqual(catflat.length,685);
+ assert.strictEqual(bib.length,726);assert.strictEqual(tienda.length,65);
+ const bibset=new Set(bib.map(x=>x.emoji+'|'+x.es));
+ const orphans=tienda.flatMap(p=>p.emojis).filter(e=>!bibset.has(e.emoji+'|'+e.es));
+ assert.strictEqual(orphans.length,0,'shop orphans '+JSON.stringify(orphans.slice(0,3)));
+ assert.ok(tienda.every(p=>p.precio>=50&&p.precio<=300&&p.emojis.length>=1),'pack prices/sizes');
+ assert.ok(bib.every(x=>x.nivel>=1&&x.nivel<=100),'library unlock levels');
+ assert.strictEqual(data.temas.niveles.length,100);assert.strictEqual(Object.keys(data.minijuego.mundos).length,22);
+ assert.strictEqual(lectura.a1.lecturas.length+lectura.a2.lecturas.length+lectura.b1.lecturas.length,50);
+ assert.strictEqual(tips.a1.length+tips.a2.length+tips.b1.length,241);
+ const lema=n=>n.toLowerCase().replace(/^(el|la|los|las)\s+/,'');
+ assert.ok(bib.every(x=>dic.palabras[lema(x.es)]||dic.palabras[lema(x.plural)]),'dictionary covers library');
+ console.log('quantities: categories 36/685, library 726, shop 65 packs/'+tienda.reduce((a,p)=>a+p.emojis.length,0)+' emojis, dictionary '+Object.keys(dic.palabras).length+', readings 50, tips 241, spine 100, worlds 22');
 });
 console.log('emoji structure: categories 36/685, library 726, shop 65, dictionary aligned');
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);
