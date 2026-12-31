@@ -16,7 +16,7 @@
 header{position:sticky;top:0;z-index:20;background:#1c0e0e;border-bottom:2px solid #b91c1c;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
 header h1{font-size:21px;margin:0}.subtitle{color:#fbbf24;font-size:12px;font-weight:700}.stats{display:flex;gap:10px;align-items:center;font-weight:800}
 #progress-wrap{width:76px}#progress-track{height:7px;background:#333;border-radius:99px;overflow:hidden}#progress-bar{height:100%;background:#22c55e;width:0}#progress-label{font-size:11px;color:#ccc}
-main{max-width:1100px;margin:0 auto;padding:16px}.tab-content{display:none}.tab-content.active{display:block}
+main{max-width:1100px;margin:0 auto;padding:16px}.tab-content{display:none}.tab-content.active{display:block}[hidden]{display:none!important}
 .card{background:#1e1414;border:1px solid #3a2525;border-radius:18px;padding:18px;margin:0 0 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .btn{border:1px solid #444;border-radius:12px;padding:10px 16px;min-height:44px;font-weight:800;cursor:pointer;background:#262626;color:#fff}.btn-primary{background:#22c55e;color:#04150a;border-color:#22c55e}.btn-sec{background:#262626}.btn-danger{background:#7f1d1d}.btn.big{width:100%;margin:8px 0;font-size:17px}.btn:focus-visible,.tile:focus-visible,.level-card:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.muted{color:#c9c9c9}.eyebrow{color:#fbbf24;font-weight:800;font-size:13px;texto-transform:uppercase;letter-spacing:.04em}
@@ -50,7 +50,10 @@ input[type=search],input[type=texto],textarea{width:100%;background:#171010;colo
 <main>
  <section id="tab-map" class="tab-content active" aria-label="Map"><h2>🗺️ Level map</h2><p class="muted">A1 levels 1-33 are playable in phase 1. A2/B1 keep the spine structure and can be opened in free testing as review previews.</p><div id="map">Loading…</div></section>
  <section id="tab-missions" class="tab-content" aria-label="Missions"><h2>🎯 Missions</h2><div id="missions"></div></section>
- <section id="tab-club" class="tab-content" aria-label="Club"><h2>🎯 Mini-game</h2><div id="game"></div><div id="library"></div></section>
+ <section id="tab-club" class="tab-content" aria-label="Club"><h2>👥 Club</h2>
+ <div class="subtabs" role="group" aria-label="Club views"><button id="club-btn-game" class="sub-tab-btn active" aria-pressed="true" onclick="Hablemos.showClubView('game')">🎯 Mini-game</button><button id="club-btn-library" class="sub-tab-btn" aria-pressed="false" onclick="Hablemos.showClubView('library')">📚 Emoji library</button></div>
+ <div id="club-view-game"><div id="game"></div></div>
+ <div id="club-view-library" hidden><div id="library"></div></div></section>
  <section id="tab-reading" class="tab-content" aria-label="Reading"><h2>📚 Reading, vocabulary and grammar</h2><div id="reading"></div></section>
  <section id="tab-tips" class="tab-content" aria-label="Tips"><h2>💡 Tips</h2><div id="tips"></div></section>
  <section id="tab-product" class="tab-content" aria-label="Product"><h2>🦁 Product</h2><div id="product"></div></section>

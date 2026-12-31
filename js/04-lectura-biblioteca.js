@@ -89,6 +89,19 @@ H.renderShop=function(){
 };
 H.buyPack=function(id,price){if(H.state.coins<price){H.toast('Not enough coins yet.');return}H.state.coins-=price;H.state.packs[id]=true;H.save();H.updateHeader();H.renderShop()};
 H.setAvatar=function(a){H.state.avatar=a;H.save();H.updateHeader();H.renderShop()};
-H.renderClub=function(){H.renderLibrary()};
-H.renderAll=function(){H.renderMap();H.renderMissions();H.renderReading();H.renderTips();H.renderProduct();H.renderShop();H.renderLibrary();H.renderGame();H.updateHeader()};
+H.clubView='game';
+H.showClubView=function(view,scroll){
+ H.clubView=view==='library'?'library':'game';
+ const gameView=H.$('#club-view-game'),libraryView=H.$('#club-view-library');
+ if(gameView)gameView.hidden=H.clubView!=='game';
+ if(libraryView)libraryView.hidden=H.clubView!=='library';
+ [['#club-btn-game','game'],['#club-btn-library','library']].forEach(([sel,name])=>{
+  const btn=H.$(sel);if(!btn)return;
+  const on=H.clubView===name;btn.classList.toggle('active',on);btn.setAttribute('aria-pressed',on);
+ });
+ if(H.clubView==='library')H.renderLibrary();else H.renderGame();
+ if(scroll!==false)window.scrollTo({top:0,behavior:'smooth'});
+};
+H.renderClub=function(){H.showClubView(H.clubView||'game')};
+H.renderAll=function(){H.renderMap();H.renderMissions();H.renderReading();H.renderTips();H.renderProduct();H.renderShop();H.renderLibrary();H.renderGame();H.showClubView(H.clubView||'game',false);H.updateHeader()};
 })(window.Hablemos);

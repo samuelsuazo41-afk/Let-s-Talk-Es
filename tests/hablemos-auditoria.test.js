@@ -1,4 +1,4 @@
-// Hablemos phase 1 audit tests. Run: node tests/hablemos-auditoriaoria.test.js
+// Hablemos phase 1 audit tests. Run: node tests/hablemos-auditoria.test.js
 'use strict';
 const fs=require('fs'),path=require('path'),assert=require('assert');
 const root=path.join(__dirname,'..');
@@ -151,6 +151,19 @@ ok('coherence of quantities across files: shop/categories/library/dictionary/rea
  const lema=n=>n.toLowerCase().replace(/^(el|la|los|las)\s+/,'');
  assert.ok(bib.every(x=>dic.palabras[lema(x.es)]||dic.palabras[lema(x.plural)]),'dictionary covers library');
  console.log('quantities: categories 36/685, library 726, shop 65 packs/'+tienda.reduce((a,p)=>a+p.emojis.length,0)+' emojis, dictionary '+Object.keys(dic.palabras).length+', readings 50, tips 241, spine 100, worlds 22');
+});
+ok('Club: mini-game and emoji library are separate views, one visible at a time',()=>{
+ const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
+ const club=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ const game=fs.readFileSync(path.join(root,'js/03-minijuego-voz.js'),'utf8');
+ const textos=readJson('data/textos_ui.json');
+ assert.ok(index.includes('id="club-btn-game"')&&index.includes("showClubView('game')"),'mini-game button');
+ assert.ok(index.includes('id="club-btn-library"')&&index.includes("showClubView('library')"),'library button');
+ assert.ok(index.includes('id="club-view-game"')&&index.includes('id="club-view-library" hidden'),'library hidden by default');
+ assert.ok(club.includes("gameView.hidden=H.clubView!=='game'")&&club.includes("libraryView.hidden=H.clubView!=='library'"),'one view visible');
+ assert.ok(game.includes("showClubView('game')"),'starting a level opens the mini-game view');
+ assert.strictEqual((textos.minijuego_nota.match(/Free testing: energy ∞/g)||[]).length,1,'free testing note once in UI text');
+ assert.ok(!game.includes("minijuego_nota'))} · Free testing"),'free testing note not appended twice');
 });
 console.log('emoji structure: categories 36/685, library 726, shop 65, dictionary aligned');
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);

@@ -12,7 +12,7 @@ H.startLevel=function(level){
  const tema=H.data.temas.niveles.find(n=>n.nivel===level);if(!tema)return;
  const sentences=window.HablemosMotor.generateLevel(H.data,level,{dueSentences:H.dueSentences(level)});
  H.game={level,tema,sentences,index:0,phase:1,chosen:[],feedback:'',correct:0};
- H.state.level=level;H.save();H.showTab('club');H.renderGame();
+ H.state.level=level;H.save();H.showTab('club');if(H.showClubView)H.showClubView('game');else H.renderGame();
 };
 H.current=function(){return H.game&&H.game.sentences[H.game.index]};
 H.tileChoices=function(sentence){
@@ -49,7 +49,7 @@ H.renderGame=function(){
   <h4>Phase ${g.phase}/5 · ${phaseNames[g.phase-1]}</h4>${body}
   <div id="feedback" aria-live="polite">${g.feedback||''}</div>
   <div class="row"><button class="btn btn-sec" onclick="Hablemos.speak(Hablemos.current().texto)">🔊 Listen</button><button class="btn btn-sec" onclick="Hablemos.nextSentence()">⏭ Next sentence</button></div>
-  <p class="muted">${H.esc(H.t('minijuego_nota'))} · Free testing: energy ∞</p></div>`;
+  <p class="muted">${H.esc(H.t('minijuego_nota'))}</p></div>`;
 };
 H.setPhase=function(p){H.game.phase=p;H.game.chosen=[];H.game.feedback='';H.renderGame();if(p===4)setTimeout(()=>H.speak(H.current().texto),150)};
 H.nextPhase=function(){if(H.game.phase<5)H.setPhase(H.game.phase+1);else H.nextSentence()};
