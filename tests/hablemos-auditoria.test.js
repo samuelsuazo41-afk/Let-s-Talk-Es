@@ -215,5 +215,55 @@ ok('library unlocks by shop packs like Parlem, free starter pack, tested with fr
  assert.strictEqual(H.state.coins,0,'free testing buy costs nothing');
  console.log('library packs: 65 packs, 726 words assigned, free starter pack_personas_base (7 words)');
 });
+
+ok('coherence v0.3: natural glosses, compatible frames, openings, distinct',()=>{
+ const bad=[
+  /\bYou is\b/,/\b(He|She|Ana|Marco|My team) (want|have to)\b/,/He\/She/,/have to to/,
+  /^Hay (el|la|los|las)\b/,/\best(oy|ás|á|amos|án) por la mañana\b/,/^¿Quién usa\b/,
+  /porque es importante para mí\./,/gustan (los aceites|los datos|las reglas|las personas)\b/,
+  /(respira la calma|baila en el baile|graba la entrada|gana el balón|entrena la clase|descansa el sueño|planta la planta|recicla el contenedor|usa el reciclaje|sigue la izquierda|pregunta la pregunta|canta la voz|sube el bosque|mide el laboratorio|guarda el banco|visita la vivienda|saluda la vecina|cruza la esquina)/,
+  /^(Tú eres|Yo soy|Tú estás|Yo estoy) (organizada|organizado|tranquila|tranquilo|curiosa|curioso|nueva|nuevo|cansada|cansado|contenta|contento)\./,
+  /¿Cuánto cuesta (las|los) /,
+ ];
+ for(const re of bad)assert.ok(!all.some(x=>re.test(x.texto)||re.test(x.glosa_puente)),'incoherence '+re);
+ assert.ok(all.every(x=>x.contraste_en&&x.contraste_en.length>10),'EN-ES contrast note on every sentence');
+ assert.ok(new Set(all.map(x=>x.texto)).size>=730,'distinct '+new Set(all.map(x=>x.texto)).size);
+ assert.ok(new Set(all.map(x=>x.texto.split(/\s+/)[0])).size>=100,'openings '+new Set(all.map(x=>x.texto.split(/\s+/)[0])).size);
+ const top={};all.forEach(x=>{const o=x.texto.split(/\s+/).slice(0,2).join(' ');top[o]=(top[o]||0)+1});
+ assert.ok(Math.max(...Object.values(top))<=60,'no opening dominates: '+Math.max(...Object.values(top)));
+ console.log('coherence: distinct '+new Set(all.map(x=>x.texto)).size+'/825, openings '+new Set(all.map(x=>x.texto.split(/\s+/)[0])).size);
+});
+ok('lenguaje_pro schema: typical error in 241 tips and 50 readings, future grammar linked to spine',()=>{
+ const lectura=readJson('data/banco_lectura.json'),tips=readJson('data/consejos.json');
+ const alltips=[...tips.a1,...tips.a2,...tips.b1];
+ assert.strictEqual(alltips.length,241);
+ assert.ok(alltips.every(t=>t.error_tipico_en&&/Typical error/.test(t.error_tipico_en)),'every tip has typical error');
+ assert.strictEqual(new Set(alltips.map(t=>t.titulo_en)).size,241,'tips not duplicated');
+ const todas=[...lectura.a1.lecturas,...lectura.a2.lecturas,...lectura.b1.lecturas];
+ assert.strictEqual(todas.length,50);
+ assert.ok(todas.every(r=>r.error_tipico_en&&/Typical error/.test(r.error_tipico_en)),'every reading note has typical error');
+ assert.ok(todas.every(r=>r.gramatica_futura&&/^Next time/.test(r.gramatica_futura.texto_en)&&r.gramatica_futura.nivel>=r.niveles[0]&&r.gramatica_futura.nivel<=100),'future grammar next time');
+ for(let i=0;i<todas.length-1;i++)assert.strictEqual(todas[i].gramatica_futura.nivel,todas[i+1].niveles[0],'future grammar links to next reading level '+(i+1));
+ const ui=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ assert.ok(ui.includes('error_tipico_en')&&ui.includes('gramatica_futura'),'UI renders typical error and future grammar');
+});
+ok('feedback by metrics: strict after 3 same errors, celebration on streak, explanation on hesitation',()=>{
+ const vm=require('vm');
+ const H={};const sandbox={window:{Hablemos:H},localStorage:{getItem:()=>'{}',setItem(){}},document:{querySelector:()=>null,querySelectorAll:()=>[]},console};
+ vm.createContext(sandbox);
+ vm.runInContext(fs.readFileSync(path.join(root,'js/01-estado-config.js'),'utf8'),sandbox);
+ assert.strictEqual(H.TESTEO_LIBRE,true,'free testing stays on');
+ assert.strictEqual(H.feedbackTone({ok:false,key:'ser',elapsedMs:100}).mode,'normal');
+ assert.strictEqual(H.feedbackTone({ok:false,key:'ser',elapsedMs:100}).mode,'normal');
+ const strict=H.feedbackTone({ok:false,key:'ser',elapsedMs:100});
+ assert.strictEqual(strict.mode,'estricto');assert.ok(/three times/.test(strict.texto_en));
+ assert.strictEqual(H.feedbackTone({ok:true,key:'ser',elapsedMs:100,streak:1}).mode,'normal','success resets error count');
+ assert.strictEqual(H.feedbackTone({ok:true,key:'gustar',elapsedMs:100,streak:5}).mode,'celebracion');
+ assert.strictEqual(H.feedbackTone({ok:false,key:'hay',elapsedMs:5000}).mode,'explicacion');
+ const game=fs.readFileSync(path.join(root,'js/03-minijuego-voz.js'),'utf8');
+ const reading=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ assert.ok(game.includes('feedbackTone')&&reading.includes('feedbackTone'),'tone used in mini-game and reading');
+});
+
 console.log('emoji structure: categories 36/685, library 726, shop 65, dictionary aligned');
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);

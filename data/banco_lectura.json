@@ -108,7 +108,13 @@
       "es": "contenta",
       "glosa_puente": "happy (f)"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 3,
+     "foco_es": "hay/está, demostrativos este/ese",
+     "texto_en": "Next time (level 3): Hay and está for places; este/ese; possessives (su, mi); ser de for origin."
+    },
+    "error_tipico_en": "Typical error: one English “be” for everything. Split it: ser identity, estar place/state, hay existence."
    },
    {
     "glosa_puente": "Jack and Grace in the neighbourhood",
@@ -195,7 +201,13 @@
       "es": "saludan",
       "glosa_puente": "they greet / say hello"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 5,
+     "foco_es": "ser + profesión sin artículo, presente -ar",
+     "texto_en": "Next time (level 5): Ser + profession with no article; present -ar/-er/-ir verbs; ¿cuánto cuesta? and numbers."
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "glosa_puente": "Sophie works and shops in Málaga",
@@ -282,7 +294,13 @@
       "es": "paga con tarjeta",
       "glosa_puente": "she pays by card"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 7,
+     "foco_es": "hora, días/meses en minúscula, a las…",
+     "texto_en": "Next time (level 7): Telling the time (a las siete); days in lower case; gustar/encantar; también/tampoco."
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "glosa_puente": "Noah likes football",
@@ -369,7 +387,13 @@
       "es": "juntos",
       "glosa_puente": "together"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 9,
+     "foco_es": "ir en/a, preposiciones a/en/de",
+     "texto_en": "Next time (level 9): Ir en/a and prepositions a/en/de; estar + state; me duele; tener que + infinitive."
+    },
+    "error_tipico_en": "Typical error: “yo gusto”. Flip it: me gusta / me gustan, controlled by the thing liked."
    },
    {
     "glosa_puente": "Olivia goes by metro",
@@ -456,7 +480,13 @@
       "es": "una siesta",
       "glosa_puente": "nap"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 11,
+     "foco_es": "querer/poder, comparativos más…que",
+     "texto_en": "Next time (level 11): Querer/poder; comparatives with más…que; irregular present: hacer, decir, salir."
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "glosa_puente": "Liam buys a phone",
@@ -543,7 +573,13 @@
       "es": "ahorrar dinero",
       "glosa_puente": "to save money"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 13,
+     "foco_es": "hace calor/frío, hay sol, está nublado",
+     "texto_en": "Next time (level 13): Weather with hace/hay/está; ir a + infinitive for plans; querer + infinitive."
+    },
+    "error_tipico_en": "Typical error: “más mejor”. Mejor already means better."
    },
    {
     "glosa_puente": "Grace and the weekend at the beach",
@@ -630,7 +666,13 @@
       "es": "un picnic",
       "glosa_puente": "a picnic"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 15,
+     "foco_es": "pedir, para mí, la cuenta, por favor",
+     "texto_en": "Next time (level 15): Pedir, para mí, la cuenta por favor; ir/venir; llegar a and salir de."
+    },
+    "error_tipico_en": "Typical error: simple future for every plan. Near plans: voy a + infinitive."
    },
    {
     "glosa_puente": "Ethan and Oliver on the terrace",
@@ -717,7 +759,13 @@
       "es": "la cuenta",
       "glosa_puente": "the bill"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 17,
+     "foco_es": "hay/está, comparativos, cuánto",
+     "texto_en": "Next time (level 17): Hay/está and comparatives for flats; ¿cuánto es el alquiler?; jugar a; reflexives; doler."
+    },
+    "error_tipico_en": "Typical error: swapping por/para. Purpose = para; cause/exchange = por."
    },
    {
     "glosa_puente": "Chloe looks for a flat in Palma",
@@ -804,7 +852,13 @@
       "es": "le duelen las piernas",
       "glosa_puente": "her legs hurt"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 19,
+     "foco_es": "gustar con infinitivo, preferir",
+     "texto_en": "Next time (level 19): Gustar + infinitive; preferir; tener que / hay que; poder; saber vs conocer."
+    },
+    "error_tipico_en": "Typical error: swapping por/para. Purpose = para; cause/exchange = por."
    },
    {
     "glosa_puente": "Lucas, series and his team",
@@ -891,7 +945,13 @@
       "es": "cantar canciones",
       "glosa_puente": "to sing songs"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 21,
+     "foco_es": "estar + lugar, preposiciones de lugar",
+     "texto_en": "Next time (level 21): Estar + place and place prepositions; demonstratives; adjective agreement after the noun."
+    },
+    "error_tipico_en": "Typical error: “yo gusto”. Flip it: me gusta / me gustan, controlled by the thing liked."
    },
    {
     "glosa_puente": "Mia, Rocky and the beach in Cádiz",
@@ -978,7 +1038,13 @@
       "es": "sandalias cómodas",
       "glosa_puente": "comfortable sandals"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 23,
+     "foco_es": "imperativo chunk: gira, sigue, mira",
+     "texto_en": "Next time (level 23): Survival imperatives as chunks (sigue, gira, mira); question words qué/dónde/cuándo/cuánto/cómo with ¿…?"
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "glosa_puente": "Oliver looks for the festival",
@@ -1065,7 +1131,13 @@
       "es": "disfruta",
       "glosa_puente": "he enjoys"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 25,
+     "foco_es": "presente, fechas, para + destinatario",
+     "texto_en": "Next time (level 25): Dates and para + person (a gift for her); bigger numbers; por teléfono; para mañana."
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "glosa_puente": "Ava and the family birthday",
@@ -1152,7 +1224,13 @@
       "es": "el recibo",
       "glosa_puente": "receipt"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 27,
+     "foco_es": "necesitar, tener fiebre/dolor, hay que",
+     "texto_en": "Next time (level 27): Necesitar; tener fiebre/dolor; hay que; aprender a + infinitive; practicar; porque and pero."
+    },
+    "error_tipico_en": "Typical error: swapping por/para. Purpose = para; cause/exchange = por."
    },
    {
     "glosa_puente": "Henry is ill and practises Spanish",
@@ -1239,7 +1317,13 @@
       "es": "más confianza",
       "glosa_puente": "confidence"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 29,
+     "foco_es": "comparativos y superlativos básicos",
+     "texto_en": "Next time (level 29): Comparatives and basic superlatives (la más bonita); gustar; ingredients with con/sin."
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "glosa_puente": "Isla and the food of San Sebastián",
@@ -1326,7 +1410,13 @@
       "es": "el puerto",
       "glosa_puente": "harbour / port"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 31,
+     "foco_es": "desde/hasta, empezar a, terminar de",
+     "texto_en": "Next time (level 31): Desde/hasta; empezar a and terminar de; quiero + infinitive; me gustaría as a polite chunk."
+    },
+    "error_tipico_en": "Typical error: “yo gusto”. Flip it: me gusta / me gustan, controlled by the thing liked."
    },
    {
     "glosa_puente": "Leo works remotely and dreams of travelling",
@@ -1413,7 +1503,13 @@
       "es": "planear su viaje",
       "glosa_puente": "to plan his trip"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 33,
+     "foco_es": "repaso presente, ser/estar/hay, ir a",
+     "texto_en": "Next time (level 33): A1 review: present, ser/estar/hay, ir a; bridge to level 34: he/ha + participle (ha hecho, ha comprado)."
+    },
+    "error_tipico_en": "Typical error: “yo gusto”. Flip it: me gusta / me gustan, controlled by the thing liked."
    },
    {
     "glosa_puente": "Ruby and her life in Girona",
@@ -1500,7 +1596,13 @@
       "es": "invitar a Samuel",
       "glosa_puente": "to invite Samuel"
      }
-    ]
+    ],
+    "gramatica_futura": {
+     "nivel": 34,
+     "foco_es": "pretérito perfecto: he hecho",
+     "texto_en": "Next time (level 34): Present perfect and ir a + infinitive for plans"
+    },
+    "error_tipico_en": "Typical error: one English “be” for everything. Split it: ser identity, estar place/state, hay existence."
    }
   ],
   "estado": "jugable"
@@ -1592,7 +1694,13 @@
     ],
     "nota_en": "Ha llegado / ha encontrado shows recent completed actions; va a + infinitive shows plans.",
     "tema_en": "Moving to a new city in Spain",
-    "gramatica_en": "Present perfect and ir a + infinitive for plans"
+    "gramatica_en": "Present perfect and ir a + infinitive for plans",
+    "gramatica_futura": {
+     "nivel": 36,
+     "foco_es": "perfecto, lo/la básico, por eso",
+     "texto_en": "Next time (level 36): Present perfect, plans, and rental vocabulary"
+    },
+    "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    },
    {
     "id": "L19",
@@ -1679,7 +1787,13 @@
     ],
     "nota_en": "Watch incluido vs no incluido in rental adverts; la fianza is usually one month.",
     "tema_en": "Renting a flat and sharing costs",
-    "gramatica_en": "Present perfect, plans, and rental vocabulary"
+    "gramatica_en": "Present perfect, plans, and rental vocabulary",
+    "gramatica_futura": {
+     "nivel": 38,
+     "foco_es": "perfecto, estar mejor, acabar de",
+     "texto_en": "Next time (level 38): Preterite with time markers ayer / la semana pasada"
+    },
+    "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    },
    {
     "id": "L20",
@@ -1766,7 +1880,13 @@
     ],
     "nota_en": "Ayer and la semana pasada signal finished past actions: fue, llegó, entregó.",
     "tema_en": "Official paperwork and appointments",
-    "gramatica_en": "Preterite with time markers ayer / la semana pasada"
+    "gramatica_en": "Preterite with time markers ayer / la semana pasada",
+    "gramatica_futura": {
+     "nivel": 40,
+     "foco_es": "perfecto de experiencia, gustar en pasado chunk",
+     "texto_en": "Next time (level 40): Preterite narration of a finished week"
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "id": "L21",
@@ -1853,7 +1973,13 @@
     ],
     "nota_en": "La semana pasada + preterite tells a finished story: empezó, compró, tuvo.",
     "tema_en": "Remote work life in Spain",
-    "gramatica_en": "Preterite narration of a finished week"
+    "gramatica_en": "Preterite narration of a finished week",
+    "gramatica_futura": {
+     "nivel": 42,
+     "foco_es": "perfecto, seguir + gerundio",
+     "texto_en": "Next time (level 42): Preterite for a completed trip"
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "id": "L22",
@@ -1940,7 +2066,13 @@
     ],
     "nota_en": "El sábado pasado frames the whole story in the preterite.",
     "tema_en": "Travelling by train in Spain",
-    "gramatica_en": "Preterite for a completed trip"
+    "gramatica_en": "Preterite for a completed trip",
+    "gramatica_futura": {
+     "nivel": 44,
+     "foco_es": "indefinido: fui, estuve, tuve",
+     "texto_en": "Next time (level 44): Imperfect for habits and descriptions"
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "id": "L23",
@@ -2027,7 +2159,13 @@
     ],
     "nota_en": "Imperfect (era, volvía, organizaba) paints habits and background; preterite moves the story.",
     "tema_en": "A neighbourhood festival and making friends",
-    "gramatica_en": "Imperfect for habits and descriptions"
+    "gramatica_en": "Imperfect for habits and descriptions",
+    "gramatica_futura": {
+     "nivel": 46,
+     "foco_es": "imperfecto: era, estaba, iba",
+     "texto_en": "Next time (level 46): Imperfect vs present habits"
+    },
+    "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    },
    {
     "id": "L24",
@@ -2114,7 +2252,13 @@
     ],
     "nota_en": "Era / vivía / veía describe the past background; ahora switches to present habits.",
     "tema_en": "Football culture in Spain",
-    "gramatica_en": "Imperfect vs present habits"
+    "gramatica_en": "Imperfect vs present habits",
+    "gramatica_futura": {
+     "nivel": 48,
+     "foco_es": "imperfecto vs presente",
+     "texto_en": "Next time (level 48): Direct and indirect object clitics lo/la/le/se lo"
+    },
+    "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    },
    {
     "id": "L25",
@@ -2201,7 +2345,13 @@
     ],
     "nota_en": "Lo probó, la llamó, se la devolvió: clitics replace nouns already mentioned.",
     "tema_en": "A beach day near Barcelona",
-    "gramatica_en": "Direct and indirect object clitics lo/la/le/se lo"
+    "gramatica_en": "Direct and indirect object clitics lo/la/le/se lo",
+    "gramatica_futura": {
+     "nivel": 50,
+     "foco_es": "indefinido narrativo, marcadores",
+     "texto_en": "Next time (level 50): Clitics le / la / se lo in a health visit"
+    },
+    "error_tipico_en": "Typical error: “quiero lo / le lo doy”. Lo quiero; se lo doy."
    },
    {
     "id": "L26",
@@ -2288,7 +2438,13 @@
     ],
     "nota_en": "Le dio, la examinó, se lo explicó: le = to her, se lo = it to her.",
     "tema_en": "Going to the doctor in Spain",
-    "gramatica_en": "Clitics le / la / se lo in a health visit"
+    "gramatica_en": "Clitics le / la / se lo in a health visit",
+    "gramatica_futura": {
+     "nivel": 52,
+     "foco_es": "indefinido, por + precio/intercambio",
+     "texto_en": "Next time (level 52): Por vs para"
+    },
+    "error_tipico_en": "Typical error: “quiero lo / le lo doy”. Lo quiero; se lo doy."
    },
    {
     "id": "L27",
@@ -2375,7 +2531,13 @@
     ],
     "nota_en": "Para = purpose/destination (para la ensalada); por = reason/exchange (por hielo).",
     "tema_en": "Shopping for a dinner with friends",
-    "gramatica_en": "Por vs para"
+    "gramatica_en": "Por vs para",
+    "gramatica_futura": {
+     "nivel": 54,
+     "foco_es": "imperfecto descriptivo",
+     "texto_en": "Next time (level 54): Por vs para and family plans"
+    },
+    "error_tipico_en": "Typical error: swapping por/para. Purpose = para; cause/exchange = por."
    },
    {
     "id": "L28",
@@ -2462,7 +2624,13 @@
     ],
     "nota_en": "Para sus padres / para él marks who benefits; por la mañana/tarde marks time of day.",
     "tema_en": "Family visiting from abroad",
-    "gramatica_en": "Por vs para and family plans"
+    "gramatica_en": "Por vs para and family plans",
+    "gramatica_futura": {
+     "nivel": 56,
+     "foco_es": "clíticos lo/la/le, se lo",
+     "texto_en": "Next time (level 56): Comparatives más/menos... que"
+    },
+    "error_tipico_en": "Typical error: swapping por/para. Purpose = para; cause/exchange = por."
    },
    {
     "id": "L29",
@@ -2549,7 +2717,13 @@
     ],
     "nota_en": "Más tranquilo que, más rápido que, menos dinero que: comparatives with que.",
     "tema_en": "Adopting a dog in Spain",
-    "gramatica_en": "Comparatives más/menos... que"
+    "gramatica_en": "Comparatives más/menos... que",
+    "gramatica_futura": {
+     "nivel": 58,
+     "foco_es": "por/para en contraste completo",
+     "texto_en": "Next time (level 58): Comparatives and superlatives"
+    },
+    "error_tipico_en": "Typical error: “más mejor”. Mejor already means better."
    },
    {
     "id": "L30",
@@ -2636,7 +2810,13 @@
     ],
     "nota_en": "El rincón más bonito / la forma más tranquila: superlatives with el/la más.",
     "tema_en": "Growing plants on a terrace",
-    "gramatica_en": "Comparatives and superlatives"
+    "gramatica_en": "Comparatives and superlatives",
+    "gramatica_futura": {
+     "nivel": 60,
+     "foco_es": "imperativo afirmativo, hay que",
+     "texto_en": "Next time (level 60): Imperative and vosotros forms"
+    },
+    "error_tipico_en": "Typical error: “más mejor”. Mejor already means better."
    },
    {
     "id": "L31",
@@ -2723,7 +2903,13 @@
     ],
     "nota_en": "Venid, traed, mirad, ved, volved: vosotros imperatives end in -d.",
     "tema_en": "Film and series night with friends",
-    "gramatica_en": "Imperative and vosotros forms"
+    "gramatica_en": "Imperative and vosotros forms",
+    "gramatica_futura": {
+     "nivel": 62,
+     "foco_es": "comparativos con pasados, más/menos que",
+     "texto_en": "Next time (level 62): Imperative with vosotros, positive and negative"
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "id": "L32",
@@ -2810,7 +2996,13 @@
     ],
     "nota_en": "Negative vosotros imperative: no corráis; positive: calentad, bebed, venid.",
     "tema_en": "Sport and community in the park",
-    "gramatica_en": "Imperative with vosotros, positive and negative"
+    "gramatica_en": "Imperative with vosotros, positive and negative",
+    "gramatica_futura": {
+     "nivel": 64,
+     "foco_es": "clíticos + imperativo suave, traer/llevar",
+     "texto_en": "Next time (level 64): Simple future for predictions and plans"
+    },
+    "error_tipico_en": "Typical error: translating word by word. Read the Spanish chunk first, then check the English gloss."
    },
    {
     "id": "L33",
@@ -2897,7 +3089,13 @@
     ],
     "nota_en": "Habrá, será, comprará, hará: simple future for predictions and decided plans.",
     "tema_en": "Weather and adapting to a new climate",
-    "gramatica_en": "Simple future for predictions and plans"
+    "gramatica_en": "Simple future for predictions and plans",
+    "gramatica_futura": {
+     "nivel": 65,
+     "foco_es": "tener que, hay que, por/para en trámites",
+     "texto_en": "Next time (level 65): Simple future, including irregular stems"
+    },
+    "error_tipico_en": "Typical error: simple future for every plan. Near plans: voy a + infinitive."
    },
    {
     "id": "L34",
@@ -2984,7 +3182,13 @@
     ],
     "nota_en": "Cumplirá, organizará, vendrán, dará: future forms, some irregular (vendrán, dará).",
     "tema_en": "Friendship and a year in Spain",
-    "gramatica_en": "Simple future, including irregular stems"
+    "gramatica_en": "Simple future, including irregular stems",
+    "gramatica_futura": {
+     "nivel": 67,
+     "foco_es": "futuro simple regular",
+     "texto_en": "Next time (level 67): Simple future for plans and predictions; me gustaría + infinitive for polite wishes"
+    },
+    "error_tipico_en": "Typical error: simple future for every plan. Near plans: voy a + infinitive."
    }
   ],
   "estado": "lecturas enlazadas; frases A2 pendientes"
@@ -3076,7 +3280,13 @@
     ],
     "nota_en": "Future forms point forward (tendrá, preparará, viajará); me gustaría softens a wish, like 'I would like'.",
     "tema_en": "Work, a future interview and life plans in Spain",
-    "gramatica_en": "Simple future for plans and predictions; me gustaría + infinitive for polite wishes"
+    "gramatica_en": "Simple future for plans and predictions; me gustaría + infinitive for polite wishes",
+    "gramatica_futura": {
+     "nivel": 71,
+     "foco_es": "condicional de consejo: deberías/podrías",
+     "texto_en": "Next time (level 71): Conditional for advice (deberías, podrías); si + present for real conditions"
+    },
+    "error_tipico_en": "Typical error: “yo gusto”. Flip it: me gusta / me gustan, controlled by the thing liked."
    },
    {
     "id": "L36",
@@ -3163,7 +3373,13 @@
     ],
     "nota_en": "Deberíais and podríais give gentle advice: 'you should / you could'. Si + present looks at a real possibility.",
     "tema_en": "Housing, saving and buying a flat in Spain",
-    "gramatica_en": "Conditional for advice (deberías, podrías); si + present for real conditions"
+    "gramatica_en": "Conditional for advice (deberías, podrías); si + present for real conditions",
+    "gramatica_futura": {
+     "nivel": 73,
+     "foco_es": "futuro de predicción, creo que",
+     "texto_en": "Next time (level 73): Future for predictions; creo que + indicative; habrá / hará falta"
+    },
+    "error_tipico_en": "Typical error: “si tendría”. Si tuviera…, viajaría."
    },
    {
     "id": "L37",
@@ -3250,7 +3466,13 @@
     ],
     "nota_en": "Habrá means 'there will be' and hará falta means 'it will be necessary' — two very useful future chunks.",
     "tema_en": "Technology, AI and predictions about work and cities",
-    "gramatica_en": "Future for predictions; creo que + indicative; habrá / hará falta"
+    "gramatica_en": "Future for predictions; creo que + indicative; habrá / hará falta",
+    "gramatica_futura": {
+     "nivel": 75,
+     "foco_es": "subjuntivo tras quiero que + cambio de sujeto",
+     "texto_en": "Next time (level 75): Subjunctive after quiero que and es importante que with a change of subject"
+    },
+    "error_tipico_en": "Typical error: simple future for every plan. Near plans: voy a + infinitive."
    },
    {
     "id": "L38",
@@ -3337,7 +3559,13 @@
     ],
     "nota_en": "After quiero que and es importante que, the next verb changes: quiero que descanses, es importante que duermas.",
     "tema_en": "Health, sleep and medical advice in Spain",
-    "gramatica_en": "Subjunctive after quiero que and es importante que with a change of subject"
+    "gramatica_en": "Subjunctive after quiero que and es importante que with a change of subject",
+    "gramatica_futura": {
+     "nivel": 77,
+     "foco_es": "subjuntivo tras emoción",
+     "texto_en": "Next time (level 77): Subjunctive after me alegra que; cuando + subjunctive for future time"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L39",
@@ -3424,7 +3652,13 @@
     ],
     "nota_en": "Me alegra que + subjunctive shows emotion; cuando llegue looks to the future, so Spanish uses the subjunctive, not the future.",
     "tema_en": "Family visits, local festivals and feeling at home in Spain",
-    "gramatica_en": "Subjunctive after me alegra que; cuando + subjunctive for future time"
+    "gramatica_en": "Subjunctive after me alegra que; cuando + subjunctive for future time",
+    "gramatica_futura": {
+     "nivel": 79,
+     "foco_es": "para que + subjuntivo",
+     "texto_en": "Next time (level 79): Para que + subjunctive; subjunctive in indefinite relative clauses (que tenga)"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L40",
@@ -3511,7 +3745,13 @@
     ],
     "nota_en": "Busco una casa que tenga... uses the subjunctive because the house is not identified yet; para que also takes the subjunctive.",
     "tema_en": "Finding a home with a garden and settling in",
-    "gramatica_en": "Para que + subjunctive; subjunctive in indefinite relative clauses (que tenga)"
+    "gramatica_en": "Para que + subjunctive; subjunctive in indefinite relative clauses (que tenga)",
+    "gramatica_futura": {
+     "nivel": 81,
+     "foco_es": "quizá/tal vez + subjuntivo",
+     "texto_en": "Next time (level 81): Subjunctive after quizá / tal vez, ojalá and no creo que"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L41",
@@ -3598,7 +3838,13 @@
     ],
     "nota_en": "Quizá, tal vez, ojalá and no creo que all open the door to the subjunctive: quizá venga, ojalá toquen, no creo que llene.",
     "tema_en": "Music, concerts and discovering a new city's culture",
-    "gramatica_en": "Subjunctive after quizá / tal vez, ojalá and no creo que"
+    "gramatica_en": "Subjunctive after quizá / tal vez, ojalá and no creo que",
+    "gramatica_futura": {
+     "nivel": 83,
+     "foco_es": "subjuntivo en reunión: es necesario que",
+     "texto_en": "Next time (level 83): Subjunctive after es necesario que / recomendar que; aunque + subjunctive"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L42",
@@ -3685,7 +3931,13 @@
     ],
     "nota_en": "Es necesario que and recomienda que take the subjunctive; aunque llueva presents rain as a possibility, so the subjunctive appears too.",
     "tema_en": "Sport, teamwork and health advice at work",
-    "gramatica_en": "Subjunctive after es necesario que / recomendar que; aunque + subjunctive"
+    "gramatica_en": "Subjunctive after es necesario que / recomendar que; aunque + subjunctive",
+    "gramatica_futura": {
+     "nivel": 85,
+     "foco_es": "pluscuamperfecto",
+     "texto_en": "Next time (level 85): Pluperfect (había + participle); basic reported speech (dijo que...)"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L43",
@@ -3772,7 +4024,13 @@
     ],
     "nota_en": "Había salido / había hecho look back from a past moment ('had left / had done'); le dijo que... reports words without English-style backshift.",
     "tema_en": "A long trip around Spain and coping with surprises",
-    "gramatica_en": "Pluperfect (había + participle); basic reported speech (dijo que...)"
+    "gramatica_en": "Pluperfect (había + participle); basic reported speech (dijo que...)",
+    "gramatica_futura": {
+     "nivel": 87,
+     "foco_es": "relativas con que/donde",
+     "texto_en": "Next time (level 87): Relative clauses with que / donde; impersonal se and reflexive passive"
+    },
+    "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    },
    {
     "id": "L44",
@@ -3859,7 +4117,13 @@
     ],
     "nota_en": "Se vive bien, se venden periódicos, se alquilan pisos: impersonal se and the reflexive passive let Spanish avoid naming who acts.",
     "tema_en": "Neighbourhood and community life in Spain",
-    "gramatica_en": "Relative clauses with que / donde; impersonal se and reflexive passive"
+    "gramatica_en": "Relative clauses with que / donde; impersonal se and reflexive passive",
+    "gramatica_futura": {
+     "nivel": 89,
+     "foco_es": "se impersonal, conectores básicos",
+     "texto_en": "Next time (level 89): Impersonal se in general statements; connectors sin embargo, por eso, además"
+    },
+    "error_tipico_en": "Typical error: dropping me/te/se in routine verbs: me levanto, se ducha."
    },
    {
     "id": "L45",
@@ -3946,7 +4210,13 @@
     ],
     "nota_en": "Sin embargo contrasts, por eso gives a result, además adds: three connectors that make opinion and explanation flow.",
     "tema_en": "Environment, rivers and community action",
-    "gramatica_en": "Impersonal se in general statements; connectors sin embargo, por eso, además"
+    "gramatica_en": "Impersonal se in general statements; connectors sin embargo, por eso, además",
+    "gramatica_futura": {
+     "nivel": 91,
+     "foco_es": "subjuntivo tras es justo que, conectores",
+     "texto_en": "Next time (level 91): Subjunctive after es justo que; negative imperative (no + subjunctive)"
+    },
+    "error_tipico_en": "Typical error: literal passive from English. Spanish prefers se: se vende, se habla español."
    },
    {
     "id": "L46",
@@ -4033,7 +4303,13 @@
     ],
     "nota_en": "Es justo que + subjunctive judges a situation; no compartas / no te preocupes are negative commands built on subjunctive forms.",
     "tema_en": "AI ethics, data and decisions at work",
-    "gramatica_en": "Subjunctive after es justo que; negative imperative (no + subjunctive)"
+    "gramatica_en": "Subjunctive after es justo que; negative imperative (no + subjunctive)",
+    "gramatica_futura": {
+     "nivel": 93,
+     "foco_es": "imperativo negativo con clíticos",
+     "texto_en": "Next time (level 93): Negative imperative with pronouns (no lo hagas); hypothesis si + imperfect subjunctive + conditional; argument connectors"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L47",
@@ -4120,7 +4396,13 @@
     ],
     "nota_en": "Si tuviera..., compraría... imagines a different present: si + imperfect subjunctive, then the conditional. Never put the conditional after si.",
     "tema_en": "Opinion about housing and city life",
-    "gramatica_en": "Negative imperative with pronouns (no lo hagas); hypothesis si + imperfect subjunctive + conditional; argument connectors"
+    "gramatica_en": "Negative imperative with pronouns (no lo hagas); hypothesis si + imperfect subjunctive + conditional; argument connectors",
+    "gramatica_futura": {
+     "nivel": 95,
+     "foco_es": "sin embargo, en cambio, además",
+     "texto_en": "Next time (level 95): Connectors en cambio, además, sin embargo; creo que vs no creo que"
+    },
+    "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    },
    {
     "id": "L48",
@@ -4207,7 +4489,13 @@
     ],
     "nota_en": "Creo que + indicative states a belief; no creo que + subjunctive doubts it. En cambio and además organise the argument.",
     "tema_en": "Cinema, friendship and giving opinions",
-    "gramatica_en": "Connectors en cambio, además, sin embargo; creo que vs no creo que"
+    "gramatica_en": "Connectors en cambio, además, sin embargo; creo que vs no creo que",
+    "gramatica_futura": {
+     "nivel": 97,
+     "foco_es": "repaso futuro, cuando + subjuntivo",
+     "texto_en": "Next time (level 97): Future plans; cuando + subjunctive; espero que / quiero que + subjunctive"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L49",
@@ -4294,7 +4582,13 @@
     ],
     "nota_en": "Cuando lleguen / cuando vuelvan look ahead with the subjunctive; espero que + subjunctive hopes for someone else.",
     "tema_en": "A long family trip around Spain and hopes for the future",
-    "gramatica_en": "Future plans; cuando + subjunctive; espero que / quiero que + subjunctive"
+    "gramatica_en": "Future plans; cuando + subjunctive; espero que / quiero que + subjunctive",
+    "gramatica_futura": {
+     "nivel": 99,
+     "foco_es": "subjuntivo + condicional en entrevista",
+     "texto_en": "Next time (level 99): Full B1 review: future, conditional, subjunctive, pluperfect, reported speech, impersonal se, hypothesis"
+    },
+    "error_tipico_en": "Typical error: indicative after the trigger. Quiero que vengas, es importante que lo sepas."
    },
    {
     "id": "L50",
@@ -4381,7 +4675,13 @@
     ],
     "nota_en": "This final reading mixes the whole B1 toolkit: future, conditional, subjunctive triggers, pluperfect, reported speech, impersonal se and si tuviera... It is an internal school test, not an official certificate.",
     "tema_en": "Final interview-style project and internal B1 exam, with no certificate promise",
-    "gramatica_en": "Full B1 review: future, conditional, subjunctive, pluperfect, reported speech, impersonal se, hypothesis"
+    "gramatica_en": "Full B1 review: future, conditional, subjunctive, pluperfect, reported speech, impersonal se, hypothesis",
+    "gramatica_futura": {
+     "nivel": 100,
+     "foco_es": "consolidación B1 y conversación guiada",
+     "texto_en": "Next time: consolidate B1 grammar in guided conversation — no new structure, more fluency with what you have."
+    },
+    "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    }
   ],
   "estado": "lecturas enlazadas; frases B1 pendientes"

@@ -11,7 +11,7 @@ H.speak=function(texto){
 H.startLevel=function(level){
  const tema=H.data.temas.niveles.find(n=>n.nivel===level);if(!tema)return;
  const sentences=window.HablemosMotor.generateLevel(H.data,level,{dueSentences:H.dueSentences(level)});
- H.game={level,tema,sentences,index:0,phase:1,chosen:[],feedback:'',correct:0};
+ H.game={level,tema,sentences,index:0,phase:1,chosen:[],feedback:'',correct:0,startedAt:Date.now()};
  H.state.level=level;H.save();H.showTab('club');if(H.showClubView)H.showClubView('game');else H.renderGame();
 };
 H.current=function(){return H.game&&H.game.sentences[H.game.index]};
@@ -57,6 +57,7 @@ H.chooseEmoji=function(e){H.game.chosen.push(e);H.renderGame()};
 H.chooseWord=function(w){H.game.chosen.push(w);H.renderGame()};
 H.undoEmoji=function(){H.game.chosen.pop();H.renderGame()};
 function contrastNote(s){
+ if(s.contraste_en)return`<br><span lang="en">💡 ${H.esc(s.contraste_en)}</span>`;
  const g=s.gramatica||[],notes=[];
  if(g.includes('ser'))notes.push('EN→ES: English “be” splits — ser is identity/origin/profession.');
  if(g.includes('estar'))notes.push('EN→ES: estar is place or state, not identity.');
@@ -73,14 +74,19 @@ function contrastNote(s){
 }
 function verdict(ok){
  const g=H.game,s=H.current();H.recordMetric('attempt',{level:g.level,ok});
- if(ok){g.correct++;H.state.coins+=5;H.state.streak++;H.state.bestStreak=Math.max(H.state.bestStreak,H.state.streak);H.recordSuccess(s,g.level);g.feedback=`<p class="ok">✅ Correct. <span lang="es">${H.esc(s.texto)}</span></p>`}
- else{H.state.streak=0;H.recordFailure(s,g.level);g.feedback=`<p class="bad">❌ Not yet. Correct: <span lang="es">${H.esc(s.texto)}</span><br><span lang="en">${H.esc(s.glosa_puente)}</span>${contrastNote(s)}</p>`}
+ const elapsedMs=g.startedAt?Date.now()-g.startedAt:0;
+ if(ok){g.correct++;H.state.coins+=5;H.state.streak++;H.state.bestStreak=Math.max(H.state.bestStreak,H.state.streak);H.recordSuccess(s,g.level)}
+ else{H.state.streak=0;H.recordFailure(s,g.level)}
+ const tone=H.feedbackTone({ok,key:(s.gramatica&&s.gramatica[0])||s.tipo,elapsedMs,streak:H.state.streak});
+ const toneHtml=tone.texto_en?`<br><span lang="en">${H.esc(tone.texto_en)}</span>`:'';
+ if(ok)g.feedback=`<p class="ok">✅ Correct. <span lang="es">${H.esc(s.texto)}</span>${toneHtml}${tone.mode==='explicacion'?contrastNote(s):''}</p>`;
+ else g.feedback=`<p class="bad">${tone.mode==='estricto'?'🎯':'❌'} ${tone.mode==='estricto'?'Fix this point:':'Not yet. Correct:'} <span lang="es">${H.esc(s.texto)}</span><br><span lang="en">${H.esc(s.glosa_puente)}</span>${toneHtml}${contrastNote(s)}</p>`;
  H.save();H.updateHeader();H.renderGame();
 }
 H.checkEmoji=function(){const s=H.current();verdict(JSON.stringify(H.game.chosen)===JSON.stringify(s.emojis))};
 H.checkOrder=function(){const s=H.current(),words=s.texto.replace(/[¿?¡!.,]/g,'').split(/\s+/);verdict(JSON.stringify(H.game.chosen)===JSON.stringify(words))};
 H.nextSentence=function(){
- const g=H.game;if(g.index<24){g.index++;g.phase=1;g.chosen=[];g.feedback=''}
+ const g=H.game;if(g.index<24){g.index++;g.phase=1;g.chosen=[];g.feedback='';g.startedAt=Date.now()}
  else{H.state.completed[g.level]=true;H.state.coins+=15;H.save();H.updateHeader();H.toast('Level complete! +15 coins');g.index=0;g.phase=1;g.chosen=[];g.feedback='<p class="ok">🏁 Level complete. You can replay it or choose another level.</p>'}
  H.renderGame();H.renderMap&&H.renderMap();
 };

@@ -14,13 +14,14 @@ H.renderMissions=function(){
  <p>🔥 Streak: ${H.state.streak} · Best: ${H.state.bestStreak} · ⚡ Energy: ∞ (free testing)</p></div><div class="card" id="metrics-panel"></div>`;
  H.renderMetrics();
 };
-let readingIndex=0;
+let readingIndex=0,readingStartedAt=Date.now();
 H.renderReading=function(){
+ readingStartedAt=Date.now();
  const lecturas=['a1','a2','b1'].flatMap(b=>(H.data.lectura[b].lecturas||[]).map(r=>({...r,bloque:b.toUpperCase()}))),r=lecturas[readingIndex%lecturas.length];
  H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn active" aria-pressed="true">📚 Reading</button><button class="sub-tab-btn" onclick="Hablemos.renderVocab()">🃏 Vocabulary</button><button class="sub-tab-btn" onclick="Hablemos.renderGrammar()">📝 Grammar</button></div>
  <article class="card"><p class="eyebrow">${r.id} · levels ${r.niveles.join('-')} · ${r.bloque}</p><h3 lang="es">${H.esc(r.titulo)}</h3><p class="muted" lang="en">${H.esc(r.glosa_puente)}</p>
  <p class="reading-texto" lang="es">${H.esc(r.texto)}</p>
- ${r.nota_en?`<p class="notice" lang="en">💡 ${H.esc(r.nota_en)}</p>`:''}<h4>Key vocabulary</h4><div class="vocab-grid">${r.vocabulario.map(v=>`<div class="vocab-card"><div class="emoji-large">${v.emoji}</div><b lang="es">${H.esc(v.es)}</b><br><span lang="en">${H.esc(v.glosa_puente)}</span></div>`).join('')}</div>
+ ${r.nota_en?`<p class="notice" lang="en">💡 ${H.esc(r.nota_en)}${r.error_tipico_en?'<br>⚠️ '+H.esc(r.error_tipico_en):''}</p>`:''}${r.gramatica_futura?`<p class="muted" lang="en">➡️ ${H.esc(r.gramatica_futura.texto_en)}</p>`:''}<h4>Key vocabulary</h4><div class="vocab-grid">${r.vocabulario.map(v=>`<div class="vocab-card"><div class="emoji-large">${v.emoji}</div><b lang="es">${H.esc(v.es)}</b><br><span lang="en">${H.esc(v.glosa_puente)}</span></div>`).join('')}</div>
  <h4>Check understanding</h4>${r.preguntas.map((q,i)=>`<fieldset class="question"><legend lang="es">${H.esc(q.pregunta)} <small lang="en">(${H.esc(q.glosa_puente)})</small></legend>${q.opciones.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> <span lang="es">${H.esc(o)}</span></label>`).join('')}</fieldset>`).join('')}
  <div class="row"><button class="btn btn-primary" onclick="Hablemos.checkReading()">Check answers</button><button class="btn btn-sec" onclick="Hablemos.nextReading()">🔄 New reading</button><button class="btn btn-sec" onclick="Hablemos.speak(document.querySelector('.reading-texto').textContent)">🔊 Listen</button></div><div id="reading-feedback" aria-live="polite"></div></article>`;
 };
@@ -28,7 +29,8 @@ H.nextReading=function(){readingIndex++;H.renderReading()};
 H.checkReading=function(){
  const lecturas=['a1','a2','b1'].flatMap(b=>H.data.lectura[b].lecturas||[]),r=lecturas[readingIndex%lecturas.length];let ok=0;
  r.preguntas.forEach((q,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);if(sel&&+sel.value===q.correcta)ok++});
- H.$('#reading-feedback').innerHTML=`<p class="${ok===3?'ok':'notice'}">${ok}/3 correct.</p>`;H.recordMetric('attempt',{level:r.niveles[0],ok:ok===3});
+ const tone=H.feedbackTone({ok:ok===3,key:'lectura',elapsedMs:Date.now()-readingStartedAt,streak:ok===3?3:0});
+ H.$('#reading-feedback').innerHTML=`<p class="${ok===3?'ok':'notice'}">${ok}/3 correct.${tone.texto_en?' '+H.esc(tone.texto_en):''}${ok<3&&r.error_tipico_en?'<br>⚠️ '+H.esc(r.error_tipico_en):''}</p>`;H.recordMetric('attempt',{level:r.niveles[0],ok:ok===3});
 };
 H.renderVocab=function(){
  const words=Object.values(H.data.categorias).map(v=>v[0]);
@@ -97,7 +99,7 @@ H.renderLibrary=function(filter,cat){
 let tipIndex=0;
 H.renderTips=function(){
  const tips=['a1','a2','b1'].flatMap(b=>(H.data.consejos[b]||[]).map(t=>({...t,bloque:b.toUpperCase()}))),t=tips[tipIndex%tips.length];
- H.$('#tips').innerHTML=`<div class="tips-card"><p class="eyebrow">${t.bloque} tip ${tipIndex%tips.length+1}/${tips.length}</p><h3 lang="en">${H.esc(t.titulo_en)}</h3><p lang="en">${H.esc(t.explicacion_en)}</p><p class="sentence" lang="es">${H.esc(t.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(t.glosa_puente)}</p><div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(t.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button><button class="btn btn-primary" onclick="Hablemos.nextTip()">Next tip ➡</button></div></div>`;
+ H.$('#tips').innerHTML=`<div class="tips-card"><p class="eyebrow">${t.bloque} tip ${tipIndex%tips.length+1}/${tips.length}</p><h3 lang="en">${H.esc(t.titulo_en)}</h3><p lang="en">${H.esc(t.explicacion_en)}</p><p class="sentence" lang="es">${H.esc(t.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(t.glosa_puente)}</p>${t.error_tipico_en?`<p class="notice" lang="en">⚠️ ${H.esc(t.error_tipico_en)}</p>`:''}<div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(t.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button><button class="btn btn-primary" onclick="Hablemos.nextTip()">Next tip ➡</button></div></div>`;
 };
 H.nextTip=function(){tipIndex++;H.renderTips()};
 H.renderProduct=function(){

@@ -33,13 +33,20 @@ repository: `hablemos-es` (not yet created); nothing has been uploaded.
   starter pack is free and open from the start, locked words show as a dark
   silhouette with 🔒 and ???, and search/word-of-the-day only use unlocked
   words. Free testing currently shows everything and makes pack buys free.
-- Voice: es-ES texto-to-speech at initial rate **0.90**, to be levelled by ear.
+- Voice: es-ES text-to-speech at initial rate **0.90**, to be levelled by ear.
   “Say it” speech recognition in es-ES where the browser supports it, with
   alternatives and tolerances for English speakers (accents in A1, b/v,
   silent h, ll/y, c/z/s). Audio is processed by the browser/device and is
   not stored.
 - Spaced repetition: failures return at +1, +3 and +7 levels and govern up
   to two review slots. Local metrics with JSON/CSV export and deletion.
+- Coherence pass v0.3: verb-object-place-motive compatibility checks,
+  natural English glosses, dropped subjects, place/time-first openings and
+  an EN→ES contrast note on every generated sentence. From the lenguaje_pro
+  reading design: explicit typical-error field on all 241 tips and 50
+  reading notes, future-grammar "next time" linked to the spine on every
+  reading, and feedback tone by metrics (same error 3 times = strict direct
+  explanation, streak = celebration, hesitation over 4s = explanation).
 - Free testing is **on** (`TESTEO_LIBRE=true`, energy ∞) for phase 1 testing.
 
 ## Reversible decisions applied
@@ -75,7 +82,7 @@ python3 -m http.server 8000
 Then open `http://localhost:8000/`.
 
 ```bash
-node tests/hablemos-auditoriaoria.test.js
+node tests/hablemos-auditoria.test.js
 node tools/auditoria-idioma.js --root .
 ```
 

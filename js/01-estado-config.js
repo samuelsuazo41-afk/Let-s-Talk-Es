@@ -18,4 +18,19 @@ H.updateHeader=function(){H.$('#coins').textContent=H.state.coins;H.$('#energy')
 H.dueSentences=function(level){return H.state.queue.filter(q=>q.due<=level).map(q=>q.sentence)};
 H.recordFailure=function(sentence,level){[1,3,7].forEach(d=>{if(!H.state.queue.some(q=>q.due===level+d&&q.sentence.texto===sentence.texto))H.state.queue.push({due:level+d,sentence})});H.save()};
 H.recordSuccess=function(sentence,level){H.state.queue=H.state.queue.filter(q=>!(q.due<=level&&q.sentence.texto===sentence.texto));H.save()};
+// Feedback tone by metrics, adapted from lenguaje_pro decideByMetrics:
+// same error 3 times -> strict/direct explanation; streak -> celebration;
+// hesitation over 4 seconds -> explanation. Text only, no avatar.
+H.feedbackTone=function(event){
+ event=event||{};const key=event.key||'general';
+ H.state.feedbackErrors=H.state.feedbackErrors||{};
+ if(event.ok)H.state.feedbackErrors[key]=0;else H.state.feedbackErrors[key]=(H.state.feedbackErrors[key]||0)+1;
+ const errors=H.state.feedbackErrors[key],streak=event.streak||0,slow=(event.elapsedMs||0)>4000;
+ H.save();
+ if(!event.ok&&errors>=3)return{mode:'estricto',errors,texto_en:'Same point three times — let us fix it directly. Read the rule, say the sentence aloud, then try again.'};
+ if(event.ok&&streak>=5)return{mode:'celebracion',errors,texto_en:'🔥 '+streak+' in a row. That pattern is becoming yours — keep going.'};
+ if(slow)return{mode:'explicacion',errors,texto_en:'You hesitated, so here is the why before the next one: check the rule under the sentence.'};
+ if(event.ok&&streak>=3)return{mode:'celebracion',errors,texto_en:'✨ '+streak+' in a row. Nice rhythm.'};
+ return{mode:'normal',errors,texto_en:''};
+};
 })(window.Hablemos);

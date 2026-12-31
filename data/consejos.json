@@ -6,7 +6,8 @@
    "ejemplo_es": "Leo, aprendo las palabras y después hablo.",
    "glosa_puente": "I read, learn the words and then speak.",
    "nivel": 1,
-   "tema_en": "How to study"
+   "tema_en": "How to study",
+   "error_tipico_en": "Typical error: copying English prepositions word by word. Learn the chunk: en casa, a la plaza, de España, con amigos."
   },
   {
    "titulo_en": "Five pure vowels",
@@ -14,7 +15,8 @@
    "ejemplo_es": "No, gracias.",
    "glosa_puente": "No, thank you.",
    "nivel": 1,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "nivel": 1,
@@ -22,7 +24,8 @@
    "titulo_en": "Greetings change with the day",
    "explicacion_en": "Buenos días in the morning, buenas tardes after lunch and buenas noches in the evening or when leaving at night.",
    "ejemplo_es": "Buenas tardes, ¿cómo estás?",
-   "glosa_puente": "Good afternoon, how are you?"
+   "glosa_puente": "Good afternoon, how are you?",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 1,
@@ -30,7 +33,8 @@
    "titulo_en": "Encantado or encantada",
    "explicacion_en": "The ending agrees with you, the speaker: a man says encantado, a woman encantada.",
    "ejemplo_es": "Encantada, soy Ana.",
-   "glosa_puente": "Pleased to meet you, I'm Ana."
+   "glosa_puente": "Pleased to meet you, I'm Ana.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 1,
@@ -38,7 +42,8 @@
    "titulo_en": "LL and Y sound alike in most of Spain",
    "explicacion_en": "Calle and yo start with a similar y-like sound in most of Spain; do not pronounce ll as English l.",
    "ejemplo_es": "Vivo en una calle tranquila.",
-   "glosa_puente": "I live on a quiet street."
+   "glosa_puente": "I live on a quiet street.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "titulo_en": "Ser, estar, hay",
@@ -46,7 +51,8 @@
    "ejemplo_es": "Soy nuevo, estoy en casa y hay un parque.",
    "glosa_puente": "I'm new, I'm at home and there is a park.",
    "nivel": 2,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "titulo_en": "Gender travels with the noun",
@@ -54,7 +60,8 @@
    "ejemplo_es": "La casa nueva es tranquila.",
    "glosa_puente": "The new house is quiet.",
    "nivel": 2,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: guessing gender from the ending — la problema, el casa. Learn el/la with the noun as one chunk."
   },
   {
    "nivel": 2,
@@ -62,7 +69,8 @@
    "titulo_en": "Reflexive routines: me levanto",
    "explicacion_en": "Daily routine verbs often carry me, te, se: me levanto, te levantas, se levanta.",
    "ejemplo_es": "Me levanto temprano.",
-   "glosa_puente": "I get up early."
+   "glosa_puente": "I get up early.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 2,
@@ -70,7 +78,8 @@
    "titulo_en": "Siempre and nunca before the verb",
    "explicacion_en": "Frequency words usually go before the verb: siempre estudio, nunca fumo.",
    "ejemplo_es": "Nunca tomo café por la noche.",
-   "glosa_puente": "I never drink coffee at night."
+   "glosa_puente": "I never drink coffee at night.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Adjective after noun",
@@ -78,7 +87,8 @@
    "ejemplo_es": "Un equipo pequeño trabaja hoy.",
    "glosa_puente": "A small team is working today.",
    "nivel": 3,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 3,
@@ -86,7 +96,8 @@
    "titulo_en": "Este, ese, aquel: three distances",
    "explicacion_en": "Este is near me, ese near you or a bit further, aquel far from both; they agree: esta casa, ese libro.",
    "ejemplo_es": "Ese edificio está lejos.",
-   "glosa_puente": "That building is far away."
+   "glosa_puente": "That building is far away.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 3,
@@ -94,7 +105,8 @@
    "titulo_en": "Cerca de, lejos de, al lado de",
    "explicacion_en": "These place phrases need de before the place: cerca de casa, al lado del banco.",
    "ejemplo_es": "La farmacia está al lado del banco.",
-   "glosa_puente": "The pharmacy is next to the bank."
+   "glosa_puente": "The pharmacy is next to the bank.",
+   "error_tipico_en": "Typical error: forgetting the reflexive pronoun — “levanto a las siete”. Routine verbs carry me/te/se: me levanto."
   },
   {
    "titulo_en": "Drop the subject",
@@ -102,7 +114,8 @@
    "ejemplo_es": "Hablo español cada día.",
    "glosa_puente": "I speak Spanish every day.",
    "nivel": 4,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 4,
@@ -110,7 +123,8 @@
    "titulo_en": "Su can mean four things",
    "explicacion_en": "Su casa can be his, her, their or your (formal) house; context or de él / de ella makes it clear.",
    "ejemplo_es": "Su casa está cerca de aquí.",
-   "glosa_puente": "His/her/their/your (formal) house is near here."
+   "glosa_puente": "His/her/their/your (formal) house is near here.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 4,
@@ -118,7 +132,8 @@
    "titulo_en": "Los padres and los hijos",
    "explicacion_en": "Los padres means parents, not only fathers, and los hijos means children, not only sons.",
    "ejemplo_es": "Mis padres viven en Valencia.",
-   "glosa_puente": "My parents live in Valencia."
+   "glosa_puente": "My parents live in Valencia.",
+   "error_tipico_en": "Typical error: copying English prepositions word by word. Learn the chunk: en casa, a la plaza, de España, con amigos."
   },
   {
    "titulo_en": "Me gusta flips",
@@ -126,7 +141,8 @@
    "ejemplo_es": "Me gustan los libros.",
    "glosa_puente": "I like books.",
    "nivel": 5,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 5,
@@ -134,7 +150,8 @@
    "titulo_en": "No article after ser for jobs",
    "explicacion_en": "Say soy profesora, not soy una profesora, when you simply state your profession.",
    "ejemplo_es": "Soy profesora y trabajo en una escuela.",
-   "glosa_puente": "I'm a teacher and I work in a school."
+   "glosa_puente": "I'm a teacher and I work in a school.",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "titulo_en": "Vosotros in Spain",
@@ -142,7 +159,8 @@
    "ejemplo_es": "¿Venís mañana?",
    "glosa_puente": "Are you all coming tomorrow?",
    "nivel": 6,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Silent h",
@@ -150,7 +168,8 @@
    "ejemplo_es": "Hola, hoy estoy en el hotel.",
    "glosa_puente": "Hello, today I'm at the hotel.",
    "nivel": 6,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 6,
@@ -158,7 +177,8 @@
    "titulo_en": "Un kilo de, medio kilo de",
    "explicacion_en": "Quantities take de: un kilo de patatas, medio kilo de tomates, un litro de leche.",
    "ejemplo_es": "Quiero medio kilo de tomates.",
-   "glosa_puente": "I want half a kilo of tomatoes."
+   "glosa_puente": "I want half a kilo of tomatoes.",
+   "error_tipico_en": "Typical error: “quiero lo” or “le lo doy”. Clitics go before the verb or on the infinitive: lo quiero / quiero comprarlo; se lo doy."
   },
   {
    "nivel": 6,
@@ -166,7 +186,8 @@
    "titulo_en": "¿Algo más? Nada más",
    "explicacion_en": "In shops and markets ¿Algo más? means 'Anything else?' and nada más closes your order politely.",
    "ejemplo_es": "Nada más, gracias.",
-   "glosa_puente": "Nothing else, thank you."
+   "glosa_puente": "Nothing else, thank you.",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "titulo_en": "B and V sound alike",
@@ -174,7 +195,8 @@
    "ejemplo_es": "El viaje es nuevo para mí.",
    "glosa_puente": "The trip is new for me.",
    "nivel": 7,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 7,
@@ -182,7 +204,8 @@
    "titulo_en": "Y media and menos cuarto",
    "explicacion_en": "Half past is y media and quarter to is menos cuarto: las ocho y media, las ocho menos cuarto.",
    "ejemplo_es": "Son las ocho y media.",
-   "glosa_puente": "It's half past eight."
+   "glosa_puente": "It's half past eight.",
+   "error_tipico_en": "Typical error: “más mejor”. Better is simply mejor; comparisons use más… que."
   },
   {
    "nivel": 7,
@@ -190,7 +213,8 @@
    "titulo_en": "Por la mañana, de la mañana",
    "explicacion_en": "Use por la mañana for 'in the morning' in general, but de la mañana after a clock time.",
    "ejemplo_es": "Trabajo por la mañana y estudio a las seis de la tarde.",
-   "glosa_puente": "I work in the morning and study at six in the evening."
+   "glosa_puente": "I work in the morning and study at six in the evening.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "titulo_en": "Strong J",
@@ -198,7 +222,8 @@
    "ejemplo_es": "La gente joven habla despacio.",
    "glosa_puente": "Young people speak slowly.",
    "nivel": 8,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 8,
@@ -206,7 +231,8 @@
    "titulo_en": "Encantar is stronger than gustar",
    "explicacion_en": "Me encanta works like me gusta but means love: me encanta la música, me encantan los libros.",
    "ejemplo_es": "Me encanta la música en directo.",
-   "glosa_puente": "I love live music."
+   "glosa_puente": "I love live music.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "titulo_en": "Ñ is its own letter",
@@ -214,7 +240,8 @@
    "ejemplo_es": "Este año estudio español.",
    "glosa_puente": "This year I'm learning Spanish.",
    "nivel": 9,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 9,
@@ -222,7 +249,8 @@
    "titulo_en": "Coger el autobús in Spain",
    "explicacion_en": "In Spain coger is the normal verb for taking transport; in parts of Latin America it is vulgar, where tomar is safer.",
    "ejemplo_es": "Cojo el autobús en la plaza.",
-   "glosa_puente": "I take the bus in the square."
+   "glosa_puente": "I take the bus in the square.",
+   "error_tipico_en": "Typical error: using ustedes with friends in Spain. Informal you-all here is vosotros: ¿venís mañana?"
   },
   {
    "titulo_en": "Pero and perro",
@@ -230,7 +258,8 @@
    "ejemplo_es": "Quiero un perro, pero vivo en un piso.",
    "glosa_puente": "I want a dog, but I live in a flat.",
    "nivel": 10,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Cena with distinction",
@@ -238,7 +267,8 @@
    "ejemplo_es": "La cena está en la mesa.",
    "glosa_puente": "Dinner is on the table.",
    "nivel": 10,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 10,
@@ -246,7 +276,8 @@
    "titulo_en": "Estoy regular means so-so",
    "explicacion_en": "If someone asks ¿Qué te pasa? or how you are, estoy regular means 'so-so', not 'regular'.",
    "ejemplo_es": "Estoy regular hoy, gracias.",
-   "glosa_puente": "I'm so-so today, thank you."
+   "glosa_puente": "I'm so-so today, thank you.",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "titulo_en": "Al and del only",
@@ -254,7 +285,8 @@
    "ejemplo_es": "Voy al mercado y vengo del trabajo.",
    "glosa_puente": "I go to the market and come from work.",
    "nivel": 11,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: copying English prepositions word by word. Learn the chunk: en casa, a la plaza, de España, con amigos."
   },
   {
    "nivel": 11,
@@ -262,7 +294,8 @@
    "titulo_en": "Más barato que: comparing two things",
    "explicacion_en": "Comparatives use más + adjective + que: más barato que, más grande que.",
    "ejemplo_es": "Este libro es más barato que el otro.",
-   "glosa_puente": "This book is cheaper than the other one."
+   "glosa_puente": "This book is cheaper than the other one.",
+   "error_tipico_en": "Typical error: English order — “nueva casa”. Spanish puts the adjective after: casa nueva, and it agrees."
   },
   {
    "nivel": 11,
@@ -270,7 +303,8 @@
    "titulo_en": "Con tarjeta or en efectivo",
    "explicacion_en": "Pay by card is pagar con tarjeta; pay cash is pagar en efectivo.",
    "ejemplo_es": "¿Puedo pagar con tarjeta?",
-   "glosa_puente": "Can I pay by card?"
+   "glosa_puente": "Can I pay by card?",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Por versus para, first taste",
@@ -278,7 +312,8 @@
    "ejemplo_es": "Estudio para trabajar. Gracias por venir.",
    "glosa_puente": "I study in order to work. Thanks for coming.",
    "nivel": 12,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 12,
@@ -286,7 +321,8 @@
    "titulo_en": "Sí, tú, él: accents that change meaning",
    "explicacion_en": "Sí is yes but si is if; tú is you but tu is your; él is he but el is the.",
    "ejemplo_es": "Sí, tu casa es grande.",
-   "glosa_puente": "Yes, your house is big."
+   "glosa_puente": "Yes, your house is big.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Ir a + infinitive",
@@ -294,7 +330,8 @@
    "ejemplo_es": "Mañana vamos a cenar fuera.",
    "glosa_puente": "Tomorrow we're going to eat out.",
    "nivel": 13,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: translating every will with the simple future. Near plans use ir a + infinitive: voy a estudiar."
   },
   {
    "nivel": 13,
@@ -302,7 +339,8 @@
    "titulo_en": "Llueve and está nublado",
    "explicacion_en": "Rain and snow are verbs, llueve and nieva, and cloudy is está nublado; never say hace lluvia.",
    "ejemplo_es": "Hoy llueve y está nublado.",
-   "glosa_puente": "Today it's raining and it's cloudy."
+   "glosa_puente": "Today it's raining and it's cloudy.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Tener que",
@@ -310,7 +348,8 @@
    "ejemplo_es": "Tengo que practicar hoy.",
    "glosa_puente": "I have to practise today.",
    "nivel": 14,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “es un parque” for existence. There is/are is always hay."
   },
   {
    "titulo_en": "False friend: actual",
@@ -318,7 +357,8 @@
    "ejemplo_es": "El tema actual es la vivienda.",
    "glosa_puente": "The current topic is housing.",
    "nivel": 14,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 14,
@@ -326,7 +366,8 @@
    "titulo_en": "El sábado versus los sábados",
    "explicacion_en": "El sábado is this or on Saturday once; los sábados means on Saturdays, as a habit.",
    "ejemplo_es": "Los sábados trabajo por la mañana.",
-   "glosa_puente": "On Saturdays I work in the morning."
+   "glosa_puente": "On Saturdays I work in the morning.",
+   "error_tipico_en": "Typical error: copying English prepositions word by word. Learn the chunk: en casa, a la plaza, de España, con amigos."
   },
   {
    "titulo_en": "False friend: constipado",
@@ -334,7 +375,8 @@
    "ejemplo_es": "Estoy constipado hoy.",
    "glosa_puente": "I have a cold today.",
    "nivel": 15,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: trusting the look-alike word. Check the false friend before you use it in the street."
   },
   {
    "nivel": 15,
@@ -342,7 +384,8 @@
    "titulo_en": "Para llevar or para tomar aquí",
    "explicacion_en": "In a bar, para llevar is to take away and para tomar aquí is to have here.",
    "ejemplo_es": "Un café para llevar, por favor.",
-   "glosa_puente": "A coffee to take away, please."
+   "glosa_puente": "A coffee to take away, please.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 15,
@@ -350,7 +393,8 @@
    "titulo_en": "El menú del día",
    "explicacion_en": "On weekdays many bars offer a set lunch, el menú del día, usually with primero, segundo, postre and a drink.",
    "ejemplo_es": "Hoy el menú del día tiene pescado.",
-   "glosa_puente": "Today's set menu has fish."
+   "glosa_puente": "Today's set menu has fish.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Cuánto cuesta",
@@ -358,7 +402,8 @@
    "ejemplo_es": "¿Cuánto cuesta este libro?",
    "glosa_puente": "How much does this book cost?",
    "nivel": 16,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 16,
@@ -366,7 +411,8 @@
    "titulo_en": "Ida y vuelta, solo ida",
    "explicacion_en": "A return ticket is un billete de ida y vuelta; a single is solo ida.",
    "ejemplo_es": "Quiero un billete de ida y vuelta a Madrid.",
-   "glosa_puente": "I want a return ticket to Madrid."
+   "glosa_puente": "I want a return ticket to Madrid.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Left and right chunks",
@@ -374,7 +420,8 @@
    "ejemplo_es": "Gira a la izquierda y sigue recto.",
    "glosa_puente": "Turn left and go straight on.",
    "nivel": 17,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “quiero lo” or “le lo doy”. Clitics go before the verb or on the infinitive: lo quiero / quiero comprarlo; se lo doy."
   },
   {
    "nivel": 17,
@@ -382,7 +429,8 @@
    "titulo_en": "Piso is a flat, planta is the floor",
    "explicacion_en": "In Spain un piso is a flat and la planta is the storey: vivo en un piso en la tercera planta.",
    "ejemplo_es": "Vivo en un piso en la tercera planta.",
-   "glosa_puente": "I live in a flat on the third floor."
+   "glosa_puente": "I live in a flat on the third floor.",
+   "error_tipico_en": "Typical error: using ustedes with friends in Spain. Informal you-all here is vosotros: ¿venís mañana?"
   },
   {
    "titulo_en": "Time with ser",
@@ -390,7 +438,8 @@
    "ejemplo_es": "Son las nueve de la mañana.",
    "glosa_puente": "It's nine in the morning.",
    "nivel": 18,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "titulo_en": "Hace calor",
@@ -398,7 +447,8 @@
    "ejemplo_es": "Hoy hace sol en la costa.",
    "glosa_puente": "Today it's sunny on the coast.",
    "nivel": 19,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: translating word by word from English. Say it as one chunk: «Hoy hace sol en la costa.»"
   },
   {
    "titulo_en": "Me duele",
@@ -406,7 +456,8 @@
    "ejemplo_es": "Me duele la cabeza hoy.",
    "glosa_puente": "My head hurts today.",
    "nivel": 19,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 19,
@@ -414,7 +465,8 @@
    "titulo_en": "Me gusta plus infinitive stays singular",
    "explicacion_en": "With activities, gustar stays singular even with two verbs: me gusta leer y viajar.",
    "ejemplo_es": "Me gusta leer y viajar.",
-   "glosa_puente": "I like reading and travelling."
+   "glosa_puente": "I like reading and travelling.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "titulo_en": "También and tampoco",
@@ -422,7 +474,8 @@
    "ejemplo_es": "Yo también quiero café.",
    "glosa_puente": "I want coffee too.",
    "nivel": 20,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "titulo_en": "Accent marks guide stress",
@@ -430,7 +483,8 @@
    "ejemplo_es": "El teléfono está en la mesa.",
    "glosa_puente": "The phone is on the table.",
    "nivel": 21,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "titulo_en": "Solo without accent",
@@ -438,7 +492,8 @@
    "ejemplo_es": "Solo quiero un café.",
    "glosa_puente": "I only want a coffee.",
    "nivel": 22,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 22,
@@ -446,7 +501,8 @@
    "titulo_en": "Talla for clothes, número for shoes",
    "explicacion_en": "Ask for una talla más grande for clothes; shoe size is el número.",
    "ejemplo_es": "¿Tienen esta camisa en una talla más grande?",
-   "glosa_puente": "Do you have this shirt in a bigger size?"
+   "glosa_puente": "Do you have this shirt in a bigger size?",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Question words carry accents",
@@ -454,7 +510,8 @@
    "ejemplo_es": "¿Cómo estás hoy?",
    "glosa_puente": "How are you today?",
    "nivel": 23,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "titulo_en": "Porque answers por qué",
@@ -462,7 +519,8 @@
    "ejemplo_es": "Estudio porque quiero viajar.",
    "glosa_puente": "I study because I want to travel.",
    "nivel": 23,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "titulo_en": "Usted for polite distance",
@@ -470,7 +528,8 @@
    "ejemplo_es": "Perdone, ¿dónde está el banco?",
    "glosa_puente": "Excuse me, where is the bank?",
    "nivel": 24,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 24,
@@ -478,7 +537,8 @@
    "titulo_en": "¿Puedes repetir, por favor?",
    "explicacion_en": "Your survival question: ¿Puedes repetir, por favor? Add más despacio for 'more slowly' and no entiendo for 'I don't understand'.",
    "ejemplo_es": "¿Puedes repetir, por favor? No entiendo.",
-   "glosa_puente": "Can you repeat, please? I don't understand."
+   "glosa_puente": "Can you repeat, please? I don't understand.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "titulo_en": "Tener, not ser, for age and hunger",
@@ -486,7 +546,8 @@
    "ejemplo_es": "Tengo hambre y sed.",
    "glosa_puente": "I am hungry and thirsty.",
    "nivel": 26,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "titulo_en": "Saber vs conocer",
@@ -494,7 +555,8 @@
    "ejemplo_es": "Sé la respuesta y conozco Madrid.",
    "glosa_puente": "I know the answer and I know Madrid.",
    "nivel": 27,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “quiero lo” or “le lo doy”. Clitics go before the verb or on the infinitive: lo quiero / quiero comprarlo; se lo doy."
   },
   {
    "titulo_en": "Pedir vs preguntar",
@@ -502,7 +564,8 @@
    "ejemplo_es": "Pido la cuenta y pregunto la hora.",
    "glosa_puente": "I ask for the bill and ask the time.",
    "nivel": 27,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "titulo_en": "Days and months stay lowercase",
@@ -510,7 +573,8 @@
    "ejemplo_es": "El lunes estudio español.",
    "glosa_puente": "On Monday I study Spanish.",
    "nivel": 28,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 28,
@@ -518,7 +582,8 @@
    "titulo_en": "False friend: embarazada",
    "explicacion_en": "Embarazada means pregnant, not embarrassed; embarrassed is avergonzado or avergonzada.",
    "ejemplo_es": "Mi hermana está embarazada.",
-   "glosa_puente": "My sister is pregnant."
+   "glosa_puente": "My sister is pregnant.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "¿ and ¡ open the sentence",
@@ -526,7 +591,8 @@
    "ejemplo_es": "¿Cuánto cuesta el billete?",
    "glosa_puente": "How much is the ticket?",
    "nivel": 29,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "titulo_en": "Vale is your friend in Spain",
@@ -534,7 +600,8 @@
    "ejemplo_es": "Vale, nos vemos mañana.",
    "glosa_puente": "OK, see you tomorrow.",
    "nivel": 30,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "titulo_en": "Muy vs mucho",
@@ -542,7 +609,8 @@
    "ejemplo_es": "La casa es muy grande.",
    "glosa_puente": "The house is very big.",
    "nivel": 31,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: English order — “nueva casa”. Spanish puts the adjective after: casa nueva, and it agrees."
   },
   {
    "titulo_en": "Estar de acuerdo",
@@ -550,7 +618,8 @@
    "ejemplo_es": "Estoy de acuerdo contigo.",
    "glosa_puente": "I agree with you.",
    "nivel": 31,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "titulo_en": "The personal a",
@@ -558,7 +627,8 @@
    "ejemplo_es": "Busco a mi hermana.",
    "glosa_puente": "I am looking for my sister.",
    "nivel": 32,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: “quiero lo” or “le lo doy”. Clitics go before the verb or on the infinitive: lo quiero / quiero comprarlo; se lo doy."
   },
   {
    "titulo_en": "False friend: biblioteca is not librería",
@@ -566,7 +636,8 @@
    "ejemplo_es": "Estudio en la biblioteca y compro el libro en la librería.",
    "glosa_puente": "I study in the library and buy the book in the bookshop.",
    "nivel": 33,
-   "tema_en": "A1 foundations"
+   "tema_en": "A1 foundations",
+   "error_tipico_en": "Typical error: trusting the look-alike word. Check the false friend before you use it in the street."
   }
  ],
  "a2": [
@@ -576,7 +647,8 @@
    "titulo_en": "He hecho: haber plus participle",
    "explicacion_en": "The present perfect is he, has, ha, hemos, habéis, han plus a participle: he hecho, hemos viajado.",
    "ejemplo_es": "Esta semana he trabajado mucho.",
-   "glosa_puente": "This week I have worked a lot."
+   "glosa_puente": "This week I have worked a lot.",
+   "error_tipico_en": "Typical error: mixing perfect and simple past markers. Esta semana he hecho…; ayer hice…"
   },
   {
    "nivel": 34,
@@ -584,7 +656,8 @@
    "titulo_en": "Participles in -ado and -ido",
    "explicacion_en": "Regular participles end in -ado for -ar verbs and -ido for -er and -ir verbs: hablado, comido, vivido.",
    "ejemplo_es": "Hoy he comido en casa.",
-   "glosa_puente": "Today I have eaten at home."
+   "glosa_puente": "Today I have eaten at home.",
+   "error_tipico_en": "Typical error: mixing perfect and simple past markers. Esta semana he hecho…; ayer hice…"
   },
   {
    "nivel": 34,
@@ -592,7 +665,8 @@
    "titulo_en": "Ya and todavía no",
    "explicacion_en": "Ya means already and todavía no means not yet, both common with the present perfect.",
    "ejemplo_es": "Ya he terminado, pero todavía no he cenado.",
-   "glosa_puente": "I have already finished, but I haven't had dinner yet."
+   "glosa_puente": "I have already finished, but I haven't had dinner yet.",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "nivel": 35,
@@ -600,7 +674,8 @@
    "titulo_en": "Irregular participles: visto, hecho, puesto",
    "explicacion_en": "Some participles are irregular and must be learned whole: visto, hecho, puesto, escrito, abierto.",
    "ejemplo_es": "¿Has visto la catedral?",
-   "glosa_puente": "Have you seen the cathedral?"
+   "glosa_puente": "Have you seen the cathedral?",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 35,
@@ -608,7 +683,8 @@
    "titulo_en": "¿Has estado alguna vez en...?",
    "explicacion_en": "Alguna vez asks about experience up to now, and nunca he... answers never.",
    "ejemplo_es": "Nunca he estado en Sevilla.",
-   "glosa_puente": "I have never been to Seville."
+   "glosa_puente": "I have never been to Seville.",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "nivel": 35,
@@ -616,7 +692,8 @@
    "titulo_en": "Desde hace and hace... que",
    "explicacion_en": "For duration up to now: vivo aquí desde hace dos años, or hace dos años que vivo aquí, with the present tense.",
    "ejemplo_es": "Vivo en Girona desde hace dos años.",
-   "glosa_puente": "I have lived in Girona for two years."
+   "glosa_puente": "I have lived in Girona for two years.",
+   "error_tipico_en": "Typical error: “soy treinta años / soy hambre”. Age, hunger and thirst use tener."
   },
   {
    "nivel": 36,
@@ -624,7 +701,8 @@
    "titulo_en": "Lo and la for 'it' in a shop",
    "explicacion_en": "It agrees with the thing: ¿Lo tienes en azul? for el jersey, ¿La tienes en azul? for la camisa.",
    "ejemplo_es": "¿Lo tienes en una talla más pequeña?",
-   "glosa_puente": "Do you have it in a smaller size?"
+   "glosa_puente": "Do you have it in a smaller size?",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "nivel": 36,
@@ -632,7 +710,8 @@
    "titulo_en": "Por eso means that's why",
    "explicacion_en": "Por eso links a cause to its result: estaba cansado, por eso me quedé en casa.",
    "ejemplo_es": "No había autobuses, por eso volví andando.",
-   "glosa_puente": "There were no buses, that's why I walked back."
+   "glosa_puente": "There were no buses, that's why I walked back.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 36,
@@ -640,7 +719,8 @@
    "titulo_en": "Las rebajas in January and July",
    "explicacion_en": "Spain's big sales, las rebajas, traditionally start in January and July.",
    "ejemplo_es": "En enero hay rebajas en todas las tiendas.",
-   "glosa_puente": "In January there are sales in all the shops."
+   "glosa_puente": "In January there are sales in all the shops.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 37,
@@ -648,7 +728,8 @@
    "titulo_en": "Esta mañana and esta semana stay open",
    "explicacion_en": "In Spain, time periods not yet finished take the present perfect: esta mañana he llegado, esta semana hemos viajado.",
    "ejemplo_es": "Esta mañana he llegado en tren.",
-   "glosa_puente": "This morning I arrived by train."
+   "glosa_puente": "This morning I arrived by train.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 37,
@@ -656,7 +737,8 @@
    "titulo_en": "Present tense for fixed plans",
    "explicacion_en": "A scheduled future can use the present, like English: mañana salgo a las ocho; ir a + infinitive is for intentions.",
    "ejemplo_es": "Mañana salgo a las ocho.",
-   "glosa_puente": "Tomorrow I leave at eight."
+   "glosa_puente": "Tomorrow I leave at eight.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 37,
@@ -664,7 +746,8 @@
    "titulo_en": "Llevar plus time in a place",
    "explicacion_en": "Llevo dos días en Girona means I have been in Girona for two days, and I am still there.",
    "ejemplo_es": "Llevo tres días en la costa.",
-   "glosa_puente": "I have been on the coast for three days."
+   "glosa_puente": "I have been on the coast for three days.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 38,
@@ -672,7 +755,8 @@
    "titulo_en": "Acabar de plus infinitive: just",
    "explicacion_en": "Acabo de llegar means I have just arrived; the action finished moments ago.",
    "ejemplo_es": "Acabo de tomar la medicina.",
-   "glosa_puente": "I have just taken the medicine."
+   "glosa_puente": "I have just taken the medicine.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 38,
@@ -680,7 +764,8 @@
    "titulo_en": "Estar mejor, estar peor",
    "explicacion_en": "Better and worse for health and quality are mejor and peor, never más bueno or más malo.",
    "ejemplo_es": "Hoy estoy mejor que ayer.",
-   "glosa_puente": "Today I am better than yesterday."
+   "glosa_puente": "Today I am better than yesterday.",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "nivel": 38,
@@ -688,7 +773,8 @@
    "titulo_en": "Tener ganas de plus infinitive",
    "explicacion_en": "Tengo ganas de salir means I feel like going out; it is stronger and warmer than quiero salir.",
    "ejemplo_es": "Hoy tengo ganas de pasear.",
-   "glosa_puente": "Today I feel like going for a walk."
+   "glosa_puente": "Today I feel like going for a walk.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 39,
@@ -696,7 +782,8 @@
    "titulo_en": "Estar plus participle: the result",
    "explicacion_en": "He cerrado la puerta is the action; la puerta está cerrada is the resulting state.",
    "ejemplo_es": "El informe ya está terminado.",
-   "glosa_puente": "The report is already finished."
+   "glosa_puente": "The report is already finished.",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "nivel": 39,
@@ -704,7 +791,8 @@
    "titulo_en": "False friend: éxito is success",
    "explicacion_en": "Éxito means success, not exit; an exit is la salida.",
    "ejemplo_es": "El proyecto ha sido un éxito.",
-   "glosa_puente": "The project has been a success."
+   "glosa_puente": "The project has been a success.",
+   "error_tipico_en": "Typical error: trusting the look-alike word. Check the false friend before you use it in the street."
   },
   {
    "nivel": 39,
@@ -712,7 +800,8 @@
    "titulo_en": "Entregar a tiempo, cumplir un plazo",
    "explicacion_en": "At work you entregar un informe and cumplir un plazo, meet a deadline.",
    "ejemplo_es": "He entregado el informe a tiempo.",
-   "glosa_puente": "I have handed in the report on time."
+   "glosa_puente": "I have handed in the report on time.",
+   "error_tipico_en": "Typical error: copying English prepositions word by word. Learn the chunk: en casa, a la plaza, de España, con amigos."
   },
   {
    "nivel": 40,
@@ -720,7 +809,8 @@
    "titulo_en": "Me gustó for a finished experience",
    "explicacion_en": "For one finished film or book, me gustó la película says I liked it; me gusta is for taste in general.",
    "ejemplo_es": "Me gustó mucho la película de anoche.",
-   "glosa_puente": "I really liked last night's film."
+   "glosa_puente": "I really liked last night's film.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 40,
@@ -728,7 +818,8 @@
    "titulo_en": "False friend: asistir a is to attend",
    "explicacion_en": "Asistir a una clase means to attend a class, not to assist; to help is ayudar.",
    "ejemplo_es": "Ayer asistí a una charla sobre cine.",
-   "glosa_puente": "Yesterday I attended a talk about cinema."
+   "glosa_puente": "Yesterday I attended a talk about cinema.",
+   "error_tipico_en": "Typical error: trusting the look-alike word. Check the false friend before you use it in the street."
   },
   {
    "nivel": 40,
@@ -736,7 +827,8 @@
    "titulo_en": "Acordarse de, olvidarse de",
    "explicacion_en": "Remembering and forgetting take de: me acuerdo del título, me olvidé de las llaves.",
    "ejemplo_es": "No me acuerdo del título del libro.",
-   "glosa_puente": "I don't remember the title of the book."
+   "glosa_puente": "I don't remember the title of the book.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 41,
@@ -744,7 +836,8 @@
    "titulo_en": "Pagar por: paying for something",
    "explicacion_en": "You pagar por a thing or service: he pagado mucho por el billete.",
    "ejemplo_es": "Este mes he pagado mucho por la luz.",
-   "glosa_puente": "This month I have paid a lot for electricity."
+   "glosa_puente": "This month I have paid a lot for electricity.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 41,
@@ -752,7 +845,8 @@
    "titulo_en": "Para el viernes: deadlines with para",
    "explicacion_en": "Para plus a date gives the deadline: lo necesito para el viernes.",
    "ejemplo_es": "Necesito el dinero para el viernes.",
-   "glosa_puente": "I need the money by Friday."
+   "glosa_puente": "I need the money by Friday.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 41,
@@ -760,7 +854,8 @@
    "titulo_en": "Gastar en, ahorrar para",
    "explicacion_en": "Spend on is gastar en and save for is ahorrar para; the preposition belongs to the verb.",
    "ejemplo_es": "Ahorro para un viaje a Italia.",
-   "glosa_puente": "I am saving for a trip to Italy."
+   "glosa_puente": "I am saving for a trip to Italy.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 42,
@@ -768,7 +863,8 @@
    "titulo_en": "Seguir plus gerund: still doing",
    "explicacion_en": "Sigo trabajando means I am still working; seguir adds the idea of continuing.",
    "ejemplo_es": "Sigo aprendiendo español cada día.",
-   "glosa_puente": "I am still learning Spanish every day."
+   "glosa_puente": "I am still learning Spanish every day.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 42,
@@ -776,7 +872,8 @@
    "titulo_en": "Llevar plus gerund: how long doing",
    "explicacion_en": "Llevo meses aprendiendo means I have been learning for months; llevar measures the duration.",
    "ejemplo_es": "Llevo un año usando esta aplicación.",
-   "glosa_puente": "I have been using this app for a year."
+   "glosa_puente": "I have been using this app for a year.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 42,
@@ -784,7 +881,8 @@
    "titulo_en": "Dejar de plus infinitive: stop doing",
    "explicacion_en": "Dejé de fumar means I stopped smoking; do not confuse it with dejar, to leave something behind.",
    "ejemplo_es": "He dejado de mirar el móvil por la noche.",
-   "glosa_puente": "I have stopped looking at my phone at night."
+   "glosa_puente": "I have stopped looking at my phone at night.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 43,
@@ -792,7 +890,8 @@
    "titulo_en": "Ayer and anoche open the preterite",
    "explicacion_en": "Closed past markers take the indefinido: ayer, anoche, el lunes pasado, el año pasado.",
    "ejemplo_es": "Ayer trabajé hasta tarde.",
-   "glosa_puente": "Yesterday I worked until late."
+   "glosa_puente": "Yesterday I worked until late.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 43,
@@ -800,7 +899,8 @@
    "titulo_en": "Accents in hablé and habló",
    "explicacion_en": "In -ar preterites the accent separates yo hablé from él habló; without it, hablo is present.",
    "ejemplo_es": "Ayer hablé con mi jefe.",
-   "glosa_puente": "Yesterday I spoke with my boss."
+   "glosa_puente": "Yesterday I spoke with my boss.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 43,
@@ -808,7 +908,8 @@
    "titulo_en": "Comí and viví share endings",
    "explicacion_en": "-Er and -ir verbs share preterite endings: comí, comiste, comió and viví, viviste, vivió.",
    "ejemplo_es": "Anoche cené con unos amigos.",
-   "glosa_puente": "Last night I had dinner with some friends."
+   "glosa_puente": "Last night I had dinner with some friends.",
+   "error_tipico_en": "Typical error: using the perfect with ayer. Finished time markers take the indefinido: ayer fui, ayer comí."
   },
   {
    "nivel": 44,
@@ -816,7 +917,8 @@
    "titulo_en": "Fui is both ser and ir",
    "explicacion_en": "Ser and ir share the preterite fui, fuiste, fue; context decides 'I was' or 'I went'.",
    "ejemplo_es": "El año pasado fui a Granada.",
-   "glosa_puente": "Last year I went to Granada."
+   "glosa_puente": "Last year I went to Granada.",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "nivel": 44,
@@ -824,7 +926,8 @@
    "titulo_en": "Estuve and tuve: irregular stems",
    "explicacion_en": "Estar and tener change their stem in the preterite: estuve, estuviste and tuve, tuviste.",
    "ejemplo_es": "Estuve tres días en un hotel pequeño.",
-   "glosa_puente": "I was in a small hotel for three days."
+   "glosa_puente": "I was in a small hotel for three days.",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "nivel": 44,
@@ -832,7 +935,8 @@
    "titulo_en": "Conocí a Ana means I met Ana",
    "explicacion_en": "Conocer in the preterite is meeting for the first time: ayer conocí a Ana.",
    "ejemplo_es": "Ayer conocí a la nueva directora.",
-   "glosa_puente": "Yesterday I met the new director."
+   "glosa_puente": "Yesterday I met the new director.",
+   "error_tipico_en": "Typical error: using the perfect with ayer. Finished time markers take the indefinido: ayer fui, ayer comí."
   },
   {
    "nivel": 45,
@@ -840,7 +944,8 @@
    "titulo_en": "Hice, dije, pude: strong preterites",
    "explicacion_en": "Hacer, decir and poder have strong preterite stems: hice, dije, pude, with no accent on hice or dije.",
    "ejemplo_es": "Hice el trabajo y se lo dije al equipo.",
-   "glosa_puente": "I did the work and told the team."
+   "glosa_puente": "I did the work and told the team.",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "nivel": 45,
@@ -848,7 +953,8 @@
    "titulo_en": "Pude versus no pude",
    "explicacion_en": "Pude often means I managed to, and no pude means I couldn't manage it on that occasion.",
    "ejemplo_es": "No pude terminar el informe ayer.",
-   "glosa_puente": "I couldn't finish the report yesterday."
+   "glosa_puente": "I couldn't finish the report yesterday.",
+   "error_tipico_en": "Typical error: “soy treinta años / soy hambre”. Age, hunger and thirst use tener."
   },
   {
    "nivel": 45,
@@ -856,7 +962,8 @@
    "titulo_en": "No quise means I refused",
    "explicacion_en": "Quise can mean I tried or wanted to, and no quise often means I didn't want to, I refused.",
    "ejemplo_es": "No quise firmar el contrato.",
-   "glosa_puente": "I didn't want to sign the contract."
+   "glosa_puente": "I didn't want to sign the contract.",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "nivel": 46,
@@ -864,7 +971,8 @@
    "titulo_en": "Imperfect for description",
    "explicacion_en": "Era, estaba and había paint the background: mi barrio era tranquilo y había una plaza.",
    "ejemplo_es": "Mi barrio era tranquilo y tenía una plaza grande.",
-   "glosa_puente": "My neighbourhood was quiet and had a big square."
+   "glosa_puente": "My neighbourhood was quiet and had a big square.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 46,
@@ -872,7 +980,8 @@
    "titulo_en": "Imperfect endings -aba and -ía",
    "explicacion_en": "Regular imperfect: -ar verbs take -aba, and -er and -ir verbs take -ía: jugaba, comía, vivía.",
    "ejemplo_es": "De niño jugaba en la calle.",
-   "glosa_puente": "As a child I used to play in the street."
+   "glosa_puente": "As a child I used to play in the street.",
+   "error_tipico_en": "Typical error: mixing perfect and simple past markers. Esta semana he hecho…; ayer hice…"
   },
   {
    "nivel": 46,
@@ -880,7 +989,8 @@
    "titulo_en": "Había: there was, there were",
    "explicacion_en": "Había is the past of hay and never changes for plural: había un cine, había dos cines.",
    "ejemplo_es": "Antes había un cine en mi calle.",
-   "glosa_puente": "Before, there was a cinema in my street."
+   "glosa_puente": "Before, there was a cinema in my street.",
+   "error_tipico_en": "Typical error: “es un parque” for existence. There is/are is always hay."
   },
   {
    "nivel": 47,
@@ -888,7 +998,8 @@
    "titulo_en": "Solía plus infinitive: used to",
    "explicacion_en": "Solía trabajar los sábados means I used to work on Saturdays; soler only lives with an infinitive.",
    "ejemplo_es": "Antes solía viajar mucho por trabajo.",
-   "glosa_puente": "Before, I used to travel a lot for work."
+   "glosa_puente": "Before, I used to travel a lot for work.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 47,
@@ -896,7 +1007,8 @@
    "titulo_en": "Antes and en aquella época",
    "explicacion_en": "Antes and en aquella época set the imperfect scene for habits and descriptions.",
    "ejemplo_es": "En aquella época vivía cerca del mar.",
-   "glosa_puente": "At that time I lived near the sea."
+   "glosa_puente": "At that time I lived near the sea.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 47,
@@ -904,7 +1016,8 @@
    "titulo_en": "Echar de menos: to miss someone",
    "explicacion_en": "Echo de menos a mi familia means I miss my family; in much of Latin America you will hear extrañar.",
    "ejemplo_es": "Echo de menos mi barrio.",
-   "glosa_puente": "I miss my neighbourhood."
+   "glosa_puente": "I miss my neighbourhood.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 48,
@@ -912,7 +1025,8 @@
    "titulo_en": "Ya no: no longer",
    "explicacion_en": "Ya no plus present marks a change: antes fumaba, ahora ya no fumo.",
    "ejemplo_es": "Ya no compro en ese mercado.",
-   "glosa_puente": "I no longer shop at that market."
+   "glosa_puente": "I no longer shop at that market.",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "nivel": 48,
@@ -920,7 +1034,8 @@
    "titulo_en": "Ponerse plus adjective: a change of state",
    "explicacion_en": "Me pongo nervioso means I get nervous; ponerse shows a temporary change.",
    "ejemplo_es": "Me pongo nervioso en las reuniones.",
-   "glosa_puente": "I get nervous in meetings."
+   "glosa_puente": "I get nervous in meetings.",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "nivel": 48,
@@ -928,7 +1043,8 @@
    "titulo_en": "Volverse plus adjective: becoming",
    "explicacion_en": "Volverse shows a deeper, lasting change: se ha vuelto más paciente, he has become more patient.",
    "ejemplo_es": "Con los años me he vuelto más tranquilo.",
-   "glosa_puente": "Over the years I have become calmer."
+   "glosa_puente": "Over the years I have become calmer.",
+   "error_tipico_en": "Typical error: English order — “nueva casa”. Spanish puts the adjective after: casa nueva, and it agrees."
   },
   {
    "nivel": 49,
@@ -936,7 +1052,8 @@
    "titulo_en": "Background imperfect, event preterite",
    "explicacion_en": "Mientras plus imperfect sets the scene and the preterite moves the story: mientras llovía, llegué a casa.",
    "ejemplo_es": "Mientras cocinaba, sonó el teléfono.",
-   "glosa_puente": "While I was cooking, the phone rang."
+   "glosa_puente": "While I was cooking, the phone rang.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 49,
@@ -944,7 +1061,8 @@
    "titulo_en": "Sabía versus supe",
    "explicacion_en": "Sabía means I knew, and supe means I found out at that moment.",
    "ejemplo_es": "Supe la noticia ayer por la tarde.",
-   "glosa_puente": "I found out the news yesterday afternoon."
+   "glosa_puente": "I found out the news yesterday afternoon.",
+   "error_tipico_en": "Typical error: copying English prepositions word by word. Learn the chunk: en casa, a la plaza, de España, con amigos."
   },
   {
    "nivel": 49,
@@ -952,7 +1070,8 @@
    "titulo_en": "Conocía versus conocí",
    "explicacion_en": "Conocía means I already knew a person or place; conocí is the moment I met or first visited.",
    "ejemplo_es": "Conocía la ciudad, pero ayer conocí su museo.",
-   "glosa_puente": "I knew the city, but yesterday I visited its museum for the first time."
+   "glosa_puente": "I knew the city, but yesterday I visited its museum for the first time.",
+   "error_tipico_en": "Typical error: copying English prepositions word by word. Learn the chunk: en casa, a la plaza, de España, con amigos."
   },
   {
    "nivel": 50,
@@ -960,7 +1079,8 @@
    "titulo_en": "Primero, luego, al final",
    "explicacion_en": "Narrate in order with primero, luego, después and al final.",
    "ejemplo_es": "Primero corrimos, luego nadamos y al final descansamos.",
-   "glosa_puente": "First we ran, then we swam and finally we rested."
+   "glosa_puente": "First we ran, then we swam and finally we rested.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 50,
@@ -968,7 +1088,8 @@
    "titulo_en": "Ganar por, perder contra",
    "explicacion_en": "Win by a margin with ganar por, and lose against a team with perder contra.",
    "ejemplo_es": "Ganamos el partido por dos goles.",
-   "glosa_puente": "We won the match by two goals."
+   "glosa_puente": "We won the match by two goals.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 50,
@@ -976,7 +1097,8 @@
    "titulo_en": "Quedarse: to stay or remain",
    "explicacion_en": "Me quedé en casa means I stayed at home; quedarse is staying, not meeting.",
    "ejemplo_es": "El sábado me quedé en casa.",
-   "glosa_puente": "On Saturday I stayed at home."
+   "glosa_puente": "On Saturday I stayed at home.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 51,
@@ -984,7 +1106,8 @@
    "titulo_en": "Me dolía: pain as background",
    "explicacion_en": "Me dolía la espalda describes ongoing pain in the past, like me duele in the present.",
    "ejemplo_es": "Me dolía la espalda y no dormí bien.",
-   "glosa_puente": "My back was hurting and I didn't sleep well."
+   "glosa_puente": "My back was hurting and I didn't sleep well.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 51,
@@ -992,7 +1115,8 @@
    "titulo_en": "Tuve que: obligation in the past",
    "explicacion_en": "Tuve que ir al médico means I had to go to the doctor on that occasion.",
    "ejemplo_es": "Tuve que ir al médico el lunes.",
-   "glosa_puente": "I had to go to the doctor on Monday."
+   "glosa_puente": "I had to go to the doctor on Monday.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 51,
@@ -1000,7 +1124,8 @@
    "titulo_en": "Pedir cita en el centro de salud",
    "explicacion_en": "In Spain you pedir cita, book an appointment, at el centro de salud for primary care.",
    "ejemplo_es": "Pedí cita en el centro de salud.",
-   "glosa_puente": "I booked an appointment at the health centre."
+   "glosa_puente": "I booked an appointment at the health centre.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 52,
@@ -1008,7 +1133,8 @@
    "titulo_en": "Cambiar una cosa por otra",
    "explicacion_en": "Exchange uses por: cambié mi bici por una más pequeña.",
    "ejemplo_es": "Cambié mi coche por uno más pequeño.",
-   "glosa_puente": "I exchanged my car for a smaller one."
+   "glosa_puente": "I exchanged my car for a smaller one.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 52,
@@ -1016,7 +1142,8 @@
    "titulo_en": "Me costó: what it cost me",
    "explicacion_en": "Costar in the preterite tells the price paid: me costó doscientos euros.",
    "ejemplo_es": "La bicicleta me costó doscientos euros.",
-   "glosa_puente": "The bicycle cost me two hundred euros."
+   "glosa_puente": "The bicycle cost me two hundred euros.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 52,
@@ -1024,7 +1151,8 @@
    "titulo_en": "Darse cuenta de que: to realise",
    "explicacion_en": "Me di cuenta de que... means I realised that...; darse cuenta always takes de.",
    "ejemplo_es": "Me di cuenta de que era demasiado caro.",
-   "glosa_puente": "I realised that it was too expensive."
+   "glosa_puente": "I realised that it was too expensive.",
+   "error_tipico_en": "Typical error: forgetting the reflexive pronoun — “levanto a las siete”. Routine verbs carry me/te/se: me levanto."
   },
   {
    "nivel": 53,
@@ -1032,7 +1160,8 @@
    "titulo_en": "Empezar a and terminar de",
    "explicacion_en": "Start to is empezar a and finish doing is terminar de; each verb keeps its preposition.",
    "ejemplo_es": "Empezamos a trabajar en un garaje.",
-   "glosa_puente": "We started working in a garage."
+   "glosa_puente": "We started working in a garage.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 53,
@@ -1040,7 +1169,8 @@
    "titulo_en": "Depender de",
    "explicacion_en": "Depend on is depender de, never depender en: el proyecto dependía de un cliente.",
    "ejemplo_es": "El proyecto dependía de un solo cliente.",
-   "glosa_puente": "The project depended on a single client."
+   "glosa_puente": "The project depended on a single client.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 53,
@@ -1048,7 +1178,8 @@
    "titulo_en": "Contar con: to count on",
    "explicacion_en": "Contar con un equipo means to count on a team; contar alone is to count or to tell.",
    "ejemplo_es": "Contábamos con un equipo pequeño.",
-   "glosa_puente": "We counted on a small team."
+   "glosa_puente": "We counted on a small team.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 54,
@@ -1056,7 +1187,8 @@
    "titulo_en": "Los años noventa: the nineties",
    "explicacion_en": "Decades are los años plus the number: los años ochenta, los años noventa.",
    "ejemplo_es": "En los años noventa había videoclubes.",
-   "glosa_puente": "In the nineties there were video rental shops."
+   "glosa_puente": "In the nineties there were video rental shops.",
+   "error_tipico_en": "Typical error: “soy treinta años / soy hambre”. Age, hunger and thirst use tener."
   },
   {
    "nivel": 54,
@@ -1064,7 +1196,8 @@
    "titulo_en": "False friend: recordar is to remember",
    "explicacion_en": "Recordar means to remember, not to record; to record is grabar.",
    "ejemplo_es": "Recuerdo las canciones de mi infancia.",
-   "glosa_puente": "I remember the songs of my childhood."
+   "glosa_puente": "I remember the songs of my childhood.",
+   "error_tipico_en": "Typical error: trusting the look-alike word. Check the false friend before you use it in the street."
   },
   {
    "nivel": 54,
@@ -1072,7 +1205,8 @@
    "titulo_en": "False friend: soportar is to tolerate",
    "explicacion_en": "Soportar means to tolerate or bear, not to support; to support a person or cause is apoyar.",
    "ejemplo_es": "No soporto el ruido de la calle.",
-   "glosa_puente": "I can't stand the noise from the street."
+   "glosa_puente": "I can't stand the noise from the street.",
+   "error_tipico_en": "Typical error: trusting the look-alike word. Check the false friend before you use it in the street."
   },
   {
    "nivel": 55,
@@ -1080,7 +1214,8 @@
    "titulo_en": "De repente plus preterite",
    "explicacion_en": "De repente, suddenly, introduces a sudden preterite event in a story.",
    "ejemplo_es": "De repente, el tren se paró.",
-   "glosa_puente": "Suddenly, the train stopped."
+   "glosa_puente": "Suddenly, the train stopped.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 55,
@@ -1088,7 +1223,8 @@
    "titulo_en": "Tardar en llegar: taking time",
    "explicacion_en": "Tardé dos horas en llegar means it took me two hours to arrive; tardar en plus infinitive.",
    "ejemplo_es": "Tardamos tres horas en llegar al hotel.",
-   "glosa_puente": "It took us three hours to get to the hotel."
+   "glosa_puente": "It took us three hours to get to the hotel.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 55,
@@ -1096,7 +1232,8 @@
    "titulo_en": "Llevar versus traer",
    "explicacion_en": "Llevar is take away from here, traer is bring towards here: llevo la maleta a la estación, trae tu pasaporte.",
    "ejemplo_es": "Llevo mi maleta a la estación.",
-   "glosa_puente": "I am taking my suitcase to the station."
+   "glosa_puente": "I am taking my suitcase to the station.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 56,
@@ -1104,7 +1241,8 @@
    "titulo_en": "Lo, la, los, las replace the thing",
    "explicacion_en": "Direct object pronouns agree: compro el libro, lo compro; compro las entradas, las compro.",
    "ejemplo_es": "Compro las entradas y las guardo en el móvil.",
-   "glosa_puente": "I buy the tickets and keep them on my phone."
+   "glosa_puente": "I buy the tickets and keep them on my phone.",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 56,
@@ -1112,7 +1250,8 @@
    "titulo_en": "Le and les: to him, to her, to them",
    "explicacion_en": "Indirect le and les mark the receiver: le escribo a Ana, les escribo a mis padres.",
    "ejemplo_es": "Le escribo un mensaje a Ana.",
-   "glosa_puente": "I am writing a message to Ana."
+   "glosa_puente": "I am writing a message to Ana.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 56,
@@ -1120,7 +1259,8 @@
    "titulo_en": "Le plus lo becomes se lo",
    "explicacion_en": "Le or les before lo, la, los, las always becomes se: se lo doy, I give it to him or her.",
    "ejemplo_es": "Se lo envío mañana por correo.",
-   "glosa_puente": "I'll send it to him tomorrow by email."
+   "glosa_puente": "I'll send it to him tomorrow by email.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 56,
@@ -1128,7 +1268,8 @@
    "titulo_en": "Me, te, nos, os: people as objects",
    "explicacion_en": "Me, te, nos and os work for people: te llamo, nos ayuda, os escribo.",
    "ejemplo_es": "Os llamo esta noche.",
-   "glosa_puente": "I'll call you all tonight."
+   "glosa_puente": "I'll call you all tonight.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 57,
@@ -1136,7 +1277,8 @@
    "titulo_en": "Clitics climb with poder and querer",
    "explicacion_en": "With poder or querer plus infinitive, pronouns can climb: ¿Me lo puedes repetir? or ¿Puedes repetírmelo?",
    "ejemplo_es": "¿Me lo puedes repetir, por favor?",
-   "glosa_puente": "Can you repeat it for me, please?"
+   "glosa_puente": "Can you repeat it for me, please?",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 57,
@@ -1144,7 +1286,8 @@
    "titulo_en": "Clitics on the gerund need an accent",
    "explicacion_en": "Attached to a gerund, the pronoun keeps the stress: estoy leyéndolo, or lo estoy leyendo.",
    "ejemplo_es": "Estoy leyéndolo ahora mismo.",
-   "glosa_puente": "I am reading it right now."
+   "glosa_puente": "I am reading it right now.",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 57,
@@ -1152,7 +1295,8 @@
    "titulo_en": "Os lo: vosotros as receivers",
    "explicacion_en": "Os is the vosotros object pronoun: os lo envío means I send it to you all.",
    "ejemplo_es": "Os lo explico en la reunión.",
-   "glosa_puente": "I'll explain it to you all in the meeting."
+   "glosa_puente": "I'll explain it to you all in the meeting.",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 58,
@@ -1160,7 +1304,8 @@
    "titulo_en": "Para plus infinitive: purpose",
    "explicacion_en": "Para plus infinitive gives purpose: estudio español para trabajar en España.",
    "ejemplo_es": "Estudio español para vivir en Girona.",
-   "glosa_puente": "I study Spanish in order to live in Girona."
+   "glosa_puente": "I study Spanish in order to live in Girona.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 58,
@@ -1168,7 +1313,8 @@
    "titulo_en": "Para plus person: the recipient",
    "explicacion_en": "Para marks who something is for: este regalo es para ti.",
    "ejemplo_es": "Este libro es para mi hermana.",
-   "glosa_puente": "This book is for my sister."
+   "glosa_puente": "This book is for my sister.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 58,
@@ -1176,7 +1322,8 @@
    "titulo_en": "Salir para: destination with para",
    "explicacion_en": "Para also points to a destination: salgo para Madrid mañana.",
    "ejemplo_es": "Mañana salimos para Valencia.",
-   "glosa_puente": "Tomorrow we leave for Valencia."
+   "glosa_puente": "Tomorrow we leave for Valencia.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 58,
@@ -1184,7 +1331,8 @@
    "titulo_en": "Por plus cause: because of",
    "explicacion_en": "Por gives the cause or reason: no salí por la lluvia.",
    "ejemplo_es": "Llegué tarde por el tráfico.",
-   "glosa_puente": "I arrived late because of the traffic."
+   "glosa_puente": "I arrived late because of the traffic.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 58,
@@ -1192,7 +1340,8 @@
    "titulo_en": "Por: through and along",
    "explicacion_en": "Por shows movement through or along a place: paseo por el barrio, paso por Girona.",
    "ejemplo_es": "Paseamos por el barrio viejo.",
-   "glosa_puente": "We walk through the old neighbourhood."
+   "glosa_puente": "We walk through the old neighbourhood.",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "nivel": 59,
@@ -1200,7 +1349,8 @@
    "titulo_en": "Tú commands look like él present",
    "explicacion_en": "Regular tú commands match the él present: habla, come, vive.",
    "ejemplo_es": "Habla más despacio, por favor.",
-   "glosa_puente": "Speak more slowly, please."
+   "glosa_puente": "Speak more slowly, please.",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 59,
@@ -1208,7 +1358,8 @@
    "titulo_en": "Irregular tú commands: ven, haz, di",
    "explicacion_en": "Learn the short irregular commands whole: ven, haz, di, sal, ten, pon, sé, ve.",
    "ejemplo_es": "Ven aquí un momento, por favor.",
-   "glosa_puente": "Come here a moment, please."
+   "glosa_puente": "Come here a moment, please.",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 59,
@@ -1216,7 +1367,8 @@
    "titulo_en": "Vosotros commands end in -d",
    "explicacion_en": "Vosotros commands end in -d: hablad, comed, vivid, venid; reflexive levantaos drops the d.",
    "ejemplo_es": "Venid a cenar el sábado.",
-   "glosa_puente": "Come to dinner on Saturday."
+   "glosa_puente": "Come to dinner on Saturday.",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 59,
@@ -1224,7 +1376,8 @@
    "titulo_en": "Dímelo: pronouns on commands",
    "explicacion_en": "Pronouns attach to affirmative commands and keep the stress with an accent: dímelo, siéntate.",
    "ejemplo_es": "Dímelo otra vez, por favor.",
-   "glosa_puente": "Tell me it again, please."
+   "glosa_puente": "Tell me it again, please.",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "nivel": 60,
@@ -1232,7 +1385,8 @@
    "titulo_en": "Hay que: general obligation",
    "explicacion_en": "Hay que plus infinitive is impersonal: hay que reservar means you have to book, in general.",
    "ejemplo_es": "Hay que reservar con tiempo.",
-   "glosa_puente": "You have to book in advance."
+   "glosa_puente": "You have to book in advance.",
+   "error_tipico_en": "Typical error: “es un parque” for existence. There is/are is always hay."
   },
   {
    "nivel": 60,
@@ -1240,7 +1394,8 @@
    "titulo_en": "Deber: should and must",
    "explicacion_en": "Deber plus infinitive gives advice or duty, softer than tener que: debes descansar.",
    "ejemplo_es": "Debes descansar este fin de semana.",
-   "glosa_puente": "You should rest this weekend."
+   "glosa_puente": "You should rest this weekend.",
+   "error_tipico_en": "Typical error: “soy treinta años / soy hambre”. Age, hunger and thirst use tener."
   },
   {
    "nivel": 60,
@@ -1248,7 +1403,8 @@
    "titulo_en": "Poder: permission and possibility",
    "explicacion_en": "Puedes aparcar aquí gives permission; no se puede aparcar states a general prohibition.",
    "ejemplo_es": "Puedes aparcar en esta calle.",
-   "glosa_puente": "You can park in this street."
+   "glosa_puente": "You can park in this street.",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "nivel": 61,
@@ -1256,7 +1412,8 @@
    "titulo_en": "Estar plus gerund, irregular forms",
    "explicacion_en": "Right now is estar plus gerund, with irregulars leyendo, durmiendo and pidiendo.",
    "ejemplo_es": "Estoy leyendo un libro muy bueno.",
-   "glosa_puente": "I am reading a very good book."
+   "glosa_puente": "I am reading a very good book.",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "nivel": 61,
@@ -1264,7 +1421,8 @@
    "titulo_en": "Ir plus gerund: gradually",
    "explicacion_en": "Ir plus gerund shows gradual progress: voy aprendiendo poco a poco.",
    "ejemplo_es": "Voy mejorando poco a poco.",
-   "glosa_puente": "I am improving little by little."
+   "glosa_puente": "I am improving little by little.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 61,
@@ -1272,7 +1430,8 @@
    "titulo_en": "Pensar en and soñar con",
    "explicacion_en": "Think about is pensar en and dream about is soñar con; the preposition is part of the verb.",
    "ejemplo_es": "Pienso en cambiar de trabajo.",
-   "glosa_puente": "I am thinking about changing jobs."
+   "glosa_puente": "I am thinking about changing jobs.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 62,
@@ -1280,7 +1439,8 @@
    "titulo_en": "Tan... como: as... as",
    "explicacion_en": "Equality with adjectives is tan plus adjective plus como: tan alto como yo.",
    "ejemplo_es": "Mi hermano es tan alto como yo.",
-   "glosa_puente": "My brother is as tall as me."
+   "glosa_puente": "My brother is as tall as me.",
+   "error_tipico_en": "Typical error: English order — “nueva casa”. Spanish puts the adjective after: casa nueva, and it agrees."
   },
   {
    "nivel": 62,
@@ -1288,7 +1448,8 @@
    "titulo_en": "Tanto, tanta, tantos... como",
    "explicacion_en": "Equality with nouns uses tanto and agrees: tanto dinero como antes, tantas horas como tú.",
    "ejemplo_es": "Ahora trabajo tantas horas como antes.",
-   "glosa_puente": "Now I work as many hours as before."
+   "glosa_puente": "Now I work as many hours as before.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 62,
@@ -1296,7 +1457,8 @@
    "titulo_en": "Más de plus a number",
    "explicacion_en": "Before a number, more than is más de: más de veinte personas, not más que veinte.",
    "ejemplo_es": "Había más de veinte personas en la sala.",
-   "glosa_puente": "There were more than twenty people in the room."
+   "glosa_puente": "There were more than twenty people in the room.",
+   "error_tipico_en": "Typical error: “más mejor”. Better is simply mejor; comparisons use más… que."
   },
   {
    "nivel": 62,
@@ -1304,7 +1466,8 @@
    "titulo_en": "El más... de: superlatives",
    "explicacion_en": "The superlative takes de, not en: la ciudad más grande de España.",
    "ejemplo_es": "Es el edificio más alto de la ciudad.",
-   "glosa_puente": "It is the tallest building in the city."
+   "glosa_puente": "It is the tallest building in the city.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 63,
@@ -1312,7 +1475,8 @@
    "titulo_en": "False friend: carpeta is a folder",
    "explicacion_en": "Una carpeta is a folder for papers or files, not a carpet; carpet is la alfombra.",
    "ejemplo_es": "Guardo los papeles en una carpeta.",
-   "glosa_puente": "I keep the papers in a folder."
+   "glosa_puente": "I keep the papers in a folder.",
+   "error_tipico_en": "Typical error: trusting the look-alike word. Check the false friend before you use it in the street."
   },
   {
    "nivel": 63,
@@ -1320,7 +1484,8 @@
    "titulo_en": "False friend: compromiso is commitment",
    "explicacion_en": "Un compromiso is a commitment or engagement, not a compromise; compromise is un acuerdo.",
    "ejemplo_es": "Tengo un compromiso el viernes.",
-   "glosa_puente": "I have a commitment on Friday."
+   "glosa_puente": "I have a commitment on Friday.",
+   "error_tipico_en": "Typical error: “soy treinta años / soy hambre”. Age, hunger and thirst use tener."
   },
   {
    "nivel": 63,
@@ -1328,7 +1493,8 @@
    "titulo_en": "False friend: molestar is to bother",
    "explicacion_en": "Molestar means to bother or disturb: perdona, ¿te molesto? It does not mean to molest.",
    "ejemplo_es": "Perdona, ¿te molesto un momento?",
-   "glosa_puente": "Sorry, am I bothering you for a moment?"
+   "glosa_puente": "Sorry, am I bothering you for a moment?",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "nivel": 64,
@@ -1336,7 +1502,8 @@
    "titulo_en": "Quedar con and quedar en",
    "explicacion_en": "Quedar con alguien is to arrange to meet someone, and quedar en plus infinitive is to agree to do something.",
    "ejemplo_es": "Quedamos en vernos el sábado.",
-   "glosa_puente": "We agreed to meet on Saturday."
+   "glosa_puente": "We agreed to meet on Saturday.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 64,
@@ -1344,7 +1511,8 @@
    "titulo_en": "¿Te gustaría...?: a polite invitation",
    "explicacion_en": "Me gustaría and ¿te gustaría...? are polite chunks for wishes and invitations: ¿te gustaría venir a cenar?",
    "ejemplo_es": "¿Te gustaría venir a cenar mañana?",
-   "glosa_puente": "Would you like to come to dinner tomorrow?"
+   "glosa_puente": "Would you like to come to dinner tomorrow?",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "nivel": 65,
@@ -1352,7 +1520,8 @@
    "titulo_en": "El empadronamiento in Spain",
    "explicacion_en": "Registering your address at the town hall is el empadronamiento, needed for many procedures in Spain.",
    "ejemplo_es": "Necesito el empadronamiento para la tarjeta sanitaria.",
-   "glosa_puente": "I need the municipal registration for the health card."
+   "glosa_puente": "I need the municipal registration for the health card.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 65,
@@ -1360,7 +1529,8 @@
    "titulo_en": "La fianza and gastos incluidos",
    "explicacion_en": "Renting usually means una fianza, a deposit, and you should ask if los gastos están incluidos, bills included.",
    "ejemplo_es": "El alquiler incluye los gastos, pero hay que pagar una fianza.",
-   "glosa_puente": "The rent includes bills, but you have to pay a deposit."
+   "glosa_puente": "The rent includes bills, but you have to pay a deposit.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "nivel": 66,
@@ -1368,7 +1538,8 @@
    "titulo_en": "Acababa de plus infinitive: had just",
    "explicacion_en": "In a past story, acababa de llegar means I had just arrived when something else happened.",
    "ejemplo_es": "Acababa de llegar cuando me llamaste.",
-   "glosa_puente": "I had just arrived when you called me."
+   "glosa_puente": "I had just arrived when you called me.",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   }
  ],
  "b1": [
@@ -1378,7 +1549,8 @@
    "glosa_puente": "Tomorrow I will hand in the report and then I will call the client.",
    "nivel": 67,
    "tema_en": "Future plans",
-   "titulo_en": "Use the future for plans and promises"
+   "titulo_en": "Use the future for plans and promises",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "¿Podrías ayudarme con este formulario, por favor?",
@@ -1386,7 +1558,8 @@
    "glosa_puente": "Could you help me with this form, please?",
    "nivel": 67,
    "tema_en": "Polite requests",
-   "titulo_en": "Soften a request with the conditional"
+   "titulo_en": "Soften a request with the conditional",
+   "error_tipico_en": "Typical error: forgetting the opening ¿ and English word order. Spanish: ¿Dónde está…? ¿Cuánto cuesta…?"
   },
   {
    "ejemplo_es": "Yo que tú, hablaría con tu jefe antes de aceptar el puesto.",
@@ -1394,7 +1567,8 @@
    "glosa_puente": "If I were you, I would talk to your boss before accepting the job.",
    "nivel": 68,
    "tema_en": "Conditional advice",
-   "titulo_en": "Give advice with yo que tú"
+   "titulo_en": "Give advice with yo que tú",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "El piso es pequeño; sin embargo, está muy bien comunicado.",
@@ -1402,7 +1576,8 @@
    "glosa_puente": "The flat is small; however, it is very well connected by transport.",
    "nivel": 68,
    "tema_en": "Connectors: contrast",
-   "titulo_en": "Contrast with sin embargo"
+   "titulo_en": "Contrast with sin embargo",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "No quedan plazas; por lo tanto, tendremos que buscar otro curso.",
@@ -1410,7 +1585,8 @@
    "glosa_puente": "There are no places left; therefore, we will have to look for another course.",
    "nivel": 69,
    "tema_en": "Connectors: result",
-   "titulo_en": "Show a result with por lo tanto"
+   "titulo_en": "Show a result with por lo tanto",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "ejemplo_es": "Además de inglés, habla francés y un poco de alemán.",
@@ -1418,7 +1594,8 @@
    "glosa_puente": "As well as English, she speaks French and a little German.",
    "nivel": 69,
    "tema_en": "Connectors: adding",
-   "titulo_en": "Add information with además"
+   "titulo_en": "Add information with además",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Mi hermano es muy ordenado; en cambio, yo siempre pierdo las llaves.",
@@ -1426,7 +1603,8 @@
    "glosa_puente": "My brother is very tidy; I, on the other hand, always lose my keys.",
    "nivel": 70,
    "tema_en": "Connectors: contrast",
-   "titulo_en": "Compare two people with en cambio"
+   "titulo_en": "Compare two people with en cambio",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Parece caro, pero, de hecho, es más barato que el otro.",
@@ -1434,7 +1612,8 @@
    "glosa_puente": "It looks expensive, but in fact it is cheaper than the other one.",
    "nivel": 70,
    "tema_en": "Connectors: emphasis",
-   "titulo_en": "Correct an impression with de hecho"
+   "titulo_en": "Correct an impression with de hecho",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Necesito el presupuesto para el viernes, no para la semana que viene.",
@@ -1442,7 +1621,8 @@
    "glosa_puente": "I need the quote by Friday, not by next week.",
    "nivel": 71,
    "tema_en": "Por and para",
-   "titulo_en": "Para plus a date means 'by' a deadline"
+   "titulo_en": "Para plus a date means 'by' a deadline",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "ejemplo_es": "Te cambio mi turno del sábado por el tuyo del domingo.",
@@ -1450,7 +1630,8 @@
    "glosa_puente": "I will swap my Saturday shift for your Sunday one.",
    "nivel": 71,
    "tema_en": "Por and para",
-   "titulo_en": "Por for an exchange"
+   "titulo_en": "Por for an exchange",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "ejemplo_es": "Es muy listo, pero todavía no está listo para salir.",
@@ -1458,7 +1639,8 @@
    "glosa_puente": "He is very clever, but he is not ready to go out yet.",
    "nivel": 72,
    "tema_en": "Ser and estar",
-   "titulo_en": "Ser listo is clever, estar listo is ready"
+   "titulo_en": "Ser listo is clever, estar listo is ready",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "ejemplo_es": "Es un barrio seguro, pero no estoy seguro de la dirección.",
@@ -1466,7 +1648,8 @@
    "glosa_puente": "It is a safe neighbourhood, but I am not sure of the address.",
    "nivel": 72,
    "tema_en": "Ser and estar",
-   "titulo_en": "Ser seguro is safe, estar seguro is sure"
+   "titulo_en": "Ser seguro is safe, estar seguro is sure",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "ejemplo_es": "Dejé de fumar hace dos años y ahora respiro mucho mejor.",
@@ -1474,7 +1657,8 @@
    "glosa_puente": "I stopped smoking two years ago and now I breathe much better.",
    "nivel": 73,
    "tema_en": "Periphrases: habits",
-   "titulo_en": "Stop doing something with dejar de"
+   "titulo_en": "Stop doing something with dejar de",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Volví a llamar a la oficina porque nadie contestó la primera vez.",
@@ -1482,7 +1666,8 @@
    "glosa_puente": "I called the office again because nobody answered the first time.",
    "nivel": 73,
    "tema_en": "Periphrases: repetition",
-   "titulo_en": "Do it again with volver a"
+   "titulo_en": "Do it again with volver a",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "De vez en cuando trabajo desde casa, sobre todo los viernes.",
@@ -1490,7 +1675,8 @@
    "glosa_puente": "From time to time I work from home, especially on Fridays.",
    "nivel": 73,
    "tema_en": "Idioms: frequency",
-   "titulo_en": "De vez en cuando means from time to time"
+   "titulo_en": "De vez en cuando means from time to time",
+   "error_tipico_en": "Typical error: forgetting the reflexive pronoun — “levanto a las siete”. Routine verbs carry me/te/se: me levanto."
   },
   {
    "ejemplo_es": "Cuando entré en casa, me puse a preparar la cena.",
@@ -1498,7 +1684,8 @@
    "glosa_puente": "When I came into the house, I started preparing dinner.",
    "nivel": 74,
    "tema_en": "Periphrases: starting",
-   "titulo_en": "Get started with ponerse a"
+   "titulo_en": "Get started with ponerse a",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Estábamos a punto de salir cuando empezó a llover.",
@@ -1506,7 +1693,8 @@
    "glosa_puente": "We were about to go out when it started to rain.",
    "nivel": 74,
    "tema_en": "Periphrases: imminence",
-   "titulo_en": "Be about to with estar a punto de"
+   "titulo_en": "Be about to with estar a punto de",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "ejemplo_es": "Quiero que revises el contrato antes de firmarlo.",
@@ -1514,7 +1702,8 @@
    "glosa_puente": "I want you to check the contract before signing it.",
    "nivel": 75,
    "tema_en": "Subjunctive: wanting",
-   "titulo_en": "Quiero que needs the subjunctive"
+   "titulo_en": "Quiero que needs the subjunctive",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "ejemplo_es": "Es importante que lleguéis puntuales a la entrevista.",
@@ -1522,7 +1711,8 @@
    "glosa_puente": "It is important that you arrive on time for the interview.",
    "nivel": 75,
    "tema_en": "Subjunctive: importance",
-   "titulo_en": "Es importante que plus subjunctive"
+   "titulo_en": "Es importante que plus subjunctive",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "ejemplo_es": "Ojalá haga buen tiempo este fin de semana.",
@@ -1530,7 +1720,8 @@
    "glosa_puente": "I hope the weather is good this weekend.",
    "nivel": 75,
    "tema_en": "Subjunctive: wishes",
-   "titulo_en": "Wish for something with ojalá"
+   "titulo_en": "Wish for something with ojalá",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "ejemplo_es": "Cuando termine la reunión, te enviaré el resumen.",
@@ -1538,7 +1729,8 @@
    "glosa_puente": "When the meeting ends, I will send you the summary.",
    "nivel": 76,
    "tema_en": "Subjunctive: cuando",
-   "titulo_en": "Cuando plus subjunctive for the future"
+   "titulo_en": "Cuando plus subjunctive for the future",
+   "error_tipico_en": "Typical error: indicative after a trigger with a new subject — “quiero que vienes”. Trigger + que + subjunctive: quiero que vengas."
   },
   {
    "ejemplo_es": "Esperaré en la cafetería hasta que salgas del trabajo.",
@@ -1546,7 +1738,8 @@
    "glosa_puente": "I will wait in the café until you leave work.",
    "nivel": 76,
    "tema_en": "Subjunctive: hasta que",
-   "titulo_en": "Hasta que plus subjunctive for a future limit"
+   "titulo_en": "Hasta que plus subjunctive for a future limit",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Aunque llueva, iremos a la manifestación por el clima.",
@@ -1554,7 +1747,8 @@
    "glosa_puente": "Even if it rains, we will go to the climate demonstration.",
    "nivel": 77,
    "tema_en": "Subjunctive: aunque",
-   "titulo_en": "Aunque plus subjunctive for an unknown obstacle"
+   "titulo_en": "Aunque plus subjunctive for an unknown obstacle",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Te explico el mapa para que no te pierdas en el centro.",
@@ -1562,7 +1756,8 @@
    "glosa_puente": "I am explaining the map to you so that you do not get lost in the centre.",
    "nivel": 77,
    "tema_en": "Subjunctive: para que",
-   "titulo_en": "Para que explains purpose with a new subject"
+   "titulo_en": "Para que explains purpose with a new subject",
+   "error_tipico_en": "Typical error: swapping por and para — “gracias para venir”. Purpose/destination = para; cause/exchange = por."
   },
   {
    "ejemplo_es": "Puedes entrar sin que nadie te vea.",
@@ -1570,7 +1765,8 @@
    "glosa_puente": "You can go in without anyone seeing you.",
    "nivel": 78,
    "tema_en": "Subjunctive: sin que",
-   "titulo_en": "Sin que means without someone doing something"
+   "titulo_en": "Sin que means without someone doing something",
+   "error_tipico_en": "Typical error: indicative after a trigger with a new subject — “quiero que vienes”. Trigger + que + subjunctive: quiero que vengas."
   },
   {
    "ejemplo_es": "Quizá venga mañana, pero todavía no lo sé.",
@@ -1578,7 +1774,8 @@
    "glosa_puente": "Perhaps she will come tomorrow, but I do not know yet.",
    "nivel": 78,
    "tema_en": "Subjunctive: quizá",
-   "titulo_en": "Quizá softens a possibility with the subjunctive"
+   "titulo_en": "Quizá softens a possibility with the subjunctive",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Te recomiendo que actualices tu currículum antes de la entrevista.",
@@ -1586,7 +1783,8 @@
    "glosa_puente": "I recommend that you update your CV before the interview.",
    "nivel": 79,
    "tema_en": "Subjunctive: recommendations",
-   "titulo_en": "Recommend with te recomiendo que"
+   "titulo_en": "Recommend with te recomiendo que",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Dudo que esa aplicación proteja bien tus datos.",
@@ -1594,7 +1792,8 @@
    "glosa_puente": "I doubt that that app protects your data well.",
    "nivel": 79,
    "tema_en": "Subjunctive: doubt",
-   "titulo_en": "Dudo que expresses doubt"
+   "titulo_en": "Dudo que expresses doubt",
+   "error_tipico_en": "Typical error: indicative after a trigger with a new subject — “quiero que vienes”. Trigger + que + subjunctive: quiero que vengas."
   },
   {
    "ejemplo_es": "Me alegro de que estés mejor después de la gripe.",
@@ -1602,7 +1801,8 @@
    "glosa_puente": "I am glad that you are better after the flu.",
    "nivel": 80,
    "tema_en": "Subjunctive: emotions",
-   "titulo_en": "Feelings about facts take the subjunctive"
+   "titulo_en": "Feelings about facts take the subjunctive",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "ejemplo_es": "Es posible que el tren llegue con retraso esta tarde.",
@@ -1610,7 +1810,8 @@
    "glosa_puente": "It is possible that the train will arrive late this afternoon.",
    "nivel": 80,
    "tema_en": "Subjunctive: possibility",
-   "titulo_en": "Es posible que plus subjunctive"
+   "titulo_en": "Es posible que plus subjunctive",
+   "error_tipico_en": "Typical error: “quiero lo” or “le lo doy”. Clitics go before the verb or on the infinitive: lo quiero / quiero comprarlo; se lo doy."
   },
   {
    "ejemplo_es": "Llámame antes de que cierre la farmacia.",
@@ -1618,7 +1819,8 @@
    "glosa_puente": "Call me before the pharmacy closes.",
    "nivel": 81,
    "tema_en": "Subjunctive: antes de que",
-   "titulo_en": "Antes de que always takes the subjunctive"
+   "titulo_en": "Antes de que always takes the subjunctive",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "ejemplo_es": "En cuanto reciba tu correo, te contestaré.",
@@ -1626,7 +1828,8 @@
    "glosa_puente": "As soon as I receive your email, I will reply to you.",
    "nivel": 81,
    "tema_en": "Subjunctive: en cuanto",
-   "titulo_en": "En cuanto plus subjunctive means as soon as"
+   "titulo_en": "En cuanto plus subjunctive means as soon as",
+   "error_tipico_en": "Typical error: indicative after a trigger with a new subject — “quiero que vienes”. Trigger + que + subjunctive: quiero que vengas."
   },
   {
    "ejemplo_es": "Le pido que me envíe la factura por correo electrónico.",
@@ -1634,7 +1837,8 @@
    "glosa_puente": "I ask you to send me the invoice by email.",
    "nivel": 82,
    "tema_en": "Subjunctive: formal requests",
-   "titulo_en": "Ask formally with le pido que"
+   "titulo_en": "Ask formally with le pido que",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Busco un piso que tenga luz natural y esté cerca del metro.",
@@ -1642,7 +1846,8 @@
    "glosa_puente": "I am looking for a flat that has natural light and is near the metro.",
    "nivel": 82,
    "tema_en": "Subjunctive: searching",
-   "titulo_en": "Busco algo que tenga: searching for the unknown"
+   "titulo_en": "Busco algo que tenga: searching for the unknown",
+   "error_tipico_en": "Typical error: indicative after a trigger with a new subject — “quiero que vienes”. Trigger + que + subjunctive: quiero que vengas."
   },
   {
    "ejemplo_es": "No creo que la inteligencia artificial sustituya a todos los profesores.",
@@ -1650,7 +1855,8 @@
    "glosa_puente": "I do not think artificial intelligence will replace all teachers.",
    "nivel": 83,
    "tema_en": "Subjunctive: opinions",
-   "titulo_en": "No creo que denies a belief"
+   "titulo_en": "No creo que denies a belief",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "ejemplo_es": "No es verdad que en España todo el mundo duerma la siesta.",
@@ -1658,7 +1864,8 @@
    "glosa_puente": "It is not true that in Spain everybody has a siesta.",
    "nivel": 83,
    "tema_en": "Subjunctive: denying facts",
-   "titulo_en": "No es verdad que plus subjunctive"
+   "titulo_en": "No es verdad que plus subjunctive",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "ejemplo_es": "Estoy seguro de que abre hoy, pero no estoy seguro de que abra mañana.",
@@ -1666,7 +1873,8 @@
    "glosa_puente": "I am sure it opens today, but I am not sure it opens tomorrow.",
    "nivel": 84,
    "tema_en": "Subjunctive: certainty contrast",
-   "titulo_en": "Certainty takes indicative, uncertainty subjunctive"
+   "titulo_en": "Certainty takes indicative, uncertainty subjunctive",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "ejemplo_es": "A lo mejor Marta viene mañana; quizá venga el viernes.",
@@ -1674,7 +1882,8 @@
    "glosa_puente": "Maybe Marta will come tomorrow; perhaps she will come on Friday.",
    "nivel": 84,
    "tema_en": "Idioms: probability",
-   "titulo_en": "A lo mejor takes the indicative, unlike quizá"
+   "titulo_en": "A lo mejor takes the indicative, unlike quizá",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "ejemplo_es": "Si tuviera más tiempo, aprendería a tocar la guitarra.",
@@ -1682,7 +1891,8 @@
    "glosa_puente": "If I had more time, I would learn to play the guitar.",
    "nivel": 85,
    "tema_en": "Hypotheses: unreal present",
-   "titulo_en": "Si plus imperfect subjunctive for unreal situations"
+   "titulo_en": "Si plus imperfect subjunctive for unreal situations",
+   "error_tipico_en": "Typical error: mixing perfect and simple past markers. Esta semana he hecho…; ayer hice…"
   },
   {
    "ejemplo_es": "Si yo fuera tú, aceptaría la oferta y negociaría el horario.",
@@ -1690,7 +1900,8 @@
    "glosa_puente": "If I were you, I would accept the offer and negotiate the timetable.",
    "nivel": 85,
    "tema_en": "Hypotheses: advice",
-   "titulo_en": "Si yo fuera tú gives strong advice"
+   "titulo_en": "Si yo fuera tú gives strong advice",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Si vivieras cerca de la oficina, podrías ir andando al trabajo.",
@@ -1698,7 +1909,8 @@
    "glosa_puente": "If you lived near the office, you could walk to work.",
    "nivel": 86,
    "tema_en": "Hypotheses: possibility",
-   "titulo_en": "Podría in the result of a hypothesis"
+   "titulo_en": "Podría in the result of a hypothesis",
+   "error_tipico_en": "Typical error: “quiero lo” or “le lo doy”. Clitics go before the verb or on the infinitive: lo quiero / quiero comprarlo; se lo doy."
   },
   {
    "ejemplo_es": "Serían las ocho cuando sonó el teléfono, porque ya era de noche.",
@@ -1706,7 +1918,8 @@
    "glosa_puente": "It must have been eight o'clock when the phone rang, because it was already dark.",
    "nivel": 86,
    "tema_en": "Conditional: probability",
-   "titulo_en": "The conditional guesses about the past"
+   "titulo_en": "The conditional guesses about the past",
+   "error_tipico_en": "Typical error: “si tendría…” in the if-clause. Si + imperfect subjunctive, conditional in the result: si tuviera tiempo, viajaría."
   },
   {
    "ejemplo_es": "Cuando llegué a la estación, el tren ya había salido.",
@@ -1714,7 +1927,8 @@
    "glosa_puente": "When I arrived at the station, the train had already left.",
    "nivel": 87,
    "tema_en": "Pluperfect: sequence",
-   "titulo_en": "Había plus participle for the earlier past"
+   "titulo_en": "Había plus participle for the earlier past",
+   "error_tipico_en": "Typical error: mixing perfect and simple past markers. Esta semana he hecho…; ayer hice…"
   },
   {
    "ejemplo_es": "Nunca había probado la escalivada antes de viajar a Cataluña.",
@@ -1722,7 +1936,8 @@
    "glosa_puente": "I had never tried escalivada before travelling to Catalonia.",
    "nivel": 87,
    "tema_en": "Pluperfect: experience",
-   "titulo_en": "Nunca había for first-time experiences"
+   "titulo_en": "Nunca había for first-time experiences",
+   "error_tipico_en": "Typical error: mixing perfect and simple past markers. Esta semana he hecho…; ayer hice…"
   },
   {
    "ejemplo_es": "María dijo que estaba cansada y que se iba a casa.",
@@ -1730,7 +1945,8 @@
    "glosa_puente": "María said that she was tired and that she was going home.",
    "nivel": 88,
    "tema_en": "Reported speech: statements",
-   "titulo_en": "Report statements with dijo que and a step back"
+   "titulo_en": "Report statements with dijo que and a step back",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "ejemplo_es": "Me preguntó si quería participar en el proyecto.",
@@ -1738,7 +1954,8 @@
    "glosa_puente": "She asked me if I wanted to take part in the project.",
    "nivel": 88,
    "tema_en": "Reported speech: questions",
-   "titulo_en": "Report yes-no questions with preguntó si"
+   "titulo_en": "Report yes-no questions with preguntó si",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "ejemplo_es": "El médico me pidió que descansara unos días.",
@@ -1746,7 +1963,8 @@
    "glosa_puente": "The doctor asked me to rest for a few days.",
    "nivel": 89,
    "tema_en": "Reported speech: requests",
-   "titulo_en": "Report requests with pidió que plus subjunctive"
+   "titulo_en": "Report requests with pidió que plus subjunctive",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "El lunes dijo que vendría al día siguiente, pero no apareció.",
@@ -1754,7 +1972,8 @@
    "glosa_puente": "On Monday he said he would come the next day, but he did not show up.",
    "nivel": 89,
    "tema_en": "Reported speech: time words",
-   "titulo_en": "Shift time words in reported speech"
+   "titulo_en": "Shift time words in reported speech",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "El puente fue construido en 1992 por una empresa local.",
@@ -1762,7 +1981,8 @@
    "glosa_puente": "The bridge was built in 1992 by a local company.",
    "nivel": 90,
    "tema_en": "Passive voice",
-   "titulo_en": "The passive with ser plus participle"
+   "titulo_en": "The passive with ser plus participle",
+   "error_tipico_en": "Typical error: using estar for identity — “estoy profesor”. Identity and profession take ser."
   },
   {
    "ejemplo_es": "Aquí se vive muy bien, aunque los alquileres son caros.",
@@ -1770,7 +1990,8 @@
    "glosa_puente": "People live very well here, although rents are expensive.",
    "nivel": 90,
    "tema_en": "Impersonal se",
-   "titulo_en": "Impersonal se for general statements"
+   "titulo_en": "Impersonal se for general statements",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "ejemplo_es": "Después de años de práctica, llegó a hablar español con mucha confianza.",
@@ -1778,7 +1999,8 @@
    "glosa_puente": "After years of practice, she came to speak Spanish with great confidence.",
    "nivel": 91,
    "tema_en": "Periphrases: achievement",
-   "titulo_en": "Llegar a means to end up achieving something"
+   "titulo_en": "Llegar a means to end up achieving something",
+   "error_tipico_en": "Typical error: “soy treinta años / soy hambre”. Age, hunger and thirst use tener."
   },
   {
    "ejemplo_es": "La compañera con quien trabajo es la que me ayudó con el informe.",
@@ -1786,7 +2008,8 @@
    "glosa_puente": "The colleague I work with is the one who helped me with the report.",
    "nivel": 91,
    "tema_en": "Relative pronouns",
-   "titulo_en": "Que for things and people, quien after prepositions"
+   "titulo_en": "Que for things and people, quien after prepositions",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "ejemplo_es": "Este es el barrio donde crecí y donde todavía vive mi familia.",
@@ -1794,7 +2017,8 @@
    "glosa_puente": "This is the neighbourhood where I grew up and where my family still lives.",
    "nivel": 92,
    "tema_en": "Relative pronouns",
-   "titulo_en": "Donde links a place to its description"
+   "titulo_en": "Donde links a place to its description",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "ejemplo_es": "Conozco a una escritora cuyo libro trata de la vida en un pueblo.",
@@ -1802,7 +2026,8 @@
    "glosa_puente": "I know a writer whose book is about life in a village.",
    "nivel": 92,
    "tema_en": "Relative pronouns",
-   "titulo_en": "Cuyo means whose and agrees with what follows"
+   "titulo_en": "Cuyo means whose and agrees with what follows",
+   "error_tipico_en": "Typical error: keeping yo/tú in every sentence like English. The verb ending already says who: hablo, hablas."
   },
   {
    "ejemplo_es": "El resultado depende de tu esfuerzo, pero puedes contar con mi ayuda.",
@@ -1810,7 +2035,8 @@
    "glosa_puente": "The result depends on your effort, but you can count on my help.",
    "nivel": 93,
    "tema_en": "Verbs with prepositions",
-   "titulo_en": "Depender de and contar con keep their preposition"
+   "titulo_en": "Depender de and contar con keep their preposition",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Sueña con trabajar en el extranjero y piensa en mudarse el año que viene.",
@@ -1818,7 +2044,8 @@
    "glosa_puente": "She dreams of working abroad and is thinking about moving next year.",
    "nivel": 93,
    "tema_en": "Verbs with prepositions",
-   "titulo_en": "Soñar con and pensar en before an infinitive"
+   "titulo_en": "Soñar con and pensar en before an infinitive",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "El director actual de la empresa es nuevo; antes trabajaba en otra ciudad.",
@@ -1826,7 +2053,8 @@
    "glosa_puente": "The company's current director is new; before, he worked in another city.",
    "nivel": 94,
    "tema_en": "False friends",
-   "titulo_en": "Actual means current, not actual"
+   "titulo_en": "Actual means current, not actual",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Estoy constipado y me duele la garganta, así que voy a quedarme en casa.",
@@ -1834,7 +2062,8 @@
    "glosa_puente": "I have a cold and my throat hurts, so I am going to stay at home.",
    "nivel": 94,
    "tema_en": "False friends: health",
-   "titulo_en": "Constipado means having a cold"
+   "titulo_en": "Constipado means having a cold",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   },
   {
    "ejemplo_es": "Estimada señora: le escribo para solicitar información sobre el curso.",
@@ -1842,7 +2071,8 @@
    "glosa_puente": "Dear Madam: I am writing to request information about the course.",
    "nivel": 95,
    "tema_en": "Formal register",
-   "titulo_en": "Use usted and formal openings in official writing"
+   "titulo_en": "Use usted and formal openings in official writing",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "ejemplo_es": "—¿Nos vemos a las seis en la plaza? —Vale, allí estaré.",
@@ -1850,7 +2080,8 @@
    "glosa_puente": "Shall we meet at six in the square? OK, I will be there.",
    "nivel": 95,
    "tema_en": "Idioms: agreement in Spain",
-   "titulo_en": "Vale is Spain's everyday OK"
+   "titulo_en": "Vale is Spain's everyday OK",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "ejemplo_es": "En mi opinión, el transporte público debería ser más barato.",
@@ -1858,7 +2089,8 @@
    "glosa_puente": "In my opinion, public transport should be cheaper.",
    "nivel": 96,
    "tema_en": "Opinions",
-   "titulo_en": "Give an opinion with en mi opinión"
+   "titulo_en": "Give an opinion with en mi opinión",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Entiendo tu punto de vista, pero no estoy del todo de acuerdo contigo.",
@@ -1866,7 +2098,8 @@
    "glosa_puente": "I understand your point of view, but I do not entirely agree with you.",
    "nivel": 96,
    "tema_en": "Soft debate",
-   "titulo_en": "Disagree softly by acknowledging the other view"
+   "titulo_en": "Disagree softly by acknowledging the other view",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "En la entrevista expliqué que tenía experiencia en atención al cliente y que aprendía rápido.",
@@ -1874,7 +2107,8 @@
    "glosa_puente": "In the interview I explained that I had experience in customer service and that I learned quickly.",
    "nivel": 97,
    "tema_en": "Work and interviews",
-   "titulo_en": "Talk about experience in an interview"
+   "titulo_en": "Talk about experience in an interview",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Para empadronarte en el ayuntamiento necesitas el contrato de alquiler y tu documento de identidad.",
@@ -1882,7 +2116,8 @@
    "glosa_puente": "To register your address at the town hall you need the rental contract and your identity document.",
    "nivel": 97,
    "tema_en": "Housing and paperwork",
-   "titulo_en": "Empadronarse: registering your address"
+   "titulo_en": "Empadronarse: registering your address",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Tengo fiebre desde ayer y me duele la cabeza; ¿puedo pedir cita para hoy?",
@@ -1890,7 +2125,8 @@
    "glosa_puente": "I have had a fever since yesterday and my head hurts; can I book an appointment for today?",
    "nivel": 98,
    "tema_en": "Health",
-   "titulo_en": "Describe symptoms with tener and doler"
+   "titulo_en": "Describe symptoms with tener and doler",
+   "error_tipico_en": "Typical error: “yo gusto libros”. Flip it: me gustan los libros — the books please me."
   },
   {
    "ejemplo_es": "Si reciclamos más y ahorramos energía, reduciremos la contaminación de la ciudad.",
@@ -1898,7 +2134,8 @@
    "glosa_puente": "If we recycle more and save energy, we will reduce the city's pollution.",
    "nivel": 98,
    "tema_en": "Environment",
-   "titulo_en": "Talk about the environment with si plus present"
+   "titulo_en": "Talk about the environment with si plus present",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "Uso la inteligencia artificial para resumir textos, pero siempre compruebo la información.",
@@ -1906,7 +2143,8 @@
    "glosa_puente": "I use artificial intelligence to summarise texts, but I always check the information.",
    "nivel": 99,
    "tema_en": "Technology and AI",
-   "titulo_en": "Use AI, but check what it generates"
+   "titulo_en": "Use AI, but check what it generates",
+   "error_tipico_en": "Typical error: “quiero lo” or “le lo doy”. Clitics go before the verb or on the infinitive: lo quiero / quiero comprarlo; se lo doy."
   },
   {
    "ejemplo_es": "Después de comer, en muchas familias españolas hay sobremesa: se quedan hablando en la mesa.",
@@ -1914,7 +2152,8 @@
    "glosa_puente": "After eating, in many Spanish families there is sobremesa: they stay talking at the table.",
    "nivel": 99,
    "tema_en": "Culture in Spain",
-   "titulo_en": "La sobremesa: staying at the table after eating"
+   "titulo_en": "La sobremesa: staying at the table after eating",
+   "error_tipico_en": "Typical error: English diphthongs and silent letters read aloud. Five pure vowels; h is silent; the written accent marks the stress."
   },
   {
    "ejemplo_es": "¿Me echas una mano con las cajas? Pesan demasiado para una sola persona.",
@@ -1922,7 +2161,8 @@
    "glosa_puente": "Can you give me a hand with the boxes? They are too heavy for one person.",
    "nivel": 100,
    "tema_en": "Idioms: helping",
-   "titulo_en": "Echar una mano means to lend a hand"
+   "titulo_en": "Echar una mano means to lend a hand",
+   "error_tipico_en": "Typical error: “no quiero no” or putting no after the verb. One no, before the verb: no quiero."
   },
   {
    "ejemplo_es": "Estoy al tanto de las novedades del proyecto porque leo los correos cada mañana.",
@@ -1930,7 +2170,8 @@
    "glosa_puente": "I am up to date with the project's news because I read the emails every morning.",
    "nivel": 100,
    "tema_en": "Idioms: staying informed",
-   "titulo_en": "Estar al tanto de means to be up to date"
+   "titulo_en": "Estar al tanto de means to be up to date",
+   "error_tipico_en": "Typical error: using ser for place or state — “soy en casa / soy cansado”. Place and state take estar."
   }
  ],
  "estado": "241 consejos en orden de la espina: A1 71, A2 100, B1 70; primero el orden de estudio"

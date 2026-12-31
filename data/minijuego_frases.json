@@ -1,5 +1,5 @@
 {
- "version": "Hablemos A1 fase 1 v0.2 pulido",
+ "version": "Hablemos A1 fase 1 v0.3 coherencia y gancho",
  "estructura": "22 mundos, marcos verbo-objeto con género y glosa_puente EN",
  "regla": "25 frases/nivel 8+8+5+4; A1 techo 5 emojis; supervivencia 3-33",
  "mundos": {
@@ -261,9 +261,9 @@
      "glosa_puente": "the goal is clear"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "📈",
+     "es": "queremos trabajar mejor",
+     "glosa_puente": "we want to work better"
     }
    ]
   },
@@ -450,7 +450,7 @@
      "emoji": "👛",
      "glosa_puente": "keep",
      "objetos": [
-      6,
+      0,
       9
      ],
      "formas": {
@@ -521,9 +521,9 @@
      "glosa_puente": "the plan is simple"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🗓️",
+     "es": "cada mes cuenta",
+     "glosa_puente": "every month counts"
     }
    ]
   },
@@ -783,9 +783,9 @@
      "glosa_puente": "security is important"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "💡",
+     "es": "quiero aprender algo nuevo",
+     "glosa_puente": "I want to learn something new"
     }
    ]
   },
@@ -974,8 +974,7 @@
      "emoji": "📏",
      "glosa_puente": "measure",
      "objetos": [
-      4,
-      6
+      4
      ],
      "formas": {
       "yo": "mido",
@@ -992,8 +991,8 @@
      "emoji": "🔭",
      "glosa_puente": "discover",
      "objetos": [
-      5,
-      9
+      9,
+      1
      ],
      "formas": {
       "yo": "descubro",
@@ -1045,9 +1044,9 @@
      "glosa_puente": "the data are clear"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🔎",
+     "es": "la curiosidad ayuda",
+     "glosa_puente": "curiosity helps"
     }
    ]
   },
@@ -1306,9 +1305,9 @@
      "glosa_puente": "the story is interesting"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🏘️",
+     "es": "me encanta este barrio",
+     "glosa_puente": "I love this neighbourhood"
     }
    ]
   },
@@ -1513,7 +1512,7 @@
      "emoji": "🏠",
      "glosa_puente": "visit",
      "objetos": [
-      6,
+      5,
       9
      ],
      "formas": {
@@ -1566,9 +1565,9 @@
      "glosa_puente": "people take part"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🤝",
+     "es": "vivimos mejor juntos",
+     "glosa_puente": "we live better together"
     }
    ]
   },
@@ -1684,8 +1683,8 @@
      "glosa_puente": "practise",
      "objetos": [
       0,
-      2,
-      5
+      5,
+      9
      ],
      "formas": {
       "yo": "practico",
@@ -1757,7 +1756,7 @@
      "emoji": "🏆",
      "glosa_puente": "win",
      "objetos": [
-      6,
+      1,
       0
      ],
      "formas": {
@@ -1771,12 +1770,12 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "entrenar",
+     "infinitivo": "entrenar para",
      "emoji": "🏋️",
-     "glosa_puente": "train",
+     "glosa_puente": "train for",
      "objetos": [
-      3,
-      9
+      1,
+      3
      ],
      "formas": {
       "yo": "entreno",
@@ -1828,9 +1827,9 @@
      "glosa_puente": "sport helps us sleep"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "💪",
+     "es": "quiero estar en forma",
+     "glosa_puente": "I want to be fit"
     }
    ]
   },
@@ -1945,10 +1944,9 @@
      "emoji": "📅",
      "glosa_puente": "book",
      "objetos": [
-      0,
-      1,
       2,
-      5
+      5,
+      1
      ],
      "formas": {
       "yo": "reservo",
@@ -2088,9 +2086,9 @@
      "glosa_puente": "the train is comfortable"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🇪🇸",
+     "es": "España es preciosa",
+     "glosa_puente": "Spain is beautiful"
     }
    ]
   },
@@ -2276,19 +2274,20 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "respirar",
-     "emoji": "🌬️",
-     "glosa_puente": "breathe in",
+     "infinitivo": "caminar por",
+     "emoji": "🚶",
+     "glosa_puente": "walk through",
      "objetos": [
-      1
+      9,
+      2
      ],
      "formas": {
-      "yo": "respiro",
-      "tu": "respiras",
-      "el": "respira",
-      "nosotros": "respiramos",
-      "vosotros": "respiráis",
-      "ellos": "respiran"
+      "yo": "camino",
+      "tu": "caminas",
+      "el": "camina",
+      "nosotros": "caminamos",
+      "vosotros": "camináis",
+      "ellos": "caminan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -2349,9 +2348,9 @@
      "glosa_puente": "the air is clean"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "😌",
+     "es": "hoy necesito calma",
+     "glosa_puente": "today I need calm"
     }
    ]
   },
@@ -2532,19 +2531,20 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "descansar",
-     "emoji": "🛏️",
-     "glosa_puente": "rest",
+     "infinitivo": "tomar",
+     "emoji": "💊",
+     "glosa_puente": "take",
      "objetos": [
-      5
+      7,
+      4
      ],
      "formas": {
-      "yo": "descanso",
-      "tu": "descansas",
-      "el": "descansa",
-      "nosotros": "descansamos",
-      "vosotros": "descansáis",
-      "ellos": "descansan"
+      "yo": "tomo",
+      "tu": "tomas",
+      "el": "toma",
+      "nosotros": "tomamos",
+      "vosotros": "tomáis",
+      "ellos": "toman"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -2606,9 +2606,9 @@
      "glosa_puente": "healthy food helps"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "💚",
+     "es": "quiero sentirme bien",
+     "glosa_puente": "I want to feel well"
     }
    ]
   },
@@ -2762,7 +2762,7 @@
      "emoji": "🧑‍💻",
      "glosa_puente": "use",
      "objetos": [
-      1,
+      6,
       4
      ],
      "formas": {
@@ -2780,7 +2780,7 @@
      "emoji": "🌱",
      "glosa_puente": "plant",
      "objetos": [
-      5
+      9
      ],
      "formas": {
       "yo": "planto",
@@ -2797,8 +2797,7 @@
      "emoji": "♻️",
      "glosa_puente": "recycle",
      "objetos": [
-      1,
-      6
+      1
      ],
      "formas": {
       "yo": "reciclo",
@@ -2868,9 +2867,9 @@
      "glosa_puente": "there is a lot of sun"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🌍",
+     "es": "el futuro importa",
+     "glosa_puente": "the future matters"
     }
    ]
   },
@@ -3056,19 +3055,19 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "preguntar",
+     "infinitivo": "hacer",
      "emoji": "❓",
      "glosa_puente": "ask",
      "objetos": [
       7
      ],
      "formas": {
-      "yo": "pregunto",
-      "tu": "preguntas",
-      "el": "pregunta",
-      "nosotros": "preguntamos",
-      "vosotros": "preguntáis",
-      "ellos": "preguntan"
+      "yo": "haco",
+      "tu": "haces",
+      "el": "hace",
+      "nosotros": "hacemos",
+      "vosotros": "hacéis",
+      "ellos": "hacen"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -3130,9 +3129,9 @@
      "glosa_puente": "practice helps"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🚪",
+     "es": "hablar abre puertas",
+     "glosa_puente": "speaking opens doors"
     }
    ]
   },
@@ -3316,19 +3315,19 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "preguntar",
+     "infinitivo": "hacer",
      "emoji": "❓",
      "glosa_puente": "ask",
      "objetos": [
       5
      ],
      "formas": {
-      "yo": "pregunto",
-      "tu": "preguntas",
-      "el": "pregunta",
-      "nosotros": "preguntamos",
-      "vosotros": "preguntáis",
-      "ellos": "preguntan"
+      "yo": "haco",
+      "tu": "haces",
+      "el": "hace",
+      "nosotros": "hacemos",
+      "vosotros": "hacéis",
+      "ellos": "hacen"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -3390,9 +3389,9 @@
      "glosa_puente": "trust is important"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "👥",
+     "es": "las personas van primero",
+     "glosa_puente": "people come first"
     }
    ]
   },
@@ -3651,9 +3650,9 @@
      "glosa_puente": "the square has shade"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🏘️",
+     "es": "me gusta mi barrio",
+     "glosa_puente": "I like my neighbourhood"
     }
    ]
   },
@@ -3845,7 +3844,7 @@
      "glosa_puente": "cook",
      "objetos": [
       6,
-      1
+      5
      ],
      "formas": {
       "yo": "cocino",
@@ -3915,9 +3914,9 @@
      "glosa_puente": "the market is near"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🍳",
+     "es": "cocinar es un placer",
+     "glosa_puente": "cooking is a pleasure"
     }
    ]
   },
@@ -4101,20 +4100,20 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "bailar en",
+     "infinitivo": "aprender",
      "emoji": "💃",
-     "glosa_puente": "dance at",
+     "glosa_puente": "learn",
      "objetos": [
       9,
       2
      ],
      "formas": {
-      "yo": "bailo en",
-      "tu": "bailas en",
-      "el": "baila en",
-      "nosotros": "bailamos en",
-      "vosotros": "bailáis en",
-      "ellos": "bailan en"
+      "yo": "aprendo",
+      "tu": "aprendes",
+      "el": "aprende",
+      "nosotros": "aprendemos",
+      "vosotros": "aprendéis",
+      "ellos": "aprenden"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -4123,7 +4122,6 @@
      "emoji": "🎤",
      "glosa_puente": "sing",
      "objetos": [
-      6,
       2
      ],
      "formas": {
@@ -4176,9 +4174,9 @@
      "glosa_puente": "it is a plan with friends"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "⚡",
+     "es": "la música da energía",
+     "glosa_puente": "music gives energy"
     }
    ]
   },
@@ -4355,8 +4353,8 @@
      "emoji": "🎥",
      "glosa_puente": "film",
      "objetos": [
-      4,
-      8
+      0,
+      5
      ],
      "formas": {
       "yo": "grabo",
@@ -4426,9 +4424,9 @@
      "glosa_puente": "it is a plan as a couple"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🎬",
+     "es": "es un plan perfecto",
+     "glosa_puente": "it is a perfect plan"
     }
    ]
   },
@@ -4440,9 +4438,9 @@
      "emoji": "🌊",
      "es": "el mar",
      "indefinido": "el mar",
-     "plural": "las olas",
+     "plural": "los mares",
      "glosa_puente": "the sea",
-     "glosa_plural": "waves",
+     "glosa_plural": "seas",
      "genero": "m",
      "lema": "mar"
     },
@@ -4667,9 +4665,9 @@
      "glosa_puente": "it is early"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "☀️",
+     "es": "el verano es corto",
+     "glosa_puente": "summer is short"
     }
    ]
   },
@@ -4859,7 +4857,7 @@
      "glosa_puente": "climb",
      "objetos": [
       6,
-      2
+      0
      ],
      "formas": {
       "yo": "subo",
@@ -4929,9 +4927,9 @@
      "glosa_puente": "the route is easy"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🏔️",
+     "es": "la vista es increíble",
+     "glosa_puente": "the view is amazing"
     }
    ]
   },
@@ -5193,9 +5191,9 @@
      "glosa_puente": "it is spring"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🐾",
+     "es": "los animales dan alegría",
+     "glosa_puente": "animals bring joy"
     }
    ]
   },
@@ -5207,9 +5205,9 @@
      "emoji": "⬅️",
      "es": "la izquierda",
      "indefinido": "la izquierda",
-     "plural": "las indicaciones",
+     "plural": "las izquierdas",
      "glosa_puente": "the left",
-     "glosa_plural": "directions",
+     "glosa_plural": "the izquierda",
      "genero": "f",
      "lema": "izquierda"
     },
@@ -5217,9 +5215,9 @@
      "emoji": "➡️",
      "es": "la derecha",
      "indefinido": "la derecha",
-     "plural": "las indicaciones",
+     "plural": "las derechas",
      "glosa_puente": "the right",
-     "glosa_plural": "directions",
+     "glosa_plural": "the derecha",
      "genero": "f",
      "lema": "derecha"
     },
@@ -5328,7 +5326,7 @@
      "emoji": "👀",
      "glosa_puente": "look at",
      "objetos": [
-      5,
+      9,
       2
      ],
      "formas": {
@@ -5360,37 +5358,38 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "seguir",
-     "emoji": "🧭",
-     "glosa_puente": "follow",
+     "infinitivo": "girar a",
+     "emoji": "↪️",
+     "glosa_puente": "turn",
      "objetos": [
       0,
       1
      ],
      "formas": {
-      "yo": "sigo",
-      "tu": "sigues",
-      "el": "sigue",
-      "nosotros": "seguimos",
-      "vosotros": "seguís",
-      "ellos": "siguen"
+      "yo": "giro",
+      "tu": "giras",
+      "el": "gira",
+      "nosotros": "giramos",
+      "vosotros": "giráis",
+      "ellos": "giran"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "cruzar",
-     "emoji": "🚦",
-     "glosa_puente": "cross",
+     "infinitivo": "esperar en",
+     "emoji": "⏳",
+     "glosa_puente": "wait at",
      "objetos": [
-      9
+      9,
+      3
      ],
      "formas": {
-      "yo": "cruzo",
-      "tu": "cruzas",
-      "el": "cruza",
-      "nosotros": "cruzamos",
-      "vosotros": "cruzáis",
-      "ellos": "cruzan"
+      "yo": "espero",
+      "tu": "esperas",
+      "el": "espera",
+      "nosotros": "esperamos",
+      "vosotros": "esperáis",
+      "ellos": "esperan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -5452,9 +5451,9 @@
      "glosa_puente": "the map helps"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "⏰",
+     "es": "quiero llegar a tiempo",
+     "glosa_puente": "I want to arrive on time"
     }
    ]
   },
@@ -5658,19 +5657,19 @@
      "contraste_puente": "subject often dropped in Spanish"
     },
     {
-     "infinitivo": "agradecer",
+     "infinitivo": "pedir",
      "emoji": "🙏",
-     "glosa_puente": "thank",
+     "glosa_puente": "ask for",
      "objetos": [
       8
      ],
      "formas": {
-      "yo": "agradeco",
-      "tu": "agradeces",
-      "el": "agradece",
-      "nosotros": "agradecemos",
-      "vosotros": "agradecéis",
-      "ellos": "agradecen"
+      "yo": "pedo",
+      "tu": "pedes",
+      "el": "pede",
+      "nosotros": "pedimos",
+      "vosotros": "pedís",
+      "ellos": "peden"
      },
      "contraste_puente": "subject often dropped in Spanish"
     }
@@ -5714,9 +5713,9 @@
      "glosa_puente": "there is calm today"
     },
     {
-     "emoji": "😊",
-     "es": "es importante para mí",
-     "glosa_puente": "it matters to me"
+     "emoji": "🌱",
+     "es": "la confianza crece despacio",
+     "glosa_puente": "trust grows slowly"
     }
    ]
   }
@@ -5752,6 +5751,36 @@
     "texto": "Cruza la calle con cuidado.",
     "glosa_puente": "Cross the street carefully.",
     "emojis": "🚶⚠️"
+   },
+   {
+    "texto": "Perdona, ¿dónde está la plaza?",
+    "glosa_puente": "Excuse me, where is the square?",
+    "emojis": "🙏🌳"
+   },
+   {
+    "texto": "Sigue recto y gira a la derecha.",
+    "glosa_puente": "Go straight on and turn right.",
+    "emojis": "⬆️➡️"
+   },
+   {
+    "texto": "Está a cinco minutos de aquí.",
+    "glosa_puente": "It is five minutes from here.",
+    "emojis": "🚶🕐"
+   },
+   {
+    "texto": "La estación está cerca del puente.",
+    "glosa_puente": "The station is near the bridge.",
+    "emojis": "🚉🌉"
+   },
+   {
+    "texto": "¿Hay una farmacia por aquí?",
+    "glosa_puente": "Is there a pharmacy around here?",
+    "emojis": "💊❓"
+   },
+   {
+    "texto": "Baja por esta calle hasta el río.",
+    "glosa_puente": "Go down this street to the river.",
+    "emojis": "⬇️🏞️"
    }
   ],
   "hora": [
@@ -5784,6 +5813,36 @@
     "texto": "Comemos a las dos.",
     "glosa_puente": "We eat at two.",
     "emojis": "🍽️🕑"
+   },
+   {
+    "texto": "Son las ocho y cuarto.",
+    "glosa_puente": "It's quarter past eight.",
+    "emojis": "🕗⏰"
+   },
+   {
+    "texto": "Quedamos a las siete en la plaza.",
+    "glosa_puente": "We are meeting at seven in the square.",
+    "emojis": "🤝🌳"
+   },
+   {
+    "texto": "La tienda cierra a las nueve.",
+    "glosa_puente": "The shop closes at nine.",
+    "emojis": "🛍️🕘"
+   },
+   {
+    "texto": "El autobús pasa cada diez minutos.",
+    "glosa_puente": "The bus comes every ten minutes.",
+    "emojis": "🚌🔁"
+   },
+   {
+    "texto": "¿A qué hora empieza la película?",
+    "glosa_puente": "What time does the film start?",
+    "emojis": "🎬🕐"
+   },
+   {
+    "texto": "Llego en diez minutos.",
+    "glosa_puente": "I'll be there in ten minutes.",
+    "emojis": "🚶⏰"
    }
   ],
   "extra": [
@@ -5826,6 +5885,46 @@
     "texto": "El banco abre a las nueve.",
     "glosa_puente": "The bank opens at nine.",
     "emojis": "🏦🕘"
+   },
+   {
+    "texto": "¿Puedo pagar con tarjeta?",
+    "glosa_puente": "Can I pay by card?",
+    "emojis": "💳❓"
+   },
+   {
+    "texto": "Un café con leche, por favor.",
+    "glosa_puente": "A coffee with milk, please.",
+    "emojis": "☕🥛"
+   },
+   {
+    "texto": "La cuenta, por favor.",
+    "glosa_puente": "The bill, please.",
+    "emojis": "🧾🙏"
+   },
+   {
+    "texto": "¿Tienes una mesa para dos?",
+    "glosa_puente": "Do you have a table for two?",
+    "emojis": "🍽️👥"
+   },
+   {
+    "texto": "Estoy aprendiendo español.",
+    "glosa_puente": "I'm learning Spanish.",
+    "emojis": "📚🇪🇸"
+   },
+   {
+    "texto": "¿Puedes hablar más despacio, por favor?",
+    "glosa_puente": "Can you speak more slowly, please?",
+    "emojis": "🗣️🐢"
+   },
+   {
+    "texto": "Me encanta vivir aquí.",
+    "glosa_puente": "I love living here.",
+    "emojis": "❤️🏠"
+   },
+   {
+    "texto": "¿Qué me recomiendas?",
+    "glosa_puente": "What do you recommend?",
+    "emojis": "⭐❓"
    }
   ]
  },
