@@ -28,7 +28,11 @@ repository: `hablemos-es` (not yet created); nothing has been uploaded.
   full emoji structure from Parlem translated: **36 categories / 685
   entries**, **726 library words** with article, gender, plural and English
   gloss, **65 shop packs** and a **1,365-word emoji dictionary** aligned
-  with the library, plus shop/avatar cosmetics and missions.
+  with the library, plus shop/avatar cosmetics and missions. Library words
+  unlock by buying shop packs with coins, as in Parlem; the People basics
+  starter pack is free and open from the start, locked words show as a dark
+  silhouette with 🔒 and ???, and search/word-of-the-day only use unlocked
+  words. Free testing currently shows everything and makes pack buys free.
 - Voice: es-ES texto-to-speech at initial rate **0.90**, to be levelled by ear.
   “Say it” speech recognition in es-ES where the browser supports it, with
   alternatives and tolerances for English speakers (accents in A1, b/v,

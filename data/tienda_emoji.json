@@ -3,9 +3,9 @@
   "id": "pack_personas_base",
   "nombre": "Personas base",
   "glosa_puente": "People basics",
-  "descripcion": "7 personas básicas sin tono de piel",
-  "descripcion_en": "7 basic people with no skin tone",
-  "precio": 120,
+  "descripcion": "Pack inicial gratis: 7 personas básicas sin tono de piel",
+  "descripcion_en": "Free starter pack: 7 basic people with no skin tone",
+  "precio": 0,
   "emoji": "👨‍👩‍👧",
   "pack": "pack_personas_base",
   "emojis": [
@@ -72,7 +72,8 @@
     "plural": "los bebés",
     "categoria": "persona"
    }
-  ]
+  ],
+  "gratis": true
  },
  {
   "id": "pack_personas_piel_clara",
@@ -147,7 +148,8 @@
     "plural": "los bebés de piel clara",
     "categoria": "persona"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_personas_piel_clara_media",
@@ -222,7 +224,8 @@
     "plural": "los bebés de piel medio clara",
     "categoria": "persona"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_personas_piel_media",
@@ -297,7 +300,8 @@
     "plural": "los bebés de piel media",
     "categoria": "persona"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_personas_piel_oscura",
@@ -372,7 +376,8 @@
     "plural": "los bebés de piel oscura",
     "categoria": "persona"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_personas_piel_muy_oscura",
@@ -447,7 +452,8 @@
     "plural": "los bebés de piel muy oscura",
     "categoria": "persona"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_sanidad",
@@ -513,7 +519,8 @@
     "plural": "las juezas",
     "categoria": "profesion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_educacion",
@@ -579,7 +586,8 @@
     "plural": "las informáticas",
     "categoria": "profesion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_oficios",
@@ -663,7 +671,8 @@
     "plural": "los profesores",
     "categoria": "profesion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_creativos",
@@ -728,8 +737,27 @@
     "genero": "f",
     "plural": "las empresarias",
     "categoria": "profesion"
+   },
+   {
+    "emoji": "✍️",
+    "es": "la escritora",
+    "nombre": "la escritora",
+    "glosa_puente": "female writer",
+    "genero": "f",
+    "plural": "las escritoras",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "🎬",
+    "es": "la directora de cine",
+    "nombre": "la directora de cine",
+    "glosa_puente": "female film director",
+    "genero": "f",
+    "plural": "las directoras de cine",
+    "categoria": "profesion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_viaje",
@@ -777,7 +805,8 @@
     "plural": "los astronautas",
     "categoria": "profesion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_mascotas",
@@ -861,7 +890,8 @@
     "plural": "los pandas",
     "categoria": "animal"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_granja",
@@ -945,7 +975,8 @@
     "plural": "los monos",
     "categoria": "animal"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_aves",
@@ -1029,7 +1060,8 @@
     "plural": "los murciélagos",
     "categoria": "animal"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_salvajes",
@@ -1113,7 +1145,8 @@
     "plural": "los caracoles",
     "categoria": "animal"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_marino",
@@ -1233,7 +1266,8 @@
     "plural": "las conchas",
     "categoria": "objeto"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_reptiles",
@@ -1281,7 +1315,8 @@
     "plural": "los cocodrilos",
     "categoria": "animal"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_frutas",
@@ -1473,7 +1508,8 @@
     "plural": "los pepinos",
     "categoria": "comida"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_pan",
@@ -1629,7 +1665,8 @@
     "plural": "las mantequillas",
     "categoria": "comida"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_comida_rapida",
@@ -1776,7 +1813,8 @@
     "plural": "los burritos",
     "categoria": "comida"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_comida_asiatica",
@@ -1905,7 +1943,8 @@
     "plural": "los pasteles",
     "categoria": "comida"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_deportes",
@@ -2061,7 +2100,8 @@
     "plural": "los golfs",
     "categoria": "deporte"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_extremos",
@@ -2145,7 +2185,8 @@
     "plural": "las esgrimas",
     "categoria": "deporte"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_transporte_tierra",
@@ -2301,7 +2342,8 @@
     "plural": "los escúteres",
     "categoria": "transporte"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_transporte_aire",
@@ -2385,7 +2427,8 @@
     "plural": "los cohetes",
     "categoria": "transporte"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_transporte_mar",
@@ -2469,7 +2512,8 @@
     "plural": "los vagones de tren",
     "categoria": "transporte"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_edificios",
@@ -2580,7 +2624,8 @@
     "plural": "los centros comerciales",
     "categoria": "lugar"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_lugares_publicos",
@@ -2700,7 +2745,8 @@
     "plural": "las Kaabas",
     "categoria": "lugar"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_paisajes",
@@ -2784,7 +2830,8 @@
     "plural": "los desiertos",
     "categoria": "lugar"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_arboles_plantas",
@@ -2895,7 +2942,8 @@
     "plural": "las hojas caídas",
     "categoria": "naturaleza"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_flores_naturaleza",
@@ -3015,7 +3063,8 @@
     "plural": "las Tierras con Asia y Australia",
     "categoria": "naturaleza"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_montana",
@@ -3099,7 +3148,8 @@
     "plural": "las Vías Lácteas",
     "categoria": "naturaleza"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_clima",
@@ -3219,7 +3269,8 @@
     "plural": "los vientos",
     "categoria": "clima"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_fenomenos",
@@ -3330,7 +3381,8 @@
     "plural": "las estrellas brillantes",
     "categoria": "simbolo"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_acciones",
@@ -3432,7 +3484,8 @@
     "plural": "las luchas",
     "categoria": "accion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_acciones_deportivas",
@@ -3543,7 +3596,8 @@
     "plural": "",
     "categoria": "accion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_emociones",
@@ -3699,7 +3753,8 @@
     "plural": "los amores con corazones",
     "categoria": "emocion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_caras",
@@ -3855,7 +3910,8 @@
     "plural": "las sonrisas maliciosas",
     "categoria": "emocion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_tecnologia",
@@ -3993,7 +4049,8 @@
     "plural": "las radios",
     "categoria": "objeto"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_herramientas",
@@ -4131,7 +4188,8 @@
     "plural": "las velas",
     "categoria": "objeto"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_fiesta",
@@ -4251,7 +4309,8 @@
     "plural": "las medallas de bronce",
     "categoria": "fiesta"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_musica",
@@ -4335,7 +4394,8 @@
     "plural": "los micrófonos",
     "categoria": "musica"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_ropa",
@@ -4491,7 +4551,8 @@
     "plural": "las camisetas deportivas",
     "categoria": "ropa"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_simbolos",
@@ -4611,14 +4672,15 @@
     "plural": "los altavoces",
     "categoria": "sonido"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_familia",
-  "nombre": "Familia",
-  "glosa_puente": "Family",
-  "descripcion": "Emojis de familia de la biblioteca",
-  "descripcion_en": "Family emojis from the library",
+  "nombre": "Familia y posesivos",
+  "glosa_puente": "Family and possessives",
+  "descripcion": "Familia y palabras posesivas",
+  "descripcion_en": "Family and possessive words",
   "precio": 120,
   "emoji": "👨‍👩‍👧",
   "pack": "pack_familia",
@@ -4676,8 +4738,72 @@
     "genero": "f",
     "plural": "las embarazadas",
     "categoria": "persona"
+   },
+   {
+    "emoji": "🫳",
+    "es": "el mío",
+    "nombre": "el mío",
+    "glosa_puente": "mine",
+    "genero": "m",
+    "plural": "los míos",
+    "categoria": "posesivo"
+   },
+   {
+    "emoji": "🫴",
+    "es": "el tuyo",
+    "nombre": "el tuyo",
+    "glosa_puente": "yours",
+    "genero": "m",
+    "plural": "los tuyos",
+    "categoria": "posesivo"
+   },
+   {
+    "emoji": "👉",
+    "es": "este",
+    "nombre": "este",
+    "glosa_puente": "this",
+    "genero": "m",
+    "plural": "estos",
+    "categoria": "posesivo"
+   },
+   {
+    "emoji": "👈",
+    "es": "aquel",
+    "nombre": "aquel",
+    "glosa_puente": "that",
+    "genero": "m",
+    "plural": "aquellos",
+    "categoria": "posesivo"
+   },
+   {
+    "emoji": "👆",
+    "es": "esta",
+    "nombre": "esta",
+    "glosa_puente": "this",
+    "genero": "f",
+    "plural": "estas",
+    "categoria": "posesivo"
+   },
+   {
+    "emoji": "👇",
+    "es": "aquella",
+    "nombre": "aquella",
+    "glosa_puente": "that",
+    "genero": "f",
+    "plural": "aquellas",
+    "categoria": "posesivo"
+   },
+   {
+    "emoji": "✋",
+    "es": "la mía",
+    "nombre": "la mía",
+    "glosa_puente": "mine",
+    "genero": "f",
+    "plural": "las mías",
+    "categoria": "posesivo"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_granja_extra",
@@ -4707,7 +4833,8 @@
     "plural": "las ovejas",
     "categoria": "animal"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_oficios_reales",
@@ -4790,8 +4917,63 @@
     "genero": "f",
     "plural": "las obreras",
     "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🔬",
+    "es": "la investigadora",
+    "nombre": "la investigadora",
+    "glosa_puente": "female researcher",
+    "genero": "f",
+    "plural": "las investigadoras",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🔬",
+    "es": "el investigador",
+    "nombre": "el investigador",
+    "glosa_puente": "researcher",
+    "genero": "m",
+    "plural": "los investigadores",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍💻",
+    "es": "la ingeniera",
+    "nombre": "la ingeniera",
+    "glosa_puente": "female engineer",
+    "genero": "f",
+    "plural": "las ingenieras",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍💻",
+    "es": "el ingeniero",
+    "nombre": "el ingeniero",
+    "glosa_puente": "engineer",
+    "genero": "m",
+    "plural": "los ingenieros",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "🏗️",
+    "es": "la arquitecta",
+    "nombre": "la arquitecta",
+    "glosa_puente": "female architect",
+    "genero": "f",
+    "plural": "las arquitectas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "📊",
+    "es": "la economista",
+    "nombre": "la economista",
+    "glosa_puente": "economist",
+    "genero": "f",
+    "plural": "las economistas",
+    "categoria": "profesion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_objetos_casa",
@@ -5019,7 +5201,8 @@
     "plural": "las bombas",
     "categoria": "objeto"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_lugares_extra",
@@ -5094,7 +5277,8 @@
     "plural": "los mapas",
     "categoria": "lugar"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_emociones_extra",
@@ -5214,14 +5398,15 @@
     "plural": "los corazones",
     "categoria": "simbolo"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_direccion",
-  "nombre": "Dirección",
-  "glosa_puente": "Direction",
-  "descripcion": "Direcciones que el mini-juego necesita",
-  "descripcion_en": "Directions the mini-game needs",
+  "nombre": "Dirección y posición",
+  "glosa_puente": "Directions and position",
+  "descripcion": "Direcciones y posiciones para orientarte",
+  "descripcion_en": "Directions and positions to find your way",
   "precio": 120,
   "emoji": "⬆️",
   "pack": "pack_direccion",
@@ -5351,15 +5536,115 @@
     "genero": "m",
     "plural": "repetir",
     "categoria": "direccion"
+   },
+   {
+    "emoji": "🔼",
+    "es": "encima",
+    "nombre": "encima",
+    "glosa_puente": "on top",
+    "genero": "m",
+    "plural": "encima",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "🔽",
+    "es": "debajo",
+    "nombre": "debajo",
+    "glosa_puente": "underneath",
+    "genero": "m",
+    "plural": "debajo",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "◀️",
+    "es": "a la izquierda",
+    "nombre": "a la izquierda",
+    "glosa_puente": "on the left",
+    "genero": "f",
+    "plural": "a la izquierda",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "▶️",
+    "es": "a la derecha",
+    "nombre": "a la derecha",
+    "glosa_puente": "on the right",
+    "genero": "f",
+    "plural": "a la derecha",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "⏭️",
+    "es": "delante",
+    "nombre": "delante",
+    "glosa_puente": "in front",
+    "genero": "m",
+    "plural": "delante",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "⏮️",
+    "es": "detrás",
+    "nombre": "detrás",
+    "glosa_puente": "behind",
+    "genero": "m",
+    "plural": "detrás",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "📥",
+    "es": "dentro",
+    "nombre": "dentro",
+    "glosa_puente": "inside",
+    "genero": "m",
+    "plural": "dentro",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "📤",
+    "es": "fuera",
+    "nombre": "fuera",
+    "glosa_puente": "outside",
+    "genero": "m",
+    "plural": "fuera",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "↔️",
+    "es": "al lado",
+    "nombre": "al lado",
+    "glosa_puente": "next to",
+    "genero": "m",
+    "plural": "al lado",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "⏫",
+    "es": "arriba",
+    "nombre": "arriba",
+    "glosa_puente": "at the top",
+    "genero": "m",
+    "plural": "arriba",
+    "categoria": "posicion"
+   },
+   {
+    "emoji": "⏬",
+    "es": "abajo",
+    "nombre": "abajo",
+    "glosa_puente": "at the bottom",
+    "genero": "m",
+    "plural": "abajo",
+    "categoria": "posicion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_tiempo_numeros",
-  "nombre": "Tiempo y números",
-  "glosa_puente": "Time and numbers",
-  "descripcion": "Horas y números de la biblioteca",
-  "descripcion_en": "Times and numbers from the library",
+  "nombre": "Tiempo, números y rutina",
+  "glosa_puente": "Time, numbers and routine",
+  "descripcion": "Horas, números y palabras de rutina",
+  "descripcion_en": "Time, numbers and routine words",
   "precio": 120,
   "emoji": "🕐",
   "pack": "pack_tiempo_numeros",
@@ -5597,8 +5882,99 @@
     "genero": "m",
     "plural": "diez",
     "categoria": "numero"
+   },
+   {
+    "emoji": "🔁",
+    "es": "siempre",
+    "nombre": "siempre",
+    "glosa_puente": "always",
+    "genero": "m",
+    "plural": "siempre",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "🚫",
+    "es": "nunca",
+    "nombre": "nunca",
+    "glosa_puente": "never",
+    "genero": "m",
+    "plural": "nunca",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "🔂",
+    "es": "a menudo",
+    "nombre": "a menudo",
+    "glosa_puente": "often",
+    "genero": "m",
+    "plural": "a menudo",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "🥇",
+    "es": "primero",
+    "nombre": "primero",
+    "glosa_puente": "first",
+    "genero": "m",
+    "plural": "primeros",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "🥈",
+    "es": "después",
+    "nombre": "después",
+    "glosa_puente": "afterwards",
+    "genero": "m",
+    "plural": "después",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "🏁",
+    "es": "finalmente",
+    "nombre": "finalmente",
+    "glosa_puente": "finally",
+    "genero": "m",
+    "plural": "finalmente",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "📅",
+    "es": "hoy",
+    "nombre": "hoy",
+    "glosa_puente": "today",
+    "genero": "m",
+    "plural": "hoy",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "📆",
+    "es": "mañana",
+    "nombre": "mañana",
+    "glosa_puente": "tomorrow",
+    "genero": "m",
+    "plural": "mañana",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "🗓️",
+    "es": "ayer",
+    "nombre": "ayer",
+    "glosa_puente": "yesterday",
+    "genero": "m",
+    "plural": "ayer",
+    "categoria": "rutina"
+   },
+   {
+    "emoji": "⏰",
+    "es": "ahora",
+    "nombre": "ahora",
+    "glosa_puente": "now",
+    "genero": "m",
+    "plural": "ahora",
+    "categoria": "rutina"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_forma_color",
@@ -5727,7 +6103,8 @@
     "plural": "los cuadrados blancos",
     "categoria": "forma_color"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_sonido_extra",
@@ -5757,7 +6134,8 @@
     "plural": "sin sonido",
     "categoria": "sonido"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_banderas",
@@ -5985,7 +6363,8 @@
     "plural": "las banderas de Ucrania",
     "categoria": "simbolo"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_transporte_extra",
@@ -6006,7 +6385,8 @@
     "plural": "las locomotoras",
     "categoria": "transporte"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_madre_padre",
@@ -6036,7 +6416,8 @@
     "plural": "los padres y los hijos",
     "categoria": "persona"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_empresa",
@@ -6155,8 +6536,18 @@
     "genero": "m",
     "plural": "los trabajos",
     "categoria": "empresa"
+   },
+   {
+    "emoji": "👨‍💼",
+    "es": "el director",
+    "nombre": "el director",
+    "glosa_puente": "director",
+    "genero": "m",
+    "plural": "los directores",
+    "categoria": "profesion"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_dinero",
@@ -6258,7 +6649,8 @@
     "plural": "las facturas",
     "categoria": "dinero"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_tecnologia_ia",
@@ -6360,7 +6752,8 @@
     "plural": "los correos",
     "categoria": "tecnologia_ia"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_ciencia",
@@ -6462,7 +6855,8 @@
     "plural": "las naturalezas",
     "categoria": "ciencia"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_sociedad",
@@ -6564,7 +6958,8 @@
     "plural": "los votos",
     "categoria": "sociedad"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_bienestar",
@@ -6648,7 +7043,8 @@
     "plural": "las alimentaciones",
     "categoria": "bienestar"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_viaje_negocios",
@@ -6732,14 +7128,15 @@
     "plural": "los mapas",
     "categoria": "viaje_negocios"
    }
-  ]
+  ],
+  "gratis": false
  },
  {
   "id": "pack_cultura",
-  "nombre": "Cultura",
-  "glosa_puente": "Culture",
-  "descripcion": "14 emojis de cultura para la biblioteca",
-  "descripcion_en": "14 culture emojis for the library",
+  "nombre": "Cultura y comunicación",
+  "glosa_puente": "Culture and communication",
+  "descripcion": "Cultura, preguntas, cortesía y opiniones",
+  "descripcion_en": "Culture, questions, courtesy and opinions",
   "precio": 150,
   "emoji": "🌹",
   "pack": "pack_cultura",
@@ -6869,7 +7266,233 @@
     "genero": "m",
     "plural": "los autores",
     "categoria": "cultura"
+   },
+   {
+    "emoji": "❓",
+    "es": "qué",
+    "nombre": "qué",
+    "glosa_puente": "what",
+    "genero": "m",
+    "plural": "qué",
+    "categoria": "pregunta"
+   },
+   {
+    "emoji": "🧑‍🦰",
+    "es": "quién",
+    "nombre": "quién",
+    "glosa_puente": "who",
+    "genero": "m",
+    "plural": "quiénes",
+    "categoria": "pregunta"
+   },
+   {
+    "emoji": "📍",
+    "es": "dónde",
+    "nombre": "dónde",
+    "glosa_puente": "where",
+    "genero": "m",
+    "plural": "dónde",
+    "categoria": "pregunta"
+   },
+   {
+    "emoji": "🕰️",
+    "es": "cuándo",
+    "nombre": "cuándo",
+    "glosa_puente": "when",
+    "genero": "m",
+    "plural": "cuándo",
+    "categoria": "pregunta"
+   },
+   {
+    "emoji": "❔",
+    "es": "por qué",
+    "nombre": "por qué",
+    "glosa_puente": "why",
+    "genero": "m",
+    "plural": "por qué",
+    "categoria": "pregunta"
+   },
+   {
+    "emoji": "🤷",
+    "es": "cómo",
+    "nombre": "cómo",
+    "glosa_puente": "how",
+    "genero": "m",
+    "plural": "cómo",
+    "categoria": "pregunta"
+   },
+   {
+    "emoji": "🔢",
+    "es": "cuánto",
+    "nombre": "cuánto",
+    "glosa_puente": "how much",
+    "genero": "m",
+    "plural": "cuántos",
+    "categoria": "pregunta"
+   },
+   {
+    "emoji": "👋",
+    "es": "buenos días",
+    "nombre": "buenos días",
+    "glosa_puente": "good morning",
+    "genero": "m",
+    "plural": "buenos días",
+    "categoria": "cortesia"
+   },
+   {
+    "emoji": "🙏",
+    "es": "por favor",
+    "nombre": "por favor",
+    "glosa_puente": "please",
+    "genero": "m",
+    "plural": "por favor",
+    "categoria": "cortesia"
+   },
+   {
+    "emoji": "😊",
+    "es": "gracias",
+    "nombre": "gracias",
+    "glosa_puente": "thank you",
+    "genero": "f",
+    "plural": "gracias",
+    "categoria": "cortesia"
+   },
+   {
+    "emoji": "🙇",
+    "es": "perdona",
+    "nombre": "perdona",
+    "glosa_puente": "sorry",
+    "genero": "m",
+    "plural": "perdona",
+    "categoria": "cortesia"
+   },
+   {
+    "emoji": "🎉",
+    "es": "felicidades",
+    "nombre": "felicidades",
+    "glosa_puente": "congratulations",
+    "genero": "f",
+    "plural": "felicidades",
+    "categoria": "cortesia"
+   },
+   {
+    "emoji": "🤝",
+    "es": "hola",
+    "nombre": "hola",
+    "glosa_puente": "hello",
+    "genero": "m",
+    "plural": "hola",
+    "categoria": "cortesia"
+   },
+   {
+    "emoji": "👋🏻",
+    "es": "adiós",
+    "nombre": "adiós",
+    "glosa_puente": "goodbye",
+    "genero": "m",
+    "plural": "adiós",
+    "categoria": "cortesia"
+   },
+   {
+    "emoji": "👍",
+    "es": "me gusta",
+    "nombre": "me gusta",
+    "glosa_puente": "I like it",
+    "genero": "m",
+    "plural": "me gusta",
+    "categoria": "opinion"
+   },
+   {
+    "emoji": "👎",
+    "es": "no me gusta",
+    "nombre": "no me gusta",
+    "glosa_puente": "I don't like it",
+    "genero": "m",
+    "plural": "no me gusta",
+    "categoria": "opinion"
+   },
+   {
+    "emoji": "💭",
+    "es": "creo que",
+    "nombre": "creo que",
+    "glosa_puente": "I think that",
+    "genero": "m",
+    "plural": "creo que",
+    "categoria": "opinion"
+   },
+   {
+    "emoji": "🧠",
+    "es": "pienso que",
+    "nombre": "pienso que",
+    "glosa_puente": "I think that",
+    "genero": "m",
+    "plural": "pienso que",
+    "categoria": "opinion"
+   },
+   {
+    "emoji": "❤️",
+    "es": "quiero",
+    "nombre": "quiero",
+    "glosa_puente": "I love",
+    "genero": "m",
+    "plural": "quiero",
+    "categoria": "opinion"
+   },
+   {
+    "emoji": "⭐",
+    "es": "para mí",
+    "nombre": "para mí",
+    "glosa_puente": "for me",
+    "genero": "m",
+    "plural": "para mí",
+    "categoria": "opinion"
+   },
+   {
+    "emoji": "🗣️",
+    "es": "explica",
+    "nombre": "explica",
+    "glosa_puente": "explains",
+    "genero": "m",
+    "plural": "explica",
+    "categoria": "mediacion"
+   },
+   {
+    "emoji": "👂",
+    "es": "escucha",
+    "nombre": "escucha",
+    "glosa_puente": "listens",
+    "genero": "m",
+    "plural": "escucha",
+    "categoria": "mediacion"
+   },
+   {
+    "emoji": "💬",
+    "es": "dice",
+    "nombre": "dice",
+    "glosa_puente": "says",
+    "genero": "m",
+    "plural": "dice",
+    "categoria": "mediacion"
+   },
+   {
+    "emoji": "🤲",
+    "es": "ayuda",
+    "nombre": "ayuda",
+    "glosa_puente": "helps",
+    "genero": "m",
+    "plural": "ayuda",
+    "categoria": "mediacion"
+   },
+   {
+    "emoji": "🫂",
+    "es": "ayuda a entender",
+    "nombre": "ayuda a entender",
+    "glosa_puente": "helps to understand",
+    "genero": "m",
+    "plural": "ayuda a entender",
+    "categoria": "mediacion"
    }
-  ]
+  ],
+  "gratis": false
  }
 ]

@@ -12,3 +12,4 @@
 - [ ] Voz nivelada de oído en móvil real.
 - [ ] Frases A2 34-66 y B1 67-100 (lecturas y consejos ya generados y enlazados).
 - [ ] Repo GitHub y subida, solo cuando Samuel lo autorice.
+- [x] Biblioteca desbloqueable por packs de tienda como Parlem: pack libre inicial Personas base (7 palabras), 726 palabras asignadas a 65 packs, silueta 🔒 con ???, buscador y palabra del día solo con desbloqueadas; lógica probada con testeo apagado en tests, testeo libre encendido.

@@ -143,7 +143,7 @@ ok('coherence of quantities across files: shop/categories/library/dictionary/rea
  const bibset=new Set(bib.map(x=>x.emoji+'|'+x.es));
  const orphans=tienda.flatMap(p=>p.emojis).filter(e=>!bibset.has(e.emoji+'|'+e.es));
  assert.strictEqual(orphans.length,0,'shop orphans '+JSON.stringify(orphans.slice(0,3)));
- assert.ok(tienda.every(p=>p.precio>=50&&p.precio<=300&&p.emojis.length>=1),'pack prices/sizes');
+ assert.ok(tienda.every(p=>p.emojis.length>=1&&((p.gratis&&p.precio===0)||(p.precio>=50&&p.precio<=300))),'pack prices/sizes');
  assert.ok(bib.every(x=>x.nivel>=1&&x.nivel<=100),'library unlock levels');
  assert.strictEqual(data.temas.niveles.length,100);assert.strictEqual(Object.keys(data.minijuego.mundos).length,22);
  assert.strictEqual(lectura.a1.lecturas.length+lectura.a2.lecturas.length+lectura.b1.lecturas.length,50);
@@ -164,6 +164,56 @@ ok('Club: mini-game and emoji library are separate views, one visible at a time'
  assert.ok(game.includes("showClubView('game')"),'starting a level opens the mini-game view');
  assert.strictEqual((textos.minijuego_nota.match(/Free testing: energy ∞/g)||[]).length,1,'free testing note once in UI text');
  assert.ok(!game.includes("minijuego_nota'))} · Free testing"),'free testing note not appended twice');
+});
+
+ok('library unlocks by shop packs like Parlem, free starter pack, tested with free testing OFF',()=>{
+ const bib=readJson('data/biblioteca_emoji.json'),tienda=readJson('data/tienda_emoji.json');
+ assert.strictEqual(tienda.length,65);assert.strictEqual(bib.length,726);
+ const packIds=new Set(tienda.map(p=>p.id));
+ assert.ok(bib.every(w=>packIds.has(w.pack)),'every word assigned to a pack');
+ assert.strictEqual(new Set(bib.map(w=>w.pack)).size,65,'every pack unlocks at least one word');
+ const free=tienda.filter(p=>p.gratis);
+ assert.strictEqual(free.length,1);assert.strictEqual(free[0].id,'pack_personas_base');assert.strictEqual(free[0].precio,0);
+ assert.ok(tienda.filter(p=>!p.gratis).every(p=>p.precio>=50&&p.precio<=300),'paid pack prices');
+ // Load the real library/shop module in a stub browser and switch testing off.
+ const vm=require('vm');
+ const H={TESTEO_LIBRE:false,data:{biblioteca:bib,tienda,categorias:readJson('data/categorias_emoji.json'),textos:{biblioteca_buscar:'Search'}},
+  state:{coins:200,packs:{},completed:{},level:1,avatar:'🦁'},
+  esc:s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),
+  t:k=>k,save(){},updateHeader(){},toast(){},speak(){},renderGame(){}};
+ const els={'#library':{},'#shop':{},'#library-search':null};
+ H.$=s=>els[s]||null;
+ const sandbox={window:{Hablemos:H},console};
+ vm.createContext(sandbox);
+ vm.runInContext(fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8'),sandbox);
+ // Only the free starter pack is open at the start.
+ assert.strictEqual(H.unlockedWords().length,7,'free starter words');
+ assert.ok(H.unlockedWords().every(w=>w.pack==='pack_personas_base'));
+ assert.strictEqual(H.wordOfDay(new Date(0)).pack,'pack_personas_base','word of day from unlocked only');
+ // Search must not reveal locked names/glosses, category browsing shows silhouettes.
+ const locked=bib.find(w=>w.pack==='pack_mascotas');
+ assert.strictEqual(H.librarySearch(locked.es.replace(/^(el|la)\s+/,''),'').filter(w=>w.es===locked.es).length,0,'locked name not searchable');
+ assert.strictEqual(H.librarySearch(locked.glosa_puente,'').filter(w=>w.es===locked.es).length,0,'locked gloss not searchable');
+ H.renderLibrary('',locked.categoria);
+ assert.ok(els['#library'].innerHTML.includes('🔒')&&els['#library'].innerHTML.includes('???'),'silhouette with lock');
+ assert.ok(!els['#library'].innerHTML.includes(locked.es),'locked name hidden in render');
+ // Buying with coins unlocks that pack and only that pack.
+ const before=H.state.coins;
+ assert.strictEqual(H.buyPack('pack_mascotas'),true);
+ assert.strictEqual(H.state.coins,before-180,'coins deducted');
+ assert.ok(H.isWordUnlocked(locked),'bought pack word unlocked');
+ assert.strictEqual(H.buyPack('pack_mascotas'),false,'no double buy');
+ assert.strictEqual(H.state.coins,before-180,'no double charge');
+ // Not enough coins: no unlock, no charge.
+ const poor=bib.find(w=>w.pack==='pack_frutas');
+ assert.strictEqual(H.buyPack('pack_frutas'),false);
+ assert.ok(!H.isWordUnlocked(poor));
+ // Free testing on: everything visible, buying is free like Parlem.
+ H.TESTEO_LIBRE=true;H.state.coins=0;
+ assert.strictEqual(H.unlockedWords().length,726,'free testing opens all');
+ assert.strictEqual(H.buyPack('pack_frutas'),true);
+ assert.strictEqual(H.state.coins,0,'free testing buy costs nothing');
+ console.log('library packs: 65 packs, 726 words assigned, free starter pack_personas_base (7 words)');
 });
 console.log('emoji structure: categories 36/685, library 726, shop 65, dictionary aligned');
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);

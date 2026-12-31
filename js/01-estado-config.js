@@ -2,7 +2,7 @@
 'use strict';
 window.Hablemos=window.Hablemos||{};
 (function(H){
-H.VERSION='0.1';H.TESTEO_LIBRE=true;H.data={};H.state={coins:120,energy:'∞',level:1,completed:{},name:'',avatar:'🦁',packs:{},queue:[],streak:0,bestStreak:0};
+H.VERSION='0.1';H.TESTEO_LIBRE=true;H.data={};H.state={coins:120,energy:'∞',level:1,completed:{},name:'',avatar:'🦁',packs:{pack_personas_base:true},queue:[],streak:0,bestStreak:0};
 try{Object.assign(H.state,JSON.parse(localStorage.getItem('hablemos_estado_v1')||'{}'))}catch(e){}
 H.save=function(){try{localStorage.setItem('hablemos_estado_v1',JSON.stringify(H.state))}catch(e){}};
 H.$=s=>document.querySelector(s);H.$$=s=>[...document.querySelectorAll(s)];
