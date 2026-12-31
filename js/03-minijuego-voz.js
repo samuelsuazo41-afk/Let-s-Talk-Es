@@ -30,7 +30,7 @@ H.renderGame=function(){
  if(g.phase===2)body=`<p class="muted">Remember the emojis. Labels are covered.</p><div class="emoji-solution covered">${s.emojis.map(e=>`<span aria-label="covered emoji">${e}<small>•••</small></span>`).join('')}</div><button class="btn btn-primary" onclick="Hablemos.nextPhase()">I remember it</button>`;
  if(g.phase===3||g.phase===4){
    if(g.phase===4)body+=`<button class="btn btn-primary big" onclick="Hablemos.speak(Hablemos.current().texto)">${H.esc(H.t('btn_volver_escuchar'))}</button>
-   <button class="btn btn-sec big" aria-label="${H.esc(H.t('di_la_aria'))}" onclick="Hablemos.sayIt()">${H.esc(H.t('btn_di_la'))}</button><div id="speech-feedback" aria-live="polite"></div><p class="muted">${H.esc(H.t('voz_privacidad'))}</p>`;
+   <button class="btn btn-sec big" aria-label="${H.esc(H.t('di_la_aria'))}" onclick="Hablemos.sayIt()">${H.esc(H.t('btn_di_la'))}</button><div id="speech-feedback" aria-live="polite"></div><p class="muted">🗣️ ${window.HablemosProduccion.phoneticGuide(s.texto).map(x=>H.esc(x)).join(' ')}</p><p class="muted">${H.esc(H.t('voz_privacidad'))}</p>`;
    else body+=`<p class="muted">Build the emoji sentence in exact order.</p>${H.glossHtml(s,g.level)}`;
    body+=`<div class="chosen" aria-live="polite">${g.chosen.join(' ')||'—'}</div><div class="tile-grid">${H.tileChoices(s).map(e=>`<button class="tile" aria-label="emoji ${e}" onclick="Hablemos.chooseEmoji('${e}')">${e}</button>`).join('')}</div>
    <div class="row"><button class="btn btn-sec" onclick="Hablemos.undoEmoji()">${H.esc(H.t('btn_deshacer'))}</button><button class="btn btn-primary" onclick="Hablemos.checkEmoji()">${H.esc(H.t('btn_comprobar'))}</button></div>`;
@@ -56,10 +56,25 @@ H.nextPhase=function(){if(H.game.phase<5)H.setPhase(H.game.phase+1);else H.nextS
 H.chooseEmoji=function(e){H.game.chosen.push(e);H.renderGame()};
 H.chooseWord=function(w){H.game.chosen.push(w);H.renderGame()};
 H.undoEmoji=function(){H.game.chosen.pop();H.renderGame()};
+function contrastNote(s){
+ const g=s.gramatica||[],notes=[];
+ if(g.includes('ser'))notes.push('EN→ES: English “be” splits — ser is identity/origin/profession.');
+ if(g.includes('estar'))notes.push('EN→ES: estar is place or state, not identity.');
+ if(g.includes('haber'))notes.push('EN→ES: “there is/are” is hay, never es un… for existence.');
+ if(g.includes('gustar'))notes.push('EN→ES: gustar flips — me gusta el café = coffee pleases me.');
+ if(g.includes('genero'))notes.push('Gender travels with the word: learn el/la + noun as one chunk.');
+ if(g.includes('negacion'))notes.push('Negation goes before the verb: no quiero, no puedo.');
+ if(g.includes('porque'))notes.push('Porque answers por qué: it gives the reason.');
+ if(g.includes('pero'))notes.push('Pero = but; perro with rr = dog.');
+ if(g.includes('modal_infinitivo'))notes.push('Quiero/puedo/tengo que + infinitive, like want to / can / have to.');
+ if(g.includes('ir_a'))notes.push('Ir a + infinitive is the near future: voy a estudiar.');
+ if(g.includes('supervivencia'))notes.push('Survival chunk: learn it whole, word order included.');
+ return notes.length?`<br><span lang="en">💡 ${notes.map(n=>H.esc(n)).join(' ')}</span>`:'';
+}
 function verdict(ok){
  const g=H.game,s=H.current();H.recordMetric('attempt',{level:g.level,ok});
  if(ok){g.correct++;H.state.coins+=5;H.state.streak++;H.state.bestStreak=Math.max(H.state.bestStreak,H.state.streak);H.recordSuccess(s,g.level);g.feedback=`<p class="ok">✅ Correct. <span lang="es">${H.esc(s.texto)}</span></p>`}
- else{H.state.streak=0;H.recordFailure(s,g.level);g.feedback=`<p class="bad">❌ Not yet. Correct: <span lang="es">${H.esc(s.texto)}</span><br><span lang="en">${H.esc(s.glosa_puente)}</span></p>`}
+ else{H.state.streak=0;H.recordFailure(s,g.level);g.feedback=`<p class="bad">❌ Not yet. Correct: <span lang="es">${H.esc(s.texto)}</span><br><span lang="en">${H.esc(s.glosa_puente)}</span>${contrastNote(s)}</p>`}
  H.save();H.updateHeader();H.renderGame();
 }
 H.checkEmoji=function(){const s=H.current();verdict(JSON.stringify(H.game.chosen)===JSON.stringify(s.emojis))};
@@ -80,7 +95,7 @@ H.sayIt=function(){
    const block=H.game.level<=33?'A1':H.game.level<=66?'A2':'B1';
    const res=window.HablemosProduccion.comparePronunciation(s.texto,alts,block);
    H.recordMetric('pronunciation',{score:res.score});
-   box.innerHTML=`<div class="speech-result"><b>🎙️ ${H.esc(H.t('voz_resultado'))}: ${res.score}/100</b><p>${H.esc(H.t('voz_entendido'))}: «${H.esc(res.heard)}»</p><p>${res.marks.map(m=>`${m.mark} ${H.esc(m.target||('+'+m.heard))}${m.heard&&m.target&&m.mark!=='✅'?' → '+H.esc(m.heard):''}`).join(' · ')}</p><p class="muted">${H.esc(H.t('voz_parece'))}</p></div>`;
+   box.innerHTML=`<div class="speech-result"><b>🎙️ ${H.esc(H.t('voz_resultado'))}: ${res.score}/100</b><p>${H.esc(H.t('voz_entendido'))}: «${H.esc(res.heard)}»</p><p>${res.marks.map(m=>`${m.mark} ${H.esc(m.target||('+'+m.heard))}${m.heard&&m.target&&m.mark!=='✅'?' → '+H.esc(m.heard):''}`).join(' · ')}</p><p class="muted">${H.esc(H.t('voz_parece'))}</p><p class="muted">🗣️ ${window.HablemosProduccion.phoneticGuide(s.texto).map(x=>H.esc(x)).join(' ')}</p></div>`;
  };
  rec.onerror=e=>{box.innerHTML=`<p class="notice">${H.esc(e.error==='not-allowed'?H.t('voz_sin_permiso'):H.t('voz_error'))}</p>`};
  try{rec.start()}catch(e){box.innerHTML=`<p class="notice">${H.esc(H.t('voz_error'))}</p>`}

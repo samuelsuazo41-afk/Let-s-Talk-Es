@@ -1,0 +1,1394 @@
+{
+  "mòbil": [
+    "el móvil",
+    "m",
+    "los móviles",
+    "the mobile phone"
+  ],
+  "ordinador": [
+    "el ordenador",
+    "m",
+    "los ordenadores",
+    "the computer"
+  ],
+  "rellotge": [
+    "el reloj",
+    "m",
+    "los relojes",
+    "the watch"
+  ],
+  "impressora": [
+    "la impresora",
+    "f",
+    "las impresoras",
+    "the printer"
+  ],
+  "ratolí": [
+    "el ratón",
+    "m",
+    "los ratones",
+    "the mouse"
+  ],
+  "disc": [
+    "el disco",
+    "m",
+    "los discos",
+    "the disc"
+  ],
+  "diskette": [
+    "el disquete",
+    "m",
+    "los disquetes",
+    "the floppy disk"
+  ],
+  "CD": [
+    "el CD",
+    "m",
+    "los CD",
+    "the CD"
+  ],
+  "DVD": [
+    "el DVD",
+    "m",
+    "los DVD",
+    "the DVD"
+  ],
+  "càmera": [
+    "la cámara",
+    "f",
+    "las cámaras",
+    "the camera"
+  ],
+  "tele": [
+    "la tele",
+    "f",
+    "las teles",
+    "the TV"
+  ],
+  "ràdio": [
+    "la radio",
+    "f",
+    "las radios",
+    "the radio"
+  ],
+  "micròfon": [
+    "el micrófono",
+    "m",
+    "los micrófonos",
+    "the microphone"
+  ],
+  "brúixola": [
+    "la brújula",
+    "f",
+    "las brújulas",
+    "the compass"
+  ],
+  "cronòmetre": [
+    "el cronómetro",
+    "m",
+    "los cronómetros",
+    "the stopwatch"
+  ],
+  "temporitzador": [
+    "el temporizador",
+    "m",
+    "los temporizadores",
+    "the timer"
+  ],
+  "antena": [
+    "la antena",
+    "f",
+    "las antenas",
+    "the antenna"
+  ],
+  "bateria": [
+    "la batería",
+    "f",
+    "las baterías",
+    "the battery"
+  ],
+  "endoll": [
+    "el enchufe",
+    "m",
+    "los enchufes",
+    "the plug"
+  ],
+  "bombeta": [
+    "la bombilla",
+    "f",
+    "las bombillas",
+    "the light bulb"
+  ],
+  "llanterna": [
+    "la linterna",
+    "f",
+    "las linternas",
+    "the torch"
+  ],
+  "espelma": [
+    "la vela",
+    "f",
+    "las velas",
+    "the candle"
+  ],
+  "llibre": [
+    "el libro",
+    "m",
+    "los libros",
+    "the book"
+  ],
+  "cadira": [
+    "la silla",
+    "f",
+    "las sillas",
+    "the chair"
+  ],
+  "llit": [
+    "la cama",
+    "f",
+    "las camas",
+    "the bed"
+  ],
+  "clau": [
+    "la llave",
+    "f",
+    "las llaves",
+    "the key"
+  ],
+  "escombra": [
+    "la escoba",
+    "f",
+    "las escobas",
+    "the broom"
+  ],
+  "mirall": [
+    "el espejo",
+    "m",
+    "los espejos",
+    "the mirror"
+  ],
+  "porta": [
+    "la puerta",
+    "f",
+    "las puertas",
+    "the door"
+  ],
+  "finestra": [
+    "la ventana",
+    "f",
+    "las ventanas",
+    "the window"
+  ],
+  "sofà": [
+    "el sofá",
+    "m",
+    "los sofás",
+    "the sofa"
+  ],
+  "vàter": [
+    "el váter",
+    "m",
+    "los váteres",
+    "the toilet"
+  ],
+  "banyera": [
+    "la bañera",
+    "f",
+    "las bañeras",
+    "the bath"
+  ],
+  "ulls": [
+    "los ojos",
+    "m",
+    "los ojos",
+    "the eyes"
+  ],
+  "orella": [
+    "la oreja",
+    "f",
+    "las orejas",
+    "the ear"
+  ],
+  "nas": [
+    "la nariz",
+    "f",
+    "las narices",
+    "the nose"
+  ],
+  "boca": [
+    "la boca",
+    "f",
+    "las bocas",
+    "the mouth"
+  ],
+  "mà": [
+    "la mano",
+    "f",
+    "las manos",
+    "the hand"
+  ],
+  "peu": [
+    "el pie",
+    "m",
+    "los pies",
+    "the foot"
+  ],
+  "llapis": [
+    "el lápiz",
+    "m",
+    "los lápices",
+    "the pencil"
+  ],
+  "regle": [
+    "la regla",
+    "f",
+    "las reglas",
+    "the ruler"
+  ],
+  "tisores": [
+    "las tijeras",
+    "f",
+    "las tijeras",
+    "the scissors"
+  ],
+  "motxilla": [
+    "la mochila",
+    "f",
+    "las mochilas",
+    "the backpack"
+  ],
+  "escaire": [
+    "la escuadra",
+    "f",
+    "las escuadras",
+    "the set square"
+  ],
+  "retolador": [
+    "el rotulador",
+    "m",
+    "los rotuladores",
+    "the marker pen"
+  ],
+  "entrada": [
+    "la entrada",
+    "f",
+    "las entradas",
+    "the ticket"
+  ],
+  "bitllet": [
+    "el billete",
+    "m",
+    "los billetes",
+    "the ticket"
+  ],
+  "paragües": [
+    "el paraguas",
+    "m",
+    "los paraguas",
+    "the umbrella"
+  ],
+  "closca": [
+    "la concha",
+    "f",
+    "las conchas",
+    "the shell"
+  ],
+  "paragües pluja": [
+    "el paraguas de lluvia",
+    "m",
+    "los paraguas de lluvia",
+    "the rain umbrella"
+  ],
+  "disc dur": [
+    "el disco duro",
+    "m",
+    "los discos duros",
+    "the hard drive"
+  ],
+  "vídeo càmera": [
+    "la videocámara",
+    "f",
+    "las videocámaras",
+    "the video camera"
+  ],
+  "micròfon estudi": [
+    "el micrófono de estudio",
+    "m",
+    "los micrófonos de estudio",
+    "the studio microphone"
+  ],
+  "rellotge antic": [
+    "el reloj antiguo",
+    "m",
+    "los relojes antiguos",
+    "the antique clock"
+  ],
+  "bomba": [
+    "la bomba",
+    "f",
+    "las bombas",
+    "the bomb"
+  ],
+  "guitarra": [
+    "la guitarra",
+    "f",
+    "las guitarras",
+    "the guitar"
+  ],
+  "violí": [
+    "el violín",
+    "m",
+    "los violines",
+    "the violin"
+  ],
+  "trompeta": [
+    "la trompeta",
+    "f",
+    "las trompetas",
+    "the trumpet"
+  ],
+  "saxòfon": [
+    "el saxofón",
+    "m",
+    "los saxofones",
+    "the saxophone"
+  ],
+  "banjo": [
+    "el banjo",
+    "m",
+    "los banjos",
+    "the banjo"
+  ],
+  "piano": [
+    "el piano",
+    "m",
+    "los pianos",
+    "the piano"
+  ],
+  "música": [
+    "la música",
+    "f",
+    "las músicas",
+    "the music"
+  ],
+  "festa": [
+    "la fiesta",
+    "f",
+    "las fiestas",
+    "the party"
+  ],
+  "confeti": [
+    "el confeti",
+    "m",
+    "los confetis",
+    "the confetti"
+  ],
+  "globus": [
+    "el globo",
+    "m",
+    "los globos",
+    "the balloon"
+  ],
+  "regal": [
+    "el regalo",
+    "m",
+    "los regalos",
+    "the gift"
+  ],
+  "llaç": [
+    "el lazo",
+    "m",
+    "los lazos",
+    "the ribbon"
+  ],
+  "trofeu": [
+    "el trofeo",
+    "m",
+    "los trofeos",
+    "the trophy"
+  ],
+  "medalla": [
+    "la medalla",
+    "f",
+    "las medallas",
+    "the medal"
+  ],
+  "medalla esportiva": [
+    "la medalla deportiva",
+    "f",
+    "las medallas deportivas",
+    "the sports medal"
+  ],
+  "medalla or": [
+    "la medalla de oro",
+    "f",
+    "las medallas de oro",
+    "the gold medal"
+  ],
+  "medalla plata": [
+    "la medalla de plata",
+    "f",
+    "las medallas de plata",
+    "the silver medal"
+  ],
+  "medalla bronze": [
+    "la medalla de bronce",
+    "f",
+    "las medallas de bronce",
+    "the bronze medal"
+  ],
+  "amunt": [
+    "arriba",
+    "m",
+    "arriba",
+    "up"
+  ],
+  "avall": [
+    "abajo",
+    "m",
+    "abajo",
+    "down"
+  ],
+  "esquerra": [
+    "la izquierda",
+    "f",
+    "las izquierdas",
+    "the left"
+  ],
+  "dreta": [
+    "la derecha",
+    "f",
+    "las derechas",
+    "the right"
+  ],
+  "amunt a la dreta": [
+    "arriba a la derecha",
+    "m",
+    "arriba a la derecha",
+    "up to the right"
+  ],
+  "avall a la dreta": [
+    "abajo a la derecha",
+    "m",
+    "abajo a la derecha",
+    "down to the right"
+  ],
+  "avall a l'esquerra": [
+    "abajo a la izquierda",
+    "m",
+    "abajo a la izquierda",
+    "down to the left"
+  ],
+  "amunt a l'esquerra": [
+    "arriba a la izquierda",
+    "m",
+    "arriba a la izquierda",
+    "up to the left"
+  ],
+  "costat a costat": [
+    "de lado a lado",
+    "m",
+    "de lado a lado",
+    "side to side"
+  ],
+  "amunt i avall": [
+    "arriba y abajo",
+    "m",
+    "arriba y abajo",
+    "up and down"
+  ],
+  "tornar": [
+    "volver",
+    "m",
+    "volver",
+    "to go back"
+  ],
+  "continuar": [
+    "continuar",
+    "m",
+    "continuar",
+    "to continue"
+  ],
+  "aleatori": [
+    "aleatorio",
+    "m",
+    "aleatorios",
+    "random"
+  ],
+  "repetir": [
+    "repetir",
+    "m",
+    "repetir",
+    "to repeat"
+  ],
+  "a sobre": [
+    "encima",
+    "m",
+    "encima",
+    "on top"
+  ],
+  "a sota": [
+    "debajo",
+    "m",
+    "debajo",
+    "underneath"
+  ],
+  "a l'esquerra": [
+    "a la izquierda",
+    "f",
+    "a la izquierda",
+    "on the left"
+  ],
+  "a la dreta": [
+    "a la derecha",
+    "f",
+    "a la derecha",
+    "on the right"
+  ],
+  "davant": [
+    "delante",
+    "m",
+    "delante",
+    "in front"
+  ],
+  "darrere": [
+    "detrás",
+    "m",
+    "detrás",
+    "behind"
+  ],
+  "dins": [
+    "dentro",
+    "m",
+    "dentro",
+    "inside"
+  ],
+  "fora": [
+    "fuera",
+    "m",
+    "fuera",
+    "outside"
+  ],
+  "al costat": [
+    "al lado",
+    "m",
+    "al lado",
+    "next to"
+  ],
+  "a dalt": [
+    "arriba",
+    "m",
+    "arriba",
+    "at the top"
+  ],
+  "a baix": [
+    "abajo",
+    "m",
+    "abajo",
+    "at the bottom"
+  ],
+  "la una": [
+    "la una",
+    "f",
+    "la una",
+    "one o'clock"
+  ],
+  "les dues": [
+    "las dos",
+    "f",
+    "las dos",
+    "two o'clock"
+  ],
+  "les tres": [
+    "las tres",
+    "f",
+    "las tres",
+    "three o'clock"
+  ],
+  "les quatre": [
+    "las cuatro",
+    "f",
+    "las cuatro",
+    "four o'clock"
+  ],
+  "les cinc": [
+    "las cinco",
+    "f",
+    "las cinco",
+    "five o'clock"
+  ],
+  "les sis": [
+    "las seis",
+    "f",
+    "las seis",
+    "six o'clock"
+  ],
+  "les set": [
+    "las siete",
+    "f",
+    "las siete",
+    "seven o'clock"
+  ],
+  "les vuit": [
+    "las ocho",
+    "f",
+    "las ocho",
+    "eight o'clock"
+  ],
+  "les nou": [
+    "las nueve",
+    "f",
+    "las nueve",
+    "nine o'clock"
+  ],
+  "les deu": [
+    "las diez",
+    "f",
+    "las diez",
+    "ten o'clock"
+  ],
+  "les onze": [
+    "las once",
+    "f",
+    "las once",
+    "eleven o'clock"
+  ],
+  "les dotze": [
+    "las doce",
+    "f",
+    "las doce",
+    "twelve o'clock"
+  ],
+  "despertador": [
+    "el despertador",
+    "m",
+    "los despertadores",
+    "the alarm clock"
+  ],
+  "temps d'espera": [
+    "el tiempo de espera",
+    "m",
+    "los tiempos de espera",
+    "the waiting time"
+  ],
+  "rellotge de sorra": [
+    "el reloj de arena",
+    "m",
+    "los relojes de arena",
+    "the hourglass"
+  ],
+  "zero": [
+    "cero",
+    "m",
+    "cero",
+    "zero"
+  ],
+  "u": [
+    "uno",
+    "m",
+    "uno",
+    "one"
+  ],
+  "dos": [
+    "dos",
+    "m",
+    "dos",
+    "two"
+  ],
+  "tres": [
+    "tres",
+    "m",
+    "tres",
+    "three"
+  ],
+  "quatre": [
+    "cuatro",
+    "m",
+    "cuatro",
+    "four"
+  ],
+  "cinc": [
+    "cinco",
+    "m",
+    "cinco",
+    "five"
+  ],
+  "sis": [
+    "seis",
+    "m",
+    "seis",
+    "six"
+  ],
+  "set": [
+    "siete",
+    "m",
+    "siete",
+    "seven"
+  ],
+  "vuit": [
+    "ocho",
+    "m",
+    "ocho",
+    "eight"
+  ],
+  "nou": [
+    "nueve",
+    "m",
+    "nueve",
+    "nine"
+  ],
+  "deu": [
+    "diez",
+    "m",
+    "diez",
+    "ten"
+  ],
+  "cercle vermell": [
+    "el círculo rojo",
+    "m",
+    "los círculos rojos",
+    "the red circle"
+  ],
+  "cercle taronja": [
+    "el círculo naranja",
+    "m",
+    "los círculos naranja",
+    "the orange circle"
+  ],
+  "cercle groc": [
+    "el círculo amarillo",
+    "m",
+    "los círculos amarillos",
+    "the yellow circle"
+  ],
+  "cercle verd": [
+    "el círculo verde",
+    "m",
+    "los círculos verdes",
+    "the green circle"
+  ],
+  "cercle blau": [
+    "el círculo azul",
+    "m",
+    "los círculos azules",
+    "the blue circle"
+  ],
+  "cercle lila": [
+    "el círculo lila",
+    "m",
+    "los círculos lila",
+    "the lilac circle"
+  ],
+  "cercle negre": [
+    "el círculo negro",
+    "m",
+    "los círculos negros",
+    "the black circle"
+  ],
+  "cercle blanc": [
+    "el círculo blanco",
+    "m",
+    "los círculos blancos",
+    "the white circle"
+  ],
+  "triangle vermell": [
+    "el triángulo rojo",
+    "m",
+    "los triángulos rojos",
+    "the red triangle"
+  ],
+  "rombe taronja": [
+    "el rombo naranja",
+    "m",
+    "los rombos naranja",
+    "the orange diamond"
+  ],
+  "rombe blau": [
+    "el rombo azul",
+    "m",
+    "los rombos azules",
+    "the blue diamond"
+  ],
+  "quadrat negre": [
+    "el cuadrado negro",
+    "m",
+    "los cuadrados negros",
+    "the black square"
+  ],
+  "quadrat blanc": [
+    "el cuadrado blanco",
+    "m",
+    "los cuadrados blancos",
+    "the white square"
+  ],
+  "campana": [
+    "la campana",
+    "f",
+    "las campanas",
+    "the bell"
+  ],
+  "so alt": [
+    "el sonido alto",
+    "m",
+    "los sonidos altos",
+    "the loud sound"
+  ],
+  "so mitjà": [
+    "el sonido medio",
+    "m",
+    "los sonidos medios",
+    "the medium sound"
+  ],
+  "so baix": [
+    "el sonido bajo",
+    "m",
+    "los sonidos bajos",
+    "the low sound"
+  ],
+  "altaveu": [
+    "el altavoz",
+    "m",
+    "los altavoces",
+    "the loudspeaker"
+  ],
+  "campana silenciosa": [
+    "la campana silenciosa",
+    "f",
+    "las campanas silenciosas",
+    "the silent bell"
+  ],
+  "sense so": [
+    "sin sonido",
+    "m",
+    "sin sonido",
+    "no sound"
+  ],
+  "correcte": [
+    "correcto",
+    "m",
+    "correctos",
+    "correct"
+  ],
+  "incorrecte": [
+    "incorrecto",
+    "m",
+    "incorrectos",
+    "incorrect"
+  ],
+  "vist": [
+    "visto",
+    "m",
+    "vistos",
+    "seen"
+  ],
+  "estrella": [
+    "la estrella",
+    "f",
+    "las estrellas",
+    "the star"
+  ],
+  "cent": [
+    "cien",
+    "m",
+    "cien",
+    "one hundred"
+  ],
+  "exclamació": [
+    "la exclamación",
+    "f",
+    "las exclamaciones",
+    "the exclamation"
+  ],
+  "interrogació": [
+    "la interrogación",
+    "f",
+    "las interrogaciones",
+    "the question"
+  ],
+  "estrella brillant": [
+    "la estrella brillante",
+    "f",
+    "las estrellas brillantes",
+    "the bright star"
+  ],
+  "dormir": [
+    "dormir",
+    "m",
+    "dormir",
+    "to sleep"
+  ],
+  "cor": [
+    "el corazón",
+    "m",
+    "los corazones",
+    "the heart"
+  ],
+  "bandera Espanya": [
+    "la bandera de España",
+    "f",
+    "las banderas de España",
+    "the flag of Spain"
+  ],
+  "bandera França": [
+    "la bandera de Francia",
+    "f",
+    "las banderas de Francia",
+    "the flag of France"
+  ],
+  "bandera Itàlia": [
+    "la bandera de Italia",
+    "f",
+    "las banderas de Italia",
+    "the flag of Italy"
+  ],
+  "bandera Portugal": [
+    "la bandera de Portugal",
+    "f",
+    "las banderas de Portugal",
+    "the flag of Portugal"
+  ],
+  "bandera Alemanya": [
+    "la bandera de Alemania",
+    "f",
+    "las banderas de Alemania",
+    "the flag of Germany"
+  ],
+  "bandera Regne Unit": [
+    "la bandera del Reino Unido",
+    "f",
+    "las banderas del Reino Unido",
+    "the flag of the United Kingdom"
+  ],
+  "bandera Irlanda": [
+    "la bandera de Irlanda",
+    "f",
+    "las banderas de Irlanda",
+    "the flag of Ireland"
+  ],
+  "bandera Països Baixos": [
+    "la bandera de los Países Bajos",
+    "f",
+    "las banderas de los Países Bajos",
+    "the flag of the Netherlands"
+  ],
+  "bandera Bèlgica": [
+    "la bandera de Bélgica",
+    "f",
+    "las banderas de Bélgica",
+    "the flag of Belgium"
+  ],
+  "bandera Suïssa": [
+    "la bandera de Suiza",
+    "f",
+    "las banderas de Suiza",
+    "the flag of Switzerland"
+  ],
+  "bandera Àustria": [
+    "la bandera de Austria",
+    "f",
+    "las banderas de Austria",
+    "the flag of Austria"
+  ],
+  "bandera Grècia": [
+    "la bandera de Grecia",
+    "f",
+    "las banderas de Grecia",
+    "the flag of Greece"
+  ],
+  "bandera Suècia": [
+    "la bandera de Suecia",
+    "f",
+    "las banderas de Suecia",
+    "the flag of Sweden"
+  ],
+  "bandera Noruega": [
+    "la bandera de Noruega",
+    "f",
+    "las banderas de Noruega",
+    "the flag of Norway"
+  ],
+  "bandera Dinamarca": [
+    "la bandera de Dinamarca",
+    "f",
+    "las banderas de Dinamarca",
+    "the flag of Denmark"
+  ],
+  "bandera Finlàndia": [
+    "la bandera de Finlandia",
+    "f",
+    "las banderas de Finlandia",
+    "the flag of Finland"
+  ],
+  "bandera Islàndia": [
+    "la bandera de Islandia",
+    "f",
+    "las banderas de Islandia",
+    "the flag of Iceland"
+  ],
+  "bandera Polònia": [
+    "la bandera de Polonia",
+    "f",
+    "las banderas de Polonia",
+    "the flag of Poland"
+  ],
+  "bandera Txèquia": [
+    "la bandera de Chequia",
+    "f",
+    "las banderas de Chequia",
+    "the flag of Czechia"
+  ],
+  "bandera Eslovàquia": [
+    "la bandera de Eslovaquia",
+    "f",
+    "las banderas de Eslovaquia",
+    "the flag of Slovakia"
+  ],
+  "bandera Hongria": [
+    "la bandera de Hungría",
+    "f",
+    "las banderas de Hungría",
+    "the flag of Hungary"
+  ],
+  "bandera Romania": [
+    "la bandera de Rumanía",
+    "f",
+    "las banderas de Rumanía",
+    "the flag of Romania"
+  ],
+  "bandera Bulgària": [
+    "la bandera de Bulgaria",
+    "f",
+    "las banderas de Bulgaria",
+    "the flag of Bulgaria"
+  ],
+  "bandera Ucraïna": [
+    "la bandera de Ucrania",
+    "f",
+    "las banderas de Ucrania",
+    "the flag of Ukraine"
+  ],
+  "què": [
+    "qué",
+    "m",
+    "qué",
+    "what"
+  ],
+  "qui": [
+    "quién",
+    "m",
+    "quiénes",
+    "who"
+  ],
+  "on": [
+    "dónde",
+    "m",
+    "dónde",
+    "where"
+  ],
+  "quan": [
+    "cuándo",
+    "m",
+    "cuándo",
+    "when"
+  ],
+  "per què": [
+    "por qué",
+    "m",
+    "por qué",
+    "why"
+  ],
+  "com": [
+    "cómo",
+    "m",
+    "cómo",
+    "how"
+  ],
+  "quant": [
+    "cuánto",
+    "m",
+    "cuántos",
+    "how much"
+  ],
+  "bon dia": [
+    "buenos días",
+    "m",
+    "buenos días",
+    "good morning"
+  ],
+  "si us plau": [
+    "por favor",
+    "m",
+    "por favor",
+    "please"
+  ],
+  "gràcies": [
+    "gracias",
+    "f",
+    "gracias",
+    "thank you"
+  ],
+  "perdona": [
+    "perdona",
+    "m",
+    "perdona",
+    "sorry"
+  ],
+  "felicitats": [
+    "felicidades",
+    "f",
+    "felicidades",
+    "congratulations"
+  ],
+  "hola": [
+    "hola",
+    "m",
+    "hola",
+    "hello"
+  ],
+  "adéu": [
+    "adiós",
+    "m",
+    "adiós",
+    "goodbye"
+  ],
+  "meu": [
+    "el mío",
+    "m",
+    "los míos",
+    "mine"
+  ],
+  "teu": [
+    "el tuyo",
+    "m",
+    "los tuyos",
+    "yours"
+  ],
+  "aquest": [
+    "este",
+    "m",
+    "estos",
+    "this"
+  ],
+  "aquell": [
+    "aquel",
+    "m",
+    "aquellos",
+    "that"
+  ],
+  "aquesta": [
+    "esta",
+    "f",
+    "estas",
+    "this"
+  ],
+  "aquella": [
+    "aquella",
+    "f",
+    "aquellas",
+    "that"
+  ],
+  "meva": [
+    "la mía",
+    "f",
+    "las mías",
+    "mine"
+  ],
+  "m'agrada": [
+    "me gusta",
+    "m",
+    "me gusta",
+    "I like it"
+  ],
+  "no m'agrada": [
+    "no me gusta",
+    "m",
+    "no me gusta",
+    "I don't like it"
+  ],
+  "crec que": [
+    "creo que",
+    "m",
+    "creo que",
+    "I think that"
+  ],
+  "penso que": [
+    "pienso que",
+    "m",
+    "pienso que",
+    "I think that"
+  ],
+  "estimo": [
+    "quiero",
+    "m",
+    "quiero",
+    "I love"
+  ],
+  "per a mi": [
+    "para mí",
+    "m",
+    "para mí",
+    "for me"
+  ],
+  "sempre": [
+    "siempre",
+    "m",
+    "siempre",
+    "always"
+  ],
+  "mai": [
+    "nunca",
+    "m",
+    "nunca",
+    "never"
+  ],
+  "sovint": [
+    "a menudo",
+    "m",
+    "a menudo",
+    "often"
+  ],
+  "primer": [
+    "primero",
+    "m",
+    "primeros",
+    "first"
+  ],
+  "després": [
+    "después",
+    "m",
+    "después",
+    "afterwards"
+  ],
+  "finalment": [
+    "finalmente",
+    "m",
+    "finalmente",
+    "finally"
+  ],
+  "avui": [
+    "hoy",
+    "m",
+    "hoy",
+    "today"
+  ],
+  "demà": [
+    "mañana",
+    "m",
+    "mañana",
+    "tomorrow"
+  ],
+  "ahir": [
+    "ayer",
+    "m",
+    "ayer",
+    "yesterday"
+  ],
+  "ara": [
+    "ahora",
+    "m",
+    "ahora",
+    "now"
+  ],
+  "rosa de Sant Jordi": [
+    "la rosa de San Jorge",
+    "f",
+    "las rosas de San Jorge",
+    "the Saint George rose"
+  ],
+  "drac": [
+    "el dragón",
+    "m",
+    "los dragones",
+    "the dragon"
+  ],
+  "castell": [
+    "el castillo",
+    "m",
+    "los castillos",
+    "the castle"
+  ],
+  "festa major": [
+    "la fiesta mayor",
+    "f",
+    "las fiestas mayores",
+    "the main festival"
+  ],
+  "conte de Sant Jordi": [
+    "el cuento de San Jorge",
+    "m",
+    "los cuentos de San Jorge",
+    "the tale of Saint George"
+  ],
+  "pa amb tomàquet": [
+    "el pan con tomate",
+    "m",
+    "los panes con tomate",
+    "the tomato bread"
+  ],
+  "diada": [
+    "el día festivo",
+    "m",
+    "los días festivos",
+    "the festival day"
+  ],
+  "cinema": [
+    "el cine",
+    "m",
+    "los cines",
+    "the cinema"
+  ],
+  "museu": [
+    "el museo",
+    "m",
+    "los museos",
+    "the museum"
+  ],
+  "teatre": [
+    "el teatro",
+    "m",
+    "los teatros",
+    "the theatre"
+  ],
+  "exposició": [
+    "la exposición",
+    "f",
+    "las exposiciones",
+    "the exhibition"
+  ],
+  "autor": [
+    "el autor",
+    "m",
+    "los autores",
+    "the author"
+  ],
+  "explica": [
+    "explica",
+    "m",
+    "explica",
+    "explains"
+  ],
+  "escolta": [
+    "escucha",
+    "m",
+    "escucha",
+    "listens"
+  ],
+  "diu": [
+    "dice",
+    "m",
+    "dice",
+    "says"
+  ],
+  "ajuda": [
+    "ayuda",
+    "m",
+    "ayuda",
+    "helps"
+  ],
+  "ajuda a entendre": [
+    "ayuda a entender",
+    "m",
+    "ayuda a entender",
+    "helps to understand"
+  ]
+}

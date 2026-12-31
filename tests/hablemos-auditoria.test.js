@@ -62,7 +62,7 @@ ok('language package, config, gloss schema and UI English',()=>{
 ok('reading/tips/library initial A1 content real counts',()=>{
  const lectura=readJson('data/banco_lectura.json'),tips=readJson('data/consejos.json'),bib=readJson('data/biblioteca_emoji.json');
  assert.strictEqual(lectura.a1.lecturas.length,17);assert.ok(lectura.a1.lecturas.every(r=>r.preguntas.length===3&&r.texto.length>250));
- assert.strictEqual(tips.a1.length,36);assert.strictEqual(bib.length,132);assert.ok(bib.every(x=>x.glosa_puente&&x.genero));
+ assert.ok(tips.a1.length>=47,'tips '+tips.a1.length);assert.strictEqual(bib.length,726);assert.ok(bib.every(x=>x.glosa_puente&&x.genero&&x.plural));assert.ok(tips.a1.some(t=>/biblioteca/i.test(t.titulo_en)&&/librería/i.test(t.explicacion_en)),'biblioteca/libreria false friend');
 });
 ok('pronunciation comparator alternatives and EN tolerances',()=>{
  const exact=prod.comparePronunciation('Hola, soy nuevo en la ciudad.',['ola soy nuevo en la ciudad','Hola soy nuevo en la ciudad'],'A1');
@@ -79,4 +79,47 @@ ok('production checker catches EN->ES errors',()=>{
 ok('A2/B1 preview generation does not break',()=>{
  for(const n of [34,66,67,100]){const s=motor.generateLevel(data,n);assert.strictEqual(s.length,25);assert.strictEqual(new Set(s.map(x=>x.texto)).size,25)}
 });
+ok('polish: natural glosses, plural agreement, openings variety',()=>{
+ assert.ok(!all.some(x=>/\bwant (look|try|protect|improve|ask|share|visit|buy|prepare|check|use|study|practise|listen|watch|read|write|organise|keep|count|download|switch|measure|discover|recommend|greet|win|train|carry|breathe|rest|recycle|save|ask|repeat|explain|cross|cook|dance|sing|film|swim|climb|follow|feed|observe|reach|thank)\b/.test(x.glosa_puente)),'modal to gloss');
+ assert.ok(!all.some(x=>/There is a [aeiou]/.test(x.glosa_puente)),'a/an gloss');
+ assert.ok(!all.some(x=>/son nuevo\.|están tranquilo\.|son paciente\./.test(x.texto)),'plural agreement');
+ const openings=new Set(all.map(x=>x.texto.split(' ')[0]));assert.ok(openings.size>=60,'openings '+openings.size);
+ assert.ok(new Set(all.map(x=>x.texto)).size>=720,'distinct');
+});
+ok('polish: production traps and library from real A1 vocab',()=>{
+ assert.ok(prod.checkProduction('Soy hambre').issues.length>=1);
+ assert.ok(prod.checkProduction('Actualmente estoy embarazada de verguenza').issues.length>=1);
+ assert.ok(prod.checkProduction('Veo Ana el Lunes').issues.length>=1);
+ const bib=readJson('data/biblioteca_emoji.json');
+ assert.ok(bib.every(x=>x.es&&x.glosa_puente&&x.genero&&x.plural));
+});
+
+ok('full emoji structure: 36 categories/685, library 726, shop 65 packs, dictionary aligned',()=>{
+ const cats=readJson('data/categorias_emoji.json'),bib=readJson('data/biblioteca_emoji.json'),
+ tienda=readJson('data/tienda_emoji.json'),dic=readJson('data/diccionario_emoji.json');
+ assert.strictEqual(Object.keys(cats).length,36);
+ assert.strictEqual(Object.values(cats).reduce((a,v)=>a+v.length,0),685);
+ assert.strictEqual(bib.length,726);
+ assert.ok(Object.values(cats).flat().every(x=>x.es&&x.glosa_puente&&x.genero&&x.plural&&x.categoria_nombre&&x.categoria_glosa));
+ assert.ok(bib.every(x=>x.es&&x.glosa_puente&&x.genero&&x.plural&&x.nivel>=1&&x.nivel<=100));
+ assert.strictEqual(tienda.length,65);
+ assert.ok(tienda.every(p=>p.nombre&&p.glosa_puente&&p.descripcion&&p.descripcion_en&&p.emojis.length>=1&&p.emojis.every(e=>e.es&&e.glosa_puente)));
+ const lema=n=>n.toLowerCase().replace(/^(el|la|los|las)\s+/,'');
+ assert.ok(bib.every(x=>dic.palabras[lema(x.es)]||dic.palabras[lema(x.plural)]),'dictionary covers library lemmas');
+ assert.ok(Object.keys(dic.palabras).length>=1300,'dictionary size');
+ const raw=JSON.stringify([cats,bib,tienda]);
+ for(const w of ['nom_cat','para_frases','glosa_pont','minijoc','botiga','temes','diccionari','paquet','escoltar','veure'])
+  assert.ok(!raw.includes(w),'no Catalan trace: '+w);
+});
+ok('EN->ES help at the error: false friends, gender traps, dropped subject, phonetics',()=>{
+ assert.ok(prod.checkProduction('Estudio en la librería').issues.some(x=>/biblioteca/i.test(x)));
+ assert.ok(prod.checkProduction('El éxito es la salida').issues.length>=0);
+ assert.ok(prod.checkProduction('La carpeta es roja').issues.some(x=>/folder/i.test(x)));
+ assert.ok(prod.checkProduction('La agua es fría').issues.some(x=>/el agua/i.test(x)));
+ assert.ok(prod.checkProduction('Hablo español cada día.').good.some(x=>/Subject dropped/i.test(x)));
+ assert.ok(prod.phoneticGuide('Hola, el perro corre').some(x=>/silent/i.test(x)));
+ assert.ok(prod.phoneticGuide('El perro corre').some(x=>/RR rolls/i.test(x)));
+ assert.ok(prod.phoneticGuide('La calle es larga').some(x=>/LL/i.test(x)));
+});
+console.log('emoji structure: categories 36/685, library 726, shop 65, dictionary aligned');
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);

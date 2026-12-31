@@ -20,8 +20,11 @@ repository: `hablemos-es` (not yet created); nothing has been uploaded.
   gustar from level 8, negation, porque/pero, ir a + infinitive, modals.
 - **17 A1 readings** with 3 comprehension questions each, vocabulary and
   grammar in English, prepositions and rule-based production feedback.
-- **36 A1 tips** for English speakers, **132 library words** with article,
-  gender and English gloss, shop/avatar cosmetics, missions.
+- **47 A1 tips** for English speakers (including biblioteca ≠ librería),
+  full emoji structure from Parlem translated: **36 categories / 685
+  entries**, **726 library words** with article, gender, plural and English
+  gloss, **65 shop packs** and a **1,365-word emoji dictionary** aligned
+  with the library, plus shop/avatar cosmetics and missions.
 - Voice: es-ES texto-to-speech at initial rate **0.90**, to be levelled by ear.
   “Say it” speech recognition in es-ES where the browser supports it, with
   alternatives and tolerances for English speakers (accents in A1, b/v,
@@ -70,4 +73,6 @@ node tools/auditoria-idioma.js --root .
 
 Phase 1 audit: 33 A1 levels, 825 simulated sentences, 25 unique per level,
 English gloss on every A1 sentence, emoji ceiling 5, survival exact,
-tests green. See test output for distinct-sentence and grammar counts.
+categories 36/685, library 726, shop 65 packs, dictionary aligned,
+tests green. Note: in Parlem the library holds 726 entries and the
+categories file 685; both totals are kept here. See test output for distinct-sentence and grammar counts.

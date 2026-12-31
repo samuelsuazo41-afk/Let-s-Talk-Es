@@ -1,0 +1,404 @@
+{
+  "agenda": [
+    "la agenda",
+    "f",
+    "las agendas",
+    "the agenda"
+  ],
+  "agent d'IA": [
+    "el agente de IA",
+    "m",
+    "los agentes de IA",
+    "the AI agent"
+  ],
+  "aigua": [
+    "el agua",
+    "f",
+    "las aguas",
+    "the water"
+  ],
+  "alimentació": [
+    "la alimentación",
+    "f",
+    "las alimentaciones",
+    "the nutrition"
+  ],
+  "aplicació": [
+    "la aplicación",
+    "f",
+    "las aplicaciones",
+    "the app"
+  ],
+  "automatització": [
+    "la automatización",
+    "f",
+    "las automatizaciones",
+    "the automation"
+  ],
+  "banc": [
+    "el banco",
+    "m",
+    "los bancos",
+    "the bank"
+  ],
+  "barri": [
+    "el barrio",
+    "m",
+    "los barrios",
+    "the neighborhood"
+  ],
+  "cervell": [
+    "el cerebro",
+    "m",
+    "los cerebros",
+    "the brain"
+  ],
+  "ciutat": [
+    "la ciudad",
+    "f",
+    "las ciudades",
+    "the city"
+  ],
+  "client": [
+    "el cliente",
+    "m",
+    "los clientes",
+    "the client"
+  ],
+  "clima": [
+    "el clima",
+    "m",
+    "los climas",
+    "the climate"
+  ],
+  "concentració": [
+    "la concentración",
+    "f",
+    "las concentraciones",
+    "the concentration"
+  ],
+  "conferència": [
+    "la conferencia",
+    "f",
+    "las conferencias",
+    "the conference"
+  ],
+  "contrasenya": [
+    "la contraseña",
+    "f",
+    "las contraseñas",
+    "the password"
+  ],
+  "convivència": [
+    "la convivencia",
+    "f",
+    "las convivencias",
+    "the coexistence"
+  ],
+  "correu": [
+    "el correo",
+    "m",
+    "los correos",
+    "the email"
+  ],
+  "cultura": [
+    "la cultura",
+    "f",
+    "las culturas",
+    "the culture"
+  ],
+  "dades": [
+    "el dato",
+    "m",
+    "los datos",
+    "the data"
+  ],
+  "decisió": [
+    "la decisión",
+    "f",
+    "las decisiones",
+    "the decision"
+  ],
+  "descans": [
+    "el descanso",
+    "m",
+    "los descansos",
+    "the rest"
+  ],
+  "director general": [
+    "el director general",
+    "m",
+    "los directores generales",
+    "the managing director"
+  ],
+  "directora": [
+    "la directora",
+    "f",
+    "las directoras",
+    "the female director"
+  ],
+  "empresa": [
+    "la empresa",
+    "f",
+    "las empresas",
+    "the company"
+  ],
+  "energia": [
+    "la energía",
+    "f",
+    "las energías",
+    "the energy"
+  ],
+  "equip": [
+    "el equipo",
+    "m",
+    "los equipos",
+    "the team"
+  ],
+  "espai": [
+    "el espacio",
+    "m",
+    "los espacios",
+    "the space"
+  ],
+  "estalvi": [
+    "el ahorro",
+    "m",
+    "los ahorros",
+    "the savings"
+  ],
+  "estratègia": [
+    "la estrategia",
+    "f",
+    "las estrategias",
+    "the strategy"
+  ],
+  "estrès": [
+    "el estrés",
+    "m",
+    "los estreses",
+    "the stress"
+  ],
+  "exercici": [
+    "el ejercicio",
+    "m",
+    "los ejercicios",
+    "the exercise"
+  ],
+  "experiment": [
+    "el experimento",
+    "m",
+    "los experimentos",
+    "the experiment"
+  ],
+  "factura": [
+    "la factura",
+    "f",
+    "las facturas",
+    "the invoice"
+  ],
+  "feina": [
+    "el trabajo",
+    "m",
+    "los trabajos",
+    "the job"
+  ],
+  "hipòtesi": [
+    "la hipótesis",
+    "f",
+    "las hipótesis",
+    "the hypothesis"
+  ],
+  "hotel": [
+    "el hotel",
+    "m",
+    "los hoteles",
+    "the hotel"
+  ],
+  "hàbit": [
+    "el hábito",
+    "m",
+    "los hábitos",
+    "the habit"
+  ],
+  "institució": [
+    "la institución",
+    "f",
+    "las instituciones",
+    "the institution"
+  ],
+  "intel·ligència artificial": [
+    "la inteligencia artificial",
+    "f",
+    "las inteligencias artificiales",
+    "the artificial intelligence"
+  ],
+  "inversió": [
+    "la inversión",
+    "f",
+    "las inversiones",
+    "the investment"
+  ],
+  "llengua": [
+    "la lengua",
+    "f",
+    "las lenguas",
+    "the language"
+  ],
+  "lloguer": [
+    "el alquiler",
+    "m",
+    "los alquileres",
+    "the rent"
+  ],
+  "maleta": [
+    "la maleta",
+    "f",
+    "las maletas",
+    "the suitcase"
+  ],
+  "mapa": [
+    "el mapa",
+    "m",
+    "los mapas",
+    "the map"
+  ],
+  "ment": [
+    "la mente",
+    "f",
+    "las mentes",
+    "the mind"
+  ],
+  "mercat": [
+    "el mercado",
+    "m",
+    "los mercados",
+    "the market"
+  ],
+  "migració": [
+    "la migración",
+    "f",
+    "las migraciones",
+    "the migration"
+  ],
+  "natura": [
+    "la naturaleza",
+    "f",
+    "las naturalezas",
+    "the nature"
+  ],
+  "notícia": [
+    "la noticia",
+    "f",
+    "las noticias",
+    "the news"
+  ],
+  "objectiu": [
+    "el objetivo",
+    "m",
+    "los objetivos",
+    "the goal"
+  ],
+  "ordinador": [
+    "el ordenador",
+    "m",
+    "los ordenadores",
+    "the computer"
+  ],
+  "planeta": [
+    "el planeta",
+    "m",
+    "los planetas",
+    "the planet"
+  ],
+  "pressupost": [
+    "el presupuesto",
+    "m",
+    "los presupuestos",
+    "the budget"
+  ],
+  "preu": [
+    "el precio",
+    "m",
+    "los precios",
+    "the price"
+  ],
+  "privadesa": [
+    "la privacidad",
+    "f",
+    "las privacidades",
+    "the privacy"
+  ],
+  "projecte": [
+    "el proyecto",
+    "m",
+    "los proyectos",
+    "the project"
+  ],
+  "resultat": [
+    "el resultado",
+    "m",
+    "los resultados",
+    "the result"
+  ],
+  "reunió": [
+    "la reunión",
+    "f",
+    "las reuniones",
+    "the meeting"
+  ],
+  "salut": [
+    "la salud",
+    "f",
+    "las saludes",
+    "the health"
+  ],
+  "son": [
+    "el sueño",
+    "m",
+    "los sueños",
+    "the sleep"
+  ],
+  "sou": [
+    "el sueldo",
+    "m",
+    "los sueldos",
+    "the salary"
+  ],
+  "targeta": [
+    "la tarjeta",
+    "f",
+    "las tarjetas",
+    "the card"
+  ],
+  "tren": [
+    "el tren",
+    "m",
+    "los trenes",
+    "the train"
+  ],
+  "veïns": [
+    "el vecino",
+    "m",
+    "los vecinos",
+    "the neighbor"
+  ],
+  "vol": [
+    "el vuelo",
+    "m",
+    "los vuelos",
+    "the flight"
+  ],
+  "vot": [
+    "el voto",
+    "m",
+    "los votos",
+    "the vote"
+  ],
+  "xarxa": [
+    "la red",
+    "f",
+    "las redes",
+    "the network"
+  ]
+}

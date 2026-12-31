@@ -1,178 +1,6875 @@
 [
  {
-  "id": "empresa",
-  "nombre": "Empresa",
-  "glosa_puente": "Business",
-  "emoji": "👥",
-  "precio": 50,
-  "pack": "empresa"
- },
- {
-  "id": "dinero",
-  "nombre": "Dinero",
-  "glosa_puente": "Money",
-  "emoji": "💰",
-  "precio": 60,
-  "pack": "dinero"
- },
- {
-  "id": "tecnologia_ia",
-  "nombre": "Tecnología e IA",
-  "glosa_puente": "Technology and AI",
-  "emoji": "🤖",
-  "precio": 70,
-  "pack": "tecnologia_ia"
- },
- {
-  "id": "ciencia",
-  "nombre": "Ciencia",
-  "glosa_puente": "Science",
-  "emoji": "🔬",
-  "precio": 80,
-  "pack": "ciencia"
- },
- {
-  "id": "cultura",
-  "nombre": "Cultura",
-  "glosa_puente": "Culture",
-  "emoji": "📚",
-  "precio": 90,
-  "pack": "cultura"
- },
- {
-  "id": "sociedad",
-  "nombre": "Sociedad",
-  "glosa_puente": "Society",
-  "emoji": "🏘️",
-  "precio": 100,
-  "pack": "sociedad"
- },
- {
-  "id": "deporte",
-  "nombre": "Deporte",
-  "glosa_puente": "Sport",
-  "emoji": "⚽",
-  "precio": 110,
-  "pack": "deporte"
- },
- {
-  "id": "viaje",
-  "nombre": "Viaje",
-  "glosa_puente": "Travel",
-  "emoji": "🚆",
+  "id": "pack_personas_base",
+  "nombre": "Personas base",
+  "glosa_puente": "People basics",
+  "descripcion": "7 personas básicas sin tono de piel",
+  "descripcion_en": "7 basic people with no skin tone",
   "precio": 120,
-  "pack": "viaje"
+  "emoji": "👨‍👩‍👧",
+  "pack": "pack_personas_base",
+  "emojis": [
+   {
+    "emoji": "👨",
+    "es": "el hombre",
+    "nombre": "el hombre",
+    "glosa_puente": "man",
+    "genero": "m",
+    "plural": "los hombres",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👩",
+    "es": "la mujer",
+    "nombre": "la mujer",
+    "glosa_puente": "woman",
+    "genero": "f",
+    "plural": "las mujeres",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👦",
+    "es": "el niño",
+    "nombre": "el niño",
+    "glosa_puente": "boy",
+    "genero": "m",
+    "plural": "los niños",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👧",
+    "es": "la niña",
+    "nombre": "la niña",
+    "glosa_puente": "girl",
+    "genero": "f",
+    "plural": "las niñas",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👴",
+    "es": "el abuelo",
+    "nombre": "el abuelo",
+    "glosa_puente": "grandfather",
+    "genero": "m",
+    "plural": "los abuelos",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👵",
+    "es": "la abuela",
+    "nombre": "la abuela",
+    "glosa_puente": "grandmother",
+    "genero": "f",
+    "plural": "las abuelas",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👶",
+    "es": "el bebé",
+    "nombre": "el bebé",
+    "glosa_puente": "baby",
+    "genero": "m",
+    "plural": "los bebés",
+    "categoria": "persona"
+   }
+  ]
  },
  {
-  "id": "bienestar",
-  "nombre": "Bienestar",
-  "glosa_puente": "Wellbeing",
-  "emoji": "😴",
-  "precio": 130,
-  "pack": "bienestar"
+  "id": "pack_personas_piel_clara",
+  "nombre": "Personas piel clara",
+  "glosa_puente": "Light skin people",
+  "descripcion": "Cosmético: mismas personas con tono de piel claro. No desbloquea palabra nueva.",
+  "descripcion_en": "Cosmetic: same people, light skin tone. Unlocks no new word.",
+  "precio": 100,
+  "emoji": "👨🏻",
+  "pack": "pack_personas_piel_clara",
+  "emojis": [
+   {
+    "emoji": "👨🏻",
+    "es": "el hombre de piel clara",
+    "nombre": "el hombre de piel clara",
+    "glosa_puente": "man with light skin",
+    "genero": "m",
+    "plural": "los hombres de piel clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👩🏻",
+    "es": "la mujer de piel clara",
+    "nombre": "la mujer de piel clara",
+    "glosa_puente": "woman with light skin",
+    "genero": "f",
+    "plural": "las mujeres de piel clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👦🏻",
+    "es": "el niño de piel clara",
+    "nombre": "el niño de piel clara",
+    "glosa_puente": "boy with light skin",
+    "genero": "m",
+    "plural": "los niños de piel clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👧🏻",
+    "es": "la niña de piel clara",
+    "nombre": "la niña de piel clara",
+    "glosa_puente": "girl with light skin",
+    "genero": "f",
+    "plural": "las niñas de piel clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👴🏻",
+    "es": "el abuelo de piel clara",
+    "nombre": "el abuelo de piel clara",
+    "glosa_puente": "grandfather with light skin",
+    "genero": "m",
+    "plural": "los abuelos de piel clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👵🏻",
+    "es": "la abuela de piel clara",
+    "nombre": "la abuela de piel clara",
+    "glosa_puente": "grandmother with light skin",
+    "genero": "f",
+    "plural": "las abuelas de piel clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👶🏻",
+    "es": "el bebé de piel clara",
+    "nombre": "el bebé de piel clara",
+    "glosa_puente": "baby with light skin",
+    "genero": "m",
+    "plural": "los bebés de piel clara",
+    "categoria": "persona"
+   }
+  ]
  },
  {
-  "id": "salud",
-  "nombre": "Salud",
-  "glosa_puente": "Health",
-  "emoji": "🏥",
-  "precio": 140,
-  "pack": "salud"
+  "id": "pack_personas_piel_clara_media",
+  "nombre": "Personas piel clara media",
+  "glosa_puente": "Medium-light skin people",
+  "descripcion": "Cosmético: mismas personas con tono de piel claro medio. No desbloquea palabra nueva.",
+  "descripcion_en": "Cosmetic: same people, medium-light skin tone. Unlocks no new word.",
+  "precio": 100,
+  "emoji": "👨🏼",
+  "pack": "pack_personas_piel_clara_media",
+  "emojis": [
+   {
+    "emoji": "👨🏼",
+    "es": "el hombre de piel medio clara",
+    "nombre": "el hombre de piel medio clara",
+    "glosa_puente": "man with medium-light skin",
+    "genero": "m",
+    "plural": "los hombres de piel medio clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👩🏼",
+    "es": "la mujer de piel medio clara",
+    "nombre": "la mujer de piel medio clara",
+    "glosa_puente": "woman with medium-light skin",
+    "genero": "f",
+    "plural": "las mujeres de piel medio clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👦🏼",
+    "es": "el niño de piel medio clara",
+    "nombre": "el niño de piel medio clara",
+    "glosa_puente": "boy with medium-light skin",
+    "genero": "m",
+    "plural": "los niños de piel medio clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👧🏼",
+    "es": "la niña de piel medio clara",
+    "nombre": "la niña de piel medio clara",
+    "glosa_puente": "girl with medium-light skin",
+    "genero": "f",
+    "plural": "las niñas de piel medio clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👴🏼",
+    "es": "el abuelo de piel medio clara",
+    "nombre": "el abuelo de piel medio clara",
+    "glosa_puente": "grandfather with medium-light skin",
+    "genero": "m",
+    "plural": "los abuelos de piel medio clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👵🏼",
+    "es": "la abuela de piel medio clara",
+    "nombre": "la abuela de piel medio clara",
+    "glosa_puente": "grandmother with medium-light skin",
+    "genero": "f",
+    "plural": "las abuelas de piel medio clara",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👶🏼",
+    "es": "el bebé de piel medio clara",
+    "nombre": "el bebé de piel medio clara",
+    "glosa_puente": "baby with medium-light skin",
+    "genero": "m",
+    "plural": "los bebés de piel medio clara",
+    "categoria": "persona"
+   }
+  ]
  },
  {
-  "id": "planeta",
-  "nombre": "Planeta",
-  "glosa_puente": "Planet",
-  "emoji": "🌍",
-  "precio": 150,
-  "pack": "planeta"
+  "id": "pack_personas_piel_media",
+  "nombre": "Personas piel media",
+  "glosa_puente": "Medium skin people",
+  "descripcion": "Cosmético: mismas personas con tono de piel medio. No desbloquea palabra nueva.",
+  "descripcion_en": "Cosmetic: same people, medium skin tone. Unlocks no new word.",
+  "precio": 100,
+  "emoji": "👨🏽",
+  "pack": "pack_personas_piel_media",
+  "emojis": [
+   {
+    "emoji": "👨🏽",
+    "es": "el hombre de piel media",
+    "nombre": "el hombre de piel media",
+    "glosa_puente": "man with medium skin",
+    "genero": "m",
+    "plural": "los hombres de piel media",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👩🏽",
+    "es": "la mujer de piel media",
+    "nombre": "la mujer de piel media",
+    "glosa_puente": "woman with medium skin",
+    "genero": "f",
+    "plural": "las mujeres de piel media",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👦🏽",
+    "es": "el niño de piel media",
+    "nombre": "el niño de piel media",
+    "glosa_puente": "boy with medium skin",
+    "genero": "m",
+    "plural": "los niños de piel media",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👧🏽",
+    "es": "la niña de piel media",
+    "nombre": "la niña de piel media",
+    "glosa_puente": "girl with medium skin",
+    "genero": "f",
+    "plural": "las niñas de piel media",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👴🏽",
+    "es": "el abuelo de piel media",
+    "nombre": "el abuelo de piel media",
+    "glosa_puente": "grandfather with medium skin",
+    "genero": "m",
+    "plural": "los abuelos de piel media",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👵🏽",
+    "es": "la abuela de piel media",
+    "nombre": "la abuela de piel media",
+    "glosa_puente": "grandmother with medium skin",
+    "genero": "f",
+    "plural": "las abuelas de piel media",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👶🏽",
+    "es": "el bebé de piel media",
+    "nombre": "el bebé de piel media",
+    "glosa_puente": "baby with medium skin",
+    "genero": "m",
+    "plural": "los bebés de piel media",
+    "categoria": "persona"
+   }
+  ]
  },
  {
-  "id": "educacion",
-  "nombre": "Educación",
-  "glosa_puente": "Education",
-  "emoji": "🇪🇸",
-  "precio": 160,
-  "pack": "educacion"
+  "id": "pack_personas_piel_oscura",
+  "nombre": "Personas piel oscura",
+  "glosa_puente": "Dark skin people",
+  "descripcion": "Cosmético: mismas personas con tono de piel oscuro. No desbloquea palabra nueva.",
+  "descripcion_en": "Cosmetic: same people, dark skin tone. Unlocks no new word.",
+  "precio": 100,
+  "emoji": "👨🏾",
+  "pack": "pack_personas_piel_oscura",
+  "emojis": [
+   {
+    "emoji": "👨🏾",
+    "es": "el hombre de piel oscura",
+    "nombre": "el hombre de piel oscura",
+    "glosa_puente": "man with dark skin",
+    "genero": "m",
+    "plural": "los hombres de piel oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👩🏾",
+    "es": "la mujer de piel oscura",
+    "nombre": "la mujer de piel oscura",
+    "glosa_puente": "woman with dark skin",
+    "genero": "f",
+    "plural": "las mujeres de piel oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👦🏾",
+    "es": "el niño de piel oscura",
+    "nombre": "el niño de piel oscura",
+    "glosa_puente": "boy with dark skin",
+    "genero": "m",
+    "plural": "los niños de piel oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👧🏾",
+    "es": "la niña de piel oscura",
+    "nombre": "la niña de piel oscura",
+    "glosa_puente": "girl with dark skin",
+    "genero": "f",
+    "plural": "las niñas de piel oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👴🏾",
+    "es": "el abuelo de piel oscura",
+    "nombre": "el abuelo de piel oscura",
+    "glosa_puente": "grandfather with dark skin",
+    "genero": "m",
+    "plural": "los abuelos de piel oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👵🏾",
+    "es": "la abuela de piel oscura",
+    "nombre": "la abuela de piel oscura",
+    "glosa_puente": "grandmother with dark skin",
+    "genero": "f",
+    "plural": "las abuelas de piel oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👶🏾",
+    "es": "el bebé de piel oscura",
+    "nombre": "el bebé de piel oscura",
+    "glosa_puente": "baby with dark skin",
+    "genero": "m",
+    "plural": "los bebés de piel oscura",
+    "categoria": "persona"
+   }
+  ]
  },
  {
-  "id": "etica_ia",
-  "nombre": "Ética e IA",
-  "glosa_puente": "Ethics and AI",
-  "emoji": "🤖",
-  "precio": 170,
-  "pack": "etica_ia"
+  "id": "pack_personas_piel_muy_oscura",
+  "nombre": "Personas piel muy oscura",
+  "glosa_puente": "Very dark skin people",
+  "descripcion": "Cosmético: mismas personas con tono de piel muy oscuro. No desbloquea palabra nueva.",
+  "descripcion_en": "Cosmetic: same people, very dark skin tone. Unlocks no new word.",
+  "precio": 100,
+  "emoji": "👨🏿",
+  "pack": "pack_personas_piel_muy_oscura",
+  "emojis": [
+   {
+    "emoji": "👨🏿",
+    "es": "el hombre de piel muy oscura",
+    "nombre": "el hombre de piel muy oscura",
+    "glosa_puente": "man with very dark skin",
+    "genero": "m",
+    "plural": "los hombres de piel muy oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👩🏿",
+    "es": "la mujer de piel muy oscura",
+    "nombre": "la mujer de piel muy oscura",
+    "glosa_puente": "woman with very dark skin",
+    "genero": "f",
+    "plural": "las mujeres de piel muy oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👦🏿",
+    "es": "el niño de piel muy oscura",
+    "nombre": "el niño de piel muy oscura",
+    "glosa_puente": "boy with very dark skin",
+    "genero": "m",
+    "plural": "los niños de piel muy oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👧🏿",
+    "es": "la niña de piel muy oscura",
+    "nombre": "la niña de piel muy oscura",
+    "glosa_puente": "girl with very dark skin",
+    "genero": "f",
+    "plural": "las niñas de piel muy oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👴🏿",
+    "es": "el abuelo de piel muy oscura",
+    "nombre": "el abuelo de piel muy oscura",
+    "glosa_puente": "grandfather with very dark skin",
+    "genero": "m",
+    "plural": "los abuelos de piel muy oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👵🏿",
+    "es": "la abuela de piel muy oscura",
+    "nombre": "la abuela de piel muy oscura",
+    "glosa_puente": "grandmother with very dark skin",
+    "genero": "f",
+    "plural": "las abuelas de piel muy oscura",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👶🏿",
+    "es": "el bebé de piel muy oscura",
+    "nombre": "el bebé de piel muy oscura",
+    "glosa_puente": "baby with very dark skin",
+    "genero": "m",
+    "plural": "los bebés de piel muy oscura",
+    "categoria": "persona"
+   }
+  ]
  },
  {
-  "id": "ciudad",
-  "nombre": "Ciudad",
-  "glosa_puente": "City",
-  "emoji": "🏙️",
+  "id": "pack_sanidad",
+  "nombre": "Sanidad y rescate",
+  "glosa_puente": "Health and rescue",
+  "descripcion": "Médicos, bomberos y jueces",
+  "descripcion_en": "Doctors, firefighters and judges",
   "precio": 180,
-  "pack": "ciudad"
+  "emoji": "👨‍⚕️",
+  "pack": "pack_sanidad",
+  "emojis": [
+   {
+    "emoji": "👨‍⚕️",
+    "es": "el médico",
+    "nombre": "el médico",
+    "glosa_puente": "doctor",
+    "genero": "m",
+    "plural": "los médicos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍⚕️",
+    "es": "la médica",
+    "nombre": "la médica",
+    "glosa_puente": "female doctor",
+    "genero": "f",
+    "plural": "las médicas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🚒",
+    "es": "el bombero",
+    "nombre": "el bombero",
+    "glosa_puente": "firefighter",
+    "genero": "m",
+    "plural": "los bomberos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🚒",
+    "es": "la bombera",
+    "nombre": "la bombera",
+    "glosa_puente": "female firefighter",
+    "genero": "f",
+    "plural": "las bomberas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍⚖️",
+    "es": "el juez",
+    "nombre": "el juez",
+    "glosa_puente": "judge",
+    "genero": "m",
+    "plural": "los jueces",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍⚖️",
+    "es": "la jueza",
+    "nombre": "la jueza",
+    "glosa_puente": "female judge",
+    "genero": "f",
+    "plural": "las juezas",
+    "categoria": "profesion"
+   }
+  ]
  },
  {
-  "id": "gastronomia",
-  "nombre": "Gastronomía",
-  "glosa_puente": "Food",
-  "emoji": "🥖",
-  "precio": 190,
-  "pack": "gastronomia"
+  "id": "pack_educacion",
+  "nombre": "Educación y ciencia",
+  "glosa_puente": "Education and science",
+  "descripcion": "Profesores, científicos e informáticos",
+  "descripcion_en": "Teachers, scientists and computer scientists",
+  "precio": 180,
+  "emoji": "👨‍🏫",
+  "pack": "pack_educacion",
+  "emojis": [
+   {
+    "emoji": "👨‍🏫",
+    "es": "el profesor",
+    "nombre": "el profesor",
+    "glosa_puente": "teacher",
+    "genero": "m",
+    "plural": "los profesores",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🏫",
+    "es": "la profesora",
+    "nombre": "la profesora",
+    "glosa_puente": "female teacher",
+    "genero": "f",
+    "plural": "las profesoras",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🔬",
+    "es": "el científico",
+    "nombre": "el científico",
+    "glosa_puente": "scientist",
+    "genero": "m",
+    "plural": "los científicos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🔬",
+    "es": "la científica",
+    "nombre": "la científica",
+    "glosa_puente": "female scientist",
+    "genero": "f",
+    "plural": "las científicas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍💻",
+    "es": "el informático",
+    "nombre": "el informático",
+    "glosa_puente": "IT specialist",
+    "genero": "m",
+    "plural": "los informáticos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍💻",
+    "es": "la informática",
+    "nombre": "la informática",
+    "glosa_puente": "female IT specialist",
+    "genero": "f",
+    "plural": "las informáticas",
+    "categoria": "profesion"
+   }
+  ]
  },
  {
-  "id": "musica",
+  "id": "pack_oficios",
+  "nombre": "Oficios de lujo",
+  "glosa_puente": "Top jobs",
+  "descripcion": "Chefs estrella, directores, abogados y diseñadores",
+  "descripcion_en": "Star chefs, CEOs, lawyers and designers",
+  "precio": 180,
+  "emoji": "💎",
+  "pack": "pack_oficios",
+  "emojis": [
+   {
+    "emoji": "👨‍🍳",
+    "es": "la chef estrella",
+    "nombre": "la chef estrella",
+    "glosa_puente": "star chef",
+    "genero": "f",
+    "plural": "las chefs estrella",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🍳",
+    "es": "la chef estrella",
+    "nombre": "la chef estrella",
+    "glosa_puente": "star chef",
+    "genero": "f",
+    "plural": "las chefs estrella",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍💼",
+    "es": "el director general",
+    "nombre": "el director general",
+    "glosa_puente": "the managing director",
+    "genero": "m",
+    "plural": "los directores generales",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍💼",
+    "es": "la directora general",
+    "nombre": "la directora general",
+    "glosa_puente": "general manager",
+    "genero": "f",
+    "plural": "las directoras generales",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍⚖️",
+    "es": "el abogado",
+    "nombre": "el abogado",
+    "glosa_puente": "lawyer",
+    "genero": "m",
+    "plural": "los abogados",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍⚖️",
+    "es": "la abogada",
+    "nombre": "la abogada",
+    "glosa_puente": "lawyer",
+    "genero": "f",
+    "plural": "las abogadas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🎨",
+    "es": "el diseñador de moda",
+    "nombre": "el diseñador de moda",
+    "glosa_puente": "fashion designer",
+    "genero": "m",
+    "plural": "los diseñadores de moda",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🎨",
+    "es": "la diseñadora de moda",
+    "nombre": "la diseñadora de moda",
+    "glosa_puente": "fashion designer",
+    "genero": "f",
+    "plural": "las diseñadoras de moda",
+    "categoria": "profesion"
+   }
+  ]
+ },
+ {
+  "id": "pack_creativos",
+  "nombre": "Creativos y arte",
+  "glosa_puente": "Creatives and art",
+  "descripcion": "Artistas, cantantes y empresarios",
+  "descripcion_en": "Artists, singers and businesspeople",
+  "precio": 180,
+  "emoji": "👨‍🎨",
+  "pack": "pack_creativos",
+  "emojis": [
+   {
+    "emoji": "👨‍🎨",
+    "es": "el artista",
+    "nombre": "el artista",
+    "glosa_puente": "artist",
+    "genero": "m",
+    "plural": "los artistas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🎨",
+    "es": "el artista",
+    "nombre": "el artista",
+    "glosa_puente": "artist",
+    "genero": "m",
+    "plural": "los artistas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🎤",
+    "es": "el cantante",
+    "nombre": "el cantante",
+    "glosa_puente": "singer",
+    "genero": "m",
+    "plural": "los cantantes",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🎤",
+    "es": "el cantante",
+    "nombre": "el cantante",
+    "glosa_puente": "singer",
+    "genero": "m",
+    "plural": "los cantantes",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍💼",
+    "es": "el empresario",
+    "nombre": "el empresario",
+    "glosa_puente": "businessman",
+    "genero": "m",
+    "plural": "los empresarios",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍💼",
+    "es": "la empresaria",
+    "nombre": "la empresaria",
+    "glosa_puente": "businesswoman",
+    "genero": "f",
+    "plural": "las empresarias",
+    "categoria": "profesion"
+   }
+  ]
+ },
+ {
+  "id": "pack_viaje",
+  "nombre": "Viaje y espacio",
+  "glosa_puente": "Travel and space",
+  "descripcion": "Pilotos y astronautas",
+  "descripcion_en": "Pilots and astronauts",
+  "precio": 180,
+  "emoji": "👨‍🚀",
+  "pack": "pack_viaje",
+  "emojis": [
+   {
+    "emoji": "👨‍✈️",
+    "es": "el piloto",
+    "nombre": "el piloto",
+    "glosa_puente": "pilot",
+    "genero": "m",
+    "plural": "los pilotos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍✈️",
+    "es": "la piloto",
+    "nombre": "la piloto",
+    "glosa_puente": "female pilot",
+    "genero": "f",
+    "plural": "las pilotos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🚀",
+    "es": "el astronauta",
+    "nombre": "el astronauta",
+    "glosa_puente": "astronaut",
+    "genero": "m",
+    "plural": "los astronautas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🚀",
+    "es": "el astronauta",
+    "nombre": "el astronauta",
+    "glosa_puente": "astronaut",
+    "genero": "m",
+    "plural": "los astronautas",
+    "categoria": "profesion"
+   }
+  ]
+ },
+ {
+  "id": "pack_mascotas",
+  "nombre": "Mascotas",
+  "glosa_puente": "Pets",
+  "descripcion": "Perro, gato, hámster y más",
+  "descripcion_en": "Dog, cat, hamster and more",
+  "precio": 180,
+  "emoji": "🐶",
+  "pack": "pack_mascotas",
+  "emojis": [
+   {
+    "emoji": "🐶",
+    "es": "el perro",
+    "nombre": "el perro",
+    "glosa_puente": "dog",
+    "genero": "m",
+    "plural": "los perros",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐱",
+    "es": "el gato",
+    "nombre": "el gato",
+    "glosa_puente": "cat",
+    "genero": "m",
+    "plural": "los gatos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐭",
+    "es": "el ratón",
+    "nombre": "el ratón",
+    "glosa_puente": "the mouse",
+    "genero": "m",
+    "plural": "los ratones",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐹",
+    "es": "el hámster",
+    "nombre": "el hámster",
+    "glosa_puente": "hamster",
+    "genero": "m",
+    "plural": "los hámsteres",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐰",
+    "es": "el conejo",
+    "nombre": "el conejo",
+    "glosa_puente": "rabbit",
+    "genero": "m",
+    "plural": "los conejos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦊",
+    "es": "el zorro",
+    "nombre": "el zorro",
+    "glosa_puente": "fox",
+    "genero": "m",
+    "plural": "los zorros",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐻",
+    "es": "el oso",
+    "nombre": "el oso",
+    "glosa_puente": "bear",
+    "genero": "m",
+    "plural": "los osos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐼",
+    "es": "el panda",
+    "nombre": "el panda",
+    "glosa_puente": "panda",
+    "genero": "m",
+    "plural": "los pandas",
+    "categoria": "animal"
+   }
+  ]
+ },
+ {
+  "id": "pack_granja",
+  "nombre": "Granja",
+  "glosa_puente": "Farm",
+  "descripcion": "Animales de granja",
+  "descripcion_en": "Farm animals",
+  "precio": 180,
+  "emoji": "🐮",
+  "pack": "pack_granja",
+  "emojis": [
+   {
+    "emoji": "🐨",
+    "es": "el koala",
+    "nombre": "el koala",
+    "glosa_puente": "koala",
+    "genero": "m",
+    "plural": "los koalas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐯",
+    "es": "el tigre",
+    "nombre": "el tigre",
+    "glosa_puente": "tiger",
+    "genero": "m",
+    "plural": "los tigres",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦁",
+    "es": "el león",
+    "nombre": "el león",
+    "glosa_puente": "lion",
+    "genero": "m",
+    "plural": "los leones",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐮",
+    "es": "la vaca",
+    "nombre": "la vaca",
+    "glosa_puente": "cow",
+    "genero": "f",
+    "plural": "las vacas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐷",
+    "es": "el cerdo",
+    "nombre": "el cerdo",
+    "glosa_puente": "pig",
+    "genero": "m",
+    "plural": "los cerdos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐽",
+    "es": "el hocico de cerdo",
+    "nombre": "el hocico de cerdo",
+    "glosa_puente": "pig snout",
+    "genero": "m",
+    "plural": "los hocicos de cerdo",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐸",
+    "es": "la rana",
+    "nombre": "la rana",
+    "glosa_puente": "frog",
+    "genero": "f",
+    "plural": "las ranas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐵",
+    "es": "el mono",
+    "nombre": "el mono",
+    "glosa_puente": "monkey",
+    "genero": "m",
+    "plural": "los monos",
+    "categoria": "animal"
+   }
+  ]
+ },
+ {
+  "id": "pack_aves",
+  "nombre": "Aves",
+  "glosa_puente": "Birds",
+  "descripcion": "Pájaros, pingüinos y rapaces",
+  "descripcion_en": "Birds, penguins and birds of prey",
+  "precio": 180,
+  "emoji": "🐔",
+  "pack": "pack_aves",
+  "emojis": [
+   {
+    "emoji": "🐔",
+    "es": "la gallina",
+    "nombre": "la gallina",
+    "glosa_puente": "hen",
+    "genero": "f",
+    "plural": "las gallinas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐧",
+    "es": "el pingüino",
+    "nombre": "el pingüino",
+    "glosa_puente": "penguin",
+    "genero": "m",
+    "plural": "los pingüinos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐦",
+    "es": "el pájaro",
+    "nombre": "el pájaro",
+    "glosa_puente": "bird",
+    "genero": "m",
+    "plural": "los pájaros",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐤",
+    "es": "el pollito",
+    "nombre": "el pollito",
+    "glosa_puente": "chick",
+    "genero": "m",
+    "plural": "los pollitos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦆",
+    "es": "el pato",
+    "nombre": "el pato",
+    "glosa_puente": "duck",
+    "genero": "m",
+    "plural": "los patos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦅",
+    "es": "el águila",
+    "nombre": "el águila",
+    "glosa_puente": "eagle",
+    "genero": "f",
+    "plural": "las águilas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦉",
+    "es": "la lechuza",
+    "nombre": "la lechuza",
+    "glosa_puente": "barn owl",
+    "genero": "f",
+    "plural": "las lechuzas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦇",
+    "es": "el murciélago",
+    "nombre": "el murciélago",
+    "glosa_puente": "bat",
+    "genero": "m",
+    "plural": "los murciélagos",
+    "categoria": "animal"
+   }
+  ]
+ },
+ {
+  "id": "pack_salvajes",
+  "nombre": "Animales salvajes",
+  "glosa_puente": "Wild animals",
+  "descripcion": "Lobo, caballo, insectos y más",
+  "descripcion_en": "Wolf, horse, insects and more",
+  "precio": 180,
+  "emoji": "🐺",
+  "pack": "pack_salvajes",
+  "emojis": [
+   {
+    "emoji": "🐺",
+    "es": "el lobo",
+    "nombre": "el lobo",
+    "glosa_puente": "wolf",
+    "genero": "m",
+    "plural": "los lobos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐗",
+    "es": "el jabalí",
+    "nombre": "el jabalí",
+    "glosa_puente": "wild boar",
+    "genero": "m",
+    "plural": "los jabalíes",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐴",
+    "es": "el caballo",
+    "nombre": "el caballo",
+    "glosa_puente": "horse",
+    "genero": "m",
+    "plural": "los caballos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦄",
+    "es": "el unicornio",
+    "nombre": "el unicornio",
+    "glosa_puente": "unicorn",
+    "genero": "m",
+    "plural": "los unicornios",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐝",
+    "es": "la abeja",
+    "nombre": "la abeja",
+    "glosa_puente": "bee",
+    "genero": "f",
+    "plural": "las abejas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐛",
+    "es": "el gusano",
+    "nombre": "el gusano",
+    "glosa_puente": "worm",
+    "genero": "m",
+    "plural": "los gusanos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦋",
+    "es": "la mariposa",
+    "nombre": "la mariposa",
+    "glosa_puente": "butterfly",
+    "genero": "f",
+    "plural": "las mariposas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐌",
+    "es": "el caracol",
+    "nombre": "el caracol",
+    "glosa_puente": "snail",
+    "genero": "m",
+    "plural": "los caracoles",
+    "categoria": "animal"
+   }
+  ]
+ },
+ {
+  "id": "pack_marino",
+  "nombre": "Vida marina",
+  "glosa_puente": "Sea life",
+  "descripcion": "Animales marinos",
+  "descripcion_en": "Sea animals",
+  "precio": 250,
+  "emoji": "🐬",
+  "pack": "pack_marino",
+  "emojis": [
+   {
+    "emoji": "🐬",
+    "es": "el delfín",
+    "nombre": "el delfín",
+    "glosa_puente": "dolphin",
+    "genero": "m",
+    "plural": "los delfines",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐳",
+    "es": "la ballena",
+    "nombre": "la ballena",
+    "glosa_puente": "whale",
+    "genero": "f",
+    "plural": "las ballenas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐋",
+    "es": "la ballena azul",
+    "nombre": "la ballena azul",
+    "glosa_puente": "blue whale",
+    "genero": "f",
+    "plural": "las ballenas azules",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦈",
+    "es": "el tiburón",
+    "nombre": "el tiburón",
+    "glosa_puente": "shark",
+    "genero": "m",
+    "plural": "los tiburones",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐙",
+    "es": "el pulpo",
+    "nombre": "el pulpo",
+    "glosa_puente": "octopus",
+    "genero": "m",
+    "plural": "los pulpos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐟",
+    "es": "el pez",
+    "nombre": "el pez",
+    "glosa_puente": "fish",
+    "genero": "m",
+    "plural": "los peces",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐠",
+    "es": "el pez tropical",
+    "nombre": "el pez tropical",
+    "glosa_puente": "tropical fish",
+    "genero": "m",
+    "plural": "los peces tropicales",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐡",
+    "es": "el pez globo",
+    "nombre": "el pez globo",
+    "glosa_puente": "pufferfish",
+    "genero": "m",
+    "plural": "los peces globo",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦐",
+    "es": "la gamba",
+    "nombre": "la gamba",
+    "glosa_puente": "prawn",
+    "genero": "f",
+    "plural": "las gambas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🦞",
+    "es": "la langosta",
+    "nombre": "la langosta",
+    "glosa_puente": "lobster",
+    "genero": "f",
+    "plural": "las langostas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🦀",
+    "es": "el cangrejo",
+    "nombre": "el cangrejo",
+    "glosa_puente": "crab",
+    "genero": "m",
+    "plural": "los cangrejos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐚",
+    "es": "la concha",
+    "nombre": "la concha",
+    "glosa_puente": "the shell",
+    "genero": "f",
+    "plural": "las conchas",
+    "categoria": "objeto"
+   }
+  ]
+ },
+ {
+  "id": "pack_reptiles",
+  "nombre": "Reptiles",
+  "glosa_puente": "Reptiles",
+  "descripcion": "Tortuga, serpiente, cocodrilo",
+  "descripcion_en": "Turtle, snake, crocodile",
+  "precio": 120,
+  "emoji": "🐢",
+  "pack": "pack_reptiles",
+  "emojis": [
+   {
+    "emoji": "🐢",
+    "es": "la tortuga",
+    "nombre": "la tortuga",
+    "glosa_puente": "turtle",
+    "genero": "f",
+    "plural": "las tortugas",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐍",
+    "es": "la serpiente",
+    "nombre": "la serpiente",
+    "glosa_puente": "snake",
+    "genero": "f",
+    "plural": "las serpientes",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🦎",
+    "es": "el lagarto",
+    "nombre": "el lagarto",
+    "glosa_puente": "lizard",
+    "genero": "m",
+    "plural": "los lagartos",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐊",
+    "es": "el cocodrilo",
+    "nombre": "el cocodrilo",
+    "glosa_puente": "crocodile",
+    "genero": "m",
+    "plural": "los cocodrilos",
+    "categoria": "animal"
+   }
+  ]
+ },
+ {
+  "id": "pack_frutas",
+  "nombre": "Frutas y verduras",
+  "glosa_puente": "Fruit and vegetables",
+  "descripcion": "Frutas y verduras frescas",
+  "descripcion_en": "Fresh fruit and vegetables",
+  "precio": 250,
+  "emoji": "🍎",
+  "pack": "pack_frutas",
+  "emojis": [
+   {
+    "emoji": "🍎",
+    "es": "la manzana",
+    "nombre": "la manzana",
+    "glosa_puente": "apple",
+    "genero": "f",
+    "plural": "las manzanas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍐",
+    "es": "la pera",
+    "nombre": "la pera",
+    "glosa_puente": "pear",
+    "genero": "f",
+    "plural": "las peras",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍊",
+    "es": "la naranja",
+    "nombre": "la naranja",
+    "glosa_puente": "orange",
+    "genero": "f",
+    "plural": "las naranjas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍋",
+    "es": "el limón",
+    "nombre": "el limón",
+    "glosa_puente": "lemon",
+    "genero": "m",
+    "plural": "los limones",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍌",
+    "es": "el plátano",
+    "nombre": "el plátano",
+    "glosa_puente": "banana",
+    "genero": "m",
+    "plural": "los plátanos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍉",
+    "es": "la sandía",
+    "nombre": "la sandía",
+    "glosa_puente": "watermelon",
+    "genero": "f",
+    "plural": "las sandías",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍇",
+    "es": "la uva",
+    "nombre": "la uva",
+    "glosa_puente": "grapes",
+    "genero": "f",
+    "plural": "las uvas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍓",
+    "es": "la fresa",
+    "nombre": "la fresa",
+    "glosa_puente": "strawberry",
+    "genero": "f",
+    "plural": "las fresas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍒",
+    "es": "la cereza",
+    "nombre": "la cereza",
+    "glosa_puente": "cherry",
+    "genero": "f",
+    "plural": "las cerezas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍑",
+    "es": "el melocotón",
+    "nombre": "el melocotón",
+    "glosa_puente": "peach",
+    "genero": "m",
+    "plural": "los melocotones",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥭",
+    "es": "el mango",
+    "nombre": "el mango",
+    "glosa_puente": "mango",
+    "genero": "m",
+    "plural": "los mangos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍍",
+    "es": "la piña",
+    "nombre": "la piña",
+    "glosa_puente": "pineapple",
+    "genero": "f",
+    "plural": "las piñas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥥",
+    "es": "el coco",
+    "nombre": "el coco",
+    "glosa_puente": "coconut",
+    "genero": "m",
+    "plural": "los cocos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥝",
+    "es": "el kiwi",
+    "nombre": "el kiwi",
+    "glosa_puente": "kiwi",
+    "genero": "m",
+    "plural": "los kiwis",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍅",
+    "es": "el tomate",
+    "nombre": "el tomate",
+    "glosa_puente": "tomato",
+    "genero": "m",
+    "plural": "los tomates",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍆",
+    "es": "la berenjena",
+    "nombre": "la berenjena",
+    "glosa_puente": "eggplant",
+    "genero": "f",
+    "plural": "las berenjenas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥑",
+    "es": "el aguacate",
+    "nombre": "el aguacate",
+    "glosa_puente": "avocado",
+    "genero": "m",
+    "plural": "los aguacates",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥦",
+    "es": "el brócoli",
+    "nombre": "el brócoli",
+    "glosa_puente": "broccoli",
+    "genero": "m",
+    "plural": "los brócolis",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥬",
+    "es": "la lechuga",
+    "nombre": "la lechuga",
+    "glosa_puente": "lettuce",
+    "genero": "f",
+    "plural": "las lechugas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥒",
+    "es": "el pepino",
+    "nombre": "el pepino",
+    "glosa_puente": "cucumber",
+    "genero": "m",
+    "plural": "los pepinos",
+    "categoria": "comida"
+   }
+  ]
+ },
+ {
+  "id": "pack_pan",
+  "nombre": "Pan y lácteos",
+  "glosa_puente": "Bread and dairy",
+  "descripcion": "Pan, queso, huevos y verduras",
+  "descripcion_en": "Bread, cheese, eggs and vegetables",
+  "precio": 180,
+  "emoji": "🍞",
+  "pack": "pack_pan",
+  "emojis": [
+   {
+    "emoji": "🌶️",
+    "es": "la guindilla",
+    "nombre": "la guindilla",
+    "glosa_puente": "chili pepper",
+    "genero": "f",
+    "plural": "las guindillas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🌽",
+    "es": "el maíz",
+    "nombre": "el maíz",
+    "glosa_puente": "corn",
+    "genero": "m",
+    "plural": "los maíces",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥕",
+    "es": "la zanahoria",
+    "nombre": "la zanahoria",
+    "glosa_puente": "carrot",
+    "genero": "f",
+    "plural": "las zanahorias",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🧄",
+    "es": "el ajo",
+    "nombre": "el ajo",
+    "glosa_puente": "garlic",
+    "genero": "m",
+    "plural": "los ajos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🧅",
+    "es": "la cebolla",
+    "nombre": "la cebolla",
+    "glosa_puente": "onion",
+    "genero": "f",
+    "plural": "las cebollas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥔",
+    "es": "la patata",
+    "nombre": "la patata",
+    "glosa_puente": "potato",
+    "genero": "f",
+    "plural": "las patatas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍠",
+    "es": "el boniato",
+    "nombre": "el boniato",
+    "glosa_puente": "sweet potato",
+    "genero": "m",
+    "plural": "los boniatos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥐",
+    "es": "el cruasán",
+    "nombre": "el cruasán",
+    "glosa_puente": "croissant",
+    "genero": "m",
+    "plural": "los cruasanes",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥯",
+    "es": "el bagel",
+    "nombre": "el bagel",
+    "glosa_puente": "bagel",
+    "genero": "m",
+    "plural": "los bagels",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍞",
+    "es": "el pan",
+    "nombre": "el pan",
+    "glosa_puente": "bread",
+    "genero": "m",
+    "plural": "los panes",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥖",
+    "es": "la barra de pan",
+    "nombre": "la barra de pan",
+    "glosa_puente": "baguette",
+    "genero": "f",
+    "plural": "las barras de pan",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥨",
+    "es": "el pretzel",
+    "nombre": "el pretzel",
+    "glosa_puente": "pretzel",
+    "genero": "m",
+    "plural": "los pretzels",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🧀",
+    "es": "el queso",
+    "nombre": "el queso",
+    "glosa_puente": "cheese",
+    "genero": "m",
+    "plural": "los quesos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥚",
+    "es": "el huevo",
+    "nombre": "el huevo",
+    "glosa_puente": "egg",
+    "genero": "m",
+    "plural": "los huevos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍳",
+    "es": "el huevo frito",
+    "nombre": "el huevo frito",
+    "glosa_puente": "fried egg",
+    "genero": "m",
+    "plural": "los huevos fritos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🧈",
+    "es": "la mantequilla",
+    "nombre": "la mantequilla",
+    "glosa_puente": "butter",
+    "genero": "f",
+    "plural": "las mantequillas",
+    "categoria": "comida"
+   }
+  ]
+ },
+ {
+  "id": "pack_comida_rapida",
+  "nombre": "Comida rápida",
+  "glosa_puente": "Fast food",
+  "descripcion": "Hamburguesa, pizza, tacos",
+  "descripcion_en": "Burger, pizza, tacos",
+  "precio": 180,
+  "emoji": "🍔",
+  "pack": "pack_comida_rapida",
+  "emojis": [
+   {
+    "emoji": "🥞",
+    "es": "las tortitas",
+    "nombre": "las tortitas",
+    "glosa_puente": "pancakes",
+    "genero": "f",
+    "plural": "las tortitas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🧇",
+    "es": "el gofre",
+    "nombre": "el gofre",
+    "glosa_puente": "waffle",
+    "genero": "m",
+    "plural": "los gofres",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥓",
+    "es": "el beicon",
+    "nombre": "el beicon",
+    "glosa_puente": "bacon",
+    "genero": "m",
+    "plural": "los beicones",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥩",
+    "es": "el bistec",
+    "nombre": "el bistec",
+    "glosa_puente": "steak",
+    "genero": "m",
+    "plural": "los bistecs",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍗",
+    "es": "el pollo",
+    "nombre": "el pollo",
+    "glosa_puente": "chicken",
+    "genero": "m",
+    "plural": "los pollos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍖",
+    "es": "la costilla",
+    "nombre": "la costilla",
+    "glosa_puente": "rib",
+    "genero": "f",
+    "plural": "las costillas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🌭",
+    "es": "el perrito caliente",
+    "nombre": "el perrito caliente",
+    "glosa_puente": "hot dog",
+    "genero": "m",
+    "plural": "los perritos calientes",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍔",
+    "es": "la hamburguesa",
+    "nombre": "la hamburguesa",
+    "glosa_puente": "hamburger",
+    "genero": "f",
+    "plural": "las hamburguesas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍟",
+    "es": "las patatas fritas",
+    "nombre": "las patatas fritas",
+    "glosa_puente": "French fries",
+    "genero": "f",
+    "plural": "las patatas fritas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍕",
+    "es": "la pizza",
+    "nombre": "la pizza",
+    "glosa_puente": "pizza",
+    "genero": "f",
+    "plural": "las pizzas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥪",
+    "es": "el bocadillo",
+    "nombre": "el bocadillo",
+    "glosa_puente": "sandwich",
+    "genero": "m",
+    "plural": "los bocadillos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥙",
+    "es": "el kebab",
+    "nombre": "el kebab",
+    "glosa_puente": "kebab",
+    "genero": "m",
+    "plural": "los kebabs",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🧆",
+    "es": "el falafel",
+    "nombre": "el falafel",
+    "glosa_puente": "falafel",
+    "genero": "m",
+    "plural": "los falafels",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🌮",
+    "es": "el taco",
+    "nombre": "el taco",
+    "glosa_puente": "taco",
+    "genero": "m",
+    "plural": "los tacos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🌯",
+    "es": "el burrito",
+    "nombre": "el burrito",
+    "glosa_puente": "burrito",
+    "genero": "m",
+    "plural": "los burritos",
+    "categoria": "comida"
+   }
+  ]
+ },
+ {
+  "id": "pack_comida_asiatica",
+  "nombre": "Comida asiática",
+  "glosa_puente": "Asian food",
+  "descripcion": "Sushi, ramen, curry",
+  "descripcion_en": "Sushi, ramen, curry",
+  "precio": 180,
+  "emoji": "🍣",
+  "pack": "pack_comida_asiatica",
+  "emojis": [
+   {
+    "emoji": "🥗",
+    "es": "la ensalada",
+    "nombre": "la ensalada",
+    "glosa_puente": "salad",
+    "genero": "f",
+    "plural": "las ensaladas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥘",
+    "es": "la paella",
+    "nombre": "la paella",
+    "glosa_puente": "paella",
+    "genero": "f",
+    "plural": "las paellas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥫",
+    "es": "la conserva",
+    "nombre": "la conserva",
+    "glosa_puente": "canned food",
+    "genero": "f",
+    "plural": "las conservas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍝",
+    "es": "los espaguetis",
+    "nombre": "los espaguetis",
+    "glosa_puente": "spaghetti",
+    "genero": "m",
+    "plural": "los espaguetis",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍜",
+    "es": "el ramen",
+    "nombre": "el ramen",
+    "glosa_puente": "ramen",
+    "genero": "m",
+    "plural": "los ramen",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍛",
+    "es": "el curry",
+    "nombre": "el curry",
+    "glosa_puente": "curry",
+    "genero": "m",
+    "plural": "los currys",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍣",
+    "es": "el sushi",
+    "nombre": "el sushi",
+    "glosa_puente": "sushi",
+    "genero": "m",
+    "plural": "los sushis",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍱",
+    "es": "el bento",
+    "nombre": "el bento",
+    "glosa_puente": "bento box",
+    "genero": "m",
+    "plural": "los bentos",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🥟",
+    "es": "el dumpling",
+    "nombre": "el dumpling",
+    "glosa_puente": "dumpling",
+    "genero": "m",
+    "plural": "los dumplings",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🦪",
+    "es": "la ostra",
+    "nombre": "la ostra",
+    "glosa_puente": "oyster",
+    "genero": "f",
+    "plural": "las ostras",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍤",
+    "es": "la gamba frita",
+    "nombre": "la gamba frita",
+    "glosa_puente": "fried shrimp",
+    "genero": "f",
+    "plural": "las gambas fritas",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍦",
+    "es": "el helado",
+    "nombre": "el helado",
+    "glosa_puente": "ice cream",
+    "genero": "m",
+    "plural": "los helados",
+    "categoria": "comida"
+   },
+   {
+    "emoji": "🍰",
+    "es": "el pastel",
+    "nombre": "el pastel",
+    "glosa_puente": "cake",
+    "genero": "m",
+    "plural": "los pasteles",
+    "categoria": "comida"
+   }
+  ]
+ },
+ {
+  "id": "pack_deportes",
+  "nombre": "Deportes",
+  "glosa_puente": "Sports",
+  "descripcion": "Fútbol, baloncesto, tenis",
+  "descripcion_en": "Football, basketball, tennis",
+  "precio": 180,
+  "emoji": "⚽",
+  "pack": "pack_deportes",
+  "emojis": [
+   {
+    "emoji": "⚽",
+    "es": "el fútbol",
+    "nombre": "el fútbol",
+    "glosa_puente": "soccer",
+    "genero": "m",
+    "plural": "los futbols",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏀",
+    "es": "el baloncesto",
+    "nombre": "el baloncesto",
+    "glosa_puente": "basketball",
+    "genero": "m",
+    "plural": "los baloncestos",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏈",
+    "es": "el fútbol americano",
+    "nombre": "el fútbol americano",
+    "glosa_puente": "American football",
+    "genero": "m",
+    "plural": "los futbols americanos",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "⚾",
+    "es": "el béisbol",
+    "nombre": "el béisbol",
+    "glosa_puente": "baseball",
+    "genero": "m",
+    "plural": "los béisboles",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🎾",
+    "es": "el tenis",
+    "nombre": "el tenis",
+    "glosa_puente": "tennis",
+    "genero": "m",
+    "plural": "los tenis",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏐",
+    "es": "el voleibol",
+    "nombre": "el voleibol",
+    "glosa_puente": "volleyball",
+    "genero": "m",
+    "plural": "los voleiboles",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏉",
+    "es": "el rugby",
+    "nombre": "el rugby",
+    "glosa_puente": "rugby",
+    "genero": "m",
+    "plural": "los rugbys",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🎱",
+    "es": "el billar",
+    "nombre": "el billar",
+    "glosa_puente": "billiards",
+    "genero": "m",
+    "plural": "los billares",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏓",
+    "es": "el ping-pong",
+    "nombre": "el ping-pong",
+    "glosa_puente": "table tennis",
+    "genero": "m",
+    "plural": "los ping-pongs",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏸",
+    "es": "el bádminton",
+    "nombre": "el bádminton",
+    "glosa_puente": "badminton",
+    "genero": "m",
+    "plural": "los bádminton",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🥅",
+    "es": "la portería",
+    "nombre": "la portería",
+    "glosa_puente": "goal",
+    "genero": "f",
+    "plural": "las porterías",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏒",
+    "es": "el hockey sobre hielo",
+    "nombre": "el hockey sobre hielo",
+    "glosa_puente": "ice hockey",
+    "genero": "m",
+    "plural": "los hockeys sobre hielo",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏑",
+    "es": "el hockey sobre hierba",
+    "nombre": "el hockey sobre hierba",
+    "glosa_puente": "field hockey",
+    "genero": "m",
+    "plural": "los hockeys sobre hierba",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🥍",
+    "es": "el lacrosse",
+    "nombre": "el lacrosse",
+    "glosa_puente": "lacrosse",
+    "genero": "m",
+    "plural": "los lacrosses",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏏",
+    "es": "el críquet",
+    "nombre": "el críquet",
+    "glosa_puente": "cricket",
+    "genero": "m",
+    "plural": "los críquets",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "⛳",
+    "es": "el golf",
+    "nombre": "el golf",
+    "glosa_puente": "golf",
+    "genero": "m",
+    "plural": "los golfs",
+    "categoria": "deporte"
+   }
+  ]
+ },
+ {
+  "id": "pack_extremos",
+  "nombre": "Deportes extremos",
+  "glosa_puente": "Extreme sports",
+  "descripcion": "Esquí, boxeo, escalada",
+  "descripcion_en": "Skiing, boxing, climbing",
+  "precio": 180,
+  "emoji": "🥊",
+  "pack": "pack_extremos",
+  "emojis": [
+   {
+    "emoji": "🏹",
+    "es": "el tiro con arco",
+    "nombre": "el tiro con arco",
+    "glosa_puente": "archery",
+    "genero": "m",
+    "plural": "los tiros con arco",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🎣",
+    "es": "la pesca",
+    "nombre": "la pesca",
+    "glosa_puente": "fishing",
+    "genero": "f",
+    "plural": "las pescas",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🥊",
+    "es": "el boxeo",
+    "nombre": "el boxeo",
+    "glosa_puente": "boxing",
+    "genero": "m",
+    "plural": "los boxeos",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🥋",
+    "es": "el karate",
+    "nombre": "el karate",
+    "glosa_puente": "karate",
+    "genero": "m",
+    "plural": "los karates",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "⛷️",
+    "es": "el esquí",
+    "nombre": "el esquí",
+    "glosa_puente": "skiing",
+    "genero": "m",
+    "plural": "los esquís",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏂",
+    "es": "el snowboard",
+    "nombre": "el snowboard",
+    "glosa_puente": "snowboarding",
+    "genero": "m",
+    "plural": "los snowboards",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🏋️",
+    "es": "levantar pesas",
+    "nombre": "levantar pesas",
+    "glosa_puente": "to lift weights",
+    "genero": "m",
+    "plural": "",
+    "categoria": "deporte"
+   },
+   {
+    "emoji": "🤺",
+    "es": "la esgrima",
+    "nombre": "la esgrima",
+    "glosa_puente": "fencing",
+    "genero": "f",
+    "plural": "las esgrimas",
+    "categoria": "deporte"
+   }
+  ]
+ },
+ {
+  "id": "pack_transporte_tierra",
+  "nombre": "Transporte terrestre",
+  "glosa_puente": "Land transport",
+  "descripcion": "Coche, autobús, moto",
+  "descripcion_en": "Car, bus, motorbike",
+  "precio": 250,
+  "emoji": "🚗",
+  "pack": "pack_transporte_tierra",
+  "emojis": [
+   {
+    "emoji": "🚗",
+    "es": "el coche",
+    "nombre": "el coche",
+    "glosa_puente": "car",
+    "genero": "m",
+    "plural": "los coches",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚕",
+    "es": "el taxi",
+    "nombre": "el taxi",
+    "glosa_puente": "taxi",
+    "genero": "m",
+    "plural": "los taxis",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚙",
+    "es": "el SUV",
+    "nombre": "el SUV",
+    "glosa_puente": "SUV",
+    "genero": "m",
+    "plural": "los SUV",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚌",
+    "es": "el autobús",
+    "nombre": "el autobús",
+    "glosa_puente": "bus",
+    "genero": "m",
+    "plural": "los autobuses",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚎",
+    "es": "el trolebús",
+    "nombre": "el trolebús",
+    "glosa_puente": "trolleybus",
+    "genero": "m",
+    "plural": "los trolebuses",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🏎️",
+    "es": "el coche de carreras",
+    "nombre": "el coche de carreras",
+    "glosa_puente": "race car",
+    "genero": "m",
+    "plural": "los coches de carreras",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚓",
+    "es": "el coche de policía",
+    "nombre": "el coche de policía",
+    "glosa_puente": "police car",
+    "genero": "m",
+    "plural": "los coches de policía",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚑",
+    "es": "la ambulancia",
+    "nombre": "la ambulancia",
+    "glosa_puente": "ambulance",
+    "genero": "f",
+    "plural": "las ambulancias",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚒",
+    "es": "el camión de bomberos",
+    "nombre": "el camión de bomberos",
+    "glosa_puente": "fire truck",
+    "genero": "m",
+    "plural": "los camiones de bomberos",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚐",
+    "es": "la furgoneta",
+    "nombre": "la furgoneta",
+    "glosa_puente": "van",
+    "genero": "f",
+    "plural": "las furgonetas",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛻",
+    "es": "la pickup",
+    "nombre": "la pickup",
+    "glosa_puente": "pickup truck",
+    "genero": "f",
+    "plural": "las pickups",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚚",
+    "es": "el camión",
+    "nombre": "el camión",
+    "glosa_puente": "truck",
+    "genero": "m",
+    "plural": "los camiones",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚛",
+    "es": "el camión tráiler",
+    "nombre": "el camión tráiler",
+    "glosa_puente": "semi truck",
+    "genero": "m",
+    "plural": "los camiones tráiler",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚜",
+    "es": "el tractor",
+    "nombre": "el tractor",
+    "glosa_puente": "tractor",
+    "genero": "m",
+    "plural": "los tractores",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🏍️",
+    "es": "la moto",
+    "nombre": "la moto",
+    "glosa_puente": "motorcycle",
+    "genero": "f",
+    "plural": "las motos",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛵",
+    "es": "el escúter",
+    "nombre": "el escúter",
+    "glosa_puente": "motor scooter",
+    "genero": "m",
+    "plural": "los escúteres",
+    "categoria": "transporte"
+   }
+  ]
+ },
+ {
+  "id": "pack_transporte_aire",
+  "nombre": "Transporte aéreo",
+  "glosa_puente": "Air transport",
+  "descripcion": "Avión, helicóptero, cohete",
+  "descripcion_en": "Plane, helicopter, rocket",
+  "precio": 180,
+  "emoji": "✈️",
+  "pack": "pack_transporte_aire",
+  "emojis": [
+   {
+    "emoji": "🚲",
+    "es": "la bicicleta",
+    "nombre": "la bicicleta",
+    "glosa_puente": "bicycle",
+    "genero": "f",
+    "plural": "las bicicletas",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛴",
+    "es": "el patinete",
+    "nombre": "el patinete",
+    "glosa_puente": "kick scooter",
+    "genero": "m",
+    "plural": "los patinetes",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛹",
+    "es": "el monopatín",
+    "nombre": "el monopatín",
+    "glosa_puente": "skateboard",
+    "genero": "m",
+    "plural": "los monopatines",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛼",
+    "es": "los patines",
+    "nombre": "los patines",
+    "glosa_puente": "roller skates",
+    "genero": "m",
+    "plural": "los patines",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚁",
+    "es": "el helicóptero",
+    "nombre": "el helicóptero",
+    "glosa_puente": "helicopter",
+    "genero": "m",
+    "plural": "los helicópteros",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "✈️",
+    "es": "el avión",
+    "nombre": "el avión",
+    "glosa_puente": "airplane",
+    "genero": "m",
+    "plural": "los aviones",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛩️",
+    "es": "la avioneta",
+    "nombre": "la avioneta",
+    "glosa_puente": "small plane",
+    "genero": "f",
+    "plural": "las avionetas",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚀",
+    "es": "el cohete",
+    "nombre": "el cohete",
+    "glosa_puente": "rocket",
+    "genero": "m",
+    "plural": "los cohetes",
+    "categoria": "transporte"
+   }
+  ]
+ },
+ {
+  "id": "pack_transporte_mar",
+  "nombre": "Transporte marítimo",
+  "glosa_puente": "Sea transport",
+  "descripcion": "Barco, ferri, yate",
+  "descripcion_en": "Ship, ferry, yacht",
+  "precio": 180,
+  "emoji": "⛵",
+  "pack": "pack_transporte_mar",
+  "emojis": [
+   {
+    "emoji": "⛵",
+    "es": "el velero",
+    "nombre": "el velero",
+    "glosa_puente": "sailboat",
+    "genero": "m",
+    "plural": "los veleros",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚤",
+    "es": "la lancha",
+    "nombre": "la lancha",
+    "glosa_puente": "motorboat",
+    "genero": "f",
+    "plural": "las lanchas",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛥️",
+    "es": "el yate",
+    "nombre": "el yate",
+    "glosa_puente": "yacht",
+    "genero": "m",
+    "plural": "los yates",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🛳️",
+    "es": "el crucero",
+    "nombre": "el crucero",
+    "glosa_puente": "cruise ship",
+    "genero": "m",
+    "plural": "los cruceros",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "⛴️",
+    "es": "el ferri",
+    "nombre": "el ferri",
+    "glosa_puente": "ferry",
+    "genero": "m",
+    "plural": "los ferris",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚢",
+    "es": "el barco",
+    "nombre": "el barco",
+    "glosa_puente": "ship",
+    "genero": "m",
+    "plural": "los barcos",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚂",
+    "es": "el tren",
+    "nombre": "el tren",
+    "glosa_puente": "the train",
+    "genero": "m",
+    "plural": "los trenes",
+    "categoria": "transporte"
+   },
+   {
+    "emoji": "🚃",
+    "es": "el vagón de tren",
+    "nombre": "el vagón de tren",
+    "glosa_puente": "train car",
+    "genero": "m",
+    "plural": "los vagones de tren",
+    "categoria": "transporte"
+   }
+  ]
+ },
+ {
+  "id": "pack_edificios",
+  "nombre": "Edificios",
+  "glosa_puente": "Buildings",
+  "descripcion": "Casa, escuela, hospital",
+  "descripcion_en": "House, school, hospital",
+  "precio": 180,
+  "emoji": "🏠",
+  "pack": "pack_edificios",
+  "emojis": [
+   {
+    "emoji": "🏠",
+    "es": "la casa",
+    "nombre": "la casa",
+    "glosa_puente": "house",
+    "genero": "f",
+    "plural": "las casas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏡",
+    "es": "la casa con jardín",
+    "nombre": "la casa con jardín",
+    "glosa_puente": "house with a garden",
+    "genero": "f",
+    "plural": "las casas con jardín",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏢",
+    "es": "el edificio",
+    "nombre": "el edificio",
+    "glosa_puente": "building",
+    "genero": "m",
+    "plural": "los edificios",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏣",
+    "es": "la oficina de correos",
+    "nombre": "la oficina de correos",
+    "glosa_puente": "post office",
+    "genero": "f",
+    "plural": "las oficinas de correos",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏤",
+    "es": "la oficina de correos",
+    "nombre": "la oficina de correos",
+    "glosa_puente": "post office",
+    "genero": "f",
+    "plural": "las oficinas de correos",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏥",
+    "es": "el hospital",
+    "nombre": "el hospital",
+    "glosa_puente": "hospital",
+    "genero": "m",
+    "plural": "los hospitales",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏦",
+    "es": "el banco",
+    "nombre": "el banco",
+    "glosa_puente": "the bank",
+    "genero": "m",
+    "plural": "los bancos",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏨",
+    "es": "el hotel",
+    "nombre": "el hotel",
+    "glosa_puente": "the hotel",
+    "genero": "m",
+    "plural": "los hoteles",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏪",
+    "es": "la tienda",
+    "nombre": "la tienda",
+    "glosa_puente": "store",
+    "genero": "f",
+    "plural": "las tiendas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏫",
+    "es": "la escuela",
+    "nombre": "la escuela",
+    "glosa_puente": "school",
+    "genero": "f",
+    "plural": "las escuelas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏬",
+    "es": "el centro comercial",
+    "nombre": "el centro comercial",
+    "glosa_puente": "shopping mall",
+    "genero": "m",
+    "plural": "los centros comerciales",
+    "categoria": "lugar"
+   }
+  ]
+ },
+ {
+  "id": "pack_lugares_publicos",
+  "nombre": "Lugares públicos",
+  "glosa_puente": "Public places",
+  "descripcion": "Fábrica, castillo, mezquita",
+  "descripcion_en": "Factory, castle, mosque",
+  "precio": 180,
+  "emoji": "🏰",
+  "pack": "pack_lugares_publicos",
+  "emojis": [
+   {
+    "emoji": "🏭",
+    "es": "la fábrica",
+    "nombre": "la fábrica",
+    "glosa_puente": "factory",
+    "genero": "f",
+    "plural": "las fábricas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏯",
+    "es": "el castillo japonés",
+    "nombre": "el castillo japonés",
+    "glosa_puente": "Japanese castle",
+    "genero": "m",
+    "plural": "los castillos japoneses",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏰",
+    "es": "el castillo",
+    "nombre": "el castillo",
+    "glosa_puente": "the castle",
+    "genero": "m",
+    "plural": "los castillos",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "💒",
+    "es": "la iglesia de bodas",
+    "nombre": "la iglesia de bodas",
+    "glosa_puente": "wedding church",
+    "genero": "f",
+    "plural": "las iglesias de bodas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🗼",
+    "es": "la torre",
+    "nombre": "la torre",
+    "glosa_puente": "tower",
+    "genero": "f",
+    "plural": "las torres",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🗽",
+    "es": "la Estatua de la Libertad",
+    "nombre": "la Estatua de la Libertad",
+    "glosa_puente": "Statue of Liberty",
+    "genero": "f",
+    "plural": "las Estatuas de la Libertad",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "⛪",
+    "es": "la iglesia",
+    "nombre": "la iglesia",
+    "glosa_puente": "church",
+    "genero": "f",
+    "plural": "las iglesias",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🕌",
+    "es": "la mezquita",
+    "nombre": "la mezquita",
+    "glosa_puente": "mosque",
+    "genero": "f",
+    "plural": "las mezquitas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🛕",
+    "es": "el templo hindú",
+    "nombre": "el templo hindú",
+    "glosa_puente": "Hindu temple",
+    "genero": "m",
+    "plural": "los templos hindúes",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🕍",
+    "es": "la sinagoga",
+    "nombre": "la sinagoga",
+    "glosa_puente": "synagogue",
+    "genero": "f",
+    "plural": "las sinagogas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "⛩️",
+    "es": "el santuario sintoísta",
+    "nombre": "el santuario sintoísta",
+    "glosa_puente": "Shinto shrine",
+    "genero": "m",
+    "plural": "los santuarios sintoístas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🕋",
+    "es": "la Kaaba",
+    "nombre": "la Kaaba",
+    "glosa_puente": "Kaaba",
+    "genero": "f",
+    "plural": "las Kaabas",
+    "categoria": "lugar"
+   }
+  ]
+ },
+ {
+  "id": "pack_paisajes",
+  "nombre": "Paisajes",
+  "glosa_puente": "Landscapes",
+  "descripcion": "Playa, desierto, ciudad",
+  "descripcion_en": "Beach, desert, city",
+  "precio": 180,
+  "emoji": "🏖️",
+  "pack": "pack_paisajes",
+  "emojis": [
+   {
+    "emoji": "🌁",
+    "es": "la niebla",
+    "nombre": "la niebla",
+    "glosa_puente": "fog",
+    "genero": "f",
+    "plural": "las nieblas",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌃",
+    "es": "la noche en la ciudad",
+    "nombre": "la noche en la ciudad",
+    "glosa_puente": "city at night",
+    "genero": "f",
+    "plural": "las noches en la ciudad",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏙️",
+    "es": "la ciudad",
+    "nombre": "la ciudad",
+    "glosa_puente": "the city",
+    "genero": "f",
+    "plural": "las ciudades",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🌆",
+    "es": "el atardecer en la ciudad",
+    "nombre": "el atardecer en la ciudad",
+    "glosa_puente": "city at dusk",
+    "genero": "m",
+    "plural": "los atardeceres en la ciudad",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🌉",
+    "es": "el puente",
+    "nombre": "el puente",
+    "glosa_puente": "bridge",
+    "genero": "m",
+    "plural": "los puentes",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🌊",
+    "es": "la ola",
+    "nombre": "la ola",
+    "glosa_puente": "wave",
+    "genero": "f",
+    "plural": "las olas",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🏖️",
+    "es": "la playa",
+    "nombre": "la playa",
+    "glosa_puente": "beach",
+    "genero": "f",
+    "plural": "las playas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏜️",
+    "es": "el desierto",
+    "nombre": "el desierto",
+    "glosa_puente": "desert",
+    "genero": "m",
+    "plural": "los desiertos",
+    "categoria": "lugar"
+   }
+  ]
+ },
+ {
+  "id": "pack_arboles_plantas",
+  "nombre": "Árboles y plantas",
+  "glosa_puente": "Trees and plants",
+  "descripcion": "Árboles, cactus, hierba",
+  "descripcion_en": "Trees, cactus, grass",
+  "precio": 180,
+  "emoji": "🌳",
+  "pack": "pack_arboles_plantas",
+  "emojis": [
+   {
+    "emoji": "🌲",
+    "es": "el abeto",
+    "nombre": "el abeto",
+    "glosa_puente": "fir tree",
+    "genero": "m",
+    "plural": "los abetos",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌳",
+    "es": "el árbol",
+    "nombre": "el árbol",
+    "glosa_puente": "tree",
+    "genero": "m",
+    "plural": "los árboles",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌴",
+    "es": "la palmera",
+    "nombre": "la palmera",
+    "glosa_puente": "palm tree",
+    "genero": "f",
+    "plural": "las palmeras",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌵",
+    "es": "el cactus",
+    "nombre": "el cactus",
+    "glosa_puente": "cactus",
+    "genero": "m",
+    "plural": "los cactus",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🍄",
+    "es": "la seta",
+    "nombre": "la seta",
+    "glosa_puente": "mushroom",
+    "genero": "f",
+    "plural": "las setas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌾",
+    "es": "la espiga",
+    "nombre": "la espiga",
+    "glosa_puente": "wheat",
+    "genero": "f",
+    "plural": "las espigas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌿",
+    "es": "la hierba",
+    "nombre": "la hierba",
+    "glosa_puente": "grass",
+    "genero": "f",
+    "plural": "las hierbas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "☘️",
+    "es": "el trébol",
+    "nombre": "el trébol",
+    "glosa_puente": "clover",
+    "genero": "m",
+    "plural": "los tréboles",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🍀",
+    "es": "el trébol de cuatro hojas",
+    "nombre": "el trébol de cuatro hojas",
+    "glosa_puente": "four-leaf clover",
+    "genero": "m",
+    "plural": "los tréboles de cuatro hojas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🍁",
+    "es": "la hoja de otoño",
+    "nombre": "la hoja de otoño",
+    "glosa_puente": "autumn leaf",
+    "genero": "f",
+    "plural": "las hojas de otoño",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🍂",
+    "es": "las hojas caídas",
+    "nombre": "las hojas caídas",
+    "glosa_puente": "fallen leaves",
+    "genero": "f",
+    "plural": "las hojas caídas",
+    "categoria": "naturaleza"
+   }
+  ]
+ },
+ {
+  "id": "pack_flores_naturaleza",
+  "nombre": "Flores y naturaleza",
+  "glosa_puente": "Flowers and nature",
+  "descripcion": "Flores y plantas",
+  "descripcion_en": "Flowers and plants",
+  "precio": 180,
+  "emoji": "🌹",
+  "pack": "pack_flores_naturaleza",
+  "emojis": [
+   {
+    "emoji": "🍃",
+    "es": "la hoja al viento",
+    "nombre": "la hoja al viento",
+    "glosa_puente": "fluttering leaf",
+    "genero": "f",
+    "plural": "las hojas al viento",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌱",
+    "es": "la planta joven",
+    "nombre": "la planta joven",
+    "glosa_puente": "seedling",
+    "genero": "f",
+    "plural": "las plantas jóvenes",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌼",
+    "es": "la flor",
+    "nombre": "la flor",
+    "glosa_puente": "flower",
+    "genero": "f",
+    "plural": "las flores",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌸",
+    "es": "la flor de cerezo",
+    "nombre": "la flor de cerezo",
+    "glosa_puente": "cherry blossom",
+    "genero": "f",
+    "plural": "las flores de cerezo",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌺",
+    "es": "el hibisco",
+    "nombre": "el hibisco",
+    "glosa_puente": "hibiscus",
+    "genero": "m",
+    "plural": "los hibiscos",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌻",
+    "es": "el girasol",
+    "nombre": "el girasol",
+    "glosa_puente": "sunflower",
+    "genero": "m",
+    "plural": "los girasoles",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌹",
+    "es": "la rosa",
+    "nombre": "la rosa",
+    "glosa_puente": "rose",
+    "genero": "f",
+    "plural": "las rosas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🥀",
+    "es": "la rosa marchita",
+    "nombre": "la rosa marchita",
+    "glosa_puente": "wilted rose",
+    "genero": "f",
+    "plural": "las rosas marchitas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌷",
+    "es": "el tulipán",
+    "nombre": "el tulipán",
+    "glosa_puente": "tulip",
+    "genero": "m",
+    "plural": "los tulipanes",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌎",
+    "es": "la Tierra con América",
+    "nombre": "la Tierra con América",
+    "glosa_puente": "Earth showing the Americas",
+    "genero": "f",
+    "plural": "las Tierras con América",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌍",
+    "es": "la Tierra con Europa y África",
+    "nombre": "la Tierra con Europa y África",
+    "glosa_puente": "Earth showing Europe and Africa",
+    "genero": "f",
+    "plural": "las Tierras con Europa y África",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌏",
+    "es": "la Tierra con Asia y Australia",
+    "nombre": "la Tierra con Asia y Australia",
+    "glosa_puente": "Earth showing Asia and Australia",
+    "genero": "f",
+    "plural": "las Tierras con Asia y Australia",
+    "categoria": "naturaleza"
+   }
+  ]
+ },
+ {
+  "id": "pack_montana",
+  "nombre": "Montaña y espacio",
+  "glosa_puente": "Mountain and space",
+  "descripcion": "Montaña, volcán, espacio",
+  "descripcion_en": "Mountain, volcano, space",
+  "precio": 180,
+  "emoji": "⛰️",
+  "pack": "pack_montana",
+  "emojis": [
+   {
+    "emoji": "🌋",
+    "es": "el volcán",
+    "nombre": "el volcán",
+    "glosa_puente": "volcano",
+    "genero": "m",
+    "plural": "los volcanes",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🗻",
+    "es": "el Fuji",
+    "nombre": "el Fuji",
+    "glosa_puente": "Mount Fuji",
+    "genero": "m",
+    "plural": "los Fuji",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🏔️",
+    "es": "la montaña nevada",
+    "nombre": "la montaña nevada",
+    "glosa_puente": "snow-capped mountain",
+    "genero": "f",
+    "plural": "las montañas nevadas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "⛰️",
+    "es": "la montaña",
+    "nombre": "la montaña",
+    "glosa_puente": "mountain",
+    "genero": "f",
+    "plural": "las montañas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌄",
+    "es": "la salida del sol",
+    "nombre": "la salida del sol",
+    "glosa_puente": "sunrise",
+    "genero": "f",
+    "plural": "las salidas del sol",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌅",
+    "es": "la salida del sol",
+    "nombre": "la salida del sol",
+    "glosa_puente": "sunrise",
+    "genero": "f",
+    "plural": "las salidas del sol",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌠",
+    "es": "la estrella fugaz",
+    "nombre": "la estrella fugaz",
+    "glosa_puente": "shooting star",
+    "genero": "f",
+    "plural": "las estrellas fugaces",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "🌌",
+    "es": "la Vía Láctea",
+    "nombre": "la Vía Láctea",
+    "glosa_puente": "Milky Way",
+    "genero": "f",
+    "plural": "las Vías Lácteas",
+    "categoria": "naturaleza"
+   }
+  ]
+ },
+ {
+  "id": "pack_clima",
+  "nombre": "Clima",
+  "glosa_puente": "Weather",
+  "descripcion": "Sol, lluvia, nieve",
+  "descripcion_en": "Sun, rain, snow",
+  "precio": 180,
+  "emoji": "☀️",
+  "pack": "pack_clima",
+  "emojis": [
+   {
+    "emoji": "☀️",
+    "es": "el sol",
+    "nombre": "el sol",
+    "glosa_puente": "sun",
+    "genero": "m",
+    "plural": "los soles",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌤️",
+    "es": "el sol con una nube",
+    "nombre": "el sol con una nube",
+    "glosa_puente": "sun behind a cloud",
+    "genero": "m",
+    "plural": "los soles con una nube",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "⛅",
+    "es": "las nubes",
+    "nombre": "las nubes",
+    "glosa_puente": "clouds",
+    "genero": "f",
+    "plural": "las nubes",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌦️",
+    "es": "la lluvia con sol",
+    "nombre": "la lluvia con sol",
+    "glosa_puente": "sunshower",
+    "genero": "f",
+    "plural": "las lluvias con sol",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌧️",
+    "es": "la lluvia",
+    "nombre": "la lluvia",
+    "glosa_puente": "rain",
+    "genero": "f",
+    "plural": "las lluvias",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "⛈️",
+    "es": "la tormenta",
+    "nombre": "la tormenta",
+    "glosa_puente": "storm",
+    "genero": "f",
+    "plural": "las tormentas",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌩️",
+    "es": "el rayo",
+    "nombre": "el rayo",
+    "glosa_puente": "lightning",
+    "genero": "m",
+    "plural": "los rayos",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌨️",
+    "es": "la nieve",
+    "nombre": "la nieve",
+    "glosa_puente": "snow",
+    "genero": "f",
+    "plural": "las nieves",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "❄️",
+    "es": "el copo de nieve",
+    "nombre": "el copo de nieve",
+    "glosa_puente": "snowflake",
+    "genero": "m",
+    "plural": "los copos de nieve",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "☃️",
+    "es": "el muñeco de nieve",
+    "nombre": "el muñeco de nieve",
+    "glosa_puente": "snowman",
+    "genero": "m",
+    "plural": "los muñecos de nieve",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "⛄",
+    "es": "el muñeco de nieve sin nieve",
+    "nombre": "el muñeco de nieve sin nieve",
+    "glosa_puente": "snowman without snow",
+    "genero": "m",
+    "plural": "los muñecos de nieve sin nieve",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌬️",
+    "es": "el viento",
+    "nombre": "el viento",
+    "glosa_puente": "wind",
+    "genero": "m",
+    "plural": "los vientos",
+    "categoria": "clima"
+   }
+  ]
+ },
+ {
+  "id": "pack_fenomenos",
+  "nombre": "Fenómenos naturales",
+  "glosa_puente": "Natural phenomena",
+  "descripcion": "Arcoíris, tornado",
+  "descripcion_en": "Rainbow, tornado",
+  "precio": 120,
+  "emoji": "🌈",
+  "pack": "pack_fenomenos",
+  "emojis": [
+   {
+    "emoji": "💨",
+    "es": "la ráfaga de viento",
+    "nombre": "la ráfaga de viento",
+    "glosa_puente": "gust of wind",
+    "genero": "f",
+    "plural": "las ráfagas de viento",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌪️",
+    "es": "el tornado",
+    "nombre": "el tornado",
+    "glosa_puente": "tornado",
+    "genero": "m",
+    "plural": "los tornados",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌈",
+    "es": "el arcoíris",
+    "nombre": "el arcoíris",
+    "glosa_puente": "rainbow",
+    "genero": "m",
+    "plural": "los arcoíris",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "☔",
+    "es": "el paraguas de lluvia",
+    "nombre": "el paraguas de lluvia",
+    "glosa_puente": "the rain umbrella",
+    "genero": "m",
+    "plural": "los paraguas de lluvia",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "⚡",
+    "es": "el rayo",
+    "nombre": "el rayo",
+    "glosa_puente": "lightning",
+    "genero": "m",
+    "plural": "los rayos",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🔥",
+    "es": "el fuego",
+    "nombre": "el fuego",
+    "glosa_puente": "fire",
+    "genero": "m",
+    "plural": "los fuegos",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "💧",
+    "es": "la gota",
+    "nombre": "la gota",
+    "glosa_puente": "droplet",
+    "genero": "f",
+    "plural": "las gotas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "☁️",
+    "es": "la nube",
+    "nombre": "la nube",
+    "glosa_puente": "cloud",
+    "genero": "f",
+    "plural": "las nubes",
+    "categoria": "clima"
+   },
+   {
+    "emoji": "🌙",
+    "es": "la luna",
+    "nombre": "la luna",
+    "glosa_puente": "moon",
+    "genero": "f",
+    "plural": "las lunas",
+    "categoria": "naturaleza"
+   },
+   {
+    "emoji": "⭐",
+    "es": "la estrella",
+    "nombre": "la estrella",
+    "glosa_puente": "the star",
+    "genero": "f",
+    "plural": "las estrellas",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🌟",
+    "es": "la estrella brillante",
+    "nombre": "la estrella brillante",
+    "glosa_puente": "the bright star",
+    "genero": "f",
+    "plural": "las estrellas brillantes",
+    "categoria": "simbolo"
+   }
+  ]
+ },
+ {
+  "id": "pack_acciones",
+  "nombre": "Acciones",
+  "glosa_puente": "Actions",
+  "descripcion": "Correr, caminar, bailar",
+  "descripcion_en": "Run, walk, dance",
+  "precio": 250,
+  "emoji": "🏃",
+  "pack": "pack_acciones",
+  "emojis": [
+   {
+    "emoji": "🏃",
+    "es": "correr",
+    "nombre": "correr",
+    "glosa_puente": "to run",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🚶",
+    "es": "caminar",
+    "nombre": "caminar",
+    "glosa_puente": "to walk",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🧍",
+    "es": "de pie",
+    "nombre": "de pie",
+    "glosa_puente": "standing",
+    "genero": "m",
+    "plural": "los de pie",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🧎",
+    "es": "arrodillado",
+    "nombre": "arrodillado",
+    "glosa_puente": "kneeling",
+    "genero": "m",
+    "plural": "los arrodillados",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "💃",
+    "es": "bailar",
+    "nombre": "bailar",
+    "glosa_puente": "to dance",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🕺",
+    "es": "el hombre bailando",
+    "nombre": "el hombre bailando",
+    "glosa_puente": "man dancing",
+    "genero": "m",
+    "plural": "los hombres bailando",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🧘",
+    "es": "meditar",
+    "nombre": "meditar",
+    "glosa_puente": "to meditate",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🏋️",
+    "es": "levantar pesas",
+    "nombre": "levantar pesas",
+    "glosa_puente": "to lift weights",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🤸",
+    "es": "hacer el pino",
+    "nombre": "hacer el pino",
+    "glosa_puente": "to do a handstand",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🤼",
+    "es": "la lucha",
+    "nombre": "la lucha",
+    "glosa_puente": "wrestling",
+    "genero": "f",
+    "plural": "las luchas",
+    "categoria": "accion"
+   }
+  ]
+ },
+ {
+  "id": "pack_acciones_deportivas",
+  "nombre": "Acciones deportivas",
+  "glosa_puente": "Sporting actions",
+  "descripcion": "Nadar, surf, escalada",
+  "descripcion_en": "Swim, surf, climb",
+  "precio": 250,
+  "emoji": "🏊",
+  "pack": "pack_acciones_deportivas",
+  "emojis": [
+   {
+    "emoji": "🤽",
+    "es": "el waterpolo",
+    "nombre": "el waterpolo",
+    "glosa_puente": "water polo",
+    "genero": "m",
+    "plural": "los waterpolos",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🤾",
+    "es": "el balonmano",
+    "nombre": "el balonmano",
+    "glosa_puente": "handball",
+    "genero": "m",
+    "plural": "los balonmanos",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🤹",
+    "es": "el malabarismo",
+    "nombre": "el malabarismo",
+    "glosa_puente": "juggling",
+    "genero": "m",
+    "plural": "los malabarismos",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🧗",
+    "es": "escalar",
+    "nombre": "escalar",
+    "glosa_puente": "to climb",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🏊",
+    "es": "nadar",
+    "nombre": "nadar",
+    "glosa_puente": "to swim",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🏄",
+    "es": "el surf",
+    "nombre": "el surf",
+    "glosa_puente": "surfing",
+    "genero": "m",
+    "plural": "los surfs",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🚣",
+    "es": "remar",
+    "nombre": "remar",
+    "glosa_puente": "to row",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🚴",
+    "es": "ir en bicicleta",
+    "nombre": "ir en bicicleta",
+    "glosa_puente": "to ride a bicycle",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🚵",
+    "es": "el ciclismo de montaña",
+    "nombre": "el ciclismo de montaña",
+    "glosa_puente": "mountain biking",
+    "genero": "m",
+    "plural": "los ciclismos de montaña",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🏇",
+    "es": "las carreras de caballos",
+    "nombre": "las carreras de caballos",
+    "glosa_puente": "horse racing",
+    "genero": "f",
+    "plural": "las carreras de caballos",
+    "categoria": "accion"
+   },
+   {
+    "emoji": "🏌️",
+    "es": "jugar al golf",
+    "nombre": "jugar al golf",
+    "glosa_puente": "to play golf",
+    "genero": "m",
+    "plural": "",
+    "categoria": "accion"
+   }
+  ]
+ },
+ {
+  "id": "pack_emociones",
+  "nombre": "Emociones",
+  "glosa_puente": "Emotions",
+  "descripcion": "Sonreír, reír, llorar",
+  "descripcion_en": "Smile, laugh, cry",
+  "precio": 180,
+  "emoji": "😀",
+  "pack": "pack_emociones",
+  "emojis": [
+   {
+    "emoji": "😀",
+    "es": "contento",
+    "nombre": "contento",
+    "glosa_puente": "pleased",
+    "genero": "m",
+    "plural": "los contentos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😃",
+    "es": "feliz",
+    "nombre": "feliz",
+    "glosa_puente": "happy",
+    "genero": "m",
+    "plural": "los felices",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😄",
+    "es": "reír",
+    "nombre": "reír",
+    "glosa_puente": "to laugh",
+    "genero": "m",
+    "plural": "",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😁",
+    "es": "reír mostrando los dientes",
+    "nombre": "reír mostrando los dientes",
+    "glosa_puente": "grinning",
+    "genero": "m",
+    "plural": "",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😆",
+    "es": "reír fuerte",
+    "nombre": "reír fuerte",
+    "glosa_puente": "to laugh hard",
+    "genero": "m",
+    "plural": "",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😅",
+    "es": "reír con sudor",
+    "nombre": "reír con sudor",
+    "glosa_puente": "grinning with sweat",
+    "genero": "m",
+    "plural": "",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😂",
+    "es": "reír",
+    "nombre": "reír",
+    "glosa_puente": "to laugh",
+    "genero": "m",
+    "plural": "",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🤣",
+    "es": "muerto de risa",
+    "nombre": "muerto de risa",
+    "glosa_puente": "dying of laughter",
+    "genero": "m",
+    "plural": "los muertos de risa",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😊",
+    "es": "la sonrisa",
+    "nombre": "la sonrisa",
+    "glosa_puente": "smile",
+    "genero": "f",
+    "plural": "las sonrisas",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😇",
+    "es": "el ángel",
+    "nombre": "el ángel",
+    "glosa_puente": "angel",
+    "genero": "m",
+    "plural": "los ángeles",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🙂",
+    "es": "la cara feliz",
+    "nombre": "la cara feliz",
+    "glosa_puente": "happy face",
+    "genero": "f",
+    "plural": "las caras felices",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🙃",
+    "es": "la cara al revés",
+    "nombre": "la cara al revés",
+    "glosa_puente": "upside-down face",
+    "genero": "f",
+    "plural": "las caras al revés",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😉",
+    "es": "el guiño",
+    "nombre": "el guiño",
+    "glosa_puente": "wink",
+    "genero": "m",
+    "plural": "los guiños",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😌",
+    "es": "aliviado",
+    "nombre": "aliviado",
+    "glosa_puente": "relieved",
+    "genero": "m",
+    "plural": "los aliviados",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😍",
+    "es": "enamorado",
+    "nombre": "enamorado",
+    "glosa_puente": "in love",
+    "genero": "m",
+    "plural": "los enamorados",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🥰",
+    "es": "el amor con corazones",
+    "nombre": "el amor con corazones",
+    "glosa_puente": "in love",
+    "genero": "m",
+    "plural": "los amores con corazones",
+    "categoria": "emocion"
+   }
+  ]
+ },
+ {
+  "id": "pack_caras",
+  "nombre": "Caras",
+  "glosa_puente": "Faces",
+  "descripcion": "Beso, lengua, guiño",
+  "descripcion_en": "Kiss, tongue, wink",
+  "precio": 180,
+  "emoji": "😘",
+  "pack": "pack_caras",
+  "emojis": [
+   {
+    "emoji": "😘",
+    "es": "el beso",
+    "nombre": "el beso",
+    "glosa_puente": "kiss",
+    "genero": "m",
+    "plural": "los besos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😗",
+    "es": "la cara de beso",
+    "nombre": "la cara de beso",
+    "glosa_puente": "kissing face",
+    "genero": "f",
+    "plural": "las caras de beso",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😙",
+    "es": "el beso sonriente",
+    "nombre": "el beso sonriente",
+    "glosa_puente": "smiling kissing face",
+    "genero": "m",
+    "plural": "los besos sonrientes",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😚",
+    "es": "el beso con los ojos cerrados",
+    "nombre": "el beso con los ojos cerrados",
+    "glosa_puente": "kiss with closed eyes",
+    "genero": "m",
+    "plural": "los besos con los ojos cerrados",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😋",
+    "es": "delicioso",
+    "nombre": "delicioso",
+    "glosa_puente": "delicious",
+    "genero": "m",
+    "plural": "los deliciosos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😛",
+    "es": "la lengua",
+    "nombre": "la lengua",
+    "glosa_puente": "the language",
+    "genero": "f",
+    "plural": "las lenguas",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😝",
+    "es": "la lengua con los ojos cerrados",
+    "nombre": "la lengua con los ojos cerrados",
+    "glosa_puente": "tongue out with closed eyes",
+    "genero": "f",
+    "plural": "las lenguas con los ojos cerrados",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😜",
+    "es": "el guiño con la lengua fuera",
+    "nombre": "el guiño con la lengua fuera",
+    "glosa_puente": "wink with tongue out",
+    "genero": "m",
+    "plural": "los guiños con la lengua fuera",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🤪",
+    "es": "loco",
+    "nombre": "loco",
+    "glosa_puente": "crazy",
+    "genero": "m",
+    "plural": "los locos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🤨",
+    "es": "la ceja levantada",
+    "nombre": "la ceja levantada",
+    "glosa_puente": "raised eyebrow",
+    "genero": "f",
+    "plural": "las cejas levantadas",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🧐",
+    "es": "el monóculo",
+    "nombre": "el monóculo",
+    "glosa_puente": "monocle",
+    "genero": "m",
+    "plural": "los monóculos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🤓",
+    "es": "el friki",
+    "nombre": "el friki",
+    "glosa_puente": "nerd",
+    "genero": "m",
+    "plural": "los frikis",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😎",
+    "es": "guay con gafas",
+    "nombre": "guay con gafas",
+    "glosa_puente": "cool with sunglasses",
+    "genero": "m",
+    "plural": "los guais con gafas",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🤩",
+    "es": "las estrellas en los ojos",
+    "nombre": "las estrellas en los ojos",
+    "glosa_puente": "star-struck",
+    "genero": "f",
+    "plural": "las estrellas en los ojos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🥳",
+    "es": "la fiesta",
+    "nombre": "la fiesta",
+    "glosa_puente": "the party",
+    "genero": "f",
+    "plural": "las fiestas",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😏",
+    "es": "la sonrisa maliciosa",
+    "nombre": "la sonrisa maliciosa",
+    "glosa_puente": "smirk",
+    "genero": "f",
+    "plural": "las sonrisas maliciosas",
+    "categoria": "emocion"
+   }
+  ]
+ },
+ {
+  "id": "pack_tecnologia",
+  "nombre": "Tecnología",
+  "glosa_puente": "Technology",
+  "descripcion": "Móvil, ordenador, cámara",
+  "descripcion_en": "Phone, computer, camera",
+  "precio": 180,
+  "emoji": "📱",
+  "pack": "pack_tecnologia",
+  "emojis": [
+   {
+    "emoji": "📱",
+    "es": "el móvil",
+    "nombre": "el móvil",
+    "glosa_puente": "the mobile phone",
+    "genero": "m",
+    "plural": "los móviles",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "💻",
+    "es": "el ordenador",
+    "nombre": "el ordenador",
+    "glosa_puente": "the computer",
+    "genero": "m",
+    "plural": "los ordenadores",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "⌚",
+    "es": "el reloj",
+    "nombre": "el reloj",
+    "glosa_puente": "the watch",
+    "genero": "m",
+    "plural": "los relojes",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🖥️",
+    "es": "el ordenador",
+    "nombre": "el ordenador",
+    "glosa_puente": "the computer",
+    "genero": "m",
+    "plural": "los ordenadores",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🖨️",
+    "es": "la impresora",
+    "nombre": "la impresora",
+    "glosa_puente": "the printer",
+    "genero": "f",
+    "plural": "las impresoras",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🖱️",
+    "es": "el ratón",
+    "nombre": "el ratón",
+    "glosa_puente": "the mouse",
+    "genero": "m",
+    "plural": "los ratones",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "💽",
+    "es": "el disco duro",
+    "nombre": "el disco duro",
+    "glosa_puente": "the hard drive",
+    "genero": "m",
+    "plural": "los discos duros",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "💾",
+    "es": "el disquete",
+    "nombre": "el disquete",
+    "glosa_puente": "the floppy disk",
+    "genero": "m",
+    "plural": "los disquetes",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "💿",
+    "es": "el CD",
+    "nombre": "el CD",
+    "glosa_puente": "the CD",
+    "genero": "m",
+    "plural": "los CD",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "📀",
+    "es": "el DVD",
+    "nombre": "el DVD",
+    "glosa_puente": "the DVD",
+    "genero": "m",
+    "plural": "los DVD",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "📷",
+    "es": "la cámara",
+    "nombre": "la cámara",
+    "glosa_puente": "the camera",
+    "genero": "f",
+    "plural": "las cámaras",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "📹",
+    "es": "la videocámara",
+    "nombre": "la videocámara",
+    "glosa_puente": "the video camera",
+    "genero": "f",
+    "plural": "las videocámaras",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "📺",
+    "es": "la tele",
+    "nombre": "la tele",
+    "glosa_puente": "the TV",
+    "genero": "f",
+    "plural": "las teles",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "📻",
+    "es": "la radio",
+    "nombre": "la radio",
+    "glosa_puente": "the radio",
+    "genero": "f",
+    "plural": "las radios",
+    "categoria": "objeto"
+   }
+  ]
+ },
+ {
+  "id": "pack_herramientas",
+  "nombre": "Herramientas y objetos",
+  "glosa_puente": "Tools and objects",
+  "descripcion": "Herramientas y objetos",
+  "descripcion_en": "Tools and objects",
+  "precio": 180,
+  "emoji": "💡",
+  "pack": "pack_herramientas",
+  "emojis": [
+   {
+    "emoji": "🎙️",
+    "es": "el micrófono de estudio",
+    "nombre": "el micrófono de estudio",
+    "glosa_puente": "the studio microphone",
+    "genero": "m",
+    "plural": "los micrófonos de estudio",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🧭",
+    "es": "la brújula",
+    "nombre": "la brújula",
+    "glosa_puente": "the compass",
+    "genero": "f",
+    "plural": "las brújulas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "⏱️",
+    "es": "el cronómetro",
+    "nombre": "el cronómetro",
+    "glosa_puente": "the stopwatch",
+    "genero": "m",
+    "plural": "los cronómetros",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "⏲️",
+    "es": "el temporizador",
+    "nombre": "el temporizador",
+    "glosa_puente": "the timer",
+    "genero": "m",
+    "plural": "los temporizadores",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "⏰",
+    "es": "el despertador",
+    "nombre": "el despertador",
+    "glosa_puente": "the alarm clock",
+    "genero": "m",
+    "plural": "los despertadores",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕰️",
+    "es": "el reloj antiguo",
+    "nombre": "el reloj antiguo",
+    "glosa_puente": "the antique clock",
+    "genero": "m",
+    "plural": "los relojes antiguos",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "⌛",
+    "es": "el reloj de arena",
+    "nombre": "el reloj de arena",
+    "glosa_puente": "the hourglass",
+    "genero": "m",
+    "plural": "los relojes de arena",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "⏳",
+    "es": "el tiempo de espera",
+    "nombre": "el tiempo de espera",
+    "glosa_puente": "the waiting time",
+    "genero": "m",
+    "plural": "los tiempos de espera",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "📡",
+    "es": "la antena",
+    "nombre": "la antena",
+    "glosa_puente": "the antenna",
+    "genero": "f",
+    "plural": "las antenas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🔋",
+    "es": "la batería",
+    "nombre": "la batería",
+    "glosa_puente": "the battery",
+    "genero": "f",
+    "plural": "las baterías",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🔌",
+    "es": "el enchufe",
+    "nombre": "el enchufe",
+    "glosa_puente": "the plug",
+    "genero": "m",
+    "plural": "los enchufes",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "💡",
+    "es": "la bombilla",
+    "nombre": "la bombilla",
+    "glosa_puente": "the light bulb",
+    "genero": "f",
+    "plural": "las bombillas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🔦",
+    "es": "la linterna",
+    "nombre": "la linterna",
+    "glosa_puente": "the torch",
+    "genero": "f",
+    "plural": "las linternas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🕯️",
+    "es": "la vela",
+    "nombre": "la vela",
+    "glosa_puente": "the candle",
+    "genero": "f",
+    "plural": "las velas",
+    "categoria": "objeto"
+   }
+  ]
+ },
+ {
+  "id": "pack_fiesta",
+  "nombre": "Fiesta",
+  "glosa_puente": "Party",
+  "descripcion": "Fiesta, regalo, trofeo",
+  "descripcion_en": "Party, gift, trophy",
+  "precio": 180,
+  "emoji": "🎉",
+  "pack": "pack_fiesta",
+  "emojis": [
+   {
+    "emoji": "🎉",
+    "es": "la fiesta",
+    "nombre": "la fiesta",
+    "glosa_puente": "the party",
+    "genero": "f",
+    "plural": "las fiestas",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🎊",
+    "es": "el confeti",
+    "nombre": "el confeti",
+    "glosa_puente": "the confetti",
+    "genero": "m",
+    "plural": "los confetis",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🎈",
+    "es": "el globo",
+    "nombre": "el globo",
+    "glosa_puente": "the balloon",
+    "genero": "m",
+    "plural": "los globos",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🎁",
+    "es": "el regalo",
+    "nombre": "el regalo",
+    "glosa_puente": "the gift",
+    "genero": "m",
+    "plural": "los regalos",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🎀",
+    "es": "el lazo",
+    "nombre": "el lazo",
+    "glosa_puente": "the ribbon",
+    "genero": "m",
+    "plural": "los lazos",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🎟️",
+    "es": "la entrada",
+    "nombre": "la entrada",
+    "glosa_puente": "the ticket",
+    "genero": "f",
+    "plural": "las entradas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🎫",
+    "es": "el billete",
+    "nombre": "el billete",
+    "glosa_puente": "the ticket",
+    "genero": "m",
+    "plural": "los billetes",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🏆",
+    "es": "el trofeo",
+    "nombre": "el trofeo",
+    "glosa_puente": "the trophy",
+    "genero": "m",
+    "plural": "los trofeos",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🏅",
+    "es": "la medalla deportiva",
+    "nombre": "la medalla deportiva",
+    "glosa_puente": "the sports medal",
+    "genero": "f",
+    "plural": "las medallas deportivas",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🥇",
+    "es": "la medalla de oro",
+    "nombre": "la medalla de oro",
+    "glosa_puente": "the gold medal",
+    "genero": "f",
+    "plural": "las medallas de oro",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🥈",
+    "es": "la medalla de plata",
+    "nombre": "la medalla de plata",
+    "glosa_puente": "the silver medal",
+    "genero": "f",
+    "plural": "las medallas de plata",
+    "categoria": "fiesta"
+   },
+   {
+    "emoji": "🥉",
+    "es": "la medalla de bronce",
+    "nombre": "la medalla de bronce",
+    "glosa_puente": "the bronze medal",
+    "genero": "f",
+    "plural": "las medallas de bronce",
+    "categoria": "fiesta"
+   }
+  ]
+ },
+ {
+  "id": "pack_musica",
   "nombre": "Música",
   "glosa_puente": "Music",
-  "emoji": "🎵",
-  "precio": 200,
-  "pack": "musica"
+  "descripcion": "Instrumentos musicales",
+  "descripcion_en": "Musical instruments",
+  "precio": 180,
+  "emoji": "🎸",
+  "pack": "pack_musica",
+  "emojis": [
+   {
+    "emoji": "🎸",
+    "es": "la guitarra",
+    "nombre": "la guitarra",
+    "glosa_puente": "the guitar",
+    "genero": "f",
+    "plural": "las guitarras",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "🎻",
+    "es": "el violín",
+    "nombre": "el violín",
+    "glosa_puente": "the violin",
+    "genero": "m",
+    "plural": "los violines",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "🥁",
+    "es": "la batería",
+    "nombre": "la batería",
+    "glosa_puente": "the battery",
+    "genero": "f",
+    "plural": "las baterías",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "🎺",
+    "es": "la trompeta",
+    "nombre": "la trompeta",
+    "glosa_puente": "the trumpet",
+    "genero": "f",
+    "plural": "las trompetas",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "🎷",
+    "es": "el saxofón",
+    "nombre": "el saxofón",
+    "glosa_puente": "the saxophone",
+    "genero": "m",
+    "plural": "los saxofones",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "🪕",
+    "es": "el banjo",
+    "nombre": "el banjo",
+    "glosa_puente": "the banjo",
+    "genero": "m",
+    "plural": "los banjos",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "🎹",
+    "es": "el piano",
+    "nombre": "el piano",
+    "glosa_puente": "the piano",
+    "genero": "m",
+    "plural": "los pianos",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "🎤",
+    "es": "el micrófono",
+    "nombre": "el micrófono",
+    "glosa_puente": "the microphone",
+    "genero": "m",
+    "plural": "los micrófonos",
+    "categoria": "musica"
+   }
+  ]
  },
  {
-  "id": "cine",
-  "nombre": "Cine",
-  "glosa_puente": "Cinema",
-  "emoji": "🎬",
-  "precio": 210,
-  "pack": "cine"
+  "id": "pack_ropa",
+  "nombre": "Ropa",
+  "glosa_puente": "Clothing",
+  "descripcion": "Camiseta, pantalones, abrigo",
+  "descripcion_en": "T-shirt, trousers, coat",
+  "precio": 180,
+  "emoji": "👕",
+  "pack": "pack_ropa",
+  "emojis": [
+   {
+    "emoji": "👕",
+    "es": "la camiseta",
+    "nombre": "la camiseta",
+    "glosa_puente": "T-shirt",
+    "genero": "f",
+    "plural": "las camisetas",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "👚",
+    "es": "la blusa",
+    "nombre": "la blusa",
+    "glosa_puente": "blouse",
+    "genero": "f",
+    "plural": "las blusas",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "👖",
+    "es": "los pantalones",
+    "nombre": "los pantalones",
+    "glosa_puente": "pants",
+    "genero": "m",
+    "plural": "los pantalones",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🩳",
+    "es": "los pantalones cortos",
+    "nombre": "los pantalones cortos",
+    "glosa_puente": "shorts",
+    "genero": "m",
+    "plural": "los pantalones cortos",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "👗",
+    "es": "el vestido",
+    "nombre": "el vestido",
+    "glosa_puente": "dress",
+    "genero": "m",
+    "plural": "los vestidos",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "👠",
+    "es": "los zapatos de tacón",
+    "nombre": "los zapatos de tacón",
+    "glosa_puente": "high-heeled shoes",
+    "genero": "m",
+    "plural": "los zapatos de tacón",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "👟",
+    "es": "las zapatillas deportivas",
+    "nombre": "las zapatillas deportivas",
+    "glosa_puente": "sneakers",
+    "genero": "f",
+    "plural": "las zapatillas deportivas",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🩴",
+    "es": "las chanclas",
+    "nombre": "las chanclas",
+    "glosa_puente": "flip-flops",
+    "genero": "f",
+    "plural": "las chanclas",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🧥",
+    "es": "el abrigo",
+    "nombre": "el abrigo",
+    "glosa_puente": "coat",
+    "genero": "m",
+    "plural": "los abrigos",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🧣",
+    "es": "la bufanda",
+    "nombre": "la bufanda",
+    "glosa_puente": "scarf",
+    "genero": "f",
+    "plural": "las bufandas",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🧤",
+    "es": "los guantes",
+    "nombre": "los guantes",
+    "glosa_puente": "gloves",
+    "genero": "m",
+    "plural": "los guantes",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🎩",
+    "es": "el sombrero",
+    "nombre": "el sombrero",
+    "glosa_puente": "hat",
+    "genero": "m",
+    "plural": "los sombreros",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🧢",
+    "es": "la gorra",
+    "nombre": "la gorra",
+    "glosa_puente": "cap",
+    "genero": "f",
+    "plural": "las gorras",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "👒",
+    "es": "la pamela",
+    "nombre": "la pamela",
+    "glosa_puente": "sun hat",
+    "genero": "f",
+    "plural": "las pamelas",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "👔",
+    "es": "la corbata",
+    "nombre": "la corbata",
+    "glosa_puente": "tie",
+    "genero": "f",
+    "plural": "las corbatas",
+    "categoria": "ropa"
+   },
+   {
+    "emoji": "🎽",
+    "es": "la camiseta deportiva",
+    "nombre": "la camiseta deportiva",
+    "glosa_puente": "sports shirt",
+    "genero": "f",
+    "plural": "las camisetas deportivas",
+    "categoria": "ropa"
+   }
+  ]
  },
  {
-  "id": "mar",
-  "nombre": "Mar",
-  "glosa_puente": "Sea",
-  "emoji": "🌊",
-  "precio": 220,
-  "pack": "mar"
+  "id": "pack_simbolos",
+  "nombre": "Símbolos, sonido, tiempo y números",
+  "glosa_puente": "Symbols, sound, time and numbers",
+  "descripcion": "Para que el mini-juego nunca deje claves vacías",
+  "descripcion_en": "So the mini-game never leaves empty slots",
+  "precio": 120,
+  "emoji": "✅",
+  "pack": "pack_simbolos",
+  "emojis": [
+   {
+    "emoji": "✅",
+    "es": "correcto",
+    "nombre": "correcto",
+    "glosa_puente": "correct",
+    "genero": "m",
+    "plural": "correctos",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "❌",
+    "es": "incorrecto",
+    "nombre": "incorrecto",
+    "glosa_puente": "incorrect",
+    "genero": "m",
+    "plural": "incorrectos",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "⭐",
+    "es": "la estrella",
+    "nombre": "la estrella",
+    "glosa_puente": "the star",
+    "genero": "f",
+    "plural": "las estrellas",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "💯",
+    "es": "cien",
+    "nombre": "cien",
+    "glosa_puente": "one hundred",
+    "genero": "m",
+    "plural": "cien",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "❗",
+    "es": "la exclamación",
+    "nombre": "la exclamación",
+    "glosa_puente": "the exclamation",
+    "genero": "f",
+    "plural": "las exclamaciones",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "❓",
+    "es": "la interrogación",
+    "nombre": "la interrogación",
+    "glosa_puente": "the question",
+    "genero": "f",
+    "plural": "las interrogaciones",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🔔",
+    "es": "la campana",
+    "nombre": "la campana",
+    "glosa_puente": "the bell",
+    "genero": "f",
+    "plural": "las campanas",
+    "categoria": "sonido"
+   },
+   {
+    "emoji": "🔊",
+    "es": "el sonido alto",
+    "nombre": "el sonido alto",
+    "glosa_puente": "the loud sound",
+    "genero": "m",
+    "plural": "los sonidos altos",
+    "categoria": "sonido"
+   },
+   {
+    "emoji": "🔉",
+    "es": "el sonido medio",
+    "nombre": "el sonido medio",
+    "glosa_puente": "the medium sound",
+    "genero": "m",
+    "plural": "los sonidos medios",
+    "categoria": "sonido"
+   },
+   {
+    "emoji": "🔈",
+    "es": "el sonido bajo",
+    "nombre": "el sonido bajo",
+    "glosa_puente": "the low sound",
+    "genero": "m",
+    "plural": "los sonidos bajos",
+    "categoria": "sonido"
+   },
+   {
+    "emoji": "🔇",
+    "es": "sin sonido",
+    "nombre": "sin sonido",
+    "glosa_puente": "no sound",
+    "genero": "m",
+    "plural": "sin sonido",
+    "categoria": "sonido"
+   },
+   {
+    "emoji": "📢",
+    "es": "el altavoz",
+    "nombre": "el altavoz",
+    "glosa_puente": "the loudspeaker",
+    "genero": "m",
+    "plural": "los altavoces",
+    "categoria": "sonido"
+   }
+  ]
  },
  {
-  "id": "montana",
-  "nombre": "Montaña",
-  "glosa_puente": "Mountain",
-  "emoji": "⛰️",
-  "precio": 230,
-  "pack": "montana"
+  "id": "pack_familia",
+  "nombre": "Familia",
+  "glosa_puente": "Family",
+  "descripcion": "Emojis de familia de la biblioteca",
+  "descripcion_en": "Family emojis from the library",
+  "precio": 120,
+  "emoji": "👨‍👩‍👧",
+  "pack": "pack_familia",
+  "emojis": [
+   {
+    "emoji": "👨‍👩‍👧",
+    "es": "la familia",
+    "nombre": "la familia",
+    "glosa_puente": "family",
+    "genero": "f",
+    "plural": "las familias",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👨‍👩‍👦",
+    "es": "la familia con un hijo",
+    "nombre": "la familia con un hijo",
+    "glosa_puente": "family with a son",
+    "genero": "f",
+    "plural": "las familias con un hijo",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👩‍👩‍👧",
+    "es": "las dos madres",
+    "nombre": "las dos madres",
+    "glosa_puente": "two mothers",
+    "genero": "f",
+    "plural": "las dos madres",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👨‍👨‍👦",
+    "es": "los dos padres",
+    "nombre": "los dos padres",
+    "glosa_puente": "two fathers",
+    "genero": "m",
+    "plural": "los dos padres",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👵‍👴",
+    "es": "los abuelos",
+    "nombre": "los abuelos",
+    "glosa_puente": "grandparents",
+    "genero": "m",
+    "plural": "los abuelos",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "🤰",
+    "es": "la embarazada",
+    "nombre": "la embarazada",
+    "glosa_puente": "pregnant woman",
+    "genero": "f",
+    "plural": "las embarazadas",
+    "categoria": "persona"
+   }
+  ]
  },
  {
-  "id": "animales",
-  "nombre": "Animales",
-  "glosa_puente": "Animals",
-  "emoji": "🐶",
-  "precio": 240,
-  "pack": "animales"
+  "id": "pack_granja_extra",
+  "nombre": "Granja extra",
+  "glosa_puente": "Farm extra",
+  "descripcion": "Cabra y oveja de la biblioteca",
+  "descripcion_en": "Goat and sheep from the library",
+  "precio": 60,
+  "emoji": "🐐",
+  "pack": "pack_granja_extra",
+  "emojis": [
+   {
+    "emoji": "🐐",
+    "es": "la cabra",
+    "nombre": "la cabra",
+    "glosa_puente": "goat",
+    "genero": "f",
+    "plural": "las cabras",
+    "categoria": "animal"
+   },
+   {
+    "emoji": "🐑",
+    "es": "la oveja",
+    "nombre": "la oveja",
+    "glosa_puente": "sheep",
+    "genero": "f",
+    "plural": "las ovejas",
+    "categoria": "animal"
+   }
+  ]
  },
  {
-  "id": "direcciones_horas",
-  "nombre": "Direcciones y horas",
-  "glosa_puente": "Directions and time",
-  "emoji": "⬅️",
-  "precio": 250,
-  "pack": "direcciones_horas"
+  "id": "pack_oficios_reales",
+  "nombre": "Oficios reales",
+  "glosa_puente": "Real jobs",
+  "descripcion": "Mecánico, cocinero, agricultor y obrero",
+  "descripcion_en": "Mechanic, cook, farmer and worker",
+  "precio": 120,
+  "emoji": "👨‍🍳",
+  "pack": "pack_oficios_reales",
+  "emojis": [
+   {
+    "emoji": "👨‍🔧",
+    "es": "el mecánico",
+    "nombre": "el mecánico",
+    "glosa_puente": "mechanic",
+    "genero": "m",
+    "plural": "los mecánicos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🔧",
+    "es": "la mecánica",
+    "nombre": "la mecánica",
+    "glosa_puente": "female mechanic",
+    "genero": "f",
+    "plural": "las mecánicas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🍳",
+    "es": "el cocinero",
+    "nombre": "el cocinero",
+    "glosa_puente": "cook",
+    "genero": "m",
+    "plural": "los cocineros",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🍳",
+    "es": "la cocinera",
+    "nombre": "la cocinera",
+    "glosa_puente": "female cook",
+    "genero": "f",
+    "plural": "las cocineras",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🌾",
+    "es": "el campesino",
+    "nombre": "el campesino",
+    "glosa_puente": "farmer",
+    "genero": "m",
+    "plural": "los campesinos",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🌾",
+    "es": "la campesina",
+    "nombre": "la campesina",
+    "glosa_puente": "female farmer",
+    "genero": "f",
+    "plural": "las campesinas",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👨‍🏭",
+    "es": "el obrero",
+    "nombre": "el obrero",
+    "glosa_puente": "factory worker",
+    "genero": "m",
+    "plural": "los obreros",
+    "categoria": "profesion"
+   },
+   {
+    "emoji": "👩‍🏭",
+    "es": "la obrera",
+    "nombre": "la obrera",
+    "glosa_puente": "female factory worker",
+    "genero": "f",
+    "plural": "las obreras",
+    "categoria": "profesion"
+   }
+  ]
  },
  {
-  "id": "emociones_relaciones",
-  "nombre": "Emociones y relaciones",
-  "glosa_puente": "Emotions and relationships",
-  "emoji": "🤝",
-  "precio": 260,
-  "pack": "emociones_relaciones"
+  "id": "pack_objetos_casa",
+  "nombre": "Objetos de casa y escuela",
+  "glosa_puente": "Home and school objects",
+  "descripcion": "Objetos de la biblioteca para coleccionar",
+  "descripcion_en": "Library objects to collect",
+  "precio": 180,
+  "emoji": "🪑",
+  "pack": "pack_objetos_casa",
+  "emojis": [
+   {
+    "emoji": "📚",
+    "es": "el libro",
+    "nombre": "el libro",
+    "glosa_puente": "the book",
+    "genero": "m",
+    "plural": "los libros",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🪑",
+    "es": "la silla",
+    "nombre": "la silla",
+    "glosa_puente": "the chair",
+    "genero": "f",
+    "plural": "las sillas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🛏️",
+    "es": "la cama",
+    "nombre": "la cama",
+    "glosa_puente": "the bed",
+    "genero": "f",
+    "plural": "las camas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🔑",
+    "es": "la llave",
+    "nombre": "la llave",
+    "glosa_puente": "the key",
+    "genero": "f",
+    "plural": "las llaves",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🧹",
+    "es": "la escoba",
+    "nombre": "la escoba",
+    "glosa_puente": "the broom",
+    "genero": "f",
+    "plural": "las escobas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🪞",
+    "es": "el espejo",
+    "nombre": "el espejo",
+    "glosa_puente": "the mirror",
+    "genero": "m",
+    "plural": "los espejos",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🚪",
+    "es": "la puerta",
+    "nombre": "la puerta",
+    "glosa_puente": "the door",
+    "genero": "f",
+    "plural": "las puertas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🪟",
+    "es": "la ventana",
+    "nombre": "la ventana",
+    "glosa_puente": "the window",
+    "genero": "f",
+    "plural": "las ventanas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🛋️",
+    "es": "el sofá",
+    "nombre": "el sofá",
+    "glosa_puente": "the sofa",
+    "genero": "m",
+    "plural": "los sofás",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🚽",
+    "es": "el váter",
+    "nombre": "el váter",
+    "glosa_puente": "the toilet",
+    "genero": "m",
+    "plural": "los váteres",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🛁",
+    "es": "la bañera",
+    "nombre": "la bañera",
+    "glosa_puente": "the bath",
+    "genero": "f",
+    "plural": "las bañeras",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "👀",
+    "es": "los ojos",
+    "nombre": "los ojos",
+    "glosa_puente": "the eyes",
+    "genero": "m",
+    "plural": "los ojos",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "👂",
+    "es": "la oreja",
+    "nombre": "la oreja",
+    "glosa_puente": "the ear",
+    "genero": "f",
+    "plural": "las orejas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "👃",
+    "es": "la nariz",
+    "nombre": "la nariz",
+    "glosa_puente": "the nose",
+    "genero": "f",
+    "plural": "las narices",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "👄",
+    "es": "la boca",
+    "nombre": "la boca",
+    "glosa_puente": "the mouth",
+    "genero": "f",
+    "plural": "las bocas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "✋",
+    "es": "la mano",
+    "nombre": "la mano",
+    "glosa_puente": "the hand",
+    "genero": "f",
+    "plural": "las manos",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🦶",
+    "es": "el pie",
+    "nombre": "el pie",
+    "glosa_puente": "the foot",
+    "genero": "m",
+    "plural": "los pies",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "✏️",
+    "es": "el lápiz",
+    "nombre": "el lápiz",
+    "glosa_puente": "the pencil",
+    "genero": "m",
+    "plural": "los lápices",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "📏",
+    "es": "la regla",
+    "nombre": "la regla",
+    "glosa_puente": "the ruler",
+    "genero": "f",
+    "plural": "las reglas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "✂️",
+    "es": "las tijeras",
+    "nombre": "las tijeras",
+    "glosa_puente": "the scissors",
+    "genero": "f",
+    "plural": "las tijeras",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🎒",
+    "es": "la mochila",
+    "nombre": "la mochila",
+    "glosa_puente": "the backpack",
+    "genero": "f",
+    "plural": "las mochilas",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "📐",
+    "es": "la escuadra",
+    "nombre": "la escuadra",
+    "glosa_puente": "the set square",
+    "genero": "f",
+    "plural": "las escuadras",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "🖍️",
+    "es": "el rotulador",
+    "nombre": "el rotulador",
+    "glosa_puente": "the marker pen",
+    "genero": "m",
+    "plural": "los rotuladores",
+    "categoria": "objeto"
+   },
+   {
+    "emoji": "💣",
+    "es": "la bomba",
+    "nombre": "la bomba",
+    "glosa_puente": "the bomb",
+    "genero": "f",
+    "plural": "las bombas",
+    "categoria": "objeto"
+   }
+  ]
+ },
+ {
+  "id": "pack_lugares_extra",
+  "nombre": "Lugares extra",
+  "glosa_puente": "Extra places",
+  "descripcion": "Coliseo, moái, templo, muralla, noria, mapa",
+  "descripcion_en": "Colosseum, moai, temple, wall, Ferris wheel, map",
+  "precio": 120,
+  "emoji": "🏟️",
+  "pack": "pack_lugares_extra",
+  "emojis": [
+   {
+    "emoji": "🏟️",
+    "es": "el Coliseo",
+    "nombre": "el Coliseo",
+    "glosa_puente": "Colosseum",
+    "genero": "m",
+    "plural": "los Coliseos",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🗿",
+    "es": "el moái",
+    "nombre": "el moái",
+    "glosa_puente": "moai",
+    "genero": "m",
+    "plural": "los moáis",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🏛️",
+    "es": "el templo griego",
+    "nombre": "el templo griego",
+    "glosa_puente": "Greek temple",
+    "genero": "m",
+    "plural": "los templos griegos",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🧱",
+    "es": "la muralla",
+    "nombre": "la muralla",
+    "glosa_puente": "wall",
+    "genero": "f",
+    "plural": "las murallas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🎡",
+    "es": "la noria",
+    "nombre": "la noria",
+    "glosa_puente": "Ferris wheel",
+    "genero": "f",
+    "plural": "las norias",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🎢",
+    "es": "la montaña rusa",
+    "nombre": "la montaña rusa",
+    "glosa_puente": "roller coaster",
+    "genero": "f",
+    "plural": "las montañas rusas",
+    "categoria": "lugar"
+   },
+   {
+    "emoji": "🗺️",
+    "es": "el mapa",
+    "nombre": "el mapa",
+    "glosa_puente": "the map",
+    "genero": "m",
+    "plural": "los mapas",
+    "categoria": "lugar"
+   }
+  ]
+ },
+ {
+  "id": "pack_emociones_extra",
+  "nombre": "Emociones extra",
+  "glosa_puente": "Extra emotions",
+  "descripcion": "Triste, enfadado, llorar, miedo, sorpresa",
+  "descripcion_en": "Sad, angry, crying, fear, surprise",
+  "precio": 120,
+  "emoji": "😢",
+  "pack": "pack_emociones_extra",
+  "emojis": [
+   {
+    "emoji": "😢",
+    "es": "triste",
+    "nombre": "triste",
+    "glosa_puente": "sad",
+    "genero": "m",
+    "plural": "los tristes",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😡",
+    "es": "enfadado",
+    "nombre": "enfadado",
+    "glosa_puente": "angry",
+    "genero": "m",
+    "plural": "los enfadados",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😭",
+    "es": "llorar",
+    "nombre": "llorar",
+    "glosa_puente": "to cry",
+    "genero": "m",
+    "plural": "",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😨",
+    "es": "el miedo",
+    "nombre": "el miedo",
+    "glosa_puente": "fear",
+    "genero": "m",
+    "plural": "los miedos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😱",
+    "es": "la sorpresa",
+    "nombre": "la sorpresa",
+    "glosa_puente": "surprise",
+    "genero": "f",
+    "plural": "las sorpresas",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😤",
+    "es": "resoplar enfadado",
+    "nombre": "resoplar enfadado",
+    "glosa_puente": "huffing angrily",
+    "genero": "m",
+    "plural": "",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😞",
+    "es": "decepcionado",
+    "nombre": "decepcionado",
+    "glosa_puente": "disappointed",
+    "genero": "m",
+    "plural": "los decepcionados",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "😔",
+    "es": "pensativo",
+    "nombre": "pensativo",
+    "glosa_puente": "pensive",
+    "genero": "m",
+    "plural": "los pensativos",
+    "categoria": "emocion"
+   },
+   {
+    "emoji": "🎵",
+    "es": "la música",
+    "nombre": "la música",
+    "glosa_puente": "the music",
+    "genero": "f",
+    "plural": "las músicas",
+    "categoria": "musica"
+   },
+   {
+    "emoji": "✔️",
+    "es": "visto",
+    "nombre": "visto",
+    "glosa_puente": "seen",
+    "genero": "m",
+    "plural": "vistos",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "💤",
+    "es": "dormir",
+    "nombre": "dormir",
+    "glosa_puente": "to sleep",
+    "genero": "m",
+    "plural": "dormir",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "❤️",
+    "es": "el corazón",
+    "nombre": "el corazón",
+    "glosa_puente": "the heart",
+    "genero": "m",
+    "plural": "los corazones",
+    "categoria": "simbolo"
+   }
+  ]
+ },
+ {
+  "id": "pack_direccion",
+  "nombre": "Dirección",
+  "glosa_puente": "Direction",
+  "descripcion": "Direcciones que el mini-juego necesita",
+  "descripcion_en": "Directions the mini-game needs",
+  "precio": 120,
+  "emoji": "⬆️",
+  "pack": "pack_direccion",
+  "emojis": [
+   {
+    "emoji": "⬆️",
+    "es": "arriba",
+    "nombre": "arriba",
+    "glosa_puente": "up",
+    "genero": "m",
+    "plural": "arriba",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "⬇️",
+    "es": "abajo",
+    "nombre": "abajo",
+    "glosa_puente": "down",
+    "genero": "m",
+    "plural": "abajo",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "⬅️",
+    "es": "la izquierda",
+    "nombre": "la izquierda",
+    "glosa_puente": "the left",
+    "genero": "f",
+    "plural": "las izquierdas",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "➡️",
+    "es": "la derecha",
+    "nombre": "la derecha",
+    "glosa_puente": "the right",
+    "genero": "f",
+    "plural": "las derechas",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↗️",
+    "es": "arriba a la derecha",
+    "nombre": "arriba a la derecha",
+    "glosa_puente": "up to the right",
+    "genero": "m",
+    "plural": "arriba a la derecha",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↘️",
+    "es": "abajo a la derecha",
+    "nombre": "abajo a la derecha",
+    "glosa_puente": "down to the right",
+    "genero": "m",
+    "plural": "abajo a la derecha",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↙️",
+    "es": "abajo a la izquierda",
+    "nombre": "abajo a la izquierda",
+    "glosa_puente": "down to the left",
+    "genero": "m",
+    "plural": "abajo a la izquierda",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↖️",
+    "es": "arriba a la izquierda",
+    "nombre": "arriba a la izquierda",
+    "glosa_puente": "up to the left",
+    "genero": "m",
+    "plural": "arriba a la izquierda",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↔️",
+    "es": "de lado a lado",
+    "nombre": "de lado a lado",
+    "glosa_puente": "side to side",
+    "genero": "m",
+    "plural": "de lado a lado",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↕️",
+    "es": "arriba y abajo",
+    "nombre": "arriba y abajo",
+    "glosa_puente": "up and down",
+    "genero": "m",
+    "plural": "arriba y abajo",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↩️",
+    "es": "volver",
+    "nombre": "volver",
+    "glosa_puente": "to go back",
+    "genero": "m",
+    "plural": "volver",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "↪️",
+    "es": "continuar",
+    "nombre": "continuar",
+    "glosa_puente": "to continue",
+    "genero": "m",
+    "plural": "continuar",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "🔀",
+    "es": "aleatorio",
+    "nombre": "aleatorio",
+    "glosa_puente": "random",
+    "genero": "m",
+    "plural": "aleatorios",
+    "categoria": "direccion"
+   },
+   {
+    "emoji": "🔁",
+    "es": "repetir",
+    "nombre": "repetir",
+    "glosa_puente": "to repeat",
+    "genero": "m",
+    "plural": "repetir",
+    "categoria": "direccion"
+   }
+  ]
+ },
+ {
+  "id": "pack_tiempo_numeros",
+  "nombre": "Tiempo y números",
+  "glosa_puente": "Time and numbers",
+  "descripcion": "Horas y números de la biblioteca",
+  "descripcion_en": "Times and numbers from the library",
+  "precio": 120,
+  "emoji": "🕐",
+  "pack": "pack_tiempo_numeros",
+  "emojis": [
+   {
+    "emoji": "🕐",
+    "es": "la una",
+    "nombre": "la una",
+    "glosa_puente": "one o'clock",
+    "genero": "f",
+    "plural": "la una",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕑",
+    "es": "las dos",
+    "nombre": "las dos",
+    "glosa_puente": "two o'clock",
+    "genero": "f",
+    "plural": "las dos",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕒",
+    "es": "las tres",
+    "nombre": "las tres",
+    "glosa_puente": "three o'clock",
+    "genero": "f",
+    "plural": "las tres",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕓",
+    "es": "las cuatro",
+    "nombre": "las cuatro",
+    "glosa_puente": "four o'clock",
+    "genero": "f",
+    "plural": "las cuatro",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕔",
+    "es": "las cinco",
+    "nombre": "las cinco",
+    "glosa_puente": "five o'clock",
+    "genero": "f",
+    "plural": "las cinco",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕕",
+    "es": "las seis",
+    "nombre": "las seis",
+    "glosa_puente": "six o'clock",
+    "genero": "f",
+    "plural": "las seis",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕖",
+    "es": "las siete",
+    "nombre": "las siete",
+    "glosa_puente": "seven o'clock",
+    "genero": "f",
+    "plural": "las siete",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕗",
+    "es": "las ocho",
+    "nombre": "las ocho",
+    "glosa_puente": "eight o'clock",
+    "genero": "f",
+    "plural": "las ocho",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕘",
+    "es": "las nueve",
+    "nombre": "las nueve",
+    "glosa_puente": "nine o'clock",
+    "genero": "f",
+    "plural": "las nueve",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕙",
+    "es": "las diez",
+    "nombre": "las diez",
+    "glosa_puente": "ten o'clock",
+    "genero": "f",
+    "plural": "las diez",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕚",
+    "es": "las once",
+    "nombre": "las once",
+    "glosa_puente": "eleven o'clock",
+    "genero": "f",
+    "plural": "las once",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "🕛",
+    "es": "las doce",
+    "nombre": "las doce",
+    "glosa_puente": "twelve o'clock",
+    "genero": "f",
+    "plural": "las doce",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "⏰",
+    "es": "el despertador",
+    "nombre": "el despertador",
+    "glosa_puente": "the alarm clock",
+    "genero": "m",
+    "plural": "los despertadores",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "⏳",
+    "es": "el tiempo de espera",
+    "nombre": "el tiempo de espera",
+    "glosa_puente": "the waiting time",
+    "genero": "m",
+    "plural": "los tiempos de espera",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "⌛",
+    "es": "el reloj de arena",
+    "nombre": "el reloj de arena",
+    "glosa_puente": "the hourglass",
+    "genero": "m",
+    "plural": "los relojes de arena",
+    "categoria": "tiempo"
+   },
+   {
+    "emoji": "0️⃣",
+    "es": "cero",
+    "nombre": "cero",
+    "glosa_puente": "zero",
+    "genero": "m",
+    "plural": "cero",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "1️⃣",
+    "es": "uno",
+    "nombre": "uno",
+    "glosa_puente": "one",
+    "genero": "m",
+    "plural": "uno",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "2️⃣",
+    "es": "dos",
+    "nombre": "dos",
+    "glosa_puente": "two",
+    "genero": "m",
+    "plural": "dos",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "3️⃣",
+    "es": "tres",
+    "nombre": "tres",
+    "glosa_puente": "three",
+    "genero": "m",
+    "plural": "tres",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "4️⃣",
+    "es": "cuatro",
+    "nombre": "cuatro",
+    "glosa_puente": "four",
+    "genero": "m",
+    "plural": "cuatro",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "5️⃣",
+    "es": "cinco",
+    "nombre": "cinco",
+    "glosa_puente": "five",
+    "genero": "m",
+    "plural": "cinco",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "6️⃣",
+    "es": "seis",
+    "nombre": "seis",
+    "glosa_puente": "six",
+    "genero": "m",
+    "plural": "seis",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "7️⃣",
+    "es": "siete",
+    "nombre": "siete",
+    "glosa_puente": "seven",
+    "genero": "m",
+    "plural": "siete",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "8️⃣",
+    "es": "ocho",
+    "nombre": "ocho",
+    "glosa_puente": "eight",
+    "genero": "m",
+    "plural": "ocho",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "9️⃣",
+    "es": "nueve",
+    "nombre": "nueve",
+    "glosa_puente": "nine",
+    "genero": "m",
+    "plural": "nueve",
+    "categoria": "numero"
+   },
+   {
+    "emoji": "🔟",
+    "es": "diez",
+    "nombre": "diez",
+    "glosa_puente": "ten",
+    "genero": "m",
+    "plural": "diez",
+    "categoria": "numero"
+   }
+  ]
+ },
+ {
+  "id": "pack_forma_color",
+  "nombre": "Forma y color",
+  "glosa_puente": "Shape and color",
+  "descripcion": "Formas y colores de la biblioteca",
+  "descripcion_en": "Shapes and colors from the library",
+  "precio": 120,
+  "emoji": "🔴",
+  "pack": "pack_forma_color",
+  "emojis": [
+   {
+    "emoji": "🔴",
+    "es": "el círculo rojo",
+    "nombre": "el círculo rojo",
+    "glosa_puente": "the red circle",
+    "genero": "m",
+    "plural": "los círculos rojos",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🟠",
+    "es": "el círculo naranja",
+    "nombre": "el círculo naranja",
+    "glosa_puente": "the orange circle",
+    "genero": "m",
+    "plural": "los círculos naranja",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🟡",
+    "es": "el círculo amarillo",
+    "nombre": "el círculo amarillo",
+    "glosa_puente": "the yellow circle",
+    "genero": "m",
+    "plural": "los círculos amarillos",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🟢",
+    "es": "el círculo verde",
+    "nombre": "el círculo verde",
+    "glosa_puente": "the green circle",
+    "genero": "m",
+    "plural": "los círculos verdes",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🔵",
+    "es": "el círculo azul",
+    "nombre": "el círculo azul",
+    "glosa_puente": "the blue circle",
+    "genero": "m",
+    "plural": "los círculos azules",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🟣",
+    "es": "el círculo lila",
+    "nombre": "el círculo lila",
+    "glosa_puente": "the lilac circle",
+    "genero": "m",
+    "plural": "los círculos lila",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "⚫",
+    "es": "el círculo negro",
+    "nombre": "el círculo negro",
+    "glosa_puente": "the black circle",
+    "genero": "m",
+    "plural": "los círculos negros",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "⚪",
+    "es": "el círculo blanco",
+    "nombre": "el círculo blanco",
+    "glosa_puente": "the white circle",
+    "genero": "m",
+    "plural": "los círculos blancos",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🔺",
+    "es": "el triángulo rojo",
+    "nombre": "el triángulo rojo",
+    "glosa_puente": "the red triangle",
+    "genero": "m",
+    "plural": "los triángulos rojos",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🔶",
+    "es": "el rombo naranja",
+    "nombre": "el rombo naranja",
+    "glosa_puente": "the orange diamond",
+    "genero": "m",
+    "plural": "los rombos naranja",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "🔷",
+    "es": "el rombo azul",
+    "nombre": "el rombo azul",
+    "glosa_puente": "the blue diamond",
+    "genero": "m",
+    "plural": "los rombos azules",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "▪️",
+    "es": "el cuadrado negro",
+    "nombre": "el cuadrado negro",
+    "glosa_puente": "the black square",
+    "genero": "m",
+    "plural": "los cuadrados negros",
+    "categoria": "forma_color"
+   },
+   {
+    "emoji": "▫️",
+    "es": "el cuadrado blanco",
+    "nombre": "el cuadrado blanco",
+    "glosa_puente": "the white square",
+    "genero": "m",
+    "plural": "los cuadrados blancos",
+    "categoria": "forma_color"
+   }
+  ]
+ },
+ {
+  "id": "pack_sonido_extra",
+  "nombre": "Sonido extra",
+  "glosa_puente": "Extra sound",
+  "descripcion": "Campana silenciosa y sin sonido",
+  "descripcion_en": "Silent bell and mute",
+  "precio": 60,
+  "emoji": "🔕",
+  "pack": "pack_sonido_extra",
+  "emojis": [
+   {
+    "emoji": "🔕",
+    "es": "la campana silenciosa",
+    "nombre": "la campana silenciosa",
+    "glosa_puente": "the silent bell",
+    "genero": "f",
+    "plural": "las campanas silenciosas",
+    "categoria": "sonido"
+   },
+   {
+    "emoji": "🔇",
+    "es": "sin sonido",
+    "nombre": "sin sonido",
+    "glosa_puente": "no sound",
+    "genero": "m",
+    "plural": "sin sonido",
+    "categoria": "sonido"
+   }
+  ]
+ },
+ {
+  "id": "pack_banderas",
+  "nombre": "Banderas",
+  "glosa_puente": "Flags",
+  "descripcion": "Banderas de la biblioteca",
+  "descripcion_en": "Flags from the library",
+  "precio": 120,
+  "emoji": "🇪🇸",
+  "pack": "pack_banderas",
+  "emojis": [
+   {
+    "emoji": "🇪🇸",
+    "es": "la bandera de España",
+    "nombre": "la bandera de España",
+    "glosa_puente": "the flag of Spain",
+    "genero": "f",
+    "plural": "las banderas de España",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇫🇷",
+    "es": "la bandera de Francia",
+    "nombre": "la bandera de Francia",
+    "glosa_puente": "the flag of France",
+    "genero": "f",
+    "plural": "las banderas de Francia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇮🇹",
+    "es": "la bandera de Italia",
+    "nombre": "la bandera de Italia",
+    "glosa_puente": "the flag of Italy",
+    "genero": "f",
+    "plural": "las banderas de Italia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇵🇹",
+    "es": "la bandera de Portugal",
+    "nombre": "la bandera de Portugal",
+    "glosa_puente": "the flag of Portugal",
+    "genero": "f",
+    "plural": "las banderas de Portugal",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇩🇪",
+    "es": "la bandera de Alemania",
+    "nombre": "la bandera de Alemania",
+    "glosa_puente": "the flag of Germany",
+    "genero": "f",
+    "plural": "las banderas de Alemania",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇬🇧",
+    "es": "la bandera del Reino Unido",
+    "nombre": "la bandera del Reino Unido",
+    "glosa_puente": "the flag of the United Kingdom",
+    "genero": "f",
+    "plural": "las banderas del Reino Unido",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇮🇪",
+    "es": "la bandera de Irlanda",
+    "nombre": "la bandera de Irlanda",
+    "glosa_puente": "the flag of Ireland",
+    "genero": "f",
+    "plural": "las banderas de Irlanda",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇳🇱",
+    "es": "la bandera de los Países Bajos",
+    "nombre": "la bandera de los Países Bajos",
+    "glosa_puente": "the flag of the Netherlands",
+    "genero": "f",
+    "plural": "las banderas de los Países Bajos",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇧🇪",
+    "es": "la bandera de Bélgica",
+    "nombre": "la bandera de Bélgica",
+    "glosa_puente": "the flag of Belgium",
+    "genero": "f",
+    "plural": "las banderas de Bélgica",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇨🇭",
+    "es": "la bandera de Suiza",
+    "nombre": "la bandera de Suiza",
+    "glosa_puente": "the flag of Switzerland",
+    "genero": "f",
+    "plural": "las banderas de Suiza",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇦🇹",
+    "es": "la bandera de Austria",
+    "nombre": "la bandera de Austria",
+    "glosa_puente": "the flag of Austria",
+    "genero": "f",
+    "plural": "las banderas de Austria",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇬🇷",
+    "es": "la bandera de Grecia",
+    "nombre": "la bandera de Grecia",
+    "glosa_puente": "the flag of Greece",
+    "genero": "f",
+    "plural": "las banderas de Grecia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇸🇪",
+    "es": "la bandera de Suecia",
+    "nombre": "la bandera de Suecia",
+    "glosa_puente": "the flag of Sweden",
+    "genero": "f",
+    "plural": "las banderas de Suecia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇳🇴",
+    "es": "la bandera de Noruega",
+    "nombre": "la bandera de Noruega",
+    "glosa_puente": "the flag of Norway",
+    "genero": "f",
+    "plural": "las banderas de Noruega",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇩🇰",
+    "es": "la bandera de Dinamarca",
+    "nombre": "la bandera de Dinamarca",
+    "glosa_puente": "the flag of Denmark",
+    "genero": "f",
+    "plural": "las banderas de Dinamarca",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇫🇮",
+    "es": "la bandera de Finlandia",
+    "nombre": "la bandera de Finlandia",
+    "glosa_puente": "the flag of Finland",
+    "genero": "f",
+    "plural": "las banderas de Finlandia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇮🇸",
+    "es": "la bandera de Islandia",
+    "nombre": "la bandera de Islandia",
+    "glosa_puente": "the flag of Iceland",
+    "genero": "f",
+    "plural": "las banderas de Islandia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇵🇱",
+    "es": "la bandera de Polonia",
+    "nombre": "la bandera de Polonia",
+    "glosa_puente": "the flag of Poland",
+    "genero": "f",
+    "plural": "las banderas de Polonia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇨🇿",
+    "es": "la bandera de Chequia",
+    "nombre": "la bandera de Chequia",
+    "glosa_puente": "the flag of Czechia",
+    "genero": "f",
+    "plural": "las banderas de Chequia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇸🇰",
+    "es": "la bandera de Eslovaquia",
+    "nombre": "la bandera de Eslovaquia",
+    "glosa_puente": "the flag of Slovakia",
+    "genero": "f",
+    "plural": "las banderas de Eslovaquia",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇭🇺",
+    "es": "la bandera de Hungría",
+    "nombre": "la bandera de Hungría",
+    "glosa_puente": "the flag of Hungary",
+    "genero": "f",
+    "plural": "las banderas de Hungría",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇷🇴",
+    "es": "la bandera de Rumanía",
+    "nombre": "la bandera de Rumanía",
+    "glosa_puente": "the flag of Romania",
+    "genero": "f",
+    "plural": "las banderas de Rumanía",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇧🇬",
+    "es": "la bandera de Bulgaria",
+    "nombre": "la bandera de Bulgaria",
+    "glosa_puente": "the flag of Bulgaria",
+    "genero": "f",
+    "plural": "las banderas de Bulgaria",
+    "categoria": "simbolo"
+   },
+   {
+    "emoji": "🇺🇦",
+    "es": "la bandera de Ucrania",
+    "nombre": "la bandera de Ucrania",
+    "glosa_puente": "the flag of Ukraine",
+    "genero": "f",
+    "plural": "las banderas de Ucrania",
+    "categoria": "simbolo"
+   }
+  ]
+ },
+ {
+  "id": "pack_transporte_extra",
+  "nombre": "Transporte extra",
+  "glosa_puente": "Extra transport",
+  "descripcion": "Locomotora de la biblioteca",
+  "descripcion_en": "Locomotive from the library",
+  "precio": 60,
+  "emoji": "🚂",
+  "pack": "pack_transporte_extra",
+  "emojis": [
+   {
+    "emoji": "🚂",
+    "es": "la locomotora",
+    "nombre": "la locomotora",
+    "glosa_puente": "locomotive",
+    "genero": "f",
+    "plural": "las locomotoras",
+    "categoria": "transporte"
+   }
+  ]
+ },
+ {
+  "id": "pack_madre_padre",
+  "nombre": "Madre y padre",
+  "glosa_puente": "Mother and father",
+  "descripcion": "Madre e hija y padre e hijo",
+  "descripcion_en": "Mother and daughter, father and son",
+  "precio": 60,
+  "emoji": "👩‍👧",
+  "pack": "pack_madre_padre",
+  "emojis": [
+   {
+    "emoji": "👩‍👧",
+    "es": "la madre y la hija",
+    "nombre": "la madre y la hija",
+    "glosa_puente": "mother and daughter",
+    "genero": "f",
+    "plural": "las madres y las hijas",
+    "categoria": "persona"
+   },
+   {
+    "emoji": "👨‍👦",
+    "es": "el padre y el hijo",
+    "nombre": "el padre y el hijo",
+    "glosa_puente": "father and son",
+    "genero": "m",
+    "plural": "los padres y los hijos",
+    "categoria": "persona"
+   }
+  ]
+ },
+ {
+  "id": "pack_empresa",
+  "nombre": "Empresa y equipo",
+  "glosa_puente": "Business and team",
+  "descripcion": "12 emojis de empresa y equipo para la biblioteca",
+  "descripcion_en": "12 business and team emojis for the library",
+  "precio": 150,
+  "emoji": "👩‍💼",
+  "pack": "pack_empresa",
+  "emojis": [
+   {
+    "emoji": "👩‍💼",
+    "es": "la directora",
+    "nombre": "la directora",
+    "glosa_puente": "the female director",
+    "genero": "f",
+    "plural": "las directoras",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "👨‍💼",
+    "es": "el director general",
+    "nombre": "el director general",
+    "glosa_puente": "the managing director",
+    "genero": "m",
+    "plural": "los directores generales",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "👥",
+    "es": "el equipo",
+    "nombre": "el equipo",
+    "glosa_puente": "the team",
+    "genero": "m",
+    "plural": "los equipos",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "🤝",
+    "es": "la reunión",
+    "nombre": "la reunión",
+    "glosa_puente": "the meeting",
+    "genero": "f",
+    "plural": "las reuniones",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "📋",
+    "es": "el proyecto",
+    "nombre": "el proyecto",
+    "glosa_puente": "the project",
+    "genero": "m",
+    "plural": "los proyectos",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "🧑‍🤝‍🧑",
+    "es": "el cliente",
+    "nombre": "el cliente",
+    "glosa_puente": "the client",
+    "genero": "m",
+    "plural": "los clientes",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "🎯",
+    "es": "el objetivo",
+    "nombre": "el objetivo",
+    "glosa_puente": "the goal",
+    "genero": "m",
+    "plural": "los objetivos",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "♟️",
+    "es": "la estrategia",
+    "nombre": "la estrategia",
+    "glosa_puente": "the strategy",
+    "genero": "f",
+    "plural": "las estrategias",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "✅",
+    "es": "la decisión",
+    "nombre": "la decisión",
+    "glosa_puente": "the decision",
+    "genero": "f",
+    "plural": "las decisiones",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "📈",
+    "es": "el resultado",
+    "nombre": "el resultado",
+    "glosa_puente": "the result",
+    "genero": "m",
+    "plural": "los resultados",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "🏢",
+    "es": "la empresa",
+    "nombre": "la empresa",
+    "glosa_puente": "the company",
+    "genero": "f",
+    "plural": "las empresas",
+    "categoria": "empresa"
+   },
+   {
+    "emoji": "💼",
+    "es": "el trabajo",
+    "nombre": "el trabajo",
+    "glosa_puente": "the job",
+    "genero": "m",
+    "plural": "los trabajos",
+    "categoria": "empresa"
+   }
+  ]
+ },
+ {
+  "id": "pack_dinero",
+  "nombre": "Dinero y presupuesto",
+  "glosa_puente": "Money and budget",
+  "descripcion": "10 emojis de dinero y presupuesto para la biblioteca",
+  "descripcion_en": "10 money and budget emojis for the library",
+  "precio": 150,
+  "emoji": "💰",
+  "pack": "pack_dinero",
+  "emojis": [
+   {
+    "emoji": "💰",
+    "es": "el presupuesto",
+    "nombre": "el presupuesto",
+    "glosa_puente": "the budget",
+    "genero": "m",
+    "plural": "los presupuestos",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "📈",
+    "es": "la inversión",
+    "nombre": "la inversión",
+    "glosa_puente": "the investment",
+    "genero": "f",
+    "plural": "las inversiones",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "🐷",
+    "es": "el ahorro",
+    "nombre": "el ahorro",
+    "glosa_puente": "the savings",
+    "genero": "m",
+    "plural": "los ahorros",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "💶",
+    "es": "el sueldo",
+    "nombre": "el sueldo",
+    "glosa_puente": "the salary",
+    "genero": "m",
+    "plural": "los sueldos",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "🏠",
+    "es": "el alquiler",
+    "nombre": "el alquiler",
+    "glosa_puente": "the rent",
+    "genero": "m",
+    "plural": "los alquileres",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "🏷️",
+    "es": "el precio",
+    "nombre": "el precio",
+    "glosa_puente": "the price",
+    "genero": "m",
+    "plural": "los precios",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "🏦",
+    "es": "el banco",
+    "nombre": "el banco",
+    "glosa_puente": "the bank",
+    "genero": "m",
+    "plural": "los bancos",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "📊",
+    "es": "el mercado",
+    "nombre": "el mercado",
+    "glosa_puente": "the market",
+    "genero": "m",
+    "plural": "los mercados",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "💳",
+    "es": "la tarjeta",
+    "nombre": "la tarjeta",
+    "glosa_puente": "the card",
+    "genero": "f",
+    "plural": "las tarjetas",
+    "categoria": "dinero"
+   },
+   {
+    "emoji": "🧾",
+    "es": "la factura",
+    "nombre": "la factura",
+    "glosa_puente": "the invoice",
+    "genero": "f",
+    "plural": "las facturas",
+    "categoria": "dinero"
+   }
+  ]
+ },
+ {
+  "id": "pack_tecnologia_ia",
+  "nombre": "Tecnología y agentes IA",
+  "glosa_puente": "Technology and AI agents",
+  "descripcion": "10 emojis de tecnología y agentes IA para la biblioteca",
+  "descripcion_en": "10 technology and AI agent emojis for the library",
+  "precio": 150,
+  "emoji": "🤖",
+  "pack": "pack_tecnologia_ia",
+  "emojis": [
+   {
+    "emoji": "🤖",
+    "es": "el agente de IA",
+    "nombre": "el agente de IA",
+    "glosa_puente": "the AI agent",
+    "genero": "m",
+    "plural": "los agentes de IA",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "🧠",
+    "es": "la inteligencia artificial",
+    "nombre": "la inteligencia artificial",
+    "glosa_puente": "the artificial intelligence",
+    "genero": "f",
+    "plural": "las inteligencias artificiales",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "🗄️",
+    "es": "el dato",
+    "nombre": "el dato",
+    "glosa_puente": "the data",
+    "genero": "m",
+    "plural": "los datos",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "🔐",
+    "es": "la privacidad",
+    "nombre": "la privacidad",
+    "glosa_puente": "the privacy",
+    "genero": "f",
+    "plural": "las privacidades",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "🔑",
+    "es": "la contraseña",
+    "nombre": "la contraseña",
+    "glosa_puente": "the password",
+    "genero": "f",
+    "plural": "las contraseñas",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "📱",
+    "es": "la aplicación",
+    "nombre": "la aplicación",
+    "glosa_puente": "the app",
+    "genero": "f",
+    "plural": "las aplicaciones",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "🌐",
+    "es": "la red",
+    "nombre": "la red",
+    "glosa_puente": "the network",
+    "genero": "f",
+    "plural": "las redes",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "⚙️",
+    "es": "la automatización",
+    "nombre": "la automatización",
+    "glosa_puente": "the automation",
+    "genero": "f",
+    "plural": "las automatizaciones",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "💻",
+    "es": "el ordenador",
+    "nombre": "el ordenador",
+    "glosa_puente": "the computer",
+    "genero": "m",
+    "plural": "los ordenadores",
+    "categoria": "tecnologia_ia"
+   },
+   {
+    "emoji": "📧",
+    "es": "el correo",
+    "nombre": "el correo",
+    "glosa_puente": "the email",
+    "genero": "m",
+    "plural": "los correos",
+    "categoria": "tecnologia_ia"
+   }
+  ]
+ },
+ {
+  "id": "pack_ciencia",
+  "nombre": "Ciencia y planeta",
+  "glosa_puente": "Science and planet",
+  "descripcion": "10 emojis de ciencia y planeta para la biblioteca",
+  "descripcion_en": "10 science and planet emojis for the library",
+  "precio": 150,
+  "emoji": "🔬",
+  "pack": "pack_ciencia",
+  "emojis": [
+   {
+    "emoji": "🔬",
+    "es": "el experimento",
+    "nombre": "el experimento",
+    "glosa_puente": "the experiment",
+    "genero": "m",
+    "plural": "los experimentos",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "💡",
+    "es": "la hipótesis",
+    "nombre": "la hipótesis",
+    "glosa_puente": "the hypothesis",
+    "genero": "f",
+    "plural": "las hipótesis",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "⚡",
+    "es": "la energía",
+    "nombre": "la energía",
+    "glosa_puente": "the energy",
+    "genero": "f",
+    "plural": "las energías",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "🌍",
+    "es": "el planeta",
+    "nombre": "el planeta",
+    "glosa_puente": "the planet",
+    "genero": "m",
+    "plural": "los planetas",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "🌡️",
+    "es": "el clima",
+    "nombre": "el clima",
+    "glosa_puente": "the climate",
+    "genero": "m",
+    "plural": "los climas",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "💧",
+    "es": "el agua",
+    "nombre": "el agua",
+    "glosa_puente": "the water",
+    "genero": "f",
+    "plural": "las aguas",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "🧠",
+    "es": "el cerebro",
+    "nombre": "el cerebro",
+    "glosa_puente": "the brain",
+    "genero": "m",
+    "plural": "los cerebros",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "🩺",
+    "es": "la salud",
+    "nombre": "la salud",
+    "glosa_puente": "the health",
+    "genero": "f",
+    "plural": "las saludes",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "🚀",
+    "es": "el espacio",
+    "nombre": "el espacio",
+    "glosa_puente": "the space",
+    "genero": "m",
+    "plural": "los espacios",
+    "categoria": "ciencia"
+   },
+   {
+    "emoji": "🌱",
+    "es": "la naturaleza",
+    "nombre": "la naturaleza",
+    "glosa_puente": "the nature",
+    "genero": "f",
+    "plural": "las naturalezas",
+    "categoria": "ciencia"
+   }
+  ]
+ },
+ {
+  "id": "pack_sociedad",
+  "nombre": "Sociedad y ciudad",
+  "glosa_puente": "Society and city",
+  "descripcion": "10 emojis de sociedad y ciudad para la biblioteca",
+  "descripcion_en": "10 society and city emojis for the library",
+  "precio": 150,
+  "emoji": "🏙️",
+  "pack": "pack_sociedad",
+  "emojis": [
+   {
+    "emoji": "🏙️",
+    "es": "la ciudad",
+    "nombre": "la ciudad",
+    "glosa_puente": "the city",
+    "genero": "f",
+    "plural": "las ciudades",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "🏘️",
+    "es": "el barrio",
+    "nombre": "el barrio",
+    "glosa_puente": "the neighborhood",
+    "genero": "m",
+    "plural": "los barrios",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "👥",
+    "es": "el vecino",
+    "nombre": "el vecino",
+    "glosa_puente": "the neighbor",
+    "genero": "m",
+    "plural": "los vecinos",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "🤲",
+    "es": "la convivencia",
+    "nombre": "la convivencia",
+    "glosa_puente": "the coexistence",
+    "genero": "f",
+    "plural": "las convivencias",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "🗣️",
+    "es": "la lengua",
+    "nombre": "la lengua",
+    "glosa_puente": "the language",
+    "genero": "f",
+    "plural": "las lenguas",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "📰",
+    "es": "la noticia",
+    "nombre": "la noticia",
+    "glosa_puente": "the news",
+    "genero": "f",
+    "plural": "las noticias",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "🎭",
+    "es": "la cultura",
+    "nombre": "la cultura",
+    "glosa_puente": "the culture",
+    "genero": "f",
+    "plural": "las culturas",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "🧳",
+    "es": "la migración",
+    "nombre": "la migración",
+    "glosa_puente": "the migration",
+    "genero": "f",
+    "plural": "las migraciones",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "🏛️",
+    "es": "la institución",
+    "nombre": "la institución",
+    "glosa_puente": "the institution",
+    "genero": "f",
+    "plural": "las instituciones",
+    "categoria": "sociedad"
+   },
+   {
+    "emoji": "🗳️",
+    "es": "el voto",
+    "nombre": "el voto",
+    "glosa_puente": "the vote",
+    "genero": "m",
+    "plural": "los votos",
+    "categoria": "sociedad"
+   }
+  ]
+ },
+ {
+  "id": "pack_bienestar",
+  "nombre": "Bienestar",
+  "glosa_puente": "Well-being",
+  "descripcion": "8 emojis de bienestar para la biblioteca",
+  "descripcion_en": "8 well-being emojis for the library",
+  "precio": 150,
+  "emoji": "😌",
+  "pack": "pack_bienestar",
+  "emojis": [
+   {
+    "emoji": "😌",
+    "es": "el descanso",
+    "nombre": "el descanso",
+    "glosa_puente": "the rest",
+    "genero": "m",
+    "plural": "los descansos",
+    "categoria": "bienestar"
+   },
+   {
+    "emoji": "🏃",
+    "es": "el ejercicio",
+    "nombre": "el ejercicio",
+    "glosa_puente": "the exercise",
+    "genero": "m",
+    "plural": "los ejercicios",
+    "categoria": "bienestar"
+   },
+   {
+    "emoji": "🧘",
+    "es": "la mente",
+    "nombre": "la mente",
+    "glosa_puente": "the mind",
+    "genero": "f",
+    "plural": "las mentes",
+    "categoria": "bienestar"
+   },
+   {
+    "emoji": "😰",
+    "es": "el estrés",
+    "nombre": "el estrés",
+    "glosa_puente": "the stress",
+    "genero": "m",
+    "plural": "los estreses",
+    "categoria": "bienestar"
+   },
+   {
+    "emoji": "🔁",
+    "es": "el hábito",
+    "nombre": "el hábito",
+    "glosa_puente": "the habit",
+    "genero": "m",
+    "plural": "los hábitos",
+    "categoria": "bienestar"
+   },
+   {
+    "emoji": "🎯",
+    "es": "la concentración",
+    "nombre": "la concentración",
+    "glosa_puente": "the concentration",
+    "genero": "f",
+    "plural": "las concentraciones",
+    "categoria": "bienestar"
+   },
+   {
+    "emoji": "😴",
+    "es": "el sueño",
+    "nombre": "el sueño",
+    "glosa_puente": "the sleep",
+    "genero": "m",
+    "plural": "los sueños",
+    "categoria": "bienestar"
+   },
+   {
+    "emoji": "🥗",
+    "es": "la alimentación",
+    "nombre": "la alimentación",
+    "glosa_puente": "the nutrition",
+    "genero": "f",
+    "plural": "las alimentaciones",
+    "categoria": "bienestar"
+   }
+  ]
+ },
+ {
+  "id": "pack_viaje_negocios",
+  "nombre": "Viaje de negocios",
+  "glosa_puente": "Business travel",
+  "descripcion": "8 emojis de viaje de negocios para la biblioteca",
+  "descripcion_en": "8 business travel emojis for the library",
+  "precio": 150,
+  "emoji": "✈️",
+  "pack": "pack_viaje_negocios",
+  "emojis": [
+   {
+    "emoji": "✈️",
+    "es": "el vuelo",
+    "nombre": "el vuelo",
+    "glosa_puente": "the flight",
+    "genero": "m",
+    "plural": "los vuelos",
+    "categoria": "viaje_negocios"
+   },
+   {
+    "emoji": "🏨",
+    "es": "el hotel",
+    "nombre": "el hotel",
+    "glosa_puente": "the hotel",
+    "genero": "m",
+    "plural": "los hoteles",
+    "categoria": "viaje_negocios"
+   },
+   {
+    "emoji": "🎤",
+    "es": "la conferencia",
+    "nombre": "la conferencia",
+    "glosa_puente": "the conference",
+    "genero": "f",
+    "plural": "las conferencias",
+    "categoria": "viaje_negocios"
+   },
+   {
+    "emoji": "🗓️",
+    "es": "la agenda",
+    "nombre": "la agenda",
+    "glosa_puente": "the agenda",
+    "genero": "f",
+    "plural": "las agendas",
+    "categoria": "viaje_negocios"
+   },
+   {
+    "emoji": "🧳",
+    "es": "la maleta",
+    "nombre": "la maleta",
+    "glosa_puente": "the suitcase",
+    "genero": "f",
+    "plural": "las maletas",
+    "categoria": "viaje_negocios"
+   },
+   {
+    "emoji": "🌍",
+    "es": "la ciudad",
+    "nombre": "la ciudad",
+    "glosa_puente": "the city",
+    "genero": "f",
+    "plural": "las ciudades",
+    "categoria": "viaje_negocios"
+   },
+   {
+    "emoji": "🚆",
+    "es": "el tren",
+    "nombre": "el tren",
+    "glosa_puente": "the train",
+    "genero": "m",
+    "plural": "los trenes",
+    "categoria": "viaje_negocios"
+   },
+   {
+    "emoji": "🗺️",
+    "es": "el mapa",
+    "nombre": "el mapa",
+    "glosa_puente": "the map",
+    "genero": "m",
+    "plural": "los mapas",
+    "categoria": "viaje_negocios"
+   }
+  ]
+ },
+ {
+  "id": "pack_cultura",
+  "nombre": "Cultura",
+  "glosa_puente": "Culture",
+  "descripcion": "14 emojis de cultura para la biblioteca",
+  "descripcion_en": "14 culture emojis for the library",
+  "precio": 150,
+  "emoji": "🌹",
+  "pack": "pack_cultura",
+  "emojis": [
+   {
+    "emoji": "🌹",
+    "es": "la rosa de San Jorge",
+    "nombre": "la rosa de San Jorge",
+    "glosa_puente": "the Saint George rose",
+    "genero": "f",
+    "plural": "las rosas de San Jorge",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🐉",
+    "es": "el dragón",
+    "nombre": "el dragón",
+    "glosa_puente": "the dragon",
+    "genero": "m",
+    "plural": "los dragones",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🏰",
+    "es": "el castillo",
+    "nombre": "el castillo",
+    "glosa_puente": "the castle",
+    "genero": "m",
+    "plural": "los castillos",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🎊",
+    "es": "la fiesta mayor",
+    "nombre": "la fiesta mayor",
+    "glosa_puente": "the main festival",
+    "genero": "f",
+    "plural": "las fiestas mayores",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "📖",
+    "es": "el cuento de San Jorge",
+    "nombre": "el cuento de San Jorge",
+    "glosa_puente": "the tale of Saint George",
+    "genero": "m",
+    "plural": "los cuentos de San Jorge",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🍞",
+    "es": "el pan con tomate",
+    "nombre": "el pan con tomate",
+    "glosa_puente": "the tomato bread",
+    "genero": "m",
+    "plural": "los panes con tomate",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🎭",
+    "es": "el día festivo",
+    "nombre": "el día festivo",
+    "glosa_puente": "the festival day",
+    "genero": "m",
+    "plural": "los días festivos",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "📚",
+    "es": "el libro",
+    "nombre": "el libro",
+    "glosa_puente": "the book",
+    "genero": "m",
+    "plural": "los libros",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🎬",
+    "es": "el cine",
+    "nombre": "el cine",
+    "glosa_puente": "the cinema",
+    "genero": "m",
+    "plural": "los cines",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🎵",
+    "es": "la música",
+    "nombre": "la música",
+    "glosa_puente": "the music",
+    "genero": "f",
+    "plural": "las músicas",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🏛️",
+    "es": "el museo",
+    "nombre": "el museo",
+    "glosa_puente": "the museum",
+    "genero": "m",
+    "plural": "los museos",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🎭",
+    "es": "el teatro",
+    "nombre": "el teatro",
+    "glosa_puente": "the theatre",
+    "genero": "m",
+    "plural": "los teatros",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "🖼️",
+    "es": "la exposición",
+    "nombre": "la exposición",
+    "glosa_puente": "the exhibition",
+    "genero": "f",
+    "plural": "las exposiciones",
+    "categoria": "cultura"
+   },
+   {
+    "emoji": "✍️",
+    "es": "el autor",
+    "nombre": "el autor",
+    "glosa_puente": "the author",
+    "genero": "m",
+    "plural": "los autores",
+    "categoria": "cultura"
+   }
+  ]
  }
 ]

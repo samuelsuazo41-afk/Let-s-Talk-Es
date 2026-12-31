@@ -1,4 +1,4 @@
-// Let's Talk Spanish — Hablemos v0.1 - sentence engine, template Parlem v1.17 adapted to es-ES/en.
+// Let's Talk Spanish — Hablemos v0.2 pulido - sentence engine, template Parlem v1.17 adapted to es-ES/en.
 'use strict';
 (function(global){
 const SUBJECTS=[
@@ -12,9 +12,9 @@ const SUBJECTS=[
  {id:'ellos',es:'Ellos',en:'They',persona:'ellos',genero:'m',emoji:'🧑‍🤝‍🧑'},
  {id:'equipo',es:'Mi equipo',en:'My team',persona:'el',genero:'m',emoji:'👥'},
  {id:'amigos',es:'Mis amigos',en:'My friends',persona:'ellos',genero:'m',emoji:'👯'}];
-const ADJ=[['paciente','paciente','patient','🧘'],['organizado','organizada','organised','📋'],['tranquilo','tranquila','calm','😌'],['curioso','curiosa','curious','🔎'],['amable','amable','kind','💛'],['nuevo','nueva','new','🆕']];
-const STATES=[['cansado','cansada','tired','😴'],['contento','contenta','happy','😊'],['ocupado','ocupada','busy','⏰'],['preparado','preparada','ready','✅'],['tranquilo','tranquila','calm','😌']];
-const TIMES=[['hoy','today','📅'],['mañana','tomorrow','🌅'],['cada día','every day','🔁'],['esta semana','this week','🗓️'],['por la tarde','in the afternoon','🌤️']];
+const ADJ=[['paciente','paciente','pacientes','patient','🧘'],['organizado','organizada','organizados','organised','📋'],['tranquilo','tranquila','tranquilos','calm','😌'],['curioso','curiosa','curiosos','curious','🔎'],['amable','amable','amables','kind','💛'],['nuevo','nueva','nuevos','new','🆕']];
+const STATES=[['cansado','cansada','cansados','tired','😴'],['contento','contenta','contentos','happy','😊'],['ocupado','ocupada','ocupados','busy','⏰'],['preparado','preparada','preparados','ready','✅'],['tranquilo','tranquila','tranquilos','calm','😌']];
+const TIMES=[['hoy','today','📅'],['mañana','tomorrow','🌅'],['cada día','every day','🔁'],['esta semana','this week','🗓️'],['por la tarde','in the afternoon','🌤️'],['ahora','now','⏱️'],['a veces','sometimes','🔀'],['normalmente','usually','📌'],['después','afterwards','➡️'],['también','also','➕']];
 function rng(seed){let a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 function pick(r,arr){return arr[Math.floor(r()*arr.length)]}
 function cap(s){return s.charAt(0).toUpperCase()+s.slice(1)}
@@ -28,24 +28,24 @@ function actionParts(r,data,worldId){
 }
 function make(r,data,level,worldId,tipo){
  const w=worldData(data,worldId);
- if(tipo==='ser'){const s=pick(r,SUBJECTS),adj=pick(r,ADJ),form=s.genero==='f'?adj[1]:adj[0],ser={yo:'soy',tu:'eres',el:'es',nosotros:'somos',ellos:'son'}[s.persona];
-  return sentence(`${s.es} ${ser} ${form}.`,`${s.en} ${s.id==='yo'?'am':(['nosotros','ellos','amigos'].includes(s.id)?'are':'is')} ${adj[2]}.`,[s.emoji,adj[3]],worldId,tipo,['ser','genero'])}
+ if(tipo==='ser'){const s=pick(r,SUBJECTS),adj=pick(r,ADJ),form=['nosotros','ellos'].includes(s.persona)?adj[2]:(s.genero==='f'?adj[1]:adj[0]),ser={yo:'soy',tu:'eres',el:'es',nosotros:'somos',ellos:'son'}[s.persona];
+  return sentence(`${s.es} ${ser} ${form}.`,`${s.en} ${s.id==='yo'?'am':(['nosotros','ellos','amigos'].includes(s.id)?'are':'is')} ${adj[3]}.`,[s.emoji,adj[4]],worldId,tipo,['ser','genero'])}
  if(tipo==='estar'){const s=pick(r,SUBJECTS),st=pick(r,STATES),place=pick(r,w.lugares),estar={yo:'estoy',tu:'estás',el:'está',nosotros:'estamos',ellos:'están'}[s.persona];
   if(r()<0.5)return sentence(`${s.es} ${estar} ${place.es}.`,`${s.en} ${s.id==='yo'?'am':(['nosotros','ellos','amigos'].includes(s.id)?'are':'is')} ${place.glosa_puente}.`,[s.emoji,place.emoji],worldId,tipo,['estar']);
-  const form=s.genero==='f'?st[1]:st[0];return sentence(`${s.es} ${estar} ${form}.`,`${s.en} ${s.id==='yo'?'am':(['nosotros','ellos','amigos'].includes(s.id)?'are':'is')} ${st[2]}.`,[s.emoji,st[3]],worldId,tipo,['estar','genero'])}
+  const form=['nosotros','ellos'].includes(s.persona)?st[2]:(s.genero==='f'?st[1]:st[0]);return sentence(`${s.es} ${estar} ${form}.`,`${s.en} ${s.id==='yo'?'am':(['nosotros','ellos','amigos'].includes(s.id)?'are':'is')} ${st[3]}.`,[s.emoji,st[4]],worldId,tipo,['estar','genero'])}
  if(tipo==='hay'){const o=pick(r,w.objetos),place=pick(r,w.lugares);
-  return sentence(`Hay ${o.indefinido} ${place.es}.`,`There is ${o.glosa_puente.replace(/^the /,'a ')} ${place.glosa_puente}.`,['📍',o.emoji,place.emoji],worldId,tipo,['haber','genero'])}
- if(tipo==='gustar'){const people=[['Me','I'],['Te','You'],['Le','He/She'],['Nos','We'],['Os','You all'],['Les','They']],p=pick(r,people),o=pick(r,w.objetos),plural=r()<0.4;
-  return sentence(`${p[0]} ${plural?'gustan':'gusta'} ${plural?o.plural:o.es}.`,`${p[1]} like${p[1]==='He/She'?'s':''} ${plural?o.glosa_plural:o.glosa_puente}.`,['❤️',o.emoji],worldId,tipo,['gustar','genero'])}
+  const indefEn=o.glosa_puente.replace(/^the /,m=>/^[aeiou]/i.test(o.glosa_puente.slice(4))?'an ':'a ');return sentence(`Hay ${o.indefinido} ${place.es}.`,`There is ${indefEn} ${place.glosa_puente}.`,['📍',o.emoji,place.emoji],worldId,tipo,['haber','genero'])}
+ if(tipo==='gustar'){const people=[['Me','I like'],['Te','You like'],['Le','He/She likes'],['Nos','We like'],['Os','You all like'],['Les','They like']],p=pick(r,people),o=pick(r,w.objetos),plural=r()<0.4;
+  return sentence(`${p[0]} ${plural?'gustan':'gusta'} ${plural?o.plural:o.es}.`,`${p[1]} ${plural?o.glosa_plural:o.glosa_puente}.`,['❤️',o.emoji],worldId,tipo,['gustar','genero'])}
  const {s,a,o,place,motive}=actionParts(r,data,worldId),verb=a.formas[s.persona],enV=enVerb(s,a.glosa_puente);
- if(tipo==='accion')return sentence(`${s.es} ${verb} ${o.es} ${place.es}.`,`${s.en} ${enV} ${o.glosa_puente} ${place.glosa_puente}.`,[s.emoji,a.emoji,o.emoji,place.emoji],worldId,tipo,['presente','genero']);
- if(tipo==='hueco_tiempo'){const t=pick(r,TIMES);return sentence(`${cap(t[0])} ${s.es.toLowerCase()} ${verb} ${o.es}.`,`${cap(t[1])} ${s.en.toLowerCase()} ${enV} ${o.glosa_puente}.`,[t[2],s.emoji,a.emoji,o.emoji],worldId,tipo,['presente'])}
+ if(tipo==='accion'){const drop=r()<0.35&&!['ana','marco','equipo','amigos'].includes(s.id);return sentence(drop?`${cap(verb)} ${o.es} ${place.es}.`:`${s.es} ${verb} ${o.es} ${place.es}.`,`${s.en} ${enV} ${o.glosa_puente} ${place.glosa_puente}.`,drop?[a.emoji,o.emoji,place.emoji]:[s.emoji,a.emoji,o.emoji,place.emoji],worldId,tipo,['presente','genero'])}
+ if(tipo==='hueco_tiempo'){const t=pick(r,TIMES);return sentence(`${cap(t[0])} ${['ana','marco'].includes(s.id)?s.es:s.es.toLowerCase()} ${verb} ${o.es}.`,`${cap(t[1])} ${['ana','marco'].includes(s.id)?s.en:s.en.toLowerCase()} ${enV} ${o.glosa_puente}.`,[t[2],s.emoji,a.emoji,o.emoji],worldId,tipo,['presente'])}
  if(tipo==='quiero'){const modal=pick(r,[['quiero','quieres','quiere','queremos','quieren','want'],['puedo','puedes','puede','podemos','pueden','can'],['tengo que','tienes que','tiene que','tenemos que','tienen que','have to']]);
-  const idx={yo:0,tu:1,el:2,nosotros:3,ellos:4}[s.persona];return sentence(`${s.es} ${modal[idx]} ${a.infinitivo} ${o.es}.`,`${s.en} ${modal[5]==='have to'&&['ella','el','ana','marco','equipo'].includes(s.id)?'has to':modal[5]} ${a.glosa_puente} ${o.glosa_puente}.`,[s.emoji,'🎯',a.emoji,o.emoji],worldId,tipo,['modal_infinitivo'])}
+  const idx={yo:0,tu:1,el:2,nosotros:3,ellos:4}[s.persona];return sentence(`${s.es} ${modal[idx]} ${a.infinitivo} ${o.es}.`,`${s.en} ${modal[5]==='have to'&&['ella','el','ana','marco','equipo'].includes(s.id)?'has to':modal[5]}${modal[5]==='can'?'':' to'} ${a.glosa_puente} ${o.glosa_puente}.`,[s.emoji,'🎯',a.emoji,o.emoji],worldId,tipo,['modal_infinitivo'])}
  if(tipo==='ir_a'){const ir={yo:'voy',tu:'vas',el:'va',nosotros:'vamos',ellos:'van'}[s.persona];return sentence(`${s.es} ${ir} a ${a.infinitivo} ${o.es} mañana.`,`${s.en} ${s.id==='yo'?'am':(['nosotros','ellos','amigos'].includes(s.id)?'are':'is')} going to ${a.glosa_puente} ${o.glosa_puente} tomorrow.`,[s.emoji,'➡️',a.emoji,o.emoji,'🌅'],worldId,tipo,['ir_a'])}
  if(tipo==='negacion')return sentence(`${s.es} no ${verb} ${o.es} hoy.`,`${s.en} ${['ella','el','ana','marco','equipo'].includes(s.id)?'does not':'do not'} ${a.glosa_puente} ${o.glosa_puente} today.`,[s.emoji,'🚫',a.emoji,o.emoji],worldId,tipo,['negacion']);
  if(tipo==='porque')return sentence(`${s.es} ${verb} ${o.es} porque ${motive.es}.`,`${s.en} ${enV} ${o.glosa_puente} because ${motive.glosa_puente}.`,[s.emoji,a.emoji,o.emoji,'💡',motive.emoji],worldId,tipo,['porque']);
- if(tipo==='pero')return sentence(`${s.es} ${verb} ${o.es}, pero hoy no hay tiempo.`,`${s.en} ${enV} ${o.glosa_puente}, but there is no time today.`.replace('they/you has','there is no'),[s.emoji,a.emoji,o.emoji,'↔️','⏰'],worldId,tipo,['pero']);
+ if(tipo==='pero'){const end=pick(r,[['hoy no hay tiempo','there is no time today','⏰'],['quiero hacerlo con calma','I want to do it calmly','😌'],['mañana es mejor','tomorrow is better','🌅'],['necesito ayuda','I need help','🤝']]);return sentence(`${s.es} ${verb} ${o.es}, pero ${end[0]}.`,`${s.en} ${enV} ${o.glosa_puente}, but ${end[1]}.`,[s.emoji,a.emoji,o.emoji,'↔️',end[2]],worldId,tipo,['pero'])}
  if(tipo==='pregunta'){const q=pick(r,[['¿Dónde está','Where is',o.es,o.glosa_puente,o.emoji],['¿Cuánto cuesta','How much does',o.es,o.glosa_puente+' cost',o.emoji],['¿Quién usa','Who uses',o.es,o.glosa_puente,o.emoji]]);
   return sentence(`${q[0]} ${q[2]}?`,`${q[1]} ${q[3]}${q[1].includes('How')?'':'?'}`,['❓',q[4]],worldId,tipo,['pregunta','genero'])}
  return make(r,data,level,worldId,'accion');

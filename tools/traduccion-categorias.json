@@ -1,0 +1,182 @@
+{
+  "accio": [
+    "accion",
+    "Acción",
+    "Actions"
+  ],
+  "animal": [
+    "animal",
+    "Animal",
+    "Animals"
+  ],
+  "benestar": [
+    "bienestar",
+    "Bienestar",
+    "Well-being"
+  ],
+  "ciencia": [
+    "ciencia",
+    "Ciencia",
+    "Science"
+  ],
+  "clima": [
+    "clima",
+    "Clima",
+    "Weather"
+  ],
+  "cortesia": [
+    "cortesia",
+    "Cortesía",
+    "Courtesy"
+  ],
+  "cultura": [
+    "cultura",
+    "Cultura",
+    "Culture"
+  ],
+  "diners": [
+    "dinero",
+    "Dinero",
+    "Money"
+  ],
+  "direccio": [
+    "direccion",
+    "Dirección",
+    "Directions"
+  ],
+  "emocio": [
+    "emocion",
+    "Emoción",
+    "Emotions"
+  ],
+  "empresa": [
+    "empresa",
+    "Empresa",
+    "Business"
+  ],
+  "esport": [
+    "deporte",
+    "Deporte",
+    "Sports"
+  ],
+  "festa": [
+    "fiesta",
+    "Fiesta",
+    "Parties"
+  ],
+  "forma_color": [
+    "forma_color",
+    "Forma y color",
+    "Shapes and Colors"
+  ],
+  "lloc": [
+    "lugar",
+    "Lugar",
+    "Places"
+  ],
+  "mediacio": [
+    "mediacion",
+    "Mediación",
+    "Mediation"
+  ],
+  "menjar": [
+    "comida",
+    "Comida",
+    "Food"
+  ],
+  "musica": [
+    "musica",
+    "Música",
+    "Music"
+  ],
+  "natura": [
+    "naturaleza",
+    "Naturaleza",
+    "Nature"
+  ],
+  "numero": [
+    "numero",
+    "Número",
+    "Numbers"
+  ],
+  "objecte": [
+    "objeto",
+    "Objeto",
+    "Objects"
+  ],
+  "opinio": [
+    "opinion",
+    "Opinión",
+    "Opinions"
+  ],
+  "persona": [
+    "persona",
+    "Persona",
+    "People"
+  ],
+  "posicio": [
+    "posicion",
+    "Posición",
+    "Positions"
+  ],
+  "possessiu": [
+    "posesivo",
+    "Posesivo",
+    "Possessives"
+  ],
+  "pregunta": [
+    "pregunta",
+    "Pregunta",
+    "Questions"
+  ],
+  "professio": [
+    "profesion",
+    "Profesión",
+    "Professions"
+  ],
+  "roba": [
+    "ropa",
+    "Ropa",
+    "Clothes"
+  ],
+  "rutina": [
+    "rutina",
+    "Rutina",
+    "Routines"
+  ],
+  "simbol": [
+    "simbolo",
+    "Símbolo",
+    "Symbols"
+  ],
+  "so": [
+    "sonido",
+    "Sonido",
+    "Sounds"
+  ],
+  "societat": [
+    "sociedad",
+    "Sociedad",
+    "Society"
+  ],
+  "tecnologia_ia": [
+    "tecnologia_ia",
+    "Tecnología e IA",
+    "Technology and AI"
+  ],
+  "temps": [
+    "tiempo",
+    "Tiempo",
+    "Time"
+  ],
+  "transport": [
+    "transporte",
+    "Transporte",
+    "Transportation"
+  ],
+  "viatge_negocis": [
+    "viaje_negocios",
+    "Viaje de negocios",
+    "Business Travel"
+  ]
+}

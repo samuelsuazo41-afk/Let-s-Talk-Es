@@ -1,0 +1,2636 @@
+{
+  "home": [
+    "el hombre",
+    "m",
+    "los hombres",
+    "man"
+  ],
+  "dona": [
+    "la mujer",
+    "f",
+    "las mujeres",
+    "woman"
+  ],
+  "noi": [
+    "el niño",
+    "m",
+    "los niños",
+    "boy"
+  ],
+  "noia": [
+    "la niña",
+    "f",
+    "las niñas",
+    "girl"
+  ],
+  "avi": [
+    "el abuelo",
+    "m",
+    "los abuelos",
+    "grandfather"
+  ],
+  "àvia": [
+    "la abuela",
+    "f",
+    "las abuelas",
+    "grandmother"
+  ],
+  "nadó": [
+    "el bebé",
+    "m",
+    "los bebés",
+    "baby"
+  ],
+  "família": [
+    "la familia",
+    "f",
+    "las familias",
+    "family"
+  ],
+  "avis": [
+    "los abuelos",
+    "m",
+    "los abuelos",
+    "grandparents"
+  ],
+  "embarassada": [
+    "la embarazada",
+    "f",
+    "las embarazadas",
+    "pregnant woman"
+  ],
+  "metge": [
+    "el médico",
+    "m",
+    "los médicos",
+    "doctor"
+  ],
+  "metgessa": [
+    "la médica",
+    "f",
+    "las médicas",
+    "female doctor"
+  ],
+  "bomber": [
+    "el bombero",
+    "m",
+    "los bomberos",
+    "firefighter"
+  ],
+  "bombera": [
+    "la bombera",
+    "f",
+    "las bomberas",
+    "female firefighter"
+  ],
+  "jutge": [
+    "el juez",
+    "m",
+    "los jueces",
+    "judge"
+  ],
+  "jutgessa": [
+    "la jueza",
+    "f",
+    "las juezas",
+    "female judge"
+  ],
+  "professor": [
+    "el profesor",
+    "m",
+    "los profesores",
+    "teacher"
+  ],
+  "professora": [
+    "la profesora",
+    "f",
+    "las profesoras",
+    "female teacher"
+  ],
+  "científic": [
+    "el científico",
+    "m",
+    "los científicos",
+    "scientist"
+  ],
+  "científica": [
+    "la científica",
+    "f",
+    "las científicas",
+    "female scientist"
+  ],
+  "informàtic": [
+    "el informático",
+    "m",
+    "los informáticos",
+    "IT specialist"
+  ],
+  "informàtica": [
+    "la informática",
+    "f",
+    "las informáticas",
+    "female IT specialist"
+  ],
+  "mecànic": [
+    "el mecánico",
+    "m",
+    "los mecánicos",
+    "mechanic"
+  ],
+  "mecànica": [
+    "la mecánica",
+    "f",
+    "las mecánicas",
+    "female mechanic"
+  ],
+  "cuiner": [
+    "el cocinero",
+    "m",
+    "los cocineros",
+    "cook"
+  ],
+  "cuinera": [
+    "la cocinera",
+    "f",
+    "las cocineras",
+    "female cook"
+  ],
+  "pagès": [
+    "el campesino",
+    "m",
+    "los campesinos",
+    "farmer"
+  ],
+  "pagesa": [
+    "la campesina",
+    "f",
+    "las campesinas",
+    "female farmer"
+  ],
+  "obrer": [
+    "el obrero",
+    "m",
+    "los obreros",
+    "factory worker"
+  ],
+  "obrera": [
+    "la obrera",
+    "f",
+    "las obreras",
+    "female factory worker"
+  ],
+  "artista": [
+    "el artista",
+    "m",
+    "los artistas",
+    "artist"
+  ],
+  "cantant": [
+    "el cantante",
+    "m",
+    "los cantantes",
+    "singer"
+  ],
+  "empresari": [
+    "el empresario",
+    "m",
+    "los empresarios",
+    "businessman"
+  ],
+  "empresària": [
+    "la empresaria",
+    "f",
+    "las empresarias",
+    "businesswoman"
+  ],
+  "pilot": [
+    "el piloto",
+    "m",
+    "los pilotos",
+    "pilot"
+  ],
+  "pilota": [
+    "la piloto",
+    "f",
+    "las pilotos",
+    "female pilot"
+  ],
+  "astronauta": [
+    "el astronauta",
+    "m",
+    "los astronautas",
+    "astronaut"
+  ],
+  "directora": [
+    "la directora",
+    "f",
+    "las directoras",
+    "female director"
+  ],
+  "director": [
+    "el director",
+    "m",
+    "los directores",
+    "director"
+  ],
+  "investigadora": [
+    "la investigadora",
+    "f",
+    "las investigadoras",
+    "female researcher"
+  ],
+  "investigador": [
+    "el investigador",
+    "m",
+    "los investigadores",
+    "researcher"
+  ],
+  "enginyera": [
+    "la ingeniera",
+    "f",
+    "las ingenieras",
+    "female engineer"
+  ],
+  "enginyer": [
+    "el ingeniero",
+    "m",
+    "los ingenieros",
+    "engineer"
+  ],
+  "arquitecta": [
+    "la arquitecta",
+    "f",
+    "las arquitectas",
+    "female architect"
+  ],
+  "economista": [
+    "la economista",
+    "f",
+    "las economistas",
+    "economist"
+  ],
+  "escriptora": [
+    "la escritora",
+    "f",
+    "las escritoras",
+    "female writer"
+  ],
+  "directora de cinema": [
+    "la directora de cine",
+    "f",
+    "las directoras de cine",
+    "female film director"
+  ],
+  "gos": [
+    "el perro",
+    "m",
+    "los perros",
+    "dog"
+  ],
+  "gat": [
+    "el gato",
+    "m",
+    "los gatos",
+    "cat"
+  ],
+  "ratolí": [
+    "el ratón",
+    "m",
+    "los ratones",
+    "mouse"
+  ],
+  "hàmster": [
+    "el hámster",
+    "m",
+    "los hámsteres",
+    "hamster"
+  ],
+  "conill": [
+    "el conejo",
+    "m",
+    "los conejos",
+    "rabbit"
+  ],
+  "guineu": [
+    "el zorro",
+    "m",
+    "los zorros",
+    "fox"
+  ],
+  "os": [
+    "el oso",
+    "m",
+    "los osos",
+    "bear"
+  ],
+  "panda": [
+    "el panda",
+    "m",
+    "los pandas",
+    "panda"
+  ],
+  "coala": [
+    "el koala",
+    "m",
+    "los koalas",
+    "koala"
+  ],
+  "tigre": [
+    "el tigre",
+    "m",
+    "los tigres",
+    "tiger"
+  ],
+  "lleó": [
+    "el león",
+    "m",
+    "los leones",
+    "lion"
+  ],
+  "vaca": [
+    "la vaca",
+    "f",
+    "las vacas",
+    "cow"
+  ],
+  "porc": [
+    "el cerdo",
+    "m",
+    "los cerdos",
+    "pig"
+  ],
+  "cabra": [
+    "la cabra",
+    "f",
+    "las cabras",
+    "goat"
+  ],
+  "ovella": [
+    "la oveja",
+    "f",
+    "las ovejas",
+    "sheep"
+  ],
+  "granota": [
+    "la rana",
+    "f",
+    "las ranas",
+    "frog"
+  ],
+  "mico": [
+    "el mono",
+    "m",
+    "los monos",
+    "monkey"
+  ],
+  "gallina": [
+    "la gallina",
+    "f",
+    "las gallinas",
+    "hen"
+  ],
+  "pingüí": [
+    "el pingüino",
+    "m",
+    "los pingüinos",
+    "penguin"
+  ],
+  "ocell": [
+    "el pájaro",
+    "m",
+    "los pájaros",
+    "bird"
+  ],
+  "pollet": [
+    "el pollito",
+    "m",
+    "los pollitos",
+    "chick"
+  ],
+  "ànec": [
+    "el pato",
+    "m",
+    "los patos",
+    "duck"
+  ],
+  "àguila": [
+    "el águila",
+    "f",
+    "las águilas",
+    "eagle"
+  ],
+  "òliba": [
+    "la lechuza",
+    "f",
+    "las lechuzas",
+    "barn owl"
+  ],
+  "ratpenat": [
+    "el murciélago",
+    "m",
+    "los murciélagos",
+    "bat"
+  ],
+  "llop": [
+    "el lobo",
+    "m",
+    "los lobos",
+    "wolf"
+  ],
+  "senglar": [
+    "el jabalí",
+    "m",
+    "los jabalíes",
+    "wild boar"
+  ],
+  "cavall": [
+    "el caballo",
+    "m",
+    "los caballos",
+    "horse"
+  ],
+  "unicorn": [
+    "el unicornio",
+    "m",
+    "los unicornios",
+    "unicorn"
+  ],
+  "abella": [
+    "la abeja",
+    "f",
+    "las abejas",
+    "bee"
+  ],
+  "cuc": [
+    "el gusano",
+    "m",
+    "los gusanos",
+    "worm"
+  ],
+  "papallona": [
+    "la mariposa",
+    "f",
+    "las mariposas",
+    "butterfly"
+  ],
+  "cargol": [
+    "el caracol",
+    "m",
+    "los caracoles",
+    "snail"
+  ],
+  "dofí": [
+    "el delfín",
+    "m",
+    "los delfines",
+    "dolphin"
+  ],
+  "balena": [
+    "la ballena",
+    "f",
+    "las ballenas",
+    "whale"
+  ],
+  "tauró": [
+    "el tiburón",
+    "m",
+    "los tiburones",
+    "shark"
+  ],
+  "pop": [
+    "el pulpo",
+    "m",
+    "los pulpos",
+    "octopus"
+  ],
+  "peix": [
+    "el pez",
+    "m",
+    "los peces",
+    "fish"
+  ],
+  "cranc": [
+    "el cangrejo",
+    "m",
+    "los cangrejos",
+    "crab"
+  ],
+  "tortuga": [
+    "la tortuga",
+    "f",
+    "las tortugas",
+    "turtle"
+  ],
+  "serp": [
+    "la serpiente",
+    "f",
+    "las serpientes",
+    "snake"
+  ],
+  "llangardaix": [
+    "el lagarto",
+    "m",
+    "los lagartos",
+    "lizard"
+  ],
+  "cocodril": [
+    "el cocodrilo",
+    "m",
+    "los cocodrilos",
+    "crocodile"
+  ],
+  "poma": [
+    "la manzana",
+    "f",
+    "las manzanas",
+    "apple"
+  ],
+  "pera": [
+    "la pera",
+    "f",
+    "las peras",
+    "pear"
+  ],
+  "taronja": [
+    "la naranja",
+    "f",
+    "las naranjas",
+    "orange"
+  ],
+  "llimona": [
+    "el limón",
+    "m",
+    "los limones",
+    "lemon"
+  ],
+  "plàtan": [
+    "el plátano",
+    "m",
+    "los plátanos",
+    "banana"
+  ],
+  "síndria": [
+    "la sandía",
+    "f",
+    "las sandías",
+    "watermelon"
+  ],
+  "raïm": [
+    "la uva",
+    "f",
+    "las uvas",
+    "grapes"
+  ],
+  "maduixa": [
+    "la fresa",
+    "f",
+    "las fresas",
+    "strawberry"
+  ],
+  "cirera": [
+    "la cereza",
+    "f",
+    "las cerezas",
+    "cherry"
+  ],
+  "préssec": [
+    "el melocotón",
+    "m",
+    "los melocotones",
+    "peach"
+  ],
+  "mango": [
+    "el mango",
+    "m",
+    "los mangos",
+    "mango"
+  ],
+  "pinya": [
+    "la piña",
+    "f",
+    "las piñas",
+    "pineapple"
+  ],
+  "coco": [
+    "el coco",
+    "m",
+    "los cocos",
+    "coconut"
+  ],
+  "kiwi": [
+    "el kiwi",
+    "m",
+    "los kiwis",
+    "kiwi"
+  ],
+  "tomàquet": [
+    "el tomate",
+    "m",
+    "los tomates",
+    "tomato"
+  ],
+  "albergínia": [
+    "la berenjena",
+    "f",
+    "las berenjenas",
+    "eggplant"
+  ],
+  "alvocat": [
+    "el aguacate",
+    "m",
+    "los aguacates",
+    "avocado"
+  ],
+  "bròquil": [
+    "el brócoli",
+    "m",
+    "los brócolis",
+    "broccoli"
+  ],
+  "enciam": [
+    "la lechuga",
+    "f",
+    "las lechugas",
+    "lettuce"
+  ],
+  "cogombre": [
+    "el pepino",
+    "m",
+    "los pepinos",
+    "cucumber"
+  ],
+  "bitxo": [
+    "la guindilla",
+    "f",
+    "las guindillas",
+    "chili pepper"
+  ],
+  "blat de moro": [
+    "el maíz",
+    "m",
+    "los maíces",
+    "corn"
+  ],
+  "pastanaga": [
+    "la zanahoria",
+    "f",
+    "las zanahorias",
+    "carrot"
+  ],
+  "all": [
+    "el ajo",
+    "m",
+    "los ajos",
+    "garlic"
+  ],
+  "ceba": [
+    "la cebolla",
+    "f",
+    "las cebollas",
+    "onion"
+  ],
+  "patata": [
+    "la patata",
+    "f",
+    "las patatas",
+    "potato"
+  ],
+  "moniato": [
+    "el boniato",
+    "m",
+    "los boniatos",
+    "sweet potato"
+  ],
+  "croissant": [
+    "el cruasán",
+    "m",
+    "los cruasanes",
+    "croissant"
+  ],
+  "bagel": [
+    "el bagel",
+    "m",
+    "los bagels",
+    "bagel"
+  ],
+  "pa": [
+    "el pan",
+    "m",
+    "los panes",
+    "bread"
+  ],
+  "pretzel": [
+    "el pretzel",
+    "m",
+    "los pretzels",
+    "pretzel"
+  ],
+  "formatge": [
+    "el queso",
+    "m",
+    "los quesos",
+    "cheese"
+  ],
+  "ou": [
+    "el huevo",
+    "m",
+    "los huevos",
+    "egg"
+  ],
+  "mantega": [
+    "la mantequilla",
+    "f",
+    "las mantequillas",
+    "butter"
+  ],
+  "tortetes": [
+    "las tortitas",
+    "f",
+    "las tortitas",
+    "pancakes"
+  ],
+  "gofre": [
+    "el gofre",
+    "m",
+    "los gofres",
+    "waffle"
+  ],
+  "bacó": [
+    "el beicon",
+    "m",
+    "los beicones",
+    "bacon"
+  ],
+  "bistec": [
+    "el bistec",
+    "m",
+    "los bistecs",
+    "steak"
+  ],
+  "pollastre": [
+    "el pollo",
+    "m",
+    "los pollos",
+    "chicken"
+  ],
+  "costella": [
+    "la costilla",
+    "f",
+    "las costillas",
+    "rib"
+  ],
+  "gos calent": [
+    "el perrito caliente",
+    "m",
+    "los perritos calientes",
+    "hot dog"
+  ],
+  "hamburguesa": [
+    "la hamburguesa",
+    "f",
+    "las hamburguesas",
+    "hamburger"
+  ],
+  "patates": [
+    "las patatas",
+    "f",
+    "las patatas",
+    "potatoes"
+  ],
+  "pizza": [
+    "la pizza",
+    "f",
+    "las pizzas",
+    "pizza"
+  ],
+  "entrepà": [
+    "el bocadillo",
+    "m",
+    "los bocadillos",
+    "sandwich"
+  ],
+  "kebab": [
+    "el kebab",
+    "m",
+    "los kebabs",
+    "kebab"
+  ],
+  "falafel": [
+    "el falafel",
+    "m",
+    "los falafels",
+    "falafel"
+  ],
+  "taco": [
+    "el taco",
+    "m",
+    "los tacos",
+    "taco"
+  ],
+  "burrito": [
+    "el burrito",
+    "m",
+    "los burritos",
+    "burrito"
+  ],
+  "amanida": [
+    "la ensalada",
+    "f",
+    "las ensaladas",
+    "salad"
+  ],
+  "paella": [
+    "la paella",
+    "f",
+    "las paellas",
+    "paella"
+  ],
+  "conserva": [
+    "la conserva",
+    "f",
+    "las conservas",
+    "canned food"
+  ],
+  "espaguetis": [
+    "los espaguetis",
+    "m",
+    "los espaguetis",
+    "spaghetti"
+  ],
+  "ramen": [
+    "el ramen",
+    "m",
+    "los ramen",
+    "ramen"
+  ],
+  "curri": [
+    "el curry",
+    "m",
+    "los currys",
+    "curry"
+  ],
+  "sushi": [
+    "el sushi",
+    "m",
+    "los sushis",
+    "sushi"
+  ],
+  "bento": [
+    "el bento",
+    "m",
+    "los bentos",
+    "bento box"
+  ],
+  "dumpling": [
+    "el dumpling",
+    "m",
+    "los dumplings",
+    "dumpling"
+  ],
+  "ostra": [
+    "la ostra",
+    "f",
+    "las ostras",
+    "oyster"
+  ],
+  "gamba": [
+    "la gamba",
+    "f",
+    "las gambas",
+    "prawn"
+  ],
+  "llagosta": [
+    "la langosta",
+    "f",
+    "las langostas",
+    "lobster"
+  ],
+  "gelat": [
+    "el helado",
+    "m",
+    "los helados",
+    "ice cream"
+  ],
+  "pastís": [
+    "el pastel",
+    "m",
+    "los pasteles",
+    "cake"
+  ],
+  "futbol": [
+    "el fútbol",
+    "m",
+    "los futbols",
+    "soccer"
+  ],
+  "bàsquet": [
+    "el baloncesto",
+    "m",
+    "los baloncestos",
+    "basketball"
+  ],
+  "futbol americà": [
+    "el fútbol americano",
+    "m",
+    "los futbols americanos",
+    "American football"
+  ],
+  "bèisbol": [
+    "el béisbol",
+    "m",
+    "los béisboles",
+    "baseball"
+  ],
+  "tennis": [
+    "el tenis",
+    "m",
+    "los tenis",
+    "tennis"
+  ],
+  "voleibol": [
+    "el voleibol",
+    "m",
+    "los voleiboles",
+    "volleyball"
+  ],
+  "rugbi": [
+    "el rugby",
+    "m",
+    "los rugbys",
+    "rugby"
+  ],
+  "billar": [
+    "el billar",
+    "m",
+    "los billares",
+    "billiards"
+  ],
+  "ping-pong": [
+    "el ping-pong",
+    "m",
+    "los ping-pongs",
+    "table tennis"
+  ],
+  "bàdminton": [
+    "el bádminton",
+    "m",
+    "los bádminton",
+    "badminton"
+  ],
+  "porteria": [
+    "la portería",
+    "f",
+    "las porterías",
+    "goal"
+  ],
+  "hoquei": [
+    "el hockey",
+    "m",
+    "los hockeys",
+    "hockey"
+  ],
+  "lacrosse": [
+    "el lacrosse",
+    "m",
+    "los lacrosses",
+    "lacrosse"
+  ],
+  "criquet": [
+    "el críquet",
+    "m",
+    "los críquets",
+    "cricket"
+  ],
+  "golf": [
+    "el golf",
+    "m",
+    "los golfs",
+    "golf"
+  ],
+  "tir amb arc": [
+    "el tiro con arco",
+    "m",
+    "los tiros con arco",
+    "archery"
+  ],
+  "pesca": [
+    "la pesca",
+    "f",
+    "las pescas",
+    "fishing"
+  ],
+  "boxa": [
+    "el boxeo",
+    "m",
+    "los boxeos",
+    "boxing"
+  ],
+  "karate": [
+    "el karate",
+    "m",
+    "los karates",
+    "karate"
+  ],
+  "esquí": [
+    "el esquí",
+    "m",
+    "los esquís",
+    "skiing"
+  ],
+  "snowboard": [
+    "el snowboard",
+    "m",
+    "los snowboards",
+    "snowboarding"
+  ],
+  "esgrima": [
+    "la esgrima",
+    "f",
+    "las esgrimas",
+    "fencing"
+  ],
+  "samarreta": [
+    "la camiseta",
+    "f",
+    "las camisetas",
+    "T-shirt"
+  ],
+  "brusa": [
+    "la blusa",
+    "f",
+    "las blusas",
+    "blouse"
+  ],
+  "pantalons": [
+    "los pantalones",
+    "m",
+    "los pantalones",
+    "pants"
+  ],
+  "pantalons curts": [
+    "los pantalones cortos",
+    "m",
+    "los pantalones cortos",
+    "shorts"
+  ],
+  "vestit": [
+    "el vestido",
+    "m",
+    "los vestidos",
+    "dress"
+  ],
+  "sabates de taló": [
+    "los zapatos de tacón",
+    "m",
+    "los zapatos de tacón",
+    "high-heeled shoes"
+  ],
+  "esportives": [
+    "las zapatillas deportivas",
+    "f",
+    "las zapatillas deportivas",
+    "sneakers"
+  ],
+  "xancletes": [
+    "las chanclas",
+    "f",
+    "las chanclas",
+    "flip-flops"
+  ],
+  "abric": [
+    "el abrigo",
+    "m",
+    "los abrigos",
+    "coat"
+  ],
+  "bufanda": [
+    "la bufanda",
+    "f",
+    "las bufandas",
+    "scarf"
+  ],
+  "guants": [
+    "los guantes",
+    "m",
+    "los guantes",
+    "gloves"
+  ],
+  "barret": [
+    "el sombrero",
+    "m",
+    "los sombreros",
+    "hat"
+  ],
+  "gorra": [
+    "la gorra",
+    "f",
+    "las gorras",
+    "cap"
+  ],
+  "capell": [
+    "la pamela",
+    "f",
+    "las pamelas",
+    "sun hat"
+  ],
+  "corbata": [
+    "la corbata",
+    "f",
+    "las corbatas",
+    "tie"
+  ],
+  "cotxe": [
+    "el coche",
+    "m",
+    "los coches",
+    "car"
+  ],
+  "taxi": [
+    "el taxi",
+    "m",
+    "los taxis",
+    "taxi"
+  ],
+  "SUV": [
+    "el SUV",
+    "m",
+    "los SUV",
+    "SUV"
+  ],
+  "autobús": [
+    "el autobús",
+    "m",
+    "los autobuses",
+    "bus"
+  ],
+  "trolleybus": [
+    "el trolebús",
+    "m",
+    "los trolebuses",
+    "trolleybus"
+  ],
+  "cotxe policia": [
+    "el coche de policía",
+    "m",
+    "los coches de policía",
+    "police car"
+  ],
+  "ambulància": [
+    "la ambulancia",
+    "f",
+    "las ambulancias",
+    "ambulance"
+  ],
+  "camió": [
+    "el camión",
+    "m",
+    "los camiones",
+    "truck"
+  ],
+  "furgoneta": [
+    "la furgoneta",
+    "f",
+    "las furgonetas",
+    "van"
+  ],
+  "pickup": [
+    "la pickup",
+    "f",
+    "las pickups",
+    "pickup truck"
+  ],
+  "tractor": [
+    "el tractor",
+    "m",
+    "los tractores",
+    "tractor"
+  ],
+  "moto": [
+    "la moto",
+    "f",
+    "las motos",
+    "motorcycle"
+  ],
+  "scooter": [
+    "el escúter",
+    "m",
+    "los escúteres",
+    "motor scooter"
+  ],
+  "bicicleta": [
+    "la bicicleta",
+    "f",
+    "las bicicletas",
+    "bicycle"
+  ],
+  "patinet": [
+    "el patinete",
+    "m",
+    "los patinetes",
+    "kick scooter"
+  ],
+  "skate": [
+    "el monopatín",
+    "m",
+    "los monopatines",
+    "skateboard"
+  ],
+  "patins": [
+    "los patines",
+    "m",
+    "los patines",
+    "roller skates"
+  ],
+  "helicòpter": [
+    "el helicóptero",
+    "m",
+    "los helicópteros",
+    "helicopter"
+  ],
+  "avió": [
+    "el avión",
+    "m",
+    "los aviones",
+    "airplane"
+  ],
+  "avioneta": [
+    "la avioneta",
+    "f",
+    "las avionetas",
+    "small plane"
+  ],
+  "coet": [
+    "el cohete",
+    "m",
+    "los cohetes",
+    "rocket"
+  ],
+  "veler": [
+    "el velero",
+    "m",
+    "los veleros",
+    "sailboat"
+  ],
+  "llanxa": [
+    "la lancha",
+    "f",
+    "las lanchas",
+    "motorboat"
+  ],
+  "iot": [
+    "el yate",
+    "m",
+    "los yates",
+    "yacht"
+  ],
+  "creuer": [
+    "el crucero",
+    "m",
+    "los cruceros",
+    "cruise ship"
+  ],
+  "ferri": [
+    "el ferri",
+    "m",
+    "los ferris",
+    "ferry"
+  ],
+  "vaixell": [
+    "el barco",
+    "m",
+    "los barcos",
+    "ship"
+  ],
+  "tren": [
+    "el tren",
+    "m",
+    "los trenes",
+    "train"
+  ],
+  "vagó": [
+    "el vagón",
+    "m",
+    "los vagones",
+    "train car"
+  ],
+  "casa": [
+    "la casa",
+    "f",
+    "las casas",
+    "house"
+  ],
+  "edifici": [
+    "el edificio",
+    "m",
+    "los edificios",
+    "building"
+  ],
+  "oficina correus": [
+    "la oficina de correos",
+    "f",
+    "las oficinas de correos",
+    "post office"
+  ],
+  "correus": [
+    "la oficina de correos",
+    "f",
+    "las oficinas de correos",
+    "post office"
+  ],
+  "hospital": [
+    "el hospital",
+    "m",
+    "los hospitales",
+    "hospital"
+  ],
+  "banc": [
+    "el banco",
+    "m",
+    "los bancos",
+    "bank"
+  ],
+  "hotel": [
+    "el hotel",
+    "m",
+    "los hoteles",
+    "hotel"
+  ],
+  "botiga": [
+    "la tienda",
+    "f",
+    "las tiendas",
+    "store"
+  ],
+  "escola": [
+    "la escuela",
+    "f",
+    "las escuelas",
+    "school"
+  ],
+  "centre comercial": [
+    "el centro comercial",
+    "m",
+    "los centros comerciales",
+    "shopping mall"
+  ],
+  "fàbrica": [
+    "la fábrica",
+    "f",
+    "las fábricas",
+    "factory"
+  ],
+  "castell": [
+    "el castillo",
+    "m",
+    "los castillos",
+    "castle"
+  ],
+  "església": [
+    "la iglesia",
+    "f",
+    "las iglesias",
+    "church"
+  ],
+  "torre": [
+    "la torre",
+    "f",
+    "las torres",
+    "tower"
+  ],
+  "estàtua": [
+    "la estatua",
+    "f",
+    "las estatuas",
+    "statue"
+  ],
+  "mesquita": [
+    "la mezquita",
+    "f",
+    "las mezquitas",
+    "mosque"
+  ],
+  "temple": [
+    "el templo",
+    "m",
+    "los templos",
+    "temple"
+  ],
+  "sinagoga": [
+    "la sinagoga",
+    "f",
+    "las sinagogas",
+    "synagogue"
+  ],
+  "santuari": [
+    "el santuario",
+    "m",
+    "los santuarios",
+    "shrine"
+  ],
+  "kaaba": [
+    "la Kaaba",
+    "f",
+    "las Kaabas",
+    "Kaaba"
+  ],
+  "colosseu": [
+    "el Coliseo",
+    "m",
+    "los Coliseos",
+    "Colosseum"
+  ],
+  "moai": [
+    "el moái",
+    "m",
+    "los moáis",
+    "moai"
+  ],
+  "muralla": [
+    "la muralla",
+    "f",
+    "las murallas",
+    "wall"
+  ],
+  "pont": [
+    "el puente",
+    "m",
+    "los puentes",
+    "bridge"
+  ],
+  "nòria": [
+    "la noria",
+    "f",
+    "las norias",
+    "Ferris wheel"
+  ],
+  "muntanya russa": [
+    "la montaña rusa",
+    "f",
+    "las montañas rusas",
+    "roller coaster"
+  ],
+  "mapa": [
+    "el mapa",
+    "m",
+    "los mapas",
+    "map"
+  ],
+  "nit": [
+    "la noche",
+    "f",
+    "las noches",
+    "night"
+  ],
+  "ciutat": [
+    "la ciudad",
+    "f",
+    "las ciudades",
+    "city"
+  ],
+  "capvespre": [
+    "el atardecer",
+    "m",
+    "los atardeceres",
+    "dusk"
+  ],
+  "platja": [
+    "la playa",
+    "f",
+    "las playas",
+    "beach"
+  ],
+  "desert": [
+    "el desierto",
+    "m",
+    "los desiertos",
+    "desert"
+  ],
+  "avet": [
+    "el abeto",
+    "m",
+    "los abetos",
+    "fir tree"
+  ],
+  "arbre": [
+    "el árbol",
+    "m",
+    "los árboles",
+    "tree"
+  ],
+  "palmera": [
+    "la palmera",
+    "f",
+    "las palmeras",
+    "palm tree"
+  ],
+  "cactus": [
+    "el cactus",
+    "m",
+    "los cactus",
+    "cactus"
+  ],
+  "bolet": [
+    "la seta",
+    "f",
+    "las setas",
+    "mushroom"
+  ],
+  "espiga": [
+    "la espiga",
+    "f",
+    "las espigas",
+    "wheat"
+  ],
+  "herba": [
+    "la hierba",
+    "f",
+    "las hierbas",
+    "grass"
+  ],
+  "trèvol": [
+    "el trébol",
+    "m",
+    "los tréboles",
+    "clover"
+  ],
+  "fulla": [
+    "la hoja",
+    "f",
+    "las hojas",
+    "leaf"
+  ],
+  "fulles": [
+    "las hojas",
+    "f",
+    "las hojas",
+    "leaves"
+  ],
+  "planta": [
+    "la planta",
+    "f",
+    "las plantas",
+    "plant"
+  ],
+  "flor": [
+    "la flor",
+    "f",
+    "las flores",
+    "flower"
+  ],
+  "hibisc": [
+    "el hibisco",
+    "m",
+    "los hibiscos",
+    "hibiscus"
+  ],
+  "gira-sol": [
+    "el girasol",
+    "m",
+    "los girasoles",
+    "sunflower"
+  ],
+  "rosa": [
+    "la rosa",
+    "f",
+    "las rosas",
+    "rose"
+  ],
+  "tulipa": [
+    "el tulipán",
+    "m",
+    "los tulipanes",
+    "tulip"
+  ],
+  "terra": [
+    "la Tierra",
+    "f",
+    "las Tierras",
+    "Earth"
+  ],
+  "volcà": [
+    "el volcán",
+    "m",
+    "los volcanes",
+    "volcano"
+  ],
+  "Fuji": [
+    "el Fuji",
+    "m",
+    "los Fuji",
+    "Mount Fuji"
+  ],
+  "muntanya": [
+    "la montaña",
+    "f",
+    "las montañas",
+    "mountain"
+  ],
+  "sortida de sol": [
+    "la salida del sol",
+    "f",
+    "las salidas del sol",
+    "sunrise"
+  ],
+  "estrella": [
+    "la estrella",
+    "f",
+    "las estrellas",
+    "star"
+  ],
+  "via làctia": [
+    "la Vía Láctea",
+    "f",
+    "las Vías Lácteas",
+    "Milky Way"
+  ],
+  "lluna": [
+    "la luna",
+    "f",
+    "las lunas",
+    "moon"
+  ],
+  "gota": [
+    "la gota",
+    "f",
+    "las gotas",
+    "droplet"
+  ],
+  "sol": [
+    "el sol",
+    "m",
+    "los soles",
+    "sun"
+  ],
+  "núvols": [
+    "las nubes",
+    "f",
+    "las nubes",
+    "clouds"
+  ],
+  "pluja": [
+    "la lluvia",
+    "f",
+    "las lluvias",
+    "rain"
+  ],
+  "tempesta": [
+    "la tormenta",
+    "f",
+    "las tormentas",
+    "storm"
+  ],
+  "llamp": [
+    "el rayo",
+    "m",
+    "los rayos",
+    "lightning"
+  ],
+  "neu": [
+    "la nieve",
+    "f",
+    "las nieves",
+    "snow"
+  ],
+  "floc de neu": [
+    "el copo de nieve",
+    "m",
+    "los copos de nieve",
+    "snowflake"
+  ],
+  "ninot neu": [
+    "el muñeco de nieve",
+    "m",
+    "los muñecos de nieve",
+    "snowman"
+  ],
+  "vent": [
+    "el viento",
+    "m",
+    "los vientos",
+    "wind"
+  ],
+  "tornado": [
+    "el tornado",
+    "m",
+    "los tornados",
+    "tornado"
+  ],
+  "arc de Sant Martí": [
+    "el arcoíris",
+    "m",
+    "los arcoíris",
+    "rainbow"
+  ],
+  "núvol": [
+    "la nube",
+    "f",
+    "las nubes",
+    "cloud"
+  ],
+  "foc": [
+    "el fuego",
+    "m",
+    "los fuegos",
+    "fire"
+  ],
+  "onada": [
+    "la ola",
+    "f",
+    "las olas",
+    "wave"
+  ],
+  "boira": [
+    "la niebla",
+    "f",
+    "las nieblas",
+    "fog"
+  ],
+  "córrer": [
+    "correr",
+    "m",
+    "",
+    "to run"
+  ],
+  "caminar": [
+    "caminar",
+    "m",
+    "",
+    "to walk"
+  ],
+  "dret": [
+    "de pie",
+    "m",
+    "los de pie",
+    "standing"
+  ],
+  "agenollat": [
+    "arrodillado",
+    "m",
+    "los arrodillados",
+    "kneeling"
+  ],
+  "ballar": [
+    "bailar",
+    "m",
+    "",
+    "to dance"
+  ],
+  "meditar": [
+    "meditar",
+    "m",
+    "",
+    "to meditate"
+  ],
+  "aixecar peses": [
+    "levantar pesas",
+    "m",
+    "",
+    "to lift weights"
+  ],
+  "fer el pi": [
+    "hacer el pino",
+    "m",
+    "",
+    "to do a handstand"
+  ],
+  "lluita": [
+    "la lucha",
+    "f",
+    "las luchas",
+    "wrestling"
+  ],
+  "waterpolo": [
+    "el waterpolo",
+    "m",
+    "los waterpolos",
+    "water polo"
+  ],
+  "handbol": [
+    "el balonmano",
+    "m",
+    "los balonmanos",
+    "handball"
+  ],
+  "malabarisme": [
+    "el malabarismo",
+    "m",
+    "los malabarismos",
+    "juggling"
+  ],
+  "escalar": [
+    "escalar",
+    "m",
+    "",
+    "to climb"
+  ],
+  "nedar": [
+    "nadar",
+    "m",
+    "",
+    "to swim"
+  ],
+  "surf": [
+    "el surf",
+    "m",
+    "los surfs",
+    "surfing"
+  ],
+  "remar": [
+    "remar",
+    "m",
+    "",
+    "to row"
+  ],
+  "anar en bici": [
+    "ir en bicicleta",
+    "m",
+    "",
+    "to ride a bicycle"
+  ],
+  "BTT": [
+    "el ciclismo de montaña",
+    "m",
+    "los ciclismos de montaña",
+    "mountain biking"
+  ],
+  "curses": [
+    "las carreras",
+    "f",
+    "las carreras",
+    "races"
+  ],
+  "content": [
+    "contento",
+    "m",
+    "los contentos",
+    "pleased"
+  ],
+  "feliç": [
+    "feliz",
+    "m",
+    "los felices",
+    "happy"
+  ],
+  "riure": [
+    "reír",
+    "m",
+    "",
+    "to laugh"
+  ],
+  "somriure": [
+    "la sonrisa",
+    "f",
+    "las sonrisas",
+    "smile"
+  ],
+  "àngel": [
+    "el ángel",
+    "m",
+    "los ángeles",
+    "angel"
+  ],
+  "cara feliç": [
+    "la cara feliz",
+    "f",
+    "las caras felices",
+    "happy face"
+  ],
+  "cara": [
+    "la cara",
+    "f",
+    "las caras",
+    "face"
+  ],
+  "ullada": [
+    "el guiño",
+    "m",
+    "los guiños",
+    "wink"
+  ],
+  "alleujat": [
+    "aliviado",
+    "m",
+    "los aliviados",
+    "relieved"
+  ],
+  "enamorat": [
+    "enamorado",
+    "m",
+    "los enamorados",
+    "in love"
+  ],
+  "amor": [
+    "el amor",
+    "m",
+    "los amores",
+    "love"
+  ],
+  "petó": [
+    "el beso",
+    "m",
+    "los besos",
+    "kiss"
+  ],
+  "deliciós": [
+    "delicioso",
+    "m",
+    "los deliciosos",
+    "delicious"
+  ],
+  "llengua": [
+    "la lengua",
+    "f",
+    "las lenguas",
+    "tongue"
+  ],
+  "boig": [
+    "loco",
+    "m",
+    "los locos",
+    "crazy"
+  ],
+  "cella": [
+    "la ceja",
+    "f",
+    "las cejas",
+    "eyebrow"
+  ],
+  "monocle": [
+    "el monóculo",
+    "m",
+    "los monóculos",
+    "monocle"
+  ],
+  "friki": [
+    "el friki",
+    "m",
+    "los frikis",
+    "nerd"
+  ],
+  "guai": [
+    "guay",
+    "m",
+    "los guais",
+    "cool"
+  ],
+  "estrelles": [
+    "las estrellas",
+    "f",
+    "las estrellas",
+    "stars"
+  ],
+  "festa": [
+    "la fiesta",
+    "f",
+    "las fiestas",
+    "party"
+  ],
+  "trist": [
+    "triste",
+    "m",
+    "los tristes",
+    "sad"
+  ],
+  "enfadat": [
+    "enfadado",
+    "m",
+    "los enfadados",
+    "angry"
+  ],
+  "plorar": [
+    "llorar",
+    "m",
+    "",
+    "to cry"
+  ],
+  "por": [
+    "el miedo",
+    "m",
+    "los miedos",
+    "fear"
+  ],
+  "sorpresa": [
+    "la sorpresa",
+    "f",
+    "las sorpresas",
+    "surprise"
+  ],
+  "decebut": [
+    "decepcionado",
+    "m",
+    "los decepcionados",
+    "disappointed"
+  ],
+  "pensatiu": [
+    "pensativo",
+    "m",
+    "los pensativos",
+    "pensive"
+  ],
+  "família fill": [
+    "la familia con un hijo",
+    "f",
+    "las familias con un hijo",
+    "family with a son"
+  ],
+  "mare i filla": [
+    "la madre y la hija",
+    "f",
+    "las madres y las hijas",
+    "mother and daughter"
+  ],
+  "pare i fill": [
+    "el padre y el hijo",
+    "m",
+    "los padres y los hijos",
+    "father and son"
+  ],
+  "dues mares": [
+    "las dos madres",
+    "f",
+    "las dos madres",
+    "two mothers"
+  ],
+  "dos pares": [
+    "los dos padres",
+    "m",
+    "los dos padres",
+    "two fathers"
+  ],
+  "home pell clara": [
+    "el hombre de piel clara",
+    "m",
+    "los hombres de piel clara",
+    "man with light skin"
+  ],
+  "dona pell clara": [
+    "la mujer de piel clara",
+    "f",
+    "las mujeres de piel clara",
+    "woman with light skin"
+  ],
+  "noi pell clara": [
+    "el niño de piel clara",
+    "m",
+    "los niños de piel clara",
+    "boy with light skin"
+  ],
+  "noia pell clara": [
+    "la niña de piel clara",
+    "f",
+    "las niñas de piel clara",
+    "girl with light skin"
+  ],
+  "avi pell clara": [
+    "el abuelo de piel clara",
+    "m",
+    "los abuelos de piel clara",
+    "grandfather with light skin"
+  ],
+  "àvia pell clara": [
+    "la abuela de piel clara",
+    "f",
+    "las abuelas de piel clara",
+    "grandmother with light skin"
+  ],
+  "nadó pell clara": [
+    "el bebé de piel clara",
+    "m",
+    "los bebés de piel clara",
+    "baby with light skin"
+  ],
+  "home pell mig clara": [
+    "el hombre de piel medio clara",
+    "m",
+    "los hombres de piel medio clara",
+    "man with medium-light skin"
+  ],
+  "dona pell mig clara": [
+    "la mujer de piel medio clara",
+    "f",
+    "las mujeres de piel medio clara",
+    "woman with medium-light skin"
+  ],
+  "noi pell mig clara": [
+    "el niño de piel medio clara",
+    "m",
+    "los niños de piel medio clara",
+    "boy with medium-light skin"
+  ],
+  "noia pell mig clara": [
+    "la niña de piel medio clara",
+    "f",
+    "las niñas de piel medio clara",
+    "girl with medium-light skin"
+  ],
+  "avi pell mig clara": [
+    "el abuelo de piel medio clara",
+    "m",
+    "los abuelos de piel medio clara",
+    "grandfather with medium-light skin"
+  ],
+  "àvia pell mig clara": [
+    "la abuela de piel medio clara",
+    "f",
+    "las abuelas de piel medio clara",
+    "grandmother with medium-light skin"
+  ],
+  "nadó pell mig clara": [
+    "el bebé de piel medio clara",
+    "m",
+    "los bebés de piel medio clara",
+    "baby with medium-light skin"
+  ],
+  "home pell mitjana": [
+    "el hombre de piel media",
+    "m",
+    "los hombres de piel media",
+    "man with medium skin"
+  ],
+  "dona pell mitjana": [
+    "la mujer de piel media",
+    "f",
+    "las mujeres de piel media",
+    "woman with medium skin"
+  ],
+  "noi pell mitjana": [
+    "el niño de piel media",
+    "m",
+    "los niños de piel media",
+    "boy with medium skin"
+  ],
+  "noia pell mitjana": [
+    "la niña de piel media",
+    "f",
+    "las niñas de piel media",
+    "girl with medium skin"
+  ],
+  "avi pell mitjana": [
+    "el abuelo de piel media",
+    "m",
+    "los abuelos de piel media",
+    "grandfather with medium skin"
+  ],
+  "àvia pell mitjana": [
+    "la abuela de piel media",
+    "f",
+    "las abuelas de piel media",
+    "grandmother with medium skin"
+  ],
+  "nadó pell mitjana": [
+    "el bebé de piel media",
+    "m",
+    "los bebés de piel media",
+    "baby with medium skin"
+  ],
+  "home pell fosca": [
+    "el hombre de piel oscura",
+    "m",
+    "los hombres de piel oscura",
+    "man with dark skin"
+  ],
+  "dona pell fosca": [
+    "la mujer de piel oscura",
+    "f",
+    "las mujeres de piel oscura",
+    "woman with dark skin"
+  ],
+  "noi pell fosca": [
+    "el niño de piel oscura",
+    "m",
+    "los niños de piel oscura",
+    "boy with dark skin"
+  ],
+  "noia pell fosca": [
+    "la niña de piel oscura",
+    "f",
+    "las niñas de piel oscura",
+    "girl with dark skin"
+  ],
+  "avi pell fosca": [
+    "el abuelo de piel oscura",
+    "m",
+    "los abuelos de piel oscura",
+    "grandfather with dark skin"
+  ],
+  "àvia pell fosca": [
+    "la abuela de piel oscura",
+    "f",
+    "las abuelas de piel oscura",
+    "grandmother with dark skin"
+  ],
+  "nadó pell fosca": [
+    "el bebé de piel oscura",
+    "m",
+    "los bebés de piel oscura",
+    "baby with dark skin"
+  ],
+  "home pell molt fosca": [
+    "el hombre de piel muy oscura",
+    "m",
+    "los hombres de piel muy oscura",
+    "man with very dark skin"
+  ],
+  "dona pell molt fosca": [
+    "la mujer de piel muy oscura",
+    "f",
+    "las mujeres de piel muy oscura",
+    "woman with very dark skin"
+  ],
+  "noi pell molt fosca": [
+    "el niño de piel muy oscura",
+    "m",
+    "los niños de piel muy oscura",
+    "boy with very dark skin"
+  ],
+  "noia pell molt fosca": [
+    "la niña de piel muy oscura",
+    "f",
+    "las niñas de piel muy oscura",
+    "girl with very dark skin"
+  ],
+  "avi pell molt fosca": [
+    "el abuelo de piel muy oscura",
+    "m",
+    "los abuelos de piel muy oscura",
+    "grandfather with very dark skin"
+  ],
+  "àvia pell molt fosca": [
+    "la abuela de piel muy oscura",
+    "f",
+    "las abuelas de piel muy oscura",
+    "grandmother with very dark skin"
+  ],
+  "nadó pell molt fosca": [
+    "el bebé de piel muy oscura",
+    "m",
+    "los bebés de piel muy oscura",
+    "baby with very dark skin"
+  ],
+  "nas de porc": [
+    "el hocico de cerdo",
+    "m",
+    "los hocicos de cerdo",
+    "pig snout"
+  ],
+  "balena blava": [
+    "la ballena azul",
+    "f",
+    "las ballenas azules",
+    "blue whale"
+  ],
+  "peix tropical": [
+    "el pez tropical",
+    "m",
+    "los peces tropicales",
+    "tropical fish"
+  ],
+  "peix globus": [
+    "el pez globo",
+    "m",
+    "los peces globo",
+    "pufferfish"
+  ],
+  "barra de pa": [
+    "la barra de pan",
+    "f",
+    "las barras de pan",
+    "baguette"
+  ],
+  "ou ferrat": [
+    "el huevo frito",
+    "m",
+    "los huevos fritos",
+    "fried egg"
+  ],
+  "patates fregides": [
+    "las patatas fritas",
+    "f",
+    "las patatas fritas",
+    "French fries"
+  ],
+  "gamba fregida": [
+    "la gamba frita",
+    "f",
+    "las gambas fritas",
+    "fried shrimp"
+  ],
+  "hoquei gel": [
+    "el hockey sobre hielo",
+    "m",
+    "los hockeys sobre hielo",
+    "ice hockey"
+  ],
+  "hoquei herba": [
+    "el hockey sobre hierba",
+    "m",
+    "los hockeys sobre hierba",
+    "field hockey"
+  ],
+  "samarreta esportiva": [
+    "la camiseta deportiva",
+    "f",
+    "las camisetas deportivas",
+    "sports shirt"
+  ],
+  "cotxe carrera": [
+    "el coche de carreras",
+    "m",
+    "los coches de carreras",
+    "race car"
+  ],
+  "camió bombers": [
+    "el camión de bomberos",
+    "m",
+    "los camiones de bomberos",
+    "fire truck"
+  ],
+  "camió tràiler": [
+    "el camión tráiler",
+    "m",
+    "los camiones tráiler",
+    "semi truck"
+  ],
+  "vagó tren": [
+    "el vagón de tren",
+    "m",
+    "los vagones de tren",
+    "train car"
+  ],
+  "locomotora": [
+    "la locomotora",
+    "f",
+    "las locomotoras",
+    "locomotive"
+  ],
+  "casa amb jardí": [
+    "la casa con jardín",
+    "f",
+    "las casas con jardín",
+    "house with a garden"
+  ],
+  "castell japonès": [
+    "el castillo japonés",
+    "m",
+    "los castillos japoneses",
+    "Japanese castle"
+  ],
+  "església casament": [
+    "la iglesia de bodas",
+    "f",
+    "las iglesias de bodas",
+    "wedding church"
+  ],
+  "estàtua llibertat": [
+    "la Estatua de la Libertad",
+    "f",
+    "las Estatuas de la Libertad",
+    "Statue of Liberty"
+  ],
+  "temple hindú": [
+    "el templo hindú",
+    "m",
+    "los templos hindúes",
+    "Hindu temple"
+  ],
+  "santuari shinto": [
+    "el santuario sintoísta",
+    "m",
+    "los santuarios sintoístas",
+    "Shinto shrine"
+  ],
+  "temple grec": [
+    "el templo griego",
+    "m",
+    "los templos griegos",
+    "Greek temple"
+  ],
+  "nit ciutat": [
+    "la noche en la ciudad",
+    "f",
+    "las noches en la ciudad",
+    "city at night"
+  ],
+  "capvespre ciutat": [
+    "el atardecer en la ciudad",
+    "m",
+    "los atardeceres en la ciudad",
+    "city at dusk"
+  ],
+  "trèvol quatre fulles": [
+    "el trébol de cuatro hojas",
+    "m",
+    "los tréboles de cuatro hojas",
+    "four-leaf clover"
+  ],
+  "fulla tardor": [
+    "la hoja de otoño",
+    "f",
+    "las hojas de otoño",
+    "autumn leaf"
+  ],
+  "fulles caigudes": [
+    "las hojas caídas",
+    "f",
+    "las hojas caídas",
+    "fallen leaves"
+  ],
+  "fulla vent": [
+    "la hoja al viento",
+    "f",
+    "las hojas al viento",
+    "fluttering leaf"
+  ],
+  "planta jove": [
+    "la planta joven",
+    "f",
+    "las plantas jóvenes",
+    "seedling"
+  ],
+  "flor cirerer": [
+    "la flor de cerezo",
+    "f",
+    "las flores de cerezo",
+    "cherry blossom"
+  ],
+  "rosa marcida": [
+    "la rosa marchita",
+    "f",
+    "las rosas marchitas",
+    "wilted rose"
+  ],
+  "terra Amèrica": [
+    "la Tierra con América",
+    "f",
+    "las Tierras con América",
+    "Earth showing the Americas"
+  ],
+  "terra Europa Àfrica": [
+    "la Tierra con Europa y África",
+    "f",
+    "las Tierras con Europa y África",
+    "Earth showing Europe and Africa"
+  ],
+  "terra Àsia Austràlia": [
+    "la Tierra con Asia y Australia",
+    "f",
+    "las Tierras con Asia y Australia",
+    "Earth showing Asia and Australia"
+  ],
+  "muntanya nevada": [
+    "la montaña nevada",
+    "f",
+    "las montañas nevadas",
+    "snow-capped mountain"
+  ],
+  "sortida sol": [
+    "la salida del sol",
+    "f",
+    "las salidas del sol",
+    "sunrise"
+  ],
+  "estrella fugaç": [
+    "la estrella fugaz",
+    "f",
+    "las estrellas fugaces",
+    "shooting star"
+  ],
+  "sol amb núvol": [
+    "el sol con una nube",
+    "m",
+    "los soles con una nube",
+    "sun behind a cloud"
+  ],
+  "pluja sol": [
+    "la lluvia con sol",
+    "f",
+    "las lluvias con sol",
+    "sunshower"
+  ],
+  "ninot neu sense neu": [
+    "el muñeco de nieve sin nieve",
+    "m",
+    "los muñecos de nieve sin nieve",
+    "snowman without snow"
+  ],
+  "ràfega vent": [
+    "la ráfaga de viento",
+    "f",
+    "las ráfagas de viento",
+    "gust of wind"
+  ],
+  "ballar home": [
+    "el hombre bailando",
+    "m",
+    "los hombres bailando",
+    "man dancing"
+  ],
+  "curses cavalls": [
+    "las carreras de caballos",
+    "f",
+    "las carreras de caballos",
+    "horse racing"
+  ],
+  "jugar golf": [
+    "jugar al golf",
+    "m",
+    "",
+    "to play golf"
+  ],
+  "riure dents": [
+    "reír mostrando los dientes",
+    "m",
+    "",
+    "grinning"
+  ],
+  "riure fort": [
+    "reír fuerte",
+    "m",
+    "",
+    "to laugh hard"
+  ],
+  "riure suor": [
+    "reír con sudor",
+    "m",
+    "",
+    "grinning with sweat"
+  ],
+  "mort de riure": [
+    "muerto de risa",
+    "m",
+    "los muertos de risa",
+    "dying of laughter"
+  ],
+  "cara al revés": [
+    "la cara al revés",
+    "f",
+    "las caras al revés",
+    "upside-down face"
+  ],
+  "amor cors": [
+    "el amor con corazones",
+    "m",
+    "los amores con corazones",
+    "in love"
+  ],
+  "petó cara": [
+    "la cara de beso",
+    "f",
+    "las caras de beso",
+    "kissing face"
+  ],
+  "petó somrient": [
+    "el beso sonriente",
+    "m",
+    "los besos sonrientes",
+    "smiling kissing face"
+  ],
+  "petó ulls tancats": [
+    "el beso con los ojos cerrados",
+    "m",
+    "los besos con los ojos cerrados",
+    "kiss with closed eyes"
+  ],
+  "llengua ulls tancats": [
+    "la lengua con los ojos cerrados",
+    "f",
+    "las lenguas con los ojos cerrados",
+    "tongue out with closed eyes"
+  ],
+  "ullada llengua": [
+    "el guiño con la lengua fuera",
+    "m",
+    "los guiños con la lengua fuera",
+    "wink with tongue out"
+  ],
+  "cella aixecada": [
+    "la ceja levantada",
+    "f",
+    "las cejas levantadas",
+    "raised eyebrow"
+  ],
+  "guai ulleres": [
+    "guay con gafas",
+    "m",
+    "los guais con gafas",
+    "cool with sunglasses"
+  ],
+  "estrelles ulls": [
+    "las estrellas en los ojos",
+    "f",
+    "las estrellas en los ojos",
+    "star-struck"
+  ],
+  "somriure maliciós": [
+    "la sonrisa maliciosa",
+    "f",
+    "las sonrisas maliciosas",
+    "smirk"
+  ],
+  "bufar enfadat": [
+    "resoplar enfadado",
+    "m",
+    "",
+    "huffing angrily"
+  ]
+}

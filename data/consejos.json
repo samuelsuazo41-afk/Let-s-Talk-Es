@@ -215,9 +215,75 @@
    "explicacion_en": "Reading → Vocabulary → Grammar → Prepositions → Production, then build sentences daily.",
    "ejemplo_es": "Leo, practico y hablo cada día.",
    "glosa_puente": "I read, practise and speak every day."
+  },
+  {
+   "titulo_en": "Tener, not ser, for age and hunger",
+   "explicacion_en": "Age and feelings use tener: tengo treinta años, tengo hambre. Never soy hambre.",
+   "ejemplo_es": "Tengo hambre y sed.",
+   "glosa_puente": "I am hungry and thirsty."
+  },
+  {
+   "titulo_en": "Saber vs conocer",
+   "explicacion_en": "Saber = know facts or how to; conocer = know people and places.",
+   "ejemplo_es": "Sé la respuesta y conozco Madrid.",
+   "glosa_puente": "I know the answer and I know Madrid."
+  },
+  {
+   "titulo_en": "Pedir vs preguntar",
+   "explicacion_en": "Pedir = ask for a thing; preguntar = ask a question.",
+   "ejemplo_es": "Pido la cuenta y pregunto la hora.",
+   "glosa_puente": "I ask for the bill and ask the time."
+  },
+  {
+   "titulo_en": "Days and months stay lowercase",
+   "explicacion_en": "lunes, enero, español: no capitals, unlike Monday, January, Spanish.",
+   "ejemplo_es": "El lunes estudio español.",
+   "glosa_puente": "On Monday I study Spanish."
+  },
+  {
+   "titulo_en": "¿ and ¡ open the sentence",
+   "explicacion_en": "Spanish marks questions at both ends: ¿Dónde está la estación?",
+   "ejemplo_es": "¿Cuánto cuesta el billete?",
+   "glosa_puente": "How much is the ticket?"
+  },
+  {
+   "titulo_en": "Vale is your friend in Spain",
+   "explicacion_en": "Vale means OK in Spain and you will hear it constantly.",
+   "ejemplo_es": "Vale, nos vemos mañana.",
+   "glosa_puente": "OK, see you tomorrow."
+  },
+  {
+   "titulo_en": "Ir en, ir a",
+   "explicacion_en": "Transport uses en (en tren, en bici); destination uses a (voy a casa).",
+   "ejemplo_es": "Voy en tren a la ciudad.",
+   "glosa_puente": "I go by train to the city."
+  },
+  {
+   "titulo_en": "Muy vs mucho",
+   "explicacion_en": "Muy + adjective (muy grande); mucho + noun or verb (mucho trabajo, trabajo mucho).",
+   "ejemplo_es": "La casa es muy grande.",
+   "glosa_puente": "The house is very big."
+  },
+  {
+   "titulo_en": "Estar de acuerdo",
+   "explicacion_en": "Agreeing uses estar: estoy de acuerdo, never soy de acuerdo.",
+   "ejemplo_es": "Estoy de acuerdo contigo.",
+   "glosa_puente": "I agree with you."
+  },
+  {
+   "titulo_en": "The personal a",
+   "explicacion_en": "People as objects take a: veo a Ana, busco a mi hermana.",
+   "ejemplo_es": "Busco a mi hermana.",
+   "glosa_puente": "I am looking for my sister."
+  },
+  {
+   "titulo_en": "False friend: biblioteca is not librería",
+   "explicacion_en": "Library = la biblioteca. Una librería is a bookshop, where you buy books.",
+   "ejemplo_es": "Estudio en la biblioteca y compro el libro en la librería.",
+   "glosa_puente": "I study in the library and buy the book in the bookshop."
   }
  ],
  "a2": [],
  "b1": [],
- "estado": "A1 fase 1; A2/B1 pendientes"
+ "estado": "A1 fase 1 pulido; A2/B1 pendientes"
 }

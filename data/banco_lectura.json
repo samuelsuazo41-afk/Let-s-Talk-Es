@@ -32,6 +32,11 @@
       "es": "contento",
       "glosa_puente": "happy (m)",
       "emoji": "😊"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -65,7 +70,8 @@
       "correcta": 0,
       "glosa_puente": "Why does he study Spanish?"
      }
-    ]
+    ],
+    "nota_en": "Notice: ser for identity, estar for place and feelings."
    },
    {
     "id": "L2",
@@ -91,6 +97,11 @@
       "es": "sencillo",
       "glosa_puente": "simple",
       "emoji": "🌿"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -124,7 +135,8 @@
       "correcta": 1,
       "glosa_puente": "What does Marta want?"
      }
-    ]
+    ],
+    "nota_en": "Watch the article travelling with every noun: la casa, el barrio."
    },
    {
     "id": "L3",
@@ -150,6 +162,11 @@
       "es": "práctico",
       "glosa_puente": "practical",
       "emoji": "🧭"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -183,7 +200,8 @@
       "correcta": 1,
       "glosa_puente": "What is the flat like?"
      }
-    ]
+    ],
+    "nota_en": "Porque gives the reason; pero contrasts. Both appear in real speech constantly."
    },
    {
     "id": "L4",
@@ -209,6 +227,11 @@
       "es": "los gastos",
       "glosa_puente": "expenses",
       "emoji": "🧾"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -242,7 +265,8 @@
       "correcta": 1,
       "glosa_puente": "How does Luis feel?"
      }
-    ]
+    ],
+    "nota_en": "Times use las + number: a las diez. La una is the exception."
    },
    {
     "id": "L5",
@@ -268,6 +292,11 @@
       "es": "la confianza",
       "glosa_puente": "confidence/trust",
       "emoji": "🤝"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -301,7 +330,8 @@
       "correcta": 1,
       "glosa_puente": "What time does she eat?"
      }
-    ]
+    ],
+    "nota_en": "Gustar flips the sentence: me gusta el café = coffee pleases me."
    },
    {
     "id": "L6",
@@ -327,6 +357,11 @@
       "es": "la bolsa",
       "glosa_puente": "bag",
       "emoji": "🛍️"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -360,7 +395,8 @@
       "correcta": 1,
       "glosa_puente": "What does he cook at home?"
      }
-    ]
+    ],
+    "nota_en": "In Spain you will hear vale for OK and vosotros for you all."
    },
    {
     "id": "L7",
@@ -386,6 +422,11 @@
       "es": "perfecto",
       "glosa_puente": "perfect",
       "emoji": "✨"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -419,7 +460,8 @@
       "correcta": 1,
       "glosa_puente": "How many sentences does she write each day?"
      }
-    ]
+    ],
+    "nota_en": "Notice: ser for identity, estar for place and feelings."
    },
    {
     "id": "L8",
@@ -445,6 +487,11 @@
       "es": "mejor",
       "glosa_puente": "better",
       "emoji": "📈"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -478,7 +525,8 @@
       "correcta": 0,
       "glosa_puente": "Why does he want to learn surfing?"
      }
-    ]
+    ],
+    "nota_en": "Watch the article travelling with every noun: la casa, el barrio."
    },
    {
     "id": "L9",
@@ -504,6 +552,11 @@
       "es": "volver",
       "glosa_puente": "to return",
       "emoji": "↩️"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -537,7 +590,8 @@
       "correcta": 0,
       "glosa_puente": "What does she visit in the centre?"
      }
-    ]
+    ],
+    "nota_en": "Porque gives the reason; pero contrasts. Both appear in real speech constantly."
    },
    {
     "id": "L10",
@@ -563,6 +617,11 @@
       "es": "también",
       "glosa_puente": "also",
       "emoji": "➕"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -596,7 +655,8 @@
       "correcta": 0,
       "glosa_puente": "What does he learn?"
      }
-    ]
+    ],
+    "nota_en": "Times use las + number: a las diez. La una is the exception."
    },
    {
     "id": "L11",
@@ -622,6 +682,11 @@
       "es": "la primavera",
       "glosa_puente": "spring",
       "emoji": "🌸"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -655,7 +720,8 @@
       "correcta": 0,
       "glosa_puente": "What is her goal?"
      }
-    ]
+    ],
+    "nota_en": "Gustar flips the sentence: me gusta el café = coffee pleases me."
    },
    {
     "id": "L12",
@@ -681,6 +747,11 @@
       "es": "favorito",
       "glosa_puente": "favourite",
       "emoji": "⭐"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -714,7 +785,8 @@
       "correcta": 0,
       "glosa_puente": "What does he choose on Sunday?"
      }
-    ]
+    ],
+    "nota_en": "In Spain you will hear vale for OK and vosotros for you all."
    },
    {
     "id": "L13",
@@ -740,6 +812,11 @@
       "es": "según",
       "glosa_puente": "according to",
       "emoji": "📰"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -773,7 +850,8 @@
       "correcta": 1,
       "glosa_puente": "What will the weather be tomorrow?"
      }
-    ]
+    ],
+    "nota_en": "Notice: ser for identity, estar for place and feelings."
    },
    {
     "id": "L14",
@@ -799,6 +877,11 @@
       "es": "feliz",
       "glosa_puente": "happy",
       "emoji": "😊"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -832,7 +915,8 @@
       "correcta": 0,
       "glosa_puente": "How do the friends help?"
      }
-    ]
+    ],
+    "nota_en": "Watch the article travelling with every noun: la casa, el barrio."
    },
    {
     "id": "L15",
@@ -858,6 +942,11 @@
       "es": "la cuenta",
       "glosa_puente": "the bill",
       "emoji": "🧾"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -891,7 +980,8 @@
       "correcta": 1,
       "glosa_puente": "How does Samuel pay?"
      }
-    ]
+    ],
+    "nota_en": "Porque gives the reason; pero contrasts. Both appear in real speech constantly."
    },
    {
     "id": "L16",
@@ -917,6 +1007,11 @@
       "es": "las gafas de sol",
       "glosa_puente": "sunglasses",
       "emoji": "🕶️"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -950,7 +1045,8 @@
       "correcta": 0,
       "glosa_puente": "What does Ana practise?"
      }
-    ]
+    ],
+    "nota_en": "Times use las + number: a las diez. La una is the exception."
    },
    {
     "id": "L17",
@@ -976,6 +1072,11 @@
       "es": "la agencia",
       "glosa_puente": "agency",
       "emoji": "🏢"
+     },
+     {
+      "es": "sin miedo",
+      "glosa_puente": "without fear",
+      "emoji": "💪"
      }
     ],
     "preguntas": [
@@ -1009,7 +1110,8 @@
       "correcta": 0,
       "glosa_puente": "Who do they decide to talk to tomorrow?"
      }
-    ]
+    ],
+    "nota_en": "Gustar flips the sentence: me gusta el café = coffee pleases me."
    }
   ]
  },

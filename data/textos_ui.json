@@ -8,7 +8,7 @@
  "nav_producto": "Product",
  "nav_tienda": "Shop",
  "bienvenida_titulo_html": "Welcome to<br>Let's Talk Spanish — Hablemos",
- "bienvenida_sub_html": "Learn Spanish, step by step.<br>A1 phase 1 playable · A2/B1 structure ready",
+ "bienvenida_sub_html": "Learn Spanish, step by step.<br>Spain Spanish, English support that fades",
  "bienvenida_entrar": "Tap to enter ➡",
  "intro_siguiente": "Next",
  "intro_saltar": "Skip",
@@ -25,7 +25,7 @@
  "btn_escuchar": "🔊 Listen",
  "btn_siguiente_fase": "⏭ Next phase",
  "btn_nueva_frase": "🔄 New sentence",
- "minijuego_nota": "Each sentence has 5 phases · 5-15 🪙 · Costs 5 ⚡ · Streak of 5 = +10 🪙",
+ "minijuego_nota": "Each sentence has 5 phases · 5–15 🪙 · Costs 5 ⚡ · Streak of 5 = +10 🪙 · Free testing: energy ∞",
  "lectura_tab": "📚 Reading",
  "vocab_tab": "🃏 Vocabulary",
  "gramatica_tab": "📝 Grammar",
@@ -104,18 +104,18 @@
  "intro_slides": [
   {
    "emoji": "👋",
-   "titulo": "Hablemos means let’s speak",
-   "texto": "Spanish content, English support that fades away."
+   "titulo": "Hablemos means “let’s speak”",
+   "texto": "Spanish content, English support that fades as you grow."
   },
   {
    "emoji": "🧩",
-   "titulo": "Build sentences",
-   "texto": "Emojis mirror the exact sentence."
+   "titulo": "Build real sentences",
+   "texto": "Emojis mirror the exact sentence, word by word."
   },
   {
    "emoji": "🎙️",
-   "titulo": "Say it",
-   "texto": "Pronunciation feedback in es-ES when your browser supports it."
+   "titulo": "Say it out loud",
+   "texto": "Pronunciation feedback in Spain Spanish, when your browser supports it."
   }
  ],
  "metricas_titulo": "Your progress",

@@ -43,6 +43,17 @@ function comparePronunciation(target,alternatives,block){
  const alts=Array.isArray(alternatives)?alternatives:[alternatives];
  return alts.map(a=>compareOne(target,a,block)).sort((a,b)=>b.score-a.score)[0]||{score:0,heard:'',marks:[]};
 }
+function phoneticGuide(texto){
+ const t=String(texto||'').toLowerCase(),tips=[];
+ if(/\bh[a-záéíóú]/.test(t))tips.push('H is silent: hola sounds like “ola”.');
+ if(t.includes('ll'))tips.push('LL sounds like English y in most of Spain: calle ≈ “cah-yeh”.');
+ if(/[jg][ei]/.test(t))tips.push('J and G before e/i are strong and throaty: joven, gente.');
+ if(t.includes('ñ'))tips.push('Ñ is its own sound, like “ny” in canyon: año.');
+ if(t.includes('rr'))tips.push('RR rolls: perro. Single R only taps: pero.');
+ if(/[zc][ei]|z/.test(t))tips.push('In most of Spain, cena/zapato use a th-like sound.');
+ if(!tips.length)tips.push('Keep the five vowels short and pure: a e i o u, no English diphthongs.');
+ return tips;
+}
 function checkProduction(texto){
  const s=' '+String(texto||'').trim().toLowerCase()+' ',issues=[],good=[];
  const add=(ok,msg)=>{if(ok)good.push(msg);else issues.push(msg)};
@@ -63,11 +74,28 @@ function checkProduction(texto){
  if(/\bno (quiero|puedo|tengo) no\b/.test(s))issues.push('One no before the verb is enough in simple negation.');
  if(/\bporque\b/.test(s))good.push('Porque gives a reason.');
  if(/\bpero\b/.test(s))good.push('Pero contrasts ideas.');
+ if(/\bsoy (hambre|sed|frío|calor|\d+ años)\b/.test(s))issues.push('Age/hunger/thirst use tener: tengo hambre, tengo treinta años.');
+ if(/\bestoy de acuerdo\b/.test(s))good.push('Estar de acuerdo is right.');
+ if(/\bsoy de acuerdo\b/.test(s))issues.push('Agreeing uses estar: estoy de acuerdo.');
+ if(/\bmuy (trabajo|dinero|tiempo|gente)\b/.test(s))issues.push('Muy goes with adjectives; use mucho with nouns: mucho trabajo.');
+ if(/\bactualmente\b/.test(s))issues.push('False friend: actualmente = currently, not actually (en realidad).');
+ if(/\bembarazada\b/.test(s))issues.push('Careful: embarazada means pregnant, not embarrassed (avergonzada).');
+ if(/\b(Lunes|Martes|Enero|Febrero|Español)\b/.test(String(texto||'')))issues.push('Days, months and languages stay lowercase: lunes, enero, español.');
+ if(/\bvoy (en|a) (casa|la ciudad|madrid)\b/.test(s)&&/\bvoy en (casa|la ciudad)\b/.test(s))issues.push('Destination uses a: voy a casa; transport uses en: voy en tren.');
+ if(/\bconozco (la respuesta|español|nadar)\b/.test(s))issues.push('Facts and skills use saber: sé la respuesta, sé nadar; conocer is for people and places.');
+ if(/\bpregunto (la cuenta|un café|ayuda)\b/.test(s))issues.push('Asking for things uses pedir: pido la cuenta.');
+ if(/\bveo (ana|maría|mi hermana)\b/.test(s))issues.push('People as objects take personal a: veo a Ana.');
+ if(/\bexito\b|\bexitoso\b/.test(stripAccents(s)))issues.push('False friend: éxito means success, not exit (salida).');
+ if(/\bcarpeta\b/.test(s))issues.push('False friend check: carpeta is a folder, not carpet (alfombra).');
+ if(/\bconstipado\b/.test(s))issues.push('False friend: constipado means you have a cold, not constipated.');
+ if(/\blibrería\b|\blibreria\b/.test(s)&&/\b(estudio|leo|trabajo)\b/.test(s))issues.push('False friend: library = la biblioteca; la librería is a bookshop.');
+ if(/\bla agua\b|\bla mano\b/.test(s))issues.push('Gender trap: el agua (feminine noun, el for sound) and la mano (feminine despite -o).');
+ if(/^(hablo|estudio|quiero|puedo|tengo|vivo|trabajo|como|bebo|voy|estoy|soy)\b/.test(s.trim()))good.push('Subject dropped like real Spanish: the verb ending already says “I”.');
  if(!issues.length&&s.trim().split(/\s+/).length>=3)good.push('No rule-based EN→ES error detected in the checked patterns.');
  const score=Math.max(0,100-issues.length*18);
- return{score,good,issues,scope:'Rule-based check only: ser/estar/hay, gender, adjective order, por/para, gustar, cliticos, common accents. It does not judge free conversation.'};
+ return{score,good,issues,scope:'Rule-based check only: ser/estar/hay, gender, adjective order, por/para, gustar, cliticos, false friends, tener traps, common accents. It does not judge free conversation.'};
 }
-const api={comparePronunciation,checkProduction,normWords,phonetic};
+const api={comparePronunciation,checkProduction,normWords,phonetic,phoneticGuide};
 global.HablemosProduccion=api;
 if(typeof module!=='undefined'&&module.exports)module.exports=api;
 // Browser metrics/UI
