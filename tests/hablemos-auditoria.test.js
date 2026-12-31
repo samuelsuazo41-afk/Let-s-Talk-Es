@@ -265,5 +265,14 @@ ok('feedback by metrics: strict after 3 same errors, celebration on streak, expl
  assert.ok(game.includes('feedbackTone')&&reading.includes('feedbackTone'),'tone used in mini-game and reading');
 });
 
+ok('live grammar by level: formula, example, typical error, future grammar, review selector',()=>{
+ const ui=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ assert.ok(ui.includes('grammarForLevel')&&ui.includes('grammar-level')&&ui.includes('General cheat sheet'),'live grammar UI');
+ const temas=readJson('data/temas.json').niveles;
+ assert.strictEqual(temas.length,100);
+ assert.ok(temas.every(n=>n.foco_gramatical&&n.contraste_puente&&n.lectura_relacionada),'every level declares grammar focus');
+ assert.ok(/gustar/.test(temas[7].foco_gramatical)&&/subjuntivo/.test(temas[74].foco_gramatical),'gustar level 8, subjunctive level 75');
+});
+
 console.log('emoji structure: categories 36/685, library 726, shop 65, dictionary aligned');
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);

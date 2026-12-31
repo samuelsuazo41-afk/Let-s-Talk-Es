@@ -37,9 +37,42 @@ H.renderVocab=function(){
  H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn" onclick="Hablemos.renderReading()">📚 Reading</button><button class="sub-tab-btn active" aria-pressed="true">🃏 Vocabulary</button><button class="sub-tab-btn" onclick="Hablemos.renderGrammar()">📝 Grammar</button></div>
  <div class="card"><h3>Vocabulary with gender</h3><p class="muted">Learn the article with the noun: la casa, el problema.</p><div class="vocab-grid">${words.map(w=>`<button class="vocab-card" onclick="Hablemos.speak('${H.esc(w.es)}')"><div class="emoji-large">${w.emoji}</div><b lang="es">${H.esc(w.es)}</b><br><span lang="en">${H.esc(w.glosa_puente)}</span><br><small>${w.genero==='f'?'feminine':'masculine'}</small></button>`).join('')}</div></div>`;
 };
-H.renderGrammar=function(){
+let grammarLevel=null;
+H.grammarForLevel=function(level){
+ const temas=H.data.temas.niveles,tema=temas[Math.min(100,Math.max(1,level||H.state.level||1))-1];
+ const lecturas=['a1','a2','b1'].flatMap(b=>(H.data.lectura[b].lecturas||[]).map(r=>({...r,bloque:b.toUpperCase()})));
+ const lectura=lecturas.find(r=>tema.nivel>=r.niveles[0]&&tema.nivel<=r.niveles[r.niveles.length-1])||lecturas.filter(r=>r.niveles[0]<=tema.nivel).pop()||lecturas[0];
+ const tips=['a1','a2','b1'].flatMap(b=>H.data.consejos[b]||[]);
+ const atLevel=tips.filter(t=>t.nivel===tema.nivel);const words=(tema.glosa_puente+' '+tema.foco_gramatical).toLowerCase().split(/[^a-záéíóúñ]+/).filter(w=>w.length>3);const tip=atLevel.sort((a,b)=>words.filter(w=>(b.tema_en+' '+b.titulo_en+' '+b.ejemplo_es).toLowerCase().includes(w)).length-words.filter(w=>(a.tema_en+' '+a.titulo_en+' '+a.ejemplo_es).toLowerCase().includes(w)).length)[0]||tips.filter(t=>t.nivel<=tema.nivel).pop()||tips[0];
+ const next=temas[tema.nivel]||null;
+ return{tema,lectura,tip,next,
+  formula_en:tema.foco_gramatical+' · '+tema.contraste_puente,
+  ejemplo_es:(tema.frases_guia&&tema.frases_guia[0]&&tema.frases_guia[0].texto)||(tip&&tip.ejemplo_es)||'',
+  ejemplo_en:(tema.frases_guia&&tema.frases_guia[0]&&tema.frases_guia[0].glosa_puente)||(tip&&tip.glosa_puente)||'',
+  error_en:(lectura&&lectura.error_tipico_en)||(tip&&tip.error_tipico_en)||'',
+  futura_en:next?('Next time (level '+next.nivel+'): '+next.foco_gramatical+' — '+next.contraste_puente):'Next time: consolidation. No new structure; use the whole B1 route with confidence.'};
+};
+H.renderGrammar=function(level){
+ const lecturas=['a1','a2','b1'].flatMap(b=>H.data.lectura[b].lecturas||[]);
+ const readingLevel=lecturas[readingIndex%lecturas.length].niveles[0];
+ if(level)grammarLevel=level;
+ if(!grammarLevel)grammarLevel=readingLevel||H.state.level||1;
+ const g=H.grammarForLevel(grammarLevel),tema=g.tema;
+ const seen=H.TESTEO_LIBRE?100:Math.max(H.state.level||1,...Object.keys(H.state.completed||{}).map(Number),readingLevel);
+ const opts=[['A1',1,33],['A2',34,66],['B1',67,100]].map(([b,a,z])=>`<optgroup label="${b}">${H.data.temas.niveles.slice(a-1,Math.min(z,seen)).map(n=>`<option value="${n.nivel}" ${n.nivel===tema.nivel?'selected':''}>Level ${n.nivel} · ${H.esc(n.tema)}</option>`).join('')}</optgroup>`).join('');
  H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn" onclick="Hablemos.renderReading()">📚 Reading</button><button class="sub-tab-btn" onclick="Hablemos.renderVocab()">🃏 Vocabulary</button><button class="sub-tab-btn active" aria-pressed="true">📝 Grammar</button></div>
- <div class="card"><h3>Grammar explained in English</h3>
+ <div class="card"><p class="eyebrow">Level ${tema.nivel} · ${tema.bloque} · linked reading ${g.lectura.id}: ${H.esc(g.lectura.titulo)}</p>
+ <h3 lang="es">${H.esc(tema.tema)}</h3><p class="muted" lang="en">${H.esc(tema.glosa_puente)} · ${H.esc(tema.ya_se_decir_en)}</p>
+ <div class="row"><label>Review a level you have seen <select id="grammar-level" aria-label="Grammar level" onchange="Hablemos.renderGrammar(+this.value)">${opts}</select></label>
+ <button class="btn btn-sec" onclick="Hablemos.renderGrammar(${Math.max(1,tema.nivel-1)})" ${tema.nivel===1?'disabled':''}>⬅ Previous</button>
+ <button class="btn btn-sec" onclick="Hablemos.renderGrammar(${Math.min(seen,tema.nivel+1)})" ${tema.nivel>=seen?'disabled':''}>Next ➡</button></div>
+ <h4>Formula</h4><p lang="en"><b>${H.esc(g.formula_en)}</b></p>
+ ${g.lectura.nota_en?`<p class="notice" lang="en">💡 ${H.esc(g.lectura.nota_en)}</p>`:''}
+ <h4>Example</h4><p class="sentence" lang="es">${H.esc(g.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(g.ejemplo_en)}</p>
+ <div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(g.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button></div>
+ ${g.error_en?`<p class="notice" lang="en">⚠️ ${H.esc(g.error_en)}</p>`:''}
+ <p class="muted" lang="en">➡️ ${H.esc(g.futura_en)}</p>
+ <details><summary><b>General cheat sheet</b></summary>
  <p><b>Ser / estar / hay:</b> identity, place/state, existence. <span lang="es">Soy nuevo. Estoy en casa. Hay un parque.</span></p>
  <p><b>Gustar:</b> <span lang="es">me gusta el café; me gustan los libros.</span></p>
  <p><b>Gender:</b> article + noun + adjective agree: <span lang="es">la casa nueva, el equipo pequeño.</span></p>
@@ -47,13 +80,11 @@ H.renderGrammar=function(){
  <p><b>Tener traps:</b> age, hunger and thirst use tener, never ser. <span lang="es">Tengo treinta años. Tengo hambre.</span></p>
  <p><b>Drop the subject:</b> the verb ending already says who. <span lang="es">Hablo español</span> = I speak Spanish.</p>
  <p><b>False friends:</b> actual = current, éxito = success, carpeta = folder, embarazada = pregnant.</p>
- <p><b>Spain Spanish:</b> vale = OK; vosotros = you all (in Latin America: ustedes).</p>
- <h4>Quick check</h4><p>“I like books” in Spanish?</p><div class="row"><button class="btn btn-sec" onclick="Hablemos.grammarAnswer(false)">Yo gusto libros</button><button class="btn btn-sec" onclick="Hablemos.grammarAnswer(true)">Me gustan los libros</button></div><div id="grammar-feedback" aria-live="polite"></div>
- <h4>Production</h4><p class="muted">Write one Spanish sentence. Rule-based EN→ES feedback, not free-conversation correction.</p>
+ <p><b>Spain Spanish:</b> vale = OK; vosotros = you all (in Latin America: ustedes).</p></details>
+ <h4>Production</h4><p class="muted">Write one Spanish sentence using this level's grammar. Rule-based EN→ES feedback, not free-conversation correction.</p>
  <textarea id="production-texto" rows="3" placeholder="${H.esc(H.t('produccion_placeholder'))}" aria-label="Write your Spanish sentence"></textarea>
  <div class="row"><button class="btn btn-primary" onclick="Hablemos.checkProductionUi()">${H.esc(H.t('btn_comprobar'))}</button></div><div id="production-feedback" aria-live="polite"></div></div>`;
 };
-H.grammarAnswer=function(ok){H.$('#grammar-feedback').innerHTML=`<p class="${ok?'ok':'bad'}">${ok?'✅ Correct: me gustan los libros.':'❌ Use me gustan los libros.'}</p>`;H.recordMetric('attempt',{level:8,ok})};
 H.checkProductionUi=function(){
  const texto=H.$('#production-texto').value,res=window.HablemosProduccion.checkProduction(texto);H.recordMetric('production');
  H.$('#production-feedback').innerHTML=`<div class="speech-result"><b>${res.score}/100</b>${res.good.map(x=>`<p class="ok">✅ ${H.esc(x)}</p>`).join('')}${res.issues.map(x=>`<p class="bad">⚠️ ${H.esc(x)}</p>`).join('')}<p class="muted">${H.esc(res.scope)}</p></div>`;
