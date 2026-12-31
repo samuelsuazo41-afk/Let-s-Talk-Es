@@ -1,0 +1,279 @@
+{
+ "esquema": "parlem-gloses-exemple-v1",
+ "idiomaMeta": "es-ES",
+ "idiomaPont": "en",
+ "nota": "Glosa de sentido, no palabra por palabra. A1 siempre, A2 a toque, B1 oculta.",
+ "frases": [
+  {
+   "nivell": 1,
+   "text": "Hola, soy nuevo en la ciudad.",
+   "glosa_pont": "Hello, I'm new in the city."
+  },
+  {
+   "nivell": 1,
+   "text": "Soy Samuel y estudio español.",
+   "glosa_pont": "I'm Samuel and I'm learning Spanish."
+  },
+  {
+   "nivell": 1,
+   "text": "Vivo cerca del mar.",
+   "glosa_pont": "I live near the sea."
+  },
+  {
+   "nivell": 1,
+   "text": "Trabajo en una oficina pequeña.",
+   "glosa_pont": "I work in a small office."
+  },
+  {
+   "nivell": 1,
+   "text": "Por la mañana tomo café y reviso el correo.",
+   "glosa_pont": "In the morning I have coffee and check my email."
+  },
+  {
+   "nivell": 1,
+   "text": "Hoy compro pan y queso en el mercado.",
+   "glosa_pont": "Today I'm buying bread and cheese at the market."
+  },
+  {
+   "nivell": 1,
+   "text": "Ella dirige un equipo pequeño.",
+   "glosa_pont": "She leads a small team."
+  },
+  {
+   "nivell": 1,
+   "text": "Uso una aplicación para aprender español.",
+   "glosa_pont": "I use an app to learn Spanish."
+  },
+  {
+   "nivell": 1,
+   "text": "En el barrio hay una plaza tranquila.",
+   "glosa_pont": "In the neighbourhood there's a quiet square."
+  },
+  {
+   "nivell": 1,
+   "text": "Invierto en formación porque quiero crecer.",
+   "glosa_pont": "I invest in training because I want to grow."
+  },
+  {
+   "nivell": 1,
+   "text": "¿Quién dirige el equipo hoy?",
+   "glosa_pont": "Who's leading the team today?"
+  },
+  {
+   "nivell": 1,
+   "text": "Ellos estudian el planeta en la escuela.",
+   "glosa_pont": "They study the planet at school."
+  },
+  {
+   "nivell": 1,
+   "text": "En la playa, ella hace surf con amigas.",
+   "glosa_pont": "At the beach, she surfs with friends."
+  },
+  {
+   "nivell": 1,
+   "text": "Creo que la música ayuda a aprender.",
+   "glosa_pont": "I think music helps you learn."
+  },
+  {
+   "nivell": 1,
+   "text": "Voy en tren al trabajo.",
+   "glosa_pont": "I go to work by train."
+  },
+  {
+   "nivell": 1,
+   "text": "Los domingos comemos en casa de mis padres.",
+   "glosa_pont": "On Sundays we eat at my parents' house."
+  },
+  {
+   "nivell": 1,
+   "text": "Por la noche leo un libro tranquilo.",
+   "glosa_pont": "At night I read a calm book."
+  },
+  {
+   "nivell": 1,
+   "text": "Corro temprano cerca del río.",
+   "glosa_pont": "I run early near the river."
+  },
+  {
+   "nivell": 1,
+   "text": "Con amigos hablo español sin miedo.",
+   "glosa_pont": "With friends I speak Spanish without fear."
+  },
+  {
+   "nivell": 1,
+   "text": "¿Dónde está el hospital, por favor?",
+   "glosa_pont": "Where is the hospital, please?"
+  },
+  {
+   "nivell": 1,
+   "text": "A la una comemos juntos.",
+   "glosa_pont": "At one o'clock we eat together."
+  },
+  {
+   "nivell": 1,
+   "text": "¿Cuánto cuesta esta camisa?",
+   "glosa_pont": "How much does this shirt cost?"
+  },
+  {
+   "nivell": 1,
+   "text": "Hoy llueve y me quedo en casa.",
+   "glosa_pont": "Today it's raining and I'm staying home."
+  },
+  {
+   "nivell": 1,
+   "text": "El viernes vemos una película en casa.",
+   "glosa_pont": "On Friday we're watching a film at home."
+  },
+  {
+   "nivell": 1,
+   "text": "Cada día hablo un poco más de español.",
+   "glosa_pont": "Every day I speak a little more Spanish."
+  },
+  {
+   "nivell": 2,
+   "text": "Me levanto temprano y salgo a correr.",
+   "glosa_pont": "I get up early and go for a run."
+  },
+  {
+   "nivell": 2,
+   "text": "Después de la ducha, desayuno y leo las noticias.",
+   "glosa_pont": "After my shower, I have breakfast and read the news."
+  },
+  {
+   "nivell": 2,
+   "text": "Hoy trabajo desde casa y tengo dos llamadas.",
+   "glosa_pont": "Today I'm working from home and I have two calls."
+  },
+  {
+   "nivell": 2,
+   "text": "Me encanta tocar la guitarra por la tarde.",
+   "glosa_pont": "I love playing the guitar in the afternoon."
+  },
+  {
+   "nivell": 2,
+   "text": "En el mercado compro aguacates y tomates.",
+   "glosa_pont": "At the market I buy avocados and tomatoes."
+  },
+  {
+   "nivell": 2,
+   "text": "Mi padre cocina muy bien los domingos.",
+   "glosa_pont": "My father cooks very well on Sundays."
+  },
+  {
+   "nivell": 2,
+   "text": "Voy en bici al centro porque hace buen tiempo.",
+   "glosa_pont": "I cycle into the centre because the weather is good."
+  },
+  {
+   "nivell": 2,
+   "text": "El mes que viene voy a viajar a Mallorca.",
+   "glosa_pont": "Next month I'm going to travel to Mallorca."
+  },
+  {
+   "nivell": 2,
+   "text": "Quiero pensar en español, no traducir.",
+   "glosa_pont": "I want to think in Spanish, not translate."
+  },
+  {
+   "nivell": 2,
+   "text": "La profesora explica la gramática con ejemplos.",
+   "glosa_pont": "The teacher explains grammar with examples."
+  },
+  {
+   "nivell": 2,
+   "text": "Este mes gasto menos y ahorro un poco.",
+   "glosa_pont": "This month I spend less and save a little."
+  },
+  {
+   "nivell": 2,
+   "text": "Entreno tres veces por semana.",
+   "glosa_pont": "I train three times a week."
+  },
+  {
+   "nivell": 2,
+   "text": "Llamo a mi abuela los domingos por la tarde.",
+   "glosa_pont": "I call my grandmother on Sunday afternoons."
+  },
+  {
+   "nivell": 2,
+   "text": "Si llueve, camino con paraguas.",
+   "glosa_pont": "If it rains, I walk with an umbrella."
+  },
+  {
+   "nivell": 2,
+   "text": "Con amigos tomamos vino y queso en una terraza.",
+   "glosa_pont": "With friends we have wine and cheese on a terrace."
+  },
+  {
+   "nivell": 2,
+   "text": "Antes de dormir dejo el móvil fuera.",
+   "glosa_pont": "Before sleeping I leave my phone outside."
+  },
+  {
+   "nivell": 2,
+   "text": "En el trabajo uso herramientas de inteligencia artificial.",
+   "glosa_pont": "At work I use artificial-intelligence tools."
+  },
+  {
+   "nivell": 2,
+   "text": "¿A qué hora sale el próximo tren?",
+   "glosa_pont": "What time does the next train leave?"
+  },
+  {
+   "nivell": 2,
+   "text": "Los sábados limpio la casa con música.",
+   "glosa_pont": "On Saturdays I clean the house with music."
+  },
+  {
+   "nivell": 2,
+   "text": "Leo sobre ciencia porque me interesa el futuro.",
+   "glosa_pont": "I read about science because the future interests me."
+  },
+  {
+   "nivell": 2,
+   "text": "Mañana cenamos con vecinos en el patio.",
+   "glosa_pont": "Tomorrow we're having dinner with neighbours in the courtyard."
+  },
+  {
+   "nivell": 2,
+   "text": "El fin de semana vamos a conducir hasta la montaña.",
+   "glosa_pont": "At the weekend we're going to drive to the mountains."
+  },
+  {
+   "nivell": 2,
+   "text": "El yoga me ayuda a dormir mejor.",
+   "glosa_pont": "Yoga helps me sleep better."
+  },
+  {
+   "nivell": 2,
+   "text": "Escucho pódcast en español cuando cocino.",
+   "glosa_pont": "I listen to podcasts in Spanish when I cook."
+  },
+  {
+   "nivell": 2,
+   "text": "Mi objetivo es hablar con confianza este año.",
+   "glosa_pont": "My goal is to speak with confidence this year."
+  }
+ ],
+ "formes": {
+  "barrio": "neighbourhood",
+  "casa": "house/home",
+  "cerca": "near",
+  "ciudad": "city",
+  "equipo": "team",
+  "hola": "hello",
+  "mercado": "market",
+  "quiero": "I want",
+  "soy": "I am",
+  "estoy": "I am (place/state)",
+  "hay": "there is/are",
+  "me gusta": "I like"
+ },
+ "marcs": [
+  {
+   "marco": "gustar",
+   "glosa_pont": "me gusta + singular / me gustan + plural",
+   "contrast_pont": "I like flips in Spanish"
+  }
+ ]
+}

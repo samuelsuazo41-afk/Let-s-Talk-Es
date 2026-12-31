@@ -1,0 +1,84 @@
+// Map, missions, reading/vocab/grammar, library, tips, product, shop.
+'use strict';
+(function(H){
+H.renderMap=function(){
+ const el=H.$('#map');if(!el)return;
+ const blocks=[['A1',1,33],['A2',34,66],['B1',67,100]];
+ el.innerHTML=blocks.map(([b,a,z])=>`<h3>${b} · levels ${a}-${z}${b!=='A1'?' · structure, content pending':''}</h3><div class="levels-grid">${H.data.temes.niveles.slice(a-1,z).map(n=>`<button class="level-card ${H.state.completed[n.nivel]?'done':''}" aria-label="Level ${n.nivel} ${H.esc(n.tema)}" onclick="Hablemos.startLevel(${n.nivel})"><b>${n.nivel}</b><small>${H.esc(n.tema)}</small><small lang="en">${H.esc(n.glosa_pont)}</small></button>`).join('')}</div>`).join('');
+};
+H.renderMissions=function(){
+ const due=H.state.queue.filter(q=>q.due<=H.state.level).length;
+ const next=H.state.queue.map(q=>q.due).filter(d=>d>H.state.level).sort((a,b)=>a-b)[0];
+ H.$('#missions').innerHTML=`<div class="card"><h3>🎯 Missions</h3><p>Complete A1 levels, say sentences aloud, and review failures at +1, +3 and +7 levels.</p>
+ <p><b>${H.esc(H.t('missions_repas'))}:</b> ${due} ${H.esc(H.t('missions_repas_detall')).toLowerCase()} · ${next?H.esc(H.t('missions_repas_proper'))+': level '+next:H.esc(H.t('missions_repas_sense_proper'))}</p>
+ <p>🔥 Streak: ${H.state.streak} · Best: ${H.state.bestStreak} · ⚡ Energy: ∞ (free testing)</p></div><div class="card" id="metrics-panel"></div>`;
+ H.renderMetrics();
+};
+let readingIndex=0;
+H.renderReading=function(){
+ const lecturas=H.data.lectura.a1.lecturas,r=lecturas[readingIndex%lecturas.length];
+ H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn active">📚 Reading</button><button class="sub-tab-btn" onclick="Hablemos.renderVocab()">🃏 Vocabulary</button><button class="sub-tab-btn" onclick="Hablemos.renderGrammar()">📝 Grammar</button></div>
+ <article class="card"><p class="eyebrow">${r.id} · levels ${r.niveles.join('-')} · A1</p><h3 lang="es">${H.esc(r.titulo)}</h3><p class="muted" lang="en">${H.esc(r.glosa_pont)}</p>
+ <p class="reading-text" lang="es">${H.esc(r.texto)}</p>
+ <h4>Key vocabulary</h4><div class="vocab-grid">${r.vocabulario.map(v=>`<div class="vocab-card"><div class="emoji-large">${v.emoji}</div><b lang="es">${H.esc(v.es)}</b><br><span lang="en">${H.esc(v.glosa_pont)}</span></div>`).join('')}</div>
+ <h4>Check understanding</h4>${r.preguntas.map((q,i)=>`<fieldset class="question"><legend lang="es">${H.esc(q.pregunta)} <small lang="en">(${H.esc(q.glosa_pont)})</small></legend>${q.opciones.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> <span lang="es">${H.esc(o)}</span></label>`).join('')}</fieldset>`).join('')}
+ <div class="row"><button class="btn btn-primary" onclick="Hablemos.checkReading()">Check answers</button><button class="btn btn-sec" onclick="Hablemos.nextReading()">🔄 New reading</button><button class="btn btn-sec" onclick="Hablemos.speak(document.querySelector('.reading-text').textContent)">🔊 Listen</button></div><div id="reading-feedback" aria-live="polite"></div></article>`;
+};
+H.nextReading=function(){readingIndex=(readingIndex+1)%H.data.lectura.a1.lecturas.length;H.renderReading()};
+H.checkReading=function(){
+ const r=H.data.lectura.a1.lecturas[readingIndex%H.data.lectura.a1.lecturas.length];let ok=0;
+ r.preguntas.forEach((q,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);if(sel&&+sel.value===q.correcta)ok++});
+ H.$('#reading-feedback').innerHTML=`<p class="${ok===3?'ok':'notice'}">${ok}/3 correct.</p>`;H.recordMetric('attempt',{level:r.niveles[0],ok:ok===3});
+};
+H.renderVocab=function(){
+ const words=H.data.biblioteca.slice(0,36);
+ H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn" onclick="Hablemos.renderReading()">📚 Reading</button><button class="sub-tab-btn active">🃏 Vocabulary</button><button class="sub-tab-btn" onclick="Hablemos.renderGrammar()">📝 Grammar</button></div>
+ <div class="card"><h3>Vocabulary with gender</h3><p class="muted">Learn the article with the noun: la casa, el problema.</p><div class="vocab-grid">${words.map(w=>`<button class="vocab-card" onclick="Hablemos.speak('${H.esc(w.es)}')"><div class="emoji-large">${w.emoji}</div><b lang="es">${H.esc(w.es)}</b><br><span lang="en">${H.esc(w.glosa_pont)}</span><br><small>${w.genero==='f'?'feminine':'masculine'}</small></button>`).join('')}</div></div>`;
+};
+H.renderGrammar=function(){
+ H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn" onclick="Hablemos.renderReading()">📚 Reading</button><button class="sub-tab-btn" onclick="Hablemos.renderVocab()">🃏 Vocabulary</button><button class="sub-tab-btn active">📝 Grammar</button></div>
+ <div class="card"><h3>Grammar explained in English</h3>
+ <p><b>Ser / estar / hay:</b> identity, place/state, existence. <span lang="es">Soy nuevo. Estoy en casa. Hay un parque.</span></p>
+ <p><b>Gustar:</b> <span lang="es">me gusta el café; me gustan los libros.</span></p>
+ <p><b>Gender:</b> article + noun + adjective agree: <span lang="es">la casa nueva, el equipo pequeño.</span></p>
+ <p><b>Por / para:</b> purpose/destination = para; cause/exchange = por. <span lang="es">Estudio para trabajar. Gracias por venir.</span></p>
+ <h4>Quick check</h4><p>“I like books” in Spanish?</p><div class="row"><button class="btn btn-sec" onclick="Hablemos.grammarAnswer(false)">Yo gusto libros</button><button class="btn btn-sec" onclick="Hablemos.grammarAnswer(true)">Me gustan los libros</button></div><div id="grammar-feedback" aria-live="polite"></div>
+ <h4>Production</h4><p class="muted">Write one Spanish sentence. Rule-based EN→ES feedback, not free-conversation correction.</p>
+ <textarea id="production-text" rows="3" placeholder="${H.esc(H.t('produccio_placeholder'))}" aria-label="Write your Spanish sentence"></textarea>
+ <div class="row"><button class="btn btn-primary" onclick="Hablemos.checkProductionUi()">${H.esc(H.t('btn_comprovar'))}</button></div><div id="production-feedback" aria-live="polite"></div></div>`;
+};
+H.grammarAnswer=function(ok){H.$('#grammar-feedback').innerHTML=`<p class="${ok?'ok':'bad'}">${ok?'✅ Correct: me gustan los libros.':'❌ Use me gustan los libros.'}</p>`;H.recordMetric('attempt',{level:8,ok})};
+H.checkProductionUi=function(){
+ const text=H.$('#production-text').value,res=window.HablemosProduccion.checkProduction(text);H.recordMetric('production');
+ H.$('#production-feedback').innerHTML=`<div class="speech-result"><b>${res.score}/100</b>${res.good.map(x=>`<p class="ok">✅ ${H.esc(x)}</p>`).join('')}${res.issues.map(x=>`<p class="bad">⚠️ ${H.esc(x)}</p>`).join('')}<p class="muted">${H.esc(res.scope)}</p></div>`;
+};
+H.renderLibrary=function(filter){
+ const q=(filter||'').toLowerCase(),items=H.data.biblioteca.filter(x=>!q||x.es.toLowerCase().includes(q)||x.glosa_pont.toLowerCase().includes(q));
+ const day=H.data.biblioteca[new Date().getDate()%H.data.biblioteca.length];
+ H.$('#library').innerHTML=`<div class="card"><h3>📚 Emoji library</h3><p class="muted">${H.data.biblioteca.length} words with article, gender and English gloss.</p>
+ <p><b>Word of the day:</b> ${day.emoji} <span lang="es">${H.esc(day.es)}</span> — <span lang="en">${H.esc(day.glosa_pont)}</span></p>
+ <input id="library-search" type="search" placeholder="${H.esc(H.t('biblioteca_cerca'))}" value="${H.esc(filter||'')}" oninput="Hablemos.renderLibrary(this.value)" aria-label="Search library">
+ <div class="emoji-grid">${items.map(w=>`<button class="emoji-item" onclick="Hablemos.speak('${H.esc(w.es)}')"><div class="emoji-large">${w.emoji}</div><b lang="es">${H.esc(w.es)}</b><div class="muted" lang="en">${H.esc(w.glosa_pont)}</div><small>${H.esc(H.data.minijoc.mundos[w.mundo].nombre)}</small></button>`).join('')}</div></div>`;
+ const input=H.$('#library-search');if(filter&&input){input.focus();input.setSelectionRange(input.value.length,input.value.length)}
+};
+let tipIndex=0;
+H.renderTips=function(){
+ const tips=H.data.tips.a1,t=tips[tipIndex%tips.length];
+ H.$('#tips').innerHTML=`<div class="tips-card"><p class="eyebrow">A1 tip ${tipIndex%tips.length+1}/${tips.length}</p><h3 lang="en">${H.esc(t.titulo_en)}</h3><p lang="en">${H.esc(t.explicacion_en)}</p><p class="sentence" lang="es">${H.esc(t.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(t.glosa_pont)}</p><div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(t.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button><button class="btn btn-primary" onclick="Hablemos.nextTip()">Next tip ➡</button></div></div>`;
+};
+H.nextTip=function(){tipIndex++;H.renderTips()};
+H.renderProduct=function(){
+ H.$('#product').innerHTML=`<div class="card"><h3>🦁 Let's Talk Spanish — Hablemos</h3><p>Learn Spanish, step by step. Spanish content, English support that fades: gloss always in A1, tap in A2, hidden by default in B1.</p>
+ <p><b>Phase 1 real content:</b> A1 levels 1-33 playable, 25 sentences per level, 22 worlds rotating 8, ${H.data.lectura.a1.lecturas.length} A1 readings with 3 questions each, ${H.data.tips.a1.length} A1 tips, ${H.data.biblioteca.length} library words. Levels 34-100 keep the 100-topic spine structure; A2/B1 content is pending, not promised as finished.</p>
+ <p>Spain Spanish: vosotros recognition in A1 fixed phrases, guided production planned in A2; subjunctive stays in spine levels 75-84.</p>
+ <p>🛡️ No account, no backend, no external analytics. Progress and metrics stay on this device unless exported. Free testing is on in phase 1.</p></div>`;
+};
+H.renderShop=function(){
+ H.$('#shop').innerHTML=`<div class="card"><h3>🛒 Shop</h3><p class="muted">Coins: ${H.state.coins}. Packs are collection cosmetics in phase 1.</p><div class="emoji-grid">${H.data.botiga.map(p=>`<div class="emoji-item"><div class="emoji-large">${p.emoji}</div><b lang="es">${H.esc(p.nombre)}</b><div class="muted" lang="en">${H.esc(p.glosa_pont)}</div><button class="btn ${H.state.packs[p.id]?'btn-sec':'btn-primary'}" ${H.state.packs[p.id]?'disabled':''} onclick="Hablemos.buyPack('${p.id}',${p.precio})">${H.state.packs[p.id]?'Owned':p.precio+' 🪙'}</button></div>`).join('')}</div>
+ <h4>Avatar</h4><div class="row">${['🦁','🦉','🐱','🚀','🌻'].map(a=>`<button class="btn btn-sec avatar-btn" aria-pressed="${H.state.avatar===a}" onclick="Hablemos.setAvatar('${a}')">${a}</button>`).join('')}</div></div>`;
+};
+H.buyPack=function(id,price){if(H.state.coins<price){H.toast('Not enough coins yet.');return}H.state.coins-=price;H.state.packs[id]=true;H.save();H.updateHeader();H.renderShop()};
+H.setAvatar=function(a){H.state.avatar=a;H.save();H.updateHeader();H.renderShop()};
+H.renderClub=function(){H.renderLibrary()};
+H.renderAll=function(){H.renderMap();H.renderMissions();H.renderReading();H.renderTips();H.renderProduct();H.renderShop();H.renderLibrary();H.renderGame();H.updateHeader()};
+})(window.Hablemos);

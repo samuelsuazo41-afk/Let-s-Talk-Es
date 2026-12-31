@@ -1,0 +1,287 @@
+{
+ "esquema": "parlem-paquet-idioma-v1",
+ "versio": "0.1",
+ "codi": "es",
+ "idiomaPont": "en",
+ "nota": "Paquete español es-ES para angloparlantes. Vosotros reconocimiento/frases hechas A1, producción guiada A2 (reversible). Subjuntivo en espina 75-84 sin adelantar.",
+ "persones": {
+  "ordre": [
+   "yo",
+   "tu",
+   "el",
+   "nosotros",
+   "vosotros",
+   "ellos"
+  ],
+  "text": {
+   "yo": "yo",
+   "tu": "tú",
+   "el": "él/ella/usted",
+   "nosotros": "nosotros",
+   "vosotros": "vosotros (Spain informal you-all)",
+   "ellos": "ellos/ellas/ustedes"
+  }
+ },
+ "articles": {
+  "definit": {
+   "m_sg": "el",
+   "f_sg": "la",
+   "m_pl": "los",
+   "f_pl": "las"
+  },
+  "indefinit": {
+   "m_sg": "un",
+   "f_sg": "una",
+   "m_pl": "unos",
+   "f_pl": "unas"
+  },
+  "contracciones": {
+   "a+el": "al",
+   "de+el": "del"
+  },
+  "excepcions": {
+   "problema": "el problema (m)",
+   "dia": "el día (m)",
+   "mapa": "el mapa (m)",
+   "mano": "la mano (f)",
+   "foto": "la foto (f)",
+   "agua": "el agua (f, article el)"
+  },
+  "nomsPersona": {
+   "m": [
+    "Samuel",
+    "Luis",
+    "Marco"
+   ],
+   "f": [
+    "Marta",
+    "Ana",
+    "Laura"
+   ]
+  }
+ },
+ "morfologia": {
+  "presente_regular": {
+   "-ar": [
+    "o",
+    "as",
+    "a",
+    "amos",
+    "áis",
+    "an"
+   ],
+   "-er": [
+    "o",
+    "es",
+    "e",
+    "emos",
+    "éis",
+    "en"
+   ],
+   "-ir": [
+    "o",
+    "es",
+    "e",
+    "imos",
+    "ís",
+    "en"
+   ]
+  },
+  "conjugaciones": {
+   "ser": [
+    "soy",
+    "eres",
+    "es",
+    "somos",
+    "sois",
+    "son"
+   ],
+   "estar": [
+    "estoy",
+    "estás",
+    "está",
+    "estamos",
+    "estáis",
+    "están"
+   ],
+   "haber": [
+    "he",
+    "has",
+    "ha",
+    "hemos",
+    "habéis",
+    "han"
+   ],
+   "ir": [
+    "voy",
+    "vas",
+    "va",
+    "vamos",
+    "vais",
+    "van"
+   ],
+   "tener": [
+    "tengo",
+    "tienes",
+    "tiene",
+    "tenemos",
+    "tenéis",
+    "tienen"
+   ],
+   "querer": [
+    "quiero",
+    "quieres",
+    "quiere",
+    "queremos",
+    "queréis",
+    "quieren"
+   ],
+   "poder": [
+    "puedo",
+    "puedes",
+    "puede",
+    "podemos",
+    "podéis",
+    "pueden"
+   ],
+   "hacer": [
+    "hago",
+    "haces",
+    "hace",
+    "hacemos",
+    "hacéis",
+    "hacen"
+   ],
+   "decir": [
+    "digo",
+    "dices",
+    "dice",
+    "decimos",
+    "decís",
+    "dicen"
+   ],
+   "gustar": [
+    "gusto",
+    "gustas",
+    "gusta",
+    "gustamos",
+    "gustáis",
+    "gustan"
+   ]
+  },
+  "gustar": {
+   "patron": "me/te/le/nos/os/les + gusta (sg) / gustan (pl)",
+   "contrast_pont": "I like X -> me gusta X"
+  },
+  "subjuntiu": {
+   "estado": "B1 espina 75-84, sin adelantar",
+   "disparadors": {
+    "general": [
+     "quiero que",
+     "es importante que",
+     "me alegra que",
+     "cuando (futuro)",
+     "para que",
+     "quizá",
+     "no creo que"
+    ]
+   }
+  },
+  "produccio": {
+   "nomsGenere": {
+    "casa": "f",
+    "problema": "m",
+    "día": "m",
+    "mano": "f",
+    "agua": "f",
+    "equipo": "m",
+    "plaza": "f"
+   },
+   "accentsConeguts": {
+    "telefono": "teléfono",
+    "camion": "camión",
+    "medico": "médico",
+    "musica": "música",
+    "tambien": "también"
+   },
+   "clitics": {
+    "posicio": "antes del verbo conjugado; pegados a infinitivo/gerundio/imperativo",
+    "formas": [
+     "me",
+     "te",
+     "lo",
+     "la",
+     "le",
+     "nos",
+     "os",
+     "los",
+     "las",
+     "les",
+     "se lo"
+    ],
+    "regles": [
+     "lo compro",
+     "quiero comprarlo",
+     "se lo doy, no le lo"
+    ]
+   }
+  },
+  "contrastes_en_es": [
+   "ser/estar/haber vs be/there is",
+   "por/para vs for",
+   "gustar invertido",
+   "género y concordancia",
+   "adjetivo tras nombre",
+   "sujeto omitido",
+   "clíticos antes del verbo"
+  ]
+ },
+ "foneticaVeu": {
+  "locale": "es-ES",
+  "ritmo": 0.9,
+  "connectorsPausa": [
+   ",",
+   " porque ",
+   " pero "
+  ],
+  "notas_en": [
+   "five pure vowels",
+   "silent h",
+   "b/v alike",
+   "strong j",
+   "ñ own sound",
+   "rr rolled",
+   "distinción c/z in most of Spain"
+  ],
+  "substitucions": []
+ },
+ "reconeixement": {
+  "locale": "es-ES",
+  "parelles": {
+   "al": "el",
+   "amb": "en",
+   "casa": "caza (seseo tolerance)",
+   "hola": "ola"
+  },
+  "tolerancias": [
+   "accents ignored A1",
+   "b/v equivalence",
+   "silent h",
+   "ll/y",
+   "c/z/s seseo tolerance",
+   "word splitting for long words"
+  ],
+  "accentsPerBloc": {
+   "a1": "ignorados",
+   "a2": "detalle",
+   "b1": "error"
+  }
+ },
+ "gloses": {
+  "retirada": {
+   "a1": "siempre",
+   "a2": "a toque",
+   "b1": "oculta por defecto"
+  }
+ }
+}

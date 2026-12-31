@@ -1,0 +1,1024 @@
+{
+ "version": "Hablemos A1 fase 1: 17 lecturas A1; A2/B1 pendientes",
+ "personajes": [
+  "Samuel",
+  "Marta",
+  "Luis",
+  "Ana"
+ ],
+ "a1": {
+  "lecturas": [
+   {
+    "id": "L1",
+    "titulo": "Nuevo en la ciudad",
+    "glosa_pont": "New in the city",
+    "niveles": [
+     1,
+     2
+    ],
+    "texto": "Samuel es nuevo en la ciudad. Vive en un piso pequeño cerca del mar y trabaja en una oficina tranquila. Por la mañana toma café, revisa el correo y camina al trabajo. En el barrio hay una plaza con árboles, una panadería y un mercado. Samuel estudia español cada día porque quiere hablar con vecinos y amigos sin miedo. Hoy compra pan, queso y fruta. Está contento: la ciudad es nueva, pero la gente es amable.",
+    "vocabulario": [
+     {
+      "es": "el barrio",
+      "glosa_pont": "neighbourhood",
+      "emoji": "🏘️"
+     },
+     {
+      "es": "cerca de",
+      "glosa_pont": "near",
+      "emoji": "📍"
+     },
+     {
+      "es": "contento",
+      "glosa_pont": "happy (m)",
+      "emoji": "😊"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Dónde vive Samuel?",
+      "opciones": [
+       "Cerca del mar",
+       "En la montaña",
+       "En un hotel"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Where does Samuel live?"
+     },
+     {
+      "pregunta": "¿Qué compra hoy?",
+      "opciones": [
+       "Un coche",
+       "Pan, queso y fruta",
+       "Un libro"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What does he buy today?"
+     },
+     {
+      "pregunta": "¿Por qué estudia español?",
+      "opciones": [
+       "Para hablar con vecinos y amigos",
+       "Para dormir",
+       "Para ver la tele"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Why does he study Spanish?"
+     }
+    ]
+   },
+   {
+    "id": "L2",
+    "titulo": "Mi rutina en España",
+    "glosa_pont": "My routine in Spain",
+    "niveles": [
+     3,
+     4
+    ],
+    "texto": "Marta se levanta temprano. Desayuna en casa, lee las noticias y sale a correr cerca del río. Después trabaja desde casa y tiene dos llamadas con su equipo. Por la tarde compra verduras en el mercado y cocina con música. Los viernes ve una película con amigos. Marta quiere pensar en español, no traducir cada palabra. Su rutina es sencilla, pero cada día habla un poco más.",
+    "vocabulario": [
+     {
+      "es": "temprano",
+      "glosa_pont": "early",
+      "emoji": "🌅"
+     },
+     {
+      "es": "desayunar",
+      "glosa_pont": "to have breakfast",
+      "emoji": "☕"
+     },
+     {
+      "es": "sencillo",
+      "glosa_pont": "simple",
+      "emoji": "🌿"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué hace Marta por la mañana?",
+      "opciones": [
+       "Corre cerca del río",
+       "Duerme hasta tarde",
+       "Viaja en avión"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does Marta do in the morning?"
+     },
+     {
+      "pregunta": "¿Dónde trabaja hoy?",
+      "opciones": [
+       "En un banco",
+       "Desde casa",
+       "En un hospital"
+      ],
+      "correcta": 1,
+      "glosa_pont": "Where does she work today?"
+     },
+     {
+      "pregunta": "¿Qué quiere Marta?",
+      "opciones": [
+       "Traducir todo",
+       "Pensar en español",
+       "Cambiar de ciudad"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What does Marta want?"
+     }
+    ]
+   },
+   {
+    "id": "L3",
+    "titulo": "El barrio de Marta",
+    "glosa_pont": "Marta's neighbourhood",
+    "niveles": [
+     5,
+     6
+    ],
+    "texto": "En el barrio de Marta hay una plaza tranquila, una biblioteca y dos cafeterías. La farmacia está a la izquierda de la plaza y el mercado está a la derecha. Marta conoce a los vecinos y saluda cada mañana. Su piso es pequeño, pero tiene mucha luz. Cerca hay un parque para pasear y una parada de autobús. Para Marta, el barrio es práctico y amable.",
+    "vocabulario": [
+     {
+      "es": "la parada",
+      "glosa_pont": "stop",
+      "emoji": "🚏"
+     },
+     {
+      "es": "saludar",
+      "glosa_pont": "to greet",
+      "emoji": "👋"
+     },
+     {
+      "es": "práctico",
+      "glosa_pont": "practical",
+      "emoji": "🧭"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué hay en el barrio?",
+      "opciones": [
+       "Una plaza y una biblioteca",
+       "Un aeropuerto",
+       "Una playa grande"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What is in the neighbourhood?"
+     },
+     {
+      "pregunta": "¿Dónde está la farmacia?",
+      "opciones": [
+       "A la derecha",
+       "A la izquierda de la plaza",
+       "En el mercado"
+      ],
+      "correcta": 1,
+      "glosa_pont": "Where is the pharmacy?"
+     },
+     {
+      "pregunta": "¿Cómo es el piso?",
+      "opciones": [
+       "Grande y oscuro",
+       "Pequeño con mucha luz",
+       "Nuevo y caro"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What is the flat like?"
+     }
+    ]
+   },
+   {
+    "id": "L4",
+    "titulo": "Una casa con luz",
+    "glosa_pont": "A house with light",
+    "niveles": [
+     7,
+     8
+    ],
+    "texto": "Luis busca una casa con luz cerca del centro. Hoy visita un piso con dos habitaciones, una cocina grande y un balcón tranquilo. El alquiler no es barato, pero el barrio tiene mercado, parque y transporte. Luis pregunta por el precio, la hora de visita y los gastos. La casa está cerca de su trabajo. Luis está nervioso y contento: quiere vivir allí.",
+    "vocabulario": [
+     {
+      "es": "el alquiler",
+      "glosa_pont": "rent",
+      "emoji": "🏠"
+     },
+     {
+      "es": "el balcón",
+      "glosa_pont": "balcony",
+      "emoji": "🌤️"
+     },
+     {
+      "es": "los gastos",
+      "glosa_pont": "expenses",
+      "emoji": "🧾"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué busca Luis?",
+      "opciones": [
+       "Una casa con luz",
+       "Un coche",
+       "Un hotel"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What is Luis looking for?"
+     },
+     {
+      "pregunta": "¿Cómo es la cocina?",
+      "opciones": [
+       "Pequeña",
+       "Grande",
+       "Oscura"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What is the kitchen like?"
+     },
+     {
+      "pregunta": "¿Cómo está Luis?",
+      "opciones": [
+       "Cansado",
+       "Nervioso y contento",
+       "Enfermo"
+      ],
+      "correcta": 1,
+      "glosa_pont": "How does Luis feel?"
+     }
+    ]
+   },
+   {
+    "id": "L5",
+    "titulo": "Trabajar en Girona",
+    "glosa_pont": "Working in Girona",
+    "niveles": [
+     9,
+     10
+    ],
+    "texto": "Ana trabaja en Girona, en una empresa pequeña de tecnología. Dirige un equipo de cinco personas y prepara reuniones cada semana. Usa el ordenador, revisa correos y habla con clientes. A la una come con compañeros cerca de la oficina. Ana es organizada y paciente. Quiere mejorar su español para trabajar con más confianza y conocer mejor la ciudad.",
+    "vocabulario": [
+     {
+      "es": "el cliente",
+      "glosa_pont": "client",
+      "emoji": "👤"
+     },
+     {
+      "es": "organizado",
+      "glosa_pont": "organised",
+      "emoji": "📋"
+     },
+     {
+      "es": "la confianza",
+      "glosa_pont": "confidence/trust",
+      "emoji": "🤝"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Dónde trabaja Ana?",
+      "opciones": [
+       "En Girona",
+       "En Madrid",
+       "En casa siempre"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Where does Ana work?"
+     },
+     {
+      "pregunta": "¿Cuántas personas hay en su equipo?",
+      "opciones": [
+       "Dos",
+       "Cinco",
+       "Diez"
+      ],
+      "correcta": 1,
+      "glosa_pont": "How many people are in her team?"
+     },
+     {
+      "pregunta": "¿A qué hora come?",
+      "opciones": [
+       "A las doce",
+       "A la una",
+       "A las tres"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What time does she eat?"
+     }
+    ]
+   },
+   {
+    "id": "L6",
+    "titulo": "El mercado del sábado",
+    "glosa_pont": "Saturday market",
+    "niveles": [
+     11,
+     12
+    ],
+    "texto": "El sábado por la mañana, el mercado está lleno de gente. Samuel compra tomates, aguacates, pan y queso. Pregunta cuánto cuesta el pescado y compara precios. La vendedora es amable y habla despacio. Samuel paga con tarjeta y guarda la compra en una bolsa grande. En casa cocina una ensalada fresca. Comprar en el mercado es una buena práctica de español.",
+    "vocabulario": [
+     {
+      "es": "lleno",
+      "glosa_pont": "full",
+      "emoji": "👥"
+     },
+     {
+      "es": "despacio",
+      "glosa_pont": "slowly",
+      "emoji": "🐢"
+     },
+     {
+      "es": "la bolsa",
+      "glosa_pont": "bag",
+      "emoji": "🛍️"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Cuándo va Samuel al mercado?",
+      "opciones": [
+       "El sábado por la mañana",
+       "El lunes por la noche",
+       "El viernes"
+      ],
+      "correcta": 0,
+      "glosa_pont": "When does Samuel go to the market?"
+     },
+     {
+      "pregunta": "¿Cómo habla la vendedora?",
+      "opciones": [
+       "Muy rápido",
+       "Despacio",
+       "En inglés"
+      ],
+      "correcta": 1,
+      "glosa_pont": "How does the seller speak?"
+     },
+     {
+      "pregunta": "¿Qué cocina en casa?",
+      "opciones": [
+       "Una sopa",
+       "Una ensalada fresca",
+       "Pasta"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What does he cook at home?"
+     }
+    ]
+   },
+   {
+    "id": "L7",
+    "titulo": "Una semana tranquila",
+    "glosa_pont": "A quiet week",
+    "niveles": [
+     13,
+     14
+    ],
+    "texto": "Esta semana Marta tiene un plan tranquilo. El lunes trabaja, el martes estudia español y el miércoles corre en el parque. El jueves cena con amigos y el viernes ve una película. El fin de semana visita a su familia. Marta no quiere una semana perfecta; quiere tiempo para descansar, aprender y estar con gente. Cada día escribe tres frases nuevas en su cuaderno.",
+    "vocabulario": [
+     {
+      "es": "el cuaderno",
+      "glosa_pont": "notebook",
+      "emoji": "📓"
+     },
+     {
+      "es": "descansar",
+      "glosa_pont": "to rest",
+      "emoji": "😴"
+     },
+     {
+      "es": "perfecto",
+      "glosa_pont": "perfect",
+      "emoji": "✨"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué hace el martes?",
+      "opciones": [
+       "Estudia español",
+       "Corre",
+       "Cena con amigos"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does she do on Tuesday?"
+     },
+     {
+      "pregunta": "¿Qué hace el fin de semana?",
+      "opciones": [
+       "Trabaja",
+       "Visita a su familia",
+       "Viaja sola"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What does she do at the weekend?"
+     },
+     {
+      "pregunta": "¿Cuántas frases escribe cada día?",
+      "opciones": [
+       "Una",
+       "Tres",
+       "Diez"
+      ],
+      "correcta": 1,
+      "glosa_pont": "How many sentences does she write each day?"
+     }
+    ]
+   },
+   {
+    "id": "L8",
+    "titulo": "Lo que me gusta",
+    "glosa_pont": "What I like",
+    "niveles": [
+     15,
+     16
+    ],
+    "texto": "A Luis le gusta el mar, la música y cocinar con amigos. Le encanta la guitarra, pero no le gusta correr temprano. A su hermana le gustan los libros y el cine. Los domingos comen juntos y hablan de planes. Luis quiere aprender surf porque vive cerca de la playa. Dice una frase importante: me gusta mi vida aquí, pero quiero hablar mejor español.",
+    "vocabulario": [
+     {
+      "es": "encantar",
+      "glosa_pont": "to love (gustar type)",
+      "emoji": "❤️"
+     },
+     {
+      "es": "juntos",
+      "glosa_pont": "together",
+      "emoji": "👥"
+     },
+     {
+      "es": "mejor",
+      "glosa_pont": "better",
+      "emoji": "📈"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué le gusta a Luis?",
+      "opciones": [
+       "El mar y la música",
+       "Correr temprano",
+       "El frío"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does Luis like?"
+     },
+     {
+      "pregunta": "¿Qué le gusta a su hermana?",
+      "opciones": [
+       "El surf",
+       "Los libros y el cine",
+       "La guitarra"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What does his sister like?"
+     },
+     {
+      "pregunta": "¿Por qué quiere aprender surf?",
+      "opciones": [
+       "Vive cerca de la playa",
+       "Trabaja en un barco",
+       "No le gusta el mar"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Why does he want to learn surfing?"
+     }
+    ]
+   },
+   {
+    "id": "L9",
+    "titulo": "En tren al centro",
+    "glosa_pont": "By train into the centre",
+    "niveles": [
+     17,
+     18
+    ],
+    "texto": "Ana va en tren al centro porque no quiere conducir. Compra el billete en la estación y mira el mapa. El tren sale a las ocho y llega a las ocho y media. Ana escucha un pódcast en español y revisa mensajes. En el centro visita un museo, toma un café y camina por la plaza. Volver en tren es fácil y tranquilo.",
+    "vocabulario": [
+     {
+      "es": "conducir",
+      "glosa_pont": "to drive",
+      "emoji": "🚗"
+     },
+     {
+      "es": "llegar",
+      "glosa_pont": "to arrive",
+      "emoji": "📍"
+     },
+     {
+      "es": "volver",
+      "glosa_pont": "to return",
+      "emoji": "↩️"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Por qué va Ana en tren?",
+      "opciones": [
+       "No quiere conducir",
+       "No hay autobús",
+       "Es gratis"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Why does Ana go by train?"
+     },
+     {
+      "pregunta": "¿A qué hora sale el tren?",
+      "opciones": [
+       "A las siete",
+       "A las ocho",
+       "A las nueve"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What time does the train leave?"
+     },
+     {
+      "pregunta": "¿Qué visita en el centro?",
+      "opciones": [
+       "Un museo",
+       "Un hospital",
+       "Un mercado"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does she visit in the centre?"
+     }
+    ]
+   },
+   {
+    "id": "L10",
+    "titulo": "Un día de descanso",
+    "glosa_pont": "A day of rest",
+    "niveles": [
+     19,
+     20
+    ],
+    "texto": "Hoy Samuel está cansado y decide descansar. No trabaja, no revisa correos y deja el móvil en la cocina. Camina despacio por el parque, bebe agua y come fruta. Por la tarde lee un libro y duerme una siesta corta. Está mejor por la noche. Samuel aprende una cosa: descansar también es parte de aprender y de vivir bien.",
+    "vocabulario": [
+     {
+      "es": "decidir",
+      "glosa_pont": "to decide",
+      "emoji": "💭"
+     },
+     {
+      "es": "la siesta",
+      "glosa_pont": "nap",
+      "emoji": "😴"
+     },
+     {
+      "es": "también",
+      "glosa_pont": "also",
+      "emoji": "➕"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Cómo está Samuel hoy?",
+      "opciones": [
+       "Cansado",
+       "Enfermo grave",
+       "Nervioso"
+      ],
+      "correcta": 0,
+      "glosa_pont": "How is Samuel today?"
+     },
+     {
+      "pregunta": "¿Dónde deja el móvil?",
+      "opciones": [
+       "En el parque",
+       "En la cocina",
+       "En el coche"
+      ],
+      "correcta": 1,
+      "glosa_pont": "Where does he leave his phone?"
+     },
+     {
+      "pregunta": "¿Qué aprende?",
+      "opciones": [
+       "Descansar es parte de aprender",
+       "Trabajar más",
+       "No leer"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does he learn?"
+     }
+    ]
+   },
+   {
+    "id": "L11",
+    "titulo": "Comparar y ahorrar",
+    "glosa_pont": "Comparing and saving",
+    "niveles": [
+     21,
+     22
+    ],
+    "texto": "Marta quiere ahorrar dinero este mes. Compara precios en dos tiendas, paga la factura del móvil y revisa su cuenta. No compra ropa nueva porque tiene suficiente. Cocina en casa tres días y lleva café de casa al trabajo. Ahorrar no es fácil, pero Marta tiene un objetivo claro: viajar a Mallorca en primavera con amigos.",
+    "vocabulario": [
+     {
+      "es": "suficiente",
+      "glosa_pont": "enough",
+      "emoji": "✅"
+     },
+     {
+      "es": "llevar",
+      "glosa_pont": "to take/carry",
+      "emoji": "🎒"
+     },
+     {
+      "es": "la primavera",
+      "glosa_pont": "spring",
+      "emoji": "🌸"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué quiere Marta este mes?",
+      "opciones": [
+       "Ahorrar dinero",
+       "Comprar ropa",
+       "Cambiar de trabajo"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does Marta want this month?"
+     },
+     {
+      "pregunta": "¿Por qué no compra ropa nueva?",
+      "opciones": [
+       "No le gusta",
+       "Tiene suficiente",
+       "La tienda está cerrada"
+      ],
+      "correcta": 1,
+      "glosa_pont": "Why doesn't she buy new clothes?"
+     },
+     {
+      "pregunta": "¿Cuál es su objetivo?",
+      "opciones": [
+       "Viajar a Mallorca",
+       "Comprar un coche",
+       "Vivir en un hotel"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What is her goal?"
+     }
+    ]
+   },
+   {
+    "id": "L12",
+    "titulo": "Mi móvil y yo",
+    "glosa_pont": "My phone and me",
+    "niveles": [
+     23,
+     24
+    ],
+    "texto": "Luis usa el móvil para todo: mensajes, mapas, fotos y español. Tiene una aplicación para aprender palabras y otra para escuchar pódcast. Pero por la noche deja el móvil fuera de la habitación. Quiere dormir mejor y hablar más con su familia. La tecnología ayuda, dice Luis, pero la calma también es importante. Cada domingo revisa sus fotos y elige una favorita.",
+    "vocabulario": [
+     {
+      "es": "fuera de",
+      "glosa_pont": "outside",
+      "emoji": "🚪"
+     },
+     {
+      "es": "elegir",
+      "glosa_pont": "to choose",
+      "emoji": "👆"
+     },
+     {
+      "es": "favorito",
+      "glosa_pont": "favourite",
+      "emoji": "⭐"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Para qué usa Luis el móvil?",
+      "opciones": [
+       "Solo para fotos",
+       "Mensajes, mapas, fotos y español",
+       "Para trabajar en un banco"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What does Luis use his phone for?"
+     },
+     {
+      "pregunta": "¿Dónde deja el móvil por la noche?",
+      "opciones": [
+       "En la cama",
+       "Fuera de la habitación",
+       "En el coche"
+      ],
+      "correcta": 1,
+      "glosa_pont": "Where does he leave his phone at night?"
+     },
+     {
+      "pregunta": "¿Qué elige el domingo?",
+      "opciones": [
+       "Una foto favorita",
+       "Un móvil nuevo",
+       "Una aplicación"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does he choose on Sunday?"
+     }
+    ]
+   },
+   {
+    "id": "L13",
+    "titulo": "Lluvia en la costa",
+    "glosa_pont": "Rain on the coast",
+    "niveles": [
+     25,
+     26
+    ],
+    "texto": "Hoy llueve en la costa y hace viento. Ana no va a la playa; se queda en casa con un libro y una taza de té. Por la ventana mira el mar gris y escucha la lluvia. Después cocina sopa caliente y llama a su madre. Mañana va a hacer sol, según el tiempo. Ana sonríe: un día de lluvia también puede ser un buen día.",
+    "vocabulario": [
+     {
+      "es": "el viento",
+      "glosa_pont": "wind",
+      "emoji": "🌬️"
+     },
+     {
+      "es": "la ventana",
+      "glosa_pont": "window",
+      "emoji": "🪟"
+     },
+     {
+      "es": "según",
+      "glosa_pont": "according to",
+      "emoji": "📰"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué tiempo hace hoy?",
+      "opciones": [
+       "Sol",
+       "Lluvia y viento",
+       "Nieve"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What is the weather like today?"
+     },
+     {
+      "pregunta": "¿Qué hace Ana en casa?",
+      "opciones": [
+       "Lee y toma té",
+       "Trabaja en la playa",
+       "Corre"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does Ana do at home?"
+     },
+     {
+      "pregunta": "¿Qué tiempo va a hacer mañana?",
+      "opciones": [
+       "Lluvia",
+       "Sol",
+       "Frío"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What will the weather be tomorrow?"
+     }
+    ]
+   },
+   {
+    "id": "L14",
+    "titulo": "Planes con amigos",
+    "glosa_pont": "Plans with friends",
+    "niveles": [
+     27,
+     28
+    ],
+    "texto": "El viernes, Samuel y Marta hacen planes con amigos. Quieren cenar en una terraza, pero primero miran el tiempo. Hace buen tiempo, así que reservan una mesa cerca de la plaza. Cada persona lleva algo: pan, queso, fruta o vino. Hablan de trabajo, viajes y español. Samuel practica frases nuevas y los amigos ayudan con paciencia. Es una noche sencilla y feliz.",
+    "vocabulario": [
+     {
+      "es": "la terraza",
+      "glosa_pont": "terrace",
+      "emoji": "🍷"
+     },
+     {
+      "es": "reservar",
+      "glosa_pont": "to book",
+      "emoji": "📅"
+     },
+     {
+      "es": "feliz",
+      "glosa_pont": "happy",
+      "emoji": "😊"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Dónde quieren cenar?",
+      "opciones": [
+       "En una terraza",
+       "En un hospital",
+       "En el tren"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Where do they want to have dinner?"
+     },
+     {
+      "pregunta": "¿Qué lleva cada persona?",
+      "opciones": [
+       "Un libro",
+       "Algo de comida o vino",
+       "Un mapa"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What does each person bring?"
+     },
+     {
+      "pregunta": "¿Cómo ayudan los amigos?",
+      "opciones": [
+       "Con paciencia",
+       "Con prisa",
+       "En silencio"
+      ],
+      "correcta": 0,
+      "glosa_pont": "How do the friends help?"
+     }
+    ]
+   },
+   {
+    "id": "L15",
+    "titulo": "Cena en una terraza",
+    "glosa_pont": "Dinner on a terrace",
+    "niveles": [
+     29,
+     30
+    ],
+    "texto": "En el restaurante, la camarera saluda con una sonrisa. Marta pide ensalada y pescado; Samuel pide pasta y agua. Para compartir, piden pan con tomate. La comida está rica y la terraza está tranquila. Al final, Samuel pide la cuenta por favor y paga con tarjeta. Dice gracias y hasta luego. Pedir comida en español ya no da miedo.",
+    "vocabulario": [
+     {
+      "es": "pedir",
+      "glosa_pont": "to order/ask for",
+      "emoji": "🙋"
+     },
+     {
+      "es": "rico",
+      "glosa_pont": "delicious",
+      "emoji": "😋"
+     },
+     {
+      "es": "la cuenta",
+      "glosa_pont": "the bill",
+      "emoji": "🧾"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Qué pide Marta?",
+      "opciones": [
+       "Ensalada y pescado",
+       "Pasta y agua",
+       "Solo café"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does Marta order?"
+     },
+     {
+      "pregunta": "¿Qué piden para compartir?",
+      "opciones": [
+       "Queso",
+       "Pan con tomate",
+       "Fruta"
+      ],
+      "correcta": 1,
+      "glosa_pont": "What do they order to share?"
+     },
+     {
+      "pregunta": "¿Cómo paga Samuel?",
+      "opciones": [
+       "En efectivo",
+       "Con tarjeta",
+       "No paga"
+      ],
+      "correcta": 1,
+      "glosa_pont": "How does Samuel pay?"
+     }
+    ]
+   },
+   {
+    "id": "L16",
+    "titulo": "Viaje a Mallorca",
+    "glosa_pont": "Trip to Mallorca",
+    "niveles": [
+     31,
+     32
+    ],
+    "texto": "El mes que viene, Ana va a viajar a Mallorca con su hermana. Reservan un hotel pequeño cerca del mar y compran billetes de avión. Ana prepara la maleta con ropa ligera, un libro y gafas de sol. Quieren visitar pueblos, comer bien y nadar cada día. Ana practica frases para el hotel y el restaurante. Viajar también es una clase de español.",
+    "vocabulario": [
+     {
+      "es": "ligero",
+      "glosa_pont": "light",
+      "emoji": "🪶"
+     },
+     {
+      "es": "nadar",
+      "glosa_pont": "to swim",
+      "emoji": "🏊"
+     },
+     {
+      "es": "las gafas de sol",
+      "glosa_pont": "sunglasses",
+      "emoji": "🕶️"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Con quién viaja Ana?",
+      "opciones": [
+       "Con su hermana",
+       "Sola",
+       "Con su equipo"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Who does Ana travel with?"
+     },
+     {
+      "pregunta": "¿Dónde está el hotel?",
+      "opciones": [
+       "En la montaña",
+       "Cerca del mar",
+       "En el centro de Madrid"
+      ],
+      "correcta": 1,
+      "glosa_pont": "Where is the hotel?"
+     },
+     {
+      "pregunta": "¿Qué practica Ana?",
+      "opciones": [
+       "Frases para hotel y restaurante",
+       "Gramática difícil",
+       "Deporte"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What does Ana practise?"
+     }
+    ]
+   },
+   {
+    "id": "L17",
+    "titulo": "Buscar piso",
+    "glosa_pont": "Looking for a flat",
+    "niveles": [
+     33,
+     34
+    ],
+    "texto": "Luis y Marta buscan un piso con luz y dos habitaciones. Visitan tres pisos en una semana. El primero es barato, pero oscuro. El segundo es bonito, pero está lejos del trabajo. El tercero está cerca del mercado y tiene balcón. El alquiler es un poco alto, pero el barrio es tranquilo. Deciden hablar con la agencia mañana. Buscar piso en español es difícil, pero posible.",
+    "vocabulario": [
+     {
+      "es": "oscuro",
+      "glosa_pont": "dark",
+      "emoji": "🌑"
+     },
+     {
+      "es": "lejos de",
+      "glosa_pont": "far from",
+      "emoji": "📍"
+     },
+     {
+      "es": "la agencia",
+      "glosa_pont": "agency",
+      "emoji": "🏢"
+     }
+    ],
+    "preguntas": [
+     {
+      "pregunta": "¿Cuántos pisos visitan?",
+      "opciones": [
+       "Dos",
+       "Tres",
+       "Cinco"
+      ],
+      "correcta": 1,
+      "glosa_pont": "How many flats do they visit?"
+     },
+     {
+      "pregunta": "¿Cómo es el primer piso?",
+      "opciones": [
+       "Barato pero oscuro",
+       "Bonito y lejos",
+       "Con balcón"
+      ],
+      "correcta": 0,
+      "glosa_pont": "What is the first flat like?"
+     },
+     {
+      "pregunta": "¿Con quién deciden hablar mañana?",
+      "opciones": [
+       "Con la agencia",
+       "Con el médico",
+       "Con amigos"
+      ],
+      "correcta": 0,
+      "glosa_pont": "Who do they decide to talk to tomorrow?"
+     }
+    ]
+   }
+  ]
+ },
+ "a2": {
+  "lecturas": [],
+  "estado": "pendiente fase A2"
+ },
+ "b1": {
+  "lecturas": [],
+  "estado": "pendiente fase B1"
+ }
+}

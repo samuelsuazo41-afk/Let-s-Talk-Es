@@ -1,0 +1,42 @@
+{
+ "esquema": "parlem-dades-v2",
+ "versio": "0.1",
+ "campsOpcionals": {
+  "glosa_pont": "English gloss, filled in A1",
+  "lema": "dictionary form",
+  "genere": "m|f",
+  "plural": "plural form",
+  "clitics": "clitic pronouns",
+  "posicio_clitics": "antes|pegado",
+  "disparador": "subjunctive trigger or null",
+  "contrast_pont": "EN->ES transfer error prevented",
+  "nota_fonetica": "pronunciation note"
+ },
+ "regles": [
+  "glosa_pont rellena en frases A1",
+  "retirada gradual A1 siempre, A2 a toque, B1 oculta",
+  "género guardado en el dato, no deducido",
+  "vosotros A1 reconocimiento, producción A2 reversible",
+  "subjuntivo espina 75-84 sin adelantar"
+ ],
+ "muestra": [
+  {
+   "texto": "Me gusta el café.",
+   "glosa_pont": "I like coffee.",
+   "lema": "gustar",
+   "clitics": [
+    "me"
+   ],
+   "posicio_clitics": "antes",
+   "contrast_pont": "I like -> me gusta"
+  },
+  {
+   "texto": "La casa nueva es tranquila.",
+   "glosa_pont": "The new house is quiet.",
+   "lema": "casa",
+   "genere": "f",
+   "plural": "las casas",
+   "contrast_pont": "adjective after noun"
+  }
+ ]
+}

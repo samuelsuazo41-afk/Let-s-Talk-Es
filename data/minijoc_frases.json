@@ -1,0 +1,4140 @@
+{
+ "versio": "Hablemos A1 fase 1 v0.1",
+ "estructura": "22 mundos, marcos verbo-objeto con género y glosa_pont EN",
+ "regla": "25 frases/nivel 8+8+5+4; A1 techo 5 emojis; supervivencia 3-33",
+ "mundos": {
+  "empresa": {
+   "nombre": "Empresa",
+   "glosa_pont": "Business",
+   "objetos": [
+    {
+     "emoji": "👥",
+     "es": "el equipo",
+     "indefinido": "un equipo",
+     "plural": "los equipos",
+     "glosa_pont": "the team",
+     "glosa_plural": "teams",
+     "genere": "m",
+     "genero": "m",
+     "lema": "equipo"
+    },
+    {
+     "emoji": "📋",
+     "es": "el proyecto",
+     "indefinido": "un proyecto",
+     "plural": "los proyectos",
+     "glosa_pont": "the project",
+     "glosa_plural": "projects",
+     "genere": "m",
+     "genero": "m",
+     "lema": "proyecto"
+    },
+    {
+     "emoji": "📧",
+     "es": "el correo",
+     "indefinido": "un correo",
+     "plural": "los correos",
+     "glosa_pont": "the email",
+     "glosa_plural": "emails",
+     "genere": "m",
+     "genero": "m",
+     "lema": "correo"
+    },
+    {
+     "emoji": "📅",
+     "es": "la reunión",
+     "indefinido": "una reunión",
+     "plural": "las reuniones",
+     "glosa_pont": "the meeting",
+     "glosa_plural": "meetings",
+     "genere": "f",
+     "genero": "f",
+     "lema": "reunión"
+    },
+    {
+     "emoji": "📄",
+     "es": "el informe",
+     "indefinido": "un informe",
+     "plural": "los informes",
+     "glosa_pont": "the report",
+     "glosa_plural": "reports",
+     "genere": "m",
+     "genero": "m",
+     "lema": "informe"
+    },
+    {
+     "emoji": "🎯",
+     "es": "el objetivo",
+     "indefinido": "un objetivo",
+     "plural": "los objetivos",
+     "glosa_pont": "the goal",
+     "glosa_plural": "goals",
+     "genere": "m",
+     "genero": "m",
+     "lema": "objetivo"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "dirigir",
+     "emoji": "🧭",
+     "glosa_pont": "lead",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "dirijo",
+      "tu": "diriges",
+      "el": "dirige",
+      "nosotros": "dirigimos",
+      "vosotros": "dirigís",
+      "ellos": "dirigen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "🛠️",
+     "glosa_pont": "prepare",
+     "objetos": [
+      1,
+      3,
+      4
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "revisar",
+     "emoji": "🔎",
+     "glosa_pont": "check",
+     "objetos": [
+      2,
+      4,
+      1
+     ],
+     "formas": {
+      "yo": "reviso",
+      "tu": "revisas",
+      "el": "revisa",
+      "nosotros": "revisamos",
+      "vosotros": "revisáis",
+      "ellos": "revisan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "presentar",
+     "emoji": "📊",
+     "glosa_pont": "present",
+     "objetos": [
+      1,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "presento",
+      "tu": "presentas",
+      "el": "presenta",
+      "nosotros": "presentamos",
+      "vosotros": "presentáis",
+      "ellos": "presentan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏢",
+     "es": "en la oficina",
+     "glosa_pont": "at the office"
+    },
+    {
+     "emoji": "💻",
+     "es": "desde casa",
+     "glosa_pont": "from home"
+    },
+    {
+     "emoji": "🏙️",
+     "es": "en la ciudad",
+     "glosa_pont": "in the city"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🌱",
+     "es": "el equipo quiere crecer",
+     "glosa_pont": "the team wants to grow"
+    },
+    {
+     "emoji": "⏰",
+     "es": "hay tiempo hoy",
+     "glosa_pont": "there is time today"
+    },
+    {
+     "emoji": "🎯",
+     "es": "el objetivo es claro",
+     "glosa_pont": "the goal is clear"
+    }
+   ]
+  },
+  "dinero": {
+   "nombre": "Dinero",
+   "glosa_pont": "Money",
+   "objetos": [
+    {
+     "emoji": "💰",
+     "es": "el dinero",
+     "indefinido": "dinero",
+     "plural": "los ahorros",
+     "glosa_pont": "the money",
+     "glosa_plural": "savings",
+     "genere": "m",
+     "genero": "m",
+     "lema": "dinero"
+    },
+    {
+     "emoji": "🏦",
+     "es": "la cuenta",
+     "indefinido": "una cuenta",
+     "plural": "las cuentas",
+     "glosa_pont": "the account",
+     "glosa_plural": "accounts",
+     "genere": "f",
+     "genero": "f",
+     "lema": "cuenta"
+    },
+    {
+     "emoji": "🧾",
+     "es": "la factura",
+     "indefinido": "una factura",
+     "plural": "las facturas",
+     "glosa_pont": "the bill",
+     "glosa_plural": "bills",
+     "genere": "f",
+     "genero": "f",
+     "lema": "factura"
+    },
+    {
+     "emoji": "🛒",
+     "es": "la compra",
+     "indefinido": "una compra",
+     "plural": "las compras",
+     "glosa_pont": "the shopping",
+     "glosa_plural": "purchases",
+     "genere": "f",
+     "genero": "f",
+     "lema": "compra"
+    },
+    {
+     "emoji": "💳",
+     "es": "la tarjeta",
+     "indefinido": "una tarjeta",
+     "plural": "las tarjetas",
+     "glosa_pont": "the card",
+     "glosa_plural": "cards",
+     "genere": "f",
+     "genero": "f",
+     "lema": "tarjeta"
+    },
+    {
+     "emoji": "📈",
+     "es": "la inversión",
+     "indefinido": "una inversión",
+     "plural": "las inversiones",
+     "glosa_pont": "the investment",
+     "glosa_plural": "investments",
+     "genere": "f",
+     "genero": "f",
+     "lema": "inversión"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "ahorrar",
+     "emoji": "🐷",
+     "glosa_pont": "save",
+     "objetos": [
+      0
+     ],
+     "formas": {
+      "yo": "ahorro",
+      "tu": "ahorras",
+      "el": "ahorra",
+      "nosotros": "ahorramos",
+      "vosotros": "ahorráis",
+      "ellos": "ahorran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "pagar",
+     "emoji": "💳",
+     "glosa_pont": "pay",
+     "objetos": [
+      2,
+      3
+     ],
+     "formas": {
+      "yo": "pago",
+      "tu": "pagas",
+      "el": "paga",
+      "nosotros": "pagamos",
+      "vosotros": "pagáis",
+      "ellos": "pagan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "revisar",
+     "emoji": "🔎",
+     "glosa_pont": "check",
+     "objetos": [
+      1,
+      2
+     ],
+     "formas": {
+      "yo": "reviso",
+      "tu": "revisas",
+      "el": "revisa",
+      "nosotros": "revisamos",
+      "vosotros": "revisáis",
+      "ellos": "revisan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "comparar",
+     "emoji": "⚖️",
+     "glosa_pont": "compare",
+     "objetos": [
+      3,
+      5,
+      2
+     ],
+     "formas": {
+      "yo": "comparo",
+      "tu": "comparas",
+      "el": "compara",
+      "nosotros": "comparamos",
+      "vosotros": "comparáis",
+      "ellos": "comparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏦",
+     "es": "en el banco",
+     "glosa_pont": "at the bank"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🛍️",
+     "es": "en la tienda",
+     "glosa_pont": "in the shop"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🌱",
+     "es": "quiero ahorrar cada mes",
+     "glosa_pont": "I want to save every month"
+    },
+    {
+     "emoji": "📅",
+     "es": "es fin de mes",
+     "glosa_pont": "it is the end of the month"
+    },
+    {
+     "emoji": "🎯",
+     "es": "el plan es sencillo",
+     "glosa_pont": "the plan is simple"
+    }
+   ]
+  },
+  "tecnologia_ia": {
+   "nombre": "Tecnología e IA",
+   "glosa_pont": "Technology and AI",
+   "objetos": [
+    {
+     "emoji": "🤖",
+     "es": "la inteligencia artificial",
+     "indefinido": "inteligencia artificial",
+     "plural": "las herramientas de IA",
+     "glosa_pont": "artificial intelligence",
+     "glosa_plural": "AI tools",
+     "genere": "f",
+     "genero": "f",
+     "lema": "artificial"
+    },
+    {
+     "emoji": "📱",
+     "es": "el móvil",
+     "indefinido": "un móvil",
+     "plural": "los móviles",
+     "glosa_pont": "the phone",
+     "glosa_plural": "phones",
+     "genere": "m",
+     "genero": "m",
+     "lema": "móvil"
+    },
+    {
+     "emoji": "💻",
+     "es": "el ordenador",
+     "indefinido": "un ordenador",
+     "plural": "los ordenadores",
+     "glosa_pont": "the computer",
+     "glosa_plural": "computers",
+     "genere": "m",
+     "genero": "m",
+     "lema": "ordenador"
+    },
+    {
+     "emoji": "📲",
+     "es": "la aplicación",
+     "indefinido": "una aplicación",
+     "plural": "las aplicaciones",
+     "glosa_pont": "the app",
+     "glosa_plural": "apps",
+     "genere": "f",
+     "genero": "f",
+     "lema": "aplicación"
+    },
+    {
+     "emoji": "💬",
+     "es": "el mensaje",
+     "indefinido": "un mensaje",
+     "plural": "los mensajes",
+     "glosa_pont": "the message",
+     "glosa_plural": "messages",
+     "genere": "m",
+     "genero": "m",
+     "lema": "mensaje"
+    },
+    {
+     "emoji": "🔐",
+     "es": "la contraseña",
+     "indefinido": "una contraseña",
+     "plural": "las contraseñas",
+     "glosa_pont": "the password",
+     "glosa_plural": "passwords",
+     "genere": "f",
+     "genero": "f",
+     "lema": "contraseña"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "usar",
+     "emoji": "🧑‍💻",
+     "glosa_pont": "use",
+     "objetos": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "formas": {
+      "yo": "uso",
+      "tu": "usas",
+      "el": "usa",
+      "nosotros": "usamos",
+      "vosotros": "usáis",
+      "ellos": "usan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "probar",
+     "emoji": "🧪",
+     "glosa_pont": "try",
+     "objetos": [
+      3,
+      0
+     ],
+     "formas": {
+      "yo": "probo",
+      "tu": "probas",
+      "el": "proba",
+      "nosotros": "probamos",
+      "vosotros": "probáis",
+      "ellos": "proban"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "escribir",
+     "emoji": "✍️",
+     "glosa_pont": "write",
+     "objetos": [
+      4
+     ],
+     "formas": {
+      "yo": "escribo",
+      "tu": "escribes",
+      "el": "escribe",
+      "nosotros": "escribimos",
+      "vosotros": "escribís",
+      "ellos": "escriben"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "proteger",
+     "emoji": "🛡️",
+     "glosa_pont": "protect",
+     "objetos": [
+      5,
+      1,
+      2
+     ],
+     "formas": {
+      "yo": "protejo",
+      "tu": "proteges",
+      "el": "protege",
+      "nosotros": "protegemos",
+      "vosotros": "protegéis",
+      "ellos": "protegen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🏢",
+     "es": "en el trabajo",
+     "glosa_pont": "at work"
+    },
+    {
+     "emoji": "🚆",
+     "es": "en el tren",
+     "glosa_pont": "on the train"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🎓",
+     "es": "la tecnología ayuda a aprender",
+     "glosa_pont": "technology helps us learn"
+    },
+    {
+     "emoji": "⏰",
+     "es": "ahorra tiempo",
+     "glosa_pont": "it saves time"
+    },
+    {
+     "emoji": "🔐",
+     "es": "la seguridad es importante",
+     "glosa_pont": "security is important"
+    }
+   ]
+  },
+  "ciencia": {
+   "nombre": "Ciencia",
+   "glosa_pont": "Science",
+   "objetos": [
+    {
+     "emoji": "🔬",
+     "es": "la ciencia",
+     "indefinido": "ciencia",
+     "plural": "las ciencias",
+     "glosa_pont": "science",
+     "glosa_plural": "sciences",
+     "genere": "f",
+     "genero": "f",
+     "lema": "ciencia"
+    },
+    {
+     "emoji": "🌍",
+     "es": "el planeta",
+     "indefinido": "un planeta",
+     "plural": "los planetas",
+     "glosa_pont": "the planet",
+     "glosa_plural": "planets",
+     "genere": "m",
+     "genero": "m",
+     "lema": "planeta"
+    },
+    {
+     "emoji": "🧪",
+     "es": "el experimento",
+     "indefinido": "un experimento",
+     "plural": "los experimentos",
+     "glosa_pont": "the experiment",
+     "glosa_plural": "experiments",
+     "genere": "m",
+     "genero": "m",
+     "lema": "experimento"
+    },
+    {
+     "emoji": "📊",
+     "es": "los datos",
+     "indefinido": "datos",
+     "plural": "los datos",
+     "glosa_pont": "the data",
+     "glosa_plural": "data",
+     "genere": "m",
+     "genero": "m",
+     "lema": "datos"
+    },
+    {
+     "emoji": "🌡️",
+     "es": "la temperatura",
+     "indefinido": "una temperatura",
+     "plural": "las temperaturas",
+     "glosa_pont": "the temperature",
+     "glosa_plural": "temperatures",
+     "genere": "f",
+     "genero": "f",
+     "lema": "temperatura"
+    },
+    {
+     "emoji": "🔭",
+     "es": "el telescopio",
+     "indefinido": "un telescopio",
+     "plural": "los telescopios",
+     "glosa_pont": "the telescope",
+     "glosa_plural": "telescopes",
+     "genere": "m",
+     "genero": "m",
+     "lema": "telescopio"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "estudiar",
+     "emoji": "📚",
+     "glosa_pont": "study",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "estudio",
+      "tu": "estudias",
+      "el": "estudia",
+      "nosotros": "estudiamos",
+      "vosotros": "estudiáis",
+      "ellos": "estudian"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "observar",
+     "emoji": "👀",
+     "glosa_pont": "observe",
+     "objetos": [
+      1,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "observo",
+      "tu": "observas",
+      "el": "observa",
+      "nosotros": "observamos",
+      "vosotros": "observáis",
+      "ellos": "observan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "analizar",
+     "emoji": "📈",
+     "glosa_pont": "analyse",
+     "objetos": [
+      3,
+      2
+     ],
+     "formas": {
+      "yo": "analizo",
+      "tu": "analizas",
+      "el": "analiza",
+      "nosotros": "analizamos",
+      "vosotros": "analizáis",
+      "ellos": "analizan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "explicar",
+     "emoji": "🗣️",
+     "glosa_pont": "explain",
+     "objetos": [
+      0,
+      2,
+      4
+     ],
+     "formas": {
+      "yo": "explico",
+      "tu": "explicas",
+      "el": "explica",
+      "nosotros": "explicamos",
+      "vosotros": "explicáis",
+      "ellos": "explican"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏫",
+     "es": "en la escuela",
+     "glosa_pont": "at school"
+    },
+    {
+     "emoji": "🔬",
+     "es": "en el laboratorio",
+     "glosa_pont": "in the laboratory"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "❓",
+     "es": "queremos entender el mundo",
+     "glosa_pont": "we want to understand the world"
+    },
+    {
+     "emoji": "🌍",
+     "es": "el planeta cambia",
+     "glosa_pont": "the planet is changing"
+    },
+    {
+     "emoji": "📊",
+     "es": "los datos son claros",
+     "glosa_pont": "the data are clear"
+    }
+   ]
+  },
+  "cultura": {
+   "nombre": "Cultura",
+   "glosa_pont": "Culture",
+   "objetos": [
+    {
+     "emoji": "📚",
+     "es": "el libro",
+     "indefinido": "un libro",
+     "plural": "los libros",
+     "glosa_pont": "the book",
+     "glosa_plural": "books",
+     "genere": "m",
+     "genero": "m",
+     "lema": "libro"
+    },
+    {
+     "emoji": "🎭",
+     "es": "el teatro",
+     "indefinido": "un teatro",
+     "plural": "los teatros",
+     "glosa_pont": "the theatre",
+     "glosa_plural": "theatres",
+     "genere": "m",
+     "genero": "m",
+     "lema": "teatro"
+    },
+    {
+     "emoji": "🖼️",
+     "es": "el museo",
+     "indefinido": "un museo",
+     "plural": "los museos",
+     "glosa_pont": "the museum",
+     "glosa_plural": "museums",
+     "genere": "m",
+     "genero": "m",
+     "lema": "museo"
+    },
+    {
+     "emoji": "🎨",
+     "es": "el arte",
+     "indefinido": "arte",
+     "plural": "las obras de arte",
+     "glosa_pont": "art",
+     "glosa_plural": "works of art",
+     "genere": "m",
+     "genero": "m",
+     "lema": "arte"
+    },
+    {
+     "emoji": "📖",
+     "es": "la historia",
+     "indefinido": "una historia",
+     "plural": "las historias",
+     "glosa_pont": "the story",
+     "glosa_plural": "stories",
+     "genere": "f",
+     "genero": "f",
+     "lema": "historia"
+    },
+    {
+     "emoji": "🏛️",
+     "es": "la biblioteca",
+     "indefinido": "una biblioteca",
+     "plural": "las bibliotecas",
+     "glosa_pont": "the library",
+     "glosa_plural": "libraries",
+     "genere": "f",
+     "genero": "f",
+     "lema": "biblioteca"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "leer",
+     "emoji": "📖",
+     "glosa_pont": "read",
+     "objetos": [
+      0,
+      4
+     ],
+     "formas": {
+      "yo": "leo",
+      "tu": "lees",
+      "el": "lee",
+      "nosotros": "leemos",
+      "vosotros": "leéis",
+      "ellos": "leen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "visitar",
+     "emoji": "🚶",
+     "glosa_pont": "visit",
+     "objetos": [
+      1,
+      2,
+      5
+     ],
+     "formas": {
+      "yo": "visito",
+      "tu": "visitas",
+      "el": "visita",
+      "nosotros": "visitamos",
+      "vosotros": "visitáis",
+      "ellos": "visitan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "look at",
+     "objetos": [
+      3,
+      2
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "compartir",
+     "emoji": "🤝",
+     "glosa_pont": "share",
+     "objetos": [
+      0,
+      4
+     ],
+     "formas": {
+      "yo": "comparto",
+      "tu": "compartes",
+      "el": "comparte",
+      "nosotros": "compartimos",
+      "vosotros": "compartís",
+      "ellos": "comparten"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏙️",
+     "es": "en el centro",
+     "glosa_pont": "in the centre"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🌳",
+     "es": "en la plaza",
+     "glosa_pont": "in the square"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "✨",
+     "es": "la cultura abre la mente",
+     "glosa_pont": "culture opens the mind"
+    },
+    {
+     "emoji": "👥",
+     "es": "es un plan con amigos",
+     "glosa_pont": "it is a plan with friends"
+    },
+    {
+     "emoji": "📚",
+     "es": "la historia es interesante",
+     "glosa_pont": "the story is interesting"
+    }
+   ]
+  },
+  "sociedad": {
+   "nombre": "Sociedad",
+   "glosa_pont": "Society",
+   "objetos": [
+    {
+     "emoji": "🏘️",
+     "es": "el barrio",
+     "indefinido": "un barrio",
+     "plural": "los barrios",
+     "glosa_pont": "the neighbourhood",
+     "glosa_plural": "neighbourhoods",
+     "genere": "m",
+     "genero": "m",
+     "lema": "barrio"
+    },
+    {
+     "emoji": "👥",
+     "es": "la comunidad",
+     "indefinido": "una comunidad",
+     "plural": "las comunidades",
+     "glosa_pont": "the community",
+     "glosa_plural": "communities",
+     "genere": "f",
+     "genero": "f",
+     "lema": "comunidad"
+    },
+    {
+     "emoji": "🤝",
+     "es": "la ayuda",
+     "indefinido": "ayuda",
+     "plural": "las ayudas",
+     "glosa_pont": "help",
+     "glosa_plural": "support",
+     "genere": "f",
+     "genero": "f",
+     "lema": "ayuda"
+    },
+    {
+     "emoji": "🏫",
+     "es": "la escuela",
+     "indefinido": "una escuela",
+     "plural": "las escuelas",
+     "glosa_pont": "the school",
+     "glosa_plural": "schools",
+     "genere": "f",
+     "genero": "f",
+     "lema": "escuela"
+    },
+    {
+     "emoji": "🚌",
+     "es": "el transporte",
+     "indefinido": "transporte",
+     "plural": "los transportes",
+     "glosa_pont": "transport",
+     "glosa_plural": "transport",
+     "genere": "m",
+     "genero": "m",
+     "lema": "transporte"
+    },
+    {
+     "emoji": "🌳",
+     "es": "la plaza",
+     "indefinido": "una plaza",
+     "plural": "las plazas",
+     "glosa_pont": "the square",
+     "glosa_plural": "squares",
+     "genere": "f",
+     "genero": "f",
+     "lema": "plaza"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      0,
+      5
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "apoyar",
+     "emoji": "🤝",
+     "glosa_pont": "support",
+     "objetos": [
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "apoyo",
+      "tu": "apoyas",
+      "el": "apoya",
+      "nosotros": "apoyamos",
+      "vosotros": "apoyáis",
+      "ellos": "apoyan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "mejorar",
+     "emoji": "📈",
+     "glosa_pont": "improve",
+     "objetos": [
+      0,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "mejoro",
+      "tu": "mejoras",
+      "el": "mejora",
+      "nosotros": "mejoramos",
+      "vosotros": "mejoráis",
+      "ellos": "mejoran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "conocer",
+     "emoji": "👋",
+     "glosa_pont": "get to know",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "conozco",
+      "tu": "conoces",
+      "el": "conoce",
+      "nosotros": "conocemos",
+      "vosotros": "conocéis",
+      "ellos": "conocen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏘️",
+     "es": "en el barrio",
+     "glosa_pont": "in the neighbourhood"
+    },
+    {
+     "emoji": "🏙️",
+     "es": "en la ciudad",
+     "glosa_pont": "in the city"
+    },
+    {
+     "emoji": "🌳",
+     "es": "en la plaza",
+     "glosa_pont": "in the square"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🤝",
+     "es": "la comunidad es fuerte",
+     "glosa_pont": "the community is strong"
+    },
+    {
+     "emoji": "🏘️",
+     "es": "el barrio es tranquilo",
+     "glosa_pont": "the neighbourhood is quiet"
+    },
+    {
+     "emoji": "👥",
+     "es": "la gente participa",
+     "glosa_pont": "people take part"
+    }
+   ]
+  },
+  "deporte": {
+   "nombre": "Deporte",
+   "glosa_pont": "Sport",
+   "objetos": [
+    {
+     "emoji": "⚽",
+     "es": "el fútbol",
+     "indefinido": "fútbol",
+     "plural": "los partidos",
+     "glosa_pont": "football",
+     "glosa_plural": "matches",
+     "genere": "m",
+     "genero": "m",
+     "lema": "fútbol"
+    },
+    {
+     "emoji": "🏃",
+     "es": "la carrera",
+     "indefinido": "una carrera",
+     "plural": "las carreras",
+     "glosa_pont": "the run",
+     "glosa_plural": "runs",
+     "genere": "f",
+     "genero": "f",
+     "lema": "carrera"
+    },
+    {
+     "emoji": "🚲",
+     "es": "la bicicleta",
+     "indefinido": "una bicicleta",
+     "plural": "las bicicletas",
+     "glosa_pont": "the bicycle",
+     "glosa_plural": "bicycles",
+     "genere": "f",
+     "genero": "f",
+     "lema": "bicicleta"
+    },
+    {
+     "emoji": "🏋️",
+     "es": "el entrenamiento",
+     "indefinido": "un entrenamiento",
+     "plural": "los entrenamientos",
+     "glosa_pont": "the training session",
+     "glosa_plural": "training sessions",
+     "genere": "m",
+     "genero": "m",
+     "lema": "entrenamiento"
+    },
+    {
+     "emoji": "🏊",
+     "es": "la piscina",
+     "indefinido": "una piscina",
+     "plural": "las piscinas",
+     "glosa_pont": "the swimming pool",
+     "glosa_plural": "swimming pools",
+     "genere": "f",
+     "genero": "f",
+     "lema": "piscina"
+    },
+    {
+     "emoji": "🧘",
+     "es": "el yoga",
+     "indefinido": "yoga",
+     "plural": "las clases de yoga",
+     "glosa_pont": "yoga",
+     "glosa_plural": "yoga classes",
+     "genere": "m",
+     "genero": "m",
+     "lema": "yoga"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "practicar",
+     "emoji": "💪",
+     "glosa_pont": "practise",
+     "objetos": [
+      0,
+      2,
+      5
+     ],
+     "formas": {
+      "yo": "practico",
+      "tu": "practicas",
+      "el": "practica",
+      "nosotros": "practicamos",
+      "vosotros": "practicáis",
+      "ellos": "practican"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "🎽",
+     "glosa_pont": "prepare for",
+     "objetos": [
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "watch",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "disfrutar",
+     "emoji": "😊",
+     "glosa_pont": "enjoy",
+     "objetos": [
+      2,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🌳",
+     "es": "en el parque",
+     "glosa_pont": "in the park"
+    },
+    {
+     "emoji": "🏟️",
+     "es": "en el estadio",
+     "glosa_pont": "at the stadium"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "💪",
+     "es": "el cuerpo necesita movimiento",
+     "glosa_pont": "the body needs movement"
+    },
+    {
+     "emoji": "🌅",
+     "es": "hace buen tiempo",
+     "glosa_pont": "the weather is good"
+    },
+    {
+     "emoji": "😌",
+     "es": "el deporte ayuda a dormir",
+     "glosa_pont": "sport helps us sleep"
+    }
+   ]
+  },
+  "viaje": {
+   "nombre": "Viaje",
+   "glosa_pont": "Travel",
+   "objetos": [
+    {
+     "emoji": "🚆",
+     "es": "el tren",
+     "indefinido": "un tren",
+     "plural": "los trenes",
+     "glosa_pont": "the train",
+     "glosa_plural": "trains",
+     "genere": "m",
+     "genero": "m",
+     "lema": "tren"
+    },
+    {
+     "emoji": "✈️",
+     "es": "el avión",
+     "indefinido": "un avión",
+     "plural": "los aviones",
+     "glosa_pont": "the plane",
+     "glosa_plural": "planes",
+     "genere": "m",
+     "genero": "m",
+     "lema": "avión"
+    },
+    {
+     "emoji": "🏨",
+     "es": "el hotel",
+     "indefinido": "un hotel",
+     "plural": "los hoteles",
+     "glosa_pont": "the hotel",
+     "glosa_plural": "hotels",
+     "genere": "m",
+     "genero": "m",
+     "lema": "hotel"
+    },
+    {
+     "emoji": "🗺️",
+     "es": "el mapa",
+     "indefinido": "un mapa",
+     "plural": "los mapas",
+     "glosa_pont": "the map",
+     "glosa_plural": "maps",
+     "genere": "m",
+     "genero": "m",
+     "lema": "mapa"
+    },
+    {
+     "emoji": "🧳",
+     "es": "la maleta",
+     "indefinido": "una maleta",
+     "plural": "las maletas",
+     "glosa_pont": "the suitcase",
+     "glosa_plural": "suitcases",
+     "genere": "f",
+     "genero": "f",
+     "lema": "maleta"
+    },
+    {
+     "emoji": "🎫",
+     "es": "el billete",
+     "indefinido": "un billete",
+     "plural": "los billetes",
+     "glosa_pont": "the ticket",
+     "glosa_plural": "tickets",
+     "genere": "m",
+     "genero": "m",
+     "lema": "billete"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "reservar",
+     "emoji": "📅",
+     "glosa_pont": "book",
+     "objetos": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "formas": {
+      "yo": "reservo",
+      "tu": "reservas",
+      "el": "reserva",
+      "nosotros": "reservamos",
+      "vosotros": "reserváis",
+      "ellos": "reservan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "🧳",
+     "glosa_pont": "prepare",
+     "objetos": [
+      4
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "look at",
+     "objetos": [
+      3
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "comprar",
+     "emoji": "🛒",
+     "glosa_pont": "buy",
+     "objetos": [
+      5,
+      3
+     ],
+     "formas": {
+      "yo": "compro",
+      "tu": "compras",
+      "el": "compra",
+      "nosotros": "compramos",
+      "vosotros": "compráis",
+      "ellos": "compran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🚉",
+     "es": "en la estación",
+     "glosa_pont": "at the station"
+    },
+    {
+     "emoji": "🏙️",
+     "es": "en la ciudad",
+     "glosa_pont": "in the city"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🌍",
+     "es": "queremos conocer España",
+     "glosa_pont": "we want to get to know Spain"
+    },
+    {
+     "emoji": "📅",
+     "es": "es fin de semana",
+     "glosa_pont": "it is the weekend"
+    },
+    {
+     "emoji": "🚆",
+     "es": "el tren es cómodo",
+     "glosa_pont": "the train is comfortable"
+    }
+   ]
+  },
+  "bienestar": {
+   "nombre": "Bienestar",
+   "glosa_pont": "Wellbeing",
+   "objetos": [
+    {
+     "emoji": "😴",
+     "es": "el descanso",
+     "indefinido": "descanso",
+     "plural": "los descansos",
+     "glosa_pont": "rest",
+     "glosa_plural": "breaks",
+     "genere": "m",
+     "genero": "m",
+     "lema": "descanso"
+    },
+    {
+     "emoji": "🧘",
+     "es": "la calma",
+     "indefinido": "calma",
+     "plural": "los momentos de calma",
+     "glosa_pont": "calm",
+     "glosa_plural": "calm moments",
+     "genere": "f",
+     "genero": "f",
+     "lema": "calma"
+    },
+    {
+     "emoji": "🌿",
+     "es": "la naturaleza",
+     "indefinido": "naturaleza",
+     "plural": "los espacios naturales",
+     "glosa_pont": "nature",
+     "glosa_plural": "natural spaces",
+     "genere": "f",
+     "genero": "f",
+     "lema": "naturaleza"
+    },
+    {
+     "emoji": "📵",
+     "es": "el silencio",
+     "indefinido": "silencio",
+     "plural": "los silencios",
+     "glosa_pont": "silence",
+     "glosa_plural": "silences",
+     "genere": "m",
+     "genero": "m",
+     "lema": "silencio"
+    },
+    {
+     "emoji": "🚶",
+     "es": "el paseo",
+     "indefinido": "un paseo",
+     "plural": "los paseos",
+     "glosa_pont": "the walk",
+     "glosa_plural": "walks",
+     "genere": "m",
+     "genero": "m",
+     "lema": "paseo"
+    },
+    {
+     "emoji": "☀️",
+     "es": "la luz del sol",
+     "indefinido": "luz del sol",
+     "plural": "los días de sol",
+     "glosa_pont": "sunlight",
+     "glosa_plural": "sunny days",
+     "genere": "f",
+     "genero": "f",
+     "lema": "sol"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "buscar",
+     "emoji": "🔎",
+     "glosa_pont": "look for",
+     "objetos": [
+      0,
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "busco",
+      "tu": "buscas",
+      "el": "busca",
+      "nosotros": "buscamos",
+      "vosotros": "buscáis",
+      "ellos": "buscan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "disfrutar",
+     "emoji": "😊",
+     "glosa_pont": "enjoy",
+     "objetos": [
+      2,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "necesitar",
+     "emoji": "💭",
+     "glosa_pont": "need",
+     "objetos": [
+      0,
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "necesito",
+      "tu": "necesitas",
+      "el": "necesita",
+      "nosotros": "necesitamos",
+      "vosotros": "necesitáis",
+      "ellos": "necesitan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🌳",
+     "es": "en el parque",
+     "glosa_pont": "in the park"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🌊",
+     "es": "cerca del mar",
+     "glosa_pont": "near the sea"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "😌",
+     "es": "la mente necesita pausa",
+     "glosa_pont": "the mind needs a pause"
+    },
+    {
+     "emoji": "🌅",
+     "es": "es temprano",
+     "glosa_pont": "it is early"
+    },
+    {
+     "emoji": "🌿",
+     "es": "el aire es limpio",
+     "glosa_pont": "the air is clean"
+    }
+   ]
+  },
+  "salud": {
+   "nombre": "Salud",
+   "glosa_pont": "Health",
+   "objetos": [
+    {
+     "emoji": "🏥",
+     "es": "el hospital",
+     "indefinido": "un hospital",
+     "plural": "los hospitales",
+     "glosa_pont": "the hospital",
+     "glosa_plural": "hospitals",
+     "genere": "m",
+     "genero": "m",
+     "lema": "hospital"
+    },
+    {
+     "emoji": "🩺",
+     "es": "la cita",
+     "indefinido": "una cita",
+     "plural": "las citas",
+     "glosa_pont": "the appointment",
+     "glosa_plural": "appointments",
+     "genere": "f",
+     "genero": "f",
+     "lema": "cita"
+    },
+    {
+     "emoji": "💊",
+     "es": "la farmacia",
+     "indefinido": "una farmacia",
+     "plural": "las farmacias",
+     "glosa_pont": "the pharmacy",
+     "glosa_plural": "pharmacies",
+     "genere": "f",
+     "genero": "f",
+     "lema": "farmacia"
+    },
+    {
+     "emoji": "🥗",
+     "es": "la comida sana",
+     "indefinido": "comida sana",
+     "plural": "las comidas sanas",
+     "glosa_pont": "healthy food",
+     "glosa_plural": "healthy meals",
+     "genere": "f",
+     "genero": "f",
+     "lema": "sana"
+    },
+    {
+     "emoji": "💧",
+     "es": "el agua",
+     "indefinido": "agua",
+     "plural": "las botellas de agua",
+     "glosa_pont": "water",
+     "glosa_plural": "bottles of water",
+     "genere": "f",
+     "genero": "f",
+     "lema": "agua"
+    },
+    {
+     "emoji": "😴",
+     "es": "el sueño",
+     "indefinido": "sueño",
+     "plural": "las horas de sueño",
+     "glosa_pont": "sleep",
+     "glosa_plural": "hours of sleep",
+     "genere": "m",
+     "genero": "m",
+     "lema": "sueño"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "visitar",
+     "emoji": "🚶",
+     "glosa_pont": "visit",
+     "objetos": [
+      0,
+      2
+     ],
+     "formas": {
+      "yo": "visito",
+      "tu": "visitas",
+      "el": "visita",
+      "nosotros": "visitamos",
+      "vosotros": "visitáis",
+      "ellos": "visitan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "pedir",
+     "emoji": "🙋",
+     "glosa_pont": "ask for",
+     "objetos": [
+      1
+     ],
+     "formas": {
+      "yo": "pido",
+      "tu": "pides",
+      "el": "pide",
+      "nosotros": "pedimos",
+      "vosotros": "pedís",
+      "ellos": "piden"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      3,
+      5
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "beber",
+     "emoji": "🥤",
+     "glosa_pont": "drink",
+     "objetos": [
+      4
+     ],
+     "formas": {
+      "yo": "bebo",
+      "tu": "bebes",
+      "el": "bebe",
+      "nosotros": "bebemos",
+      "vosotros": "bebéis",
+      "ellos": "beben"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏥",
+     "es": "en el hospital",
+     "glosa_pont": "at the hospital"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "💊",
+     "es": "en la farmacia",
+     "glosa_pont": "at the pharmacy"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "💪",
+     "es": "la salud es importante",
+     "glosa_pont": "health is important"
+    },
+    {
+     "emoji": "😌",
+     "es": "el cuerpo necesita descanso",
+     "glosa_pont": "the body needs rest"
+    },
+    {
+     "emoji": "🥗",
+     "es": "la comida sana ayuda",
+     "glosa_pont": "healthy food helps"
+    }
+   ]
+  },
+  "planeta": {
+   "nombre": "Planeta",
+   "glosa_pont": "Planet",
+   "objetos": [
+    {
+     "emoji": "🌍",
+     "es": "el planeta",
+     "indefinido": "un planeta",
+     "plural": "los planetas",
+     "glosa_pont": "the planet",
+     "glosa_plural": "planets",
+     "genere": "m",
+     "genero": "m",
+     "lema": "planeta"
+    },
+    {
+     "emoji": "♻️",
+     "es": "el reciclaje",
+     "indefinido": "reciclaje",
+     "plural": "los contenedores",
+     "glosa_pont": "recycling",
+     "glosa_plural": "recycling bins",
+     "genere": "m",
+     "genero": "m",
+     "lema": "reciclaje"
+    },
+    {
+     "emoji": "🌳",
+     "es": "el bosque",
+     "indefinido": "un bosque",
+     "plural": "los bosques",
+     "glosa_pont": "the forest",
+     "glosa_plural": "forests",
+     "genere": "m",
+     "genero": "m",
+     "lema": "bosque"
+    },
+    {
+     "emoji": "💧",
+     "es": "el río",
+     "indefinido": "un río",
+     "plural": "los ríos",
+     "glosa_pont": "the river",
+     "glosa_plural": "rivers",
+     "genere": "m",
+     "genero": "m",
+     "lema": "río"
+    },
+    {
+     "emoji": "☀️",
+     "es": "la energía solar",
+     "indefinido": "energía solar",
+     "plural": "las placas solares",
+     "glosa_pont": "solar energy",
+     "glosa_plural": "solar panels",
+     "genere": "f",
+     "genero": "f",
+     "lema": "solar"
+    },
+    {
+     "emoji": "🌱",
+     "es": "la planta",
+     "indefinido": "una planta",
+     "plural": "las plantas",
+     "glosa_pont": "the plant",
+     "glosa_plural": "plants",
+     "genere": "f",
+     "genero": "f",
+     "lema": "planta"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "proteger",
+     "emoji": "🛡️",
+     "glosa_pont": "protect",
+     "objetos": [
+      0,
+      2,
+      3
+     ],
+     "formas": {
+      "yo": "protejo",
+      "tu": "proteges",
+      "el": "protege",
+      "nosotros": "protegemos",
+      "vosotros": "protegéis",
+      "ellos": "protegen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "usar",
+     "emoji": "🧑‍💻",
+     "glosa_pont": "use",
+     "objetos": [
+      1,
+      4
+     ],
+     "formas": {
+      "yo": "uso",
+      "tu": "usas",
+      "el": "usa",
+      "nosotros": "usamos",
+      "vosotros": "usáis",
+      "ellos": "usan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "plantar",
+     "emoji": "🌱",
+     "glosa_pont": "plant",
+     "objetos": [
+      5
+     ],
+     "formas": {
+      "yo": "planto",
+      "tu": "plantas",
+      "el": "planta",
+      "nosotros": "plantamos",
+      "vosotros": "plantáis",
+      "ellos": "plantan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🌳",
+     "es": "en el bosque",
+     "glosa_pont": "in the forest"
+    },
+    {
+     "emoji": "🏘️",
+     "es": "en el barrio",
+     "glosa_pont": "in the neighbourhood"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🌍",
+     "es": "el planeta es nuestra casa",
+     "glosa_pont": "the planet is our home"
+    },
+    {
+     "emoji": "🌱",
+     "es": "cada gesto cuenta",
+     "glosa_pont": "every action counts"
+    },
+    {
+     "emoji": "☀️",
+     "es": "hay mucho sol",
+     "glosa_pont": "there is a lot of sun"
+    }
+   ]
+  },
+  "educacion": {
+   "nombre": "Educación",
+   "glosa_pont": "Education",
+   "objetos": [
+    {
+     "emoji": "🇪🇸",
+     "es": "el español",
+     "indefinido": "español",
+     "plural": "las clases de español",
+     "glosa_pont": "Spanish",
+     "glosa_plural": "Spanish classes",
+     "genere": "m",
+     "genero": "m",
+     "lema": "español"
+    },
+    {
+     "emoji": "📚",
+     "es": "la gramática",
+     "indefinido": "gramática",
+     "plural": "las reglas",
+     "glosa_pont": "grammar",
+     "glosa_plural": "rules",
+     "genere": "f",
+     "genero": "f",
+     "lema": "gramática"
+    },
+    {
+     "emoji": "✍️",
+     "es": "el ejercicio",
+     "indefinido": "un ejercicio",
+     "plural": "los ejercicios",
+     "glosa_pont": "the exercise",
+     "glosa_plural": "exercises",
+     "genere": "m",
+     "genero": "m",
+     "lema": "ejercicio"
+    },
+    {
+     "emoji": "🎓",
+     "es": "el curso",
+     "indefinido": "un curso",
+     "plural": "los cursos",
+     "glosa_pont": "the course",
+     "glosa_plural": "courses",
+     "genere": "m",
+     "genero": "m",
+     "lema": "curso"
+    },
+    {
+     "emoji": "🗣️",
+     "es": "la conversación",
+     "indefinido": "una conversación",
+     "plural": "las conversaciones",
+     "glosa_pont": "the conversation",
+     "glosa_plural": "conversations",
+     "genere": "f",
+     "genero": "f",
+     "lema": "conversación"
+    },
+    {
+     "emoji": "📖",
+     "es": "el vocabulario",
+     "indefinido": "vocabulario",
+     "plural": "las palabras",
+     "glosa_pont": "vocabulary",
+     "glosa_plural": "words",
+     "genere": "m",
+     "genero": "m",
+     "lema": "vocabulario"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "estudiar",
+     "emoji": "📚",
+     "glosa_pont": "study",
+     "objetos": [
+      0,
+      1,
+      5
+     ],
+     "formas": {
+      "yo": "estudio",
+      "tu": "estudias",
+      "el": "estudia",
+      "nosotros": "estudiamos",
+      "vosotros": "estudiáis",
+      "ellos": "estudian"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "practicar",
+     "emoji": "💪",
+     "glosa_pont": "practise",
+     "objetos": [
+      0,
+      2,
+      4
+     ],
+     "formas": {
+      "yo": "practico",
+      "tu": "practicas",
+      "el": "practica",
+      "nosotros": "practicamos",
+      "vosotros": "practicáis",
+      "ellos": "practican"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "🛠️",
+     "glosa_pont": "prepare",
+     "objetos": [
+      2,
+      3
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "aprender",
+     "emoji": "🎓",
+     "glosa_pont": "learn",
+     "objetos": [
+      0,
+      1,
+      5
+     ],
+     "formas": {
+      "yo": "aprendo",
+      "tu": "aprendes",
+      "el": "aprende",
+      "nosotros": "aprendemos",
+      "vosotros": "aprendéis",
+      "ellos": "aprenden"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏫",
+     "es": "en la escuela",
+     "glosa_pont": "at school"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "☕",
+     "es": "en una cafetería",
+     "glosa_pont": "in a café"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🎯",
+     "es": "quiero hablar con confianza",
+     "glosa_pont": "I want to speak with confidence"
+    },
+    {
+     "emoji": "📅",
+     "es": "cada día cuenta",
+     "glosa_pont": "every day counts"
+    },
+    {
+     "emoji": "🗣️",
+     "es": "la práctica ayuda",
+     "glosa_pont": "practice helps"
+    }
+   ]
+  },
+  "etica_ia": {
+   "nombre": "Ética e IA",
+   "glosa_pont": "Ethics and AI",
+   "objetos": [
+    {
+     "emoji": "🤖",
+     "es": "la inteligencia artificial",
+     "indefinido": "inteligencia artificial",
+     "plural": "las herramientas de IA",
+     "glosa_pont": "artificial intelligence",
+     "glosa_plural": "AI tools",
+     "genere": "f",
+     "genero": "f",
+     "lema": "artificial"
+    },
+    {
+     "emoji": "🔐",
+     "es": "la privacidad",
+     "indefinido": "privacidad",
+     "plural": "los datos personales",
+     "glosa_pont": "privacy",
+     "glosa_plural": "personal data",
+     "genere": "f",
+     "genero": "f",
+     "lema": "privacidad"
+    },
+    {
+     "emoji": "⚖️",
+     "es": "la decisión",
+     "indefinido": "una decisión",
+     "plural": "las decisiones",
+     "glosa_pont": "the decision",
+     "glosa_plural": "decisions",
+     "genere": "f",
+     "genero": "f",
+     "lema": "decisión"
+    },
+    {
+     "emoji": "👥",
+     "es": "las personas",
+     "indefinido": "personas",
+     "plural": "las personas",
+     "glosa_pont": "people",
+     "glosa_plural": "people",
+     "genere": "f",
+     "genero": "f",
+     "lema": "personas"
+    },
+    {
+     "emoji": "📋",
+     "es": "las reglas",
+     "indefinido": "reglas",
+     "plural": "las reglas",
+     "glosa_pont": "the rules",
+     "glosa_plural": "rules",
+     "genere": "f",
+     "genero": "f",
+     "lema": "reglas"
+    },
+    {
+     "emoji": "💬",
+     "es": "la respuesta",
+     "indefinido": "una respuesta",
+     "plural": "las respuestas",
+     "glosa_pont": "the answer",
+     "glosa_plural": "answers",
+     "genere": "f",
+     "genero": "f",
+     "lema": "respuesta"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "usar",
+     "emoji": "🧑‍💻",
+     "glosa_pont": "use",
+     "objetos": [
+      0
+     ],
+     "formas": {
+      "yo": "uso",
+      "tu": "usas",
+      "el": "usa",
+      "nosotros": "usamos",
+      "vosotros": "usáis",
+      "ellos": "usan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "proteger",
+     "emoji": "🛡️",
+     "glosa_pont": "protect",
+     "objetos": [
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "protejo",
+      "tu": "proteges",
+      "el": "protege",
+      "nosotros": "protegemos",
+      "vosotros": "protegéis",
+      "ellos": "protegen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "revisar",
+     "emoji": "🔎",
+     "glosa_pont": "check",
+     "objetos": [
+      2,
+      5,
+      4
+     ],
+     "formas": {
+      "yo": "reviso",
+      "tu": "revisas",
+      "el": "revisa",
+      "nosotros": "revisamos",
+      "vosotros": "revisáis",
+      "ellos": "revisan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "respetar",
+     "emoji": "🤝",
+     "glosa_pont": "respect",
+     "objetos": [
+      3,
+      4,
+      1
+     ],
+     "formas": {
+      "yo": "respeto",
+      "tu": "respetas",
+      "el": "respeta",
+      "nosotros": "respetamos",
+      "vosotros": "respetáis",
+      "ellos": "respetan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏢",
+     "es": "en el trabajo",
+     "glosa_pont": "at work"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🏫",
+     "es": "en la escuela",
+     "glosa_pont": "at school"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "⚖️",
+     "es": "la decisión afecta a personas",
+     "glosa_pont": "the decision affects people"
+    },
+    {
+     "emoji": "🔐",
+     "es": "la privacidad importa",
+     "glosa_pont": "privacy matters"
+    },
+    {
+     "emoji": "👥",
+     "es": "la confianza es importante",
+     "glosa_pont": "trust is important"
+    }
+   ]
+  },
+  "ciudad": {
+   "nombre": "Ciudad",
+   "glosa_pont": "City",
+   "objetos": [
+    {
+     "emoji": "🏙️",
+     "es": "la ciudad",
+     "indefinido": "una ciudad",
+     "plural": "las ciudades",
+     "glosa_pont": "the city",
+     "glosa_plural": "cities",
+     "genere": "f",
+     "genero": "f",
+     "lema": "ciudad"
+    },
+    {
+     "emoji": "🏘️",
+     "es": "el barrio",
+     "indefinido": "un barrio",
+     "plural": "los barrios",
+     "glosa_pont": "the neighbourhood",
+     "glosa_plural": "neighbourhoods",
+     "genere": "m",
+     "genero": "m",
+     "lema": "barrio"
+    },
+    {
+     "emoji": "🚌",
+     "es": "el autobús",
+     "indefinido": "un autobús",
+     "plural": "los autobuses",
+     "glosa_pont": "the bus",
+     "glosa_plural": "buses",
+     "genere": "m",
+     "genero": "m",
+     "lema": "autobús"
+    },
+    {
+     "emoji": "🌳",
+     "es": "la plaza",
+     "indefinido": "una plaza",
+     "plural": "las plazas",
+     "glosa_pont": "the square",
+     "glosa_plural": "squares",
+     "genere": "f",
+     "genero": "f",
+     "lema": "plaza"
+    },
+    {
+     "emoji": "🏠",
+     "es": "el piso",
+     "indefinido": "un piso",
+     "plural": "los pisos",
+     "glosa_pont": "the flat",
+     "glosa_plural": "flats",
+     "genere": "m",
+     "genero": "m",
+     "lema": "piso"
+    },
+    {
+     "emoji": "🚲",
+     "es": "el carril bici",
+     "indefinido": "un carril bici",
+     "plural": "los carriles bici",
+     "glosa_pont": "the bike lane",
+     "glosa_plural": "bike lanes",
+     "genere": "m",
+     "genero": "m",
+     "lema": "bici"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "conocer",
+     "emoji": "👋",
+     "glosa_pont": "get to know",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "conozco",
+      "tu": "conoces",
+      "el": "conoce",
+      "nosotros": "conocemos",
+      "vosotros": "conocéis",
+      "ellos": "conocen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "usar",
+     "emoji": "🧑‍💻",
+     "glosa_pont": "use",
+     "objetos": [
+      2,
+      5
+     ],
+     "formas": {
+      "yo": "uso",
+      "tu": "usas",
+      "el": "usa",
+      "nosotros": "usamos",
+      "vosotros": "usáis",
+      "ellos": "usan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "buscar",
+     "emoji": "🔎",
+     "glosa_pont": "look for",
+     "objetos": [
+      4,
+      3
+     ],
+     "formas": {
+      "yo": "busco",
+      "tu": "buscas",
+      "el": "busca",
+      "nosotros": "buscamos",
+      "vosotros": "buscáis",
+      "ellos": "buscan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      1,
+      3,
+      5
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏙️",
+     "es": "en el centro",
+     "glosa_pont": "in the centre"
+    },
+    {
+     "emoji": "🏘️",
+     "es": "en el barrio",
+     "glosa_pont": "in the neighbourhood"
+    },
+    {
+     "emoji": "🌳",
+     "es": "en la plaza",
+     "glosa_pont": "in the square"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🏙️",
+     "es": "la ciudad es tranquila",
+     "glosa_pont": "the city is quiet"
+    },
+    {
+     "emoji": "🚶",
+     "es": "todo está cerca",
+     "glosa_pont": "everything is near"
+    },
+    {
+     "emoji": "🌳",
+     "es": "la plaza tiene sombra",
+     "glosa_pont": "the square has shade"
+    }
+   ]
+  },
+  "gastronomia": {
+   "nombre": "Gastronomía",
+   "glosa_pont": "Food",
+   "objetos": [
+    {
+     "emoji": "🥖",
+     "es": "el pan",
+     "indefinido": "pan",
+     "plural": "los panes",
+     "glosa_pont": "bread",
+     "glosa_plural": "loaves",
+     "genere": "m",
+     "genero": "m",
+     "lema": "pan"
+    },
+    {
+     "emoji": "🧀",
+     "es": "el queso",
+     "indefinido": "queso",
+     "plural": "los quesos",
+     "glosa_pont": "cheese",
+     "glosa_plural": "cheeses",
+     "genere": "m",
+     "genero": "m",
+     "lema": "queso"
+    },
+    {
+     "emoji": "🍅",
+     "es": "el tomate",
+     "indefinido": "un tomate",
+     "plural": "los tomates",
+     "glosa_pont": "the tomato",
+     "glosa_plural": "tomatoes",
+     "genere": "m",
+     "genero": "m",
+     "lema": "tomate"
+    },
+    {
+     "emoji": "🥑",
+     "es": "el aguacate",
+     "indefinido": "un aguacate",
+     "plural": "los aguacates",
+     "glosa_pont": "the avocado",
+     "glosa_plural": "avocados",
+     "genere": "m",
+     "genero": "m",
+     "lema": "aguacate"
+    },
+    {
+     "emoji": "☕",
+     "es": "el café",
+     "indefinido": "un café",
+     "plural": "los cafés",
+     "glosa_pont": "coffee",
+     "glosa_plural": "coffees",
+     "genere": "m",
+     "genero": "m",
+     "lema": "café"
+    },
+    {
+     "emoji": "🍽️",
+     "es": "la cena",
+     "indefinido": "una cena",
+     "plural": "las cenas",
+     "glosa_pont": "dinner",
+     "glosa_plural": "dinners",
+     "genere": "f",
+     "genero": "f",
+     "lema": "cena"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "comprar",
+     "emoji": "🛒",
+     "glosa_pont": "buy",
+     "objetos": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "formas": {
+      "yo": "compro",
+      "tu": "compras",
+      "el": "compra",
+      "nosotros": "compramos",
+      "vosotros": "compráis",
+      "ellos": "compran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "👨‍🍳",
+     "glosa_pont": "prepare",
+     "objetos": [
+      5,
+      0
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "probar",
+     "emoji": "😋",
+     "glosa_pont": "try",
+     "objetos": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "formas": {
+      "yo": "probo",
+      "tu": "probas",
+      "el": "proba",
+      "nosotros": "probamos",
+      "vosotros": "probáis",
+      "ellos": "proban"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "tomar",
+     "emoji": "☕",
+     "glosa_pont": "have",
+     "objetos": [
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "tomo",
+      "tu": "tomas",
+      "el": "toma",
+      "nosotros": "tomamos",
+      "vosotros": "tomáis",
+      "ellos": "toman"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🛒",
+     "es": "en el mercado",
+     "glosa_pont": "at the market"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🍽️",
+     "es": "en el restaurante",
+     "glosa_pont": "at the restaurant"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "😋",
+     "es": "la comida es fresca",
+     "glosa_pont": "the food is fresh"
+    },
+    {
+     "emoji": "👨‍👩‍👧",
+     "es": "es domingo",
+     "glosa_pont": "it is Sunday"
+    },
+    {
+     "emoji": "🛒",
+     "es": "el mercado está cerca",
+     "glosa_pont": "the market is near"
+    }
+   ]
+  },
+  "musica": {
+   "nombre": "Música",
+   "glosa_pont": "Music",
+   "objetos": [
+    {
+     "emoji": "🎵",
+     "es": "la música",
+     "indefinido": "música",
+     "plural": "las canciones",
+     "glosa_pont": "music",
+     "glosa_plural": "songs",
+     "genere": "f",
+     "genero": "f",
+     "lema": "música"
+    },
+    {
+     "emoji": "🎸",
+     "es": "la guitarra",
+     "indefinido": "una guitarra",
+     "plural": "las guitarras",
+     "glosa_pont": "the guitar",
+     "glosa_plural": "guitars",
+     "genere": "f",
+     "genero": "f",
+     "lema": "guitarra"
+    },
+    {
+     "emoji": "🎧",
+     "es": "la canción",
+     "indefinido": "una canción",
+     "plural": "las canciones",
+     "glosa_pont": "the song",
+     "glosa_plural": "songs",
+     "genere": "f",
+     "genero": "f",
+     "lema": "canción"
+    },
+    {
+     "emoji": "🎤",
+     "es": "el concierto",
+     "indefinido": "un concierto",
+     "plural": "los conciertos",
+     "glosa_pont": "the concert",
+     "glosa_plural": "concerts",
+     "genere": "m",
+     "genero": "m",
+     "lema": "concierto"
+    },
+    {
+     "emoji": "🎹",
+     "es": "el piano",
+     "indefinido": "un piano",
+     "plural": "los pianos",
+     "glosa_pont": "the piano",
+     "glosa_plural": "pianos",
+     "genere": "m",
+     "genero": "m",
+     "lema": "piano"
+    },
+    {
+     "emoji": "📻",
+     "es": "la radio",
+     "indefinido": "una radio",
+     "plural": "las radios",
+     "glosa_pont": "the radio",
+     "glosa_plural": "radios",
+     "genere": "f",
+     "genero": "f",
+     "lema": "radio"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "escuchar",
+     "emoji": "👂",
+     "glosa_pont": "listen to",
+     "objetos": [
+      0,
+      2,
+      5
+     ],
+     "formas": {
+      "yo": "escucho",
+      "tu": "escuchas",
+      "el": "escucha",
+      "nosotros": "escuchamos",
+      "vosotros": "escucháis",
+      "ellos": "escuchan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "tocar",
+     "emoji": "🎸",
+     "glosa_pont": "play",
+     "objetos": [
+      1,
+      4
+     ],
+     "formas": {
+      "yo": "toco",
+      "tu": "tocas",
+      "el": "toca",
+      "nosotros": "tocamos",
+      "vosotros": "tocáis",
+      "ellos": "tocan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "🎼",
+     "glosa_pont": "prepare",
+     "objetos": [
+      3,
+      2
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "compartir",
+     "emoji": "🤝",
+     "glosa_pont": "share",
+     "objetos": [
+      0,
+      2
+     ],
+     "formas": {
+      "yo": "comparto",
+      "tu": "compartes",
+      "el": "comparte",
+      "nosotros": "compartimos",
+      "vosotros": "compartís",
+      "ellos": "comparten"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🎭",
+     "es": "en el teatro",
+     "glosa_pont": "at the theatre"
+    },
+    {
+     "emoji": "🌳",
+     "es": "en la plaza",
+     "glosa_pont": "in the square"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🎵",
+     "es": "la música ayuda a aprender",
+     "glosa_pont": "music helps us learn"
+    },
+    {
+     "emoji": "😌",
+     "es": "la tarde es tranquila",
+     "glosa_pont": "the afternoon is quiet"
+    },
+    {
+     "emoji": "👥",
+     "es": "es un plan con amigos",
+     "glosa_pont": "it is a plan with friends"
+    }
+   ]
+  },
+  "cine": {
+   "nombre": "Cine",
+   "glosa_pont": "Cinema",
+   "objetos": [
+    {
+     "emoji": "🎬",
+     "es": "la película",
+     "indefinido": "una película",
+     "plural": "las películas",
+     "glosa_pont": "the film",
+     "glosa_plural": "films",
+     "genere": "f",
+     "genero": "f",
+     "lema": "película"
+    },
+    {
+     "emoji": "🍿",
+     "es": "las palomitas",
+     "indefinido": "palomitas",
+     "plural": "las palomitas",
+     "glosa_pont": "popcorn",
+     "glosa_plural": "popcorn",
+     "genere": "f",
+     "genero": "f",
+     "lema": "palomitas"
+    },
+    {
+     "emoji": "🎭",
+     "es": "el actor",
+     "indefinido": "un actor",
+     "plural": "los actores",
+     "glosa_pont": "the actor",
+     "glosa_plural": "actors",
+     "genere": "m",
+     "genero": "m",
+     "lema": "actor"
+    },
+    {
+     "emoji": "🎥",
+     "es": "la cámara",
+     "indefinido": "una cámara",
+     "plural": "las cámaras",
+     "glosa_pont": "the camera",
+     "glosa_plural": "cameras",
+     "genere": "f",
+     "genero": "f",
+     "lema": "cámara"
+    },
+    {
+     "emoji": "🎟️",
+     "es": "la entrada",
+     "indefinido": "una entrada",
+     "plural": "las entradas",
+     "glosa_pont": "the ticket",
+     "glosa_plural": "tickets",
+     "genere": "f",
+     "genero": "f",
+     "lema": "entrada"
+    },
+    {
+     "emoji": "📺",
+     "es": "la serie",
+     "indefinido": "una serie",
+     "plural": "las series",
+     "glosa_pont": "the series",
+     "glosa_plural": "series",
+     "genere": "f",
+     "genero": "f",
+     "lema": "serie"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "watch",
+     "objetos": [
+      0,
+      5
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "comprar",
+     "emoji": "🛒",
+     "glosa_pont": "buy",
+     "objetos": [
+      1,
+      4
+     ],
+     "formas": {
+      "yo": "compro",
+      "tu": "compras",
+      "el": "compra",
+      "nosotros": "compramos",
+      "vosotros": "compráis",
+      "ellos": "compran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "🎬",
+     "glosa_pont": "prepare",
+     "objetos": [
+      3,
+      0
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "compartir",
+     "emoji": "🤝",
+     "glosa_pont": "share",
+     "objetos": [
+      0,
+      5
+     ],
+     "formas": {
+      "yo": "comparto",
+      "tu": "compartes",
+      "el": "comparte",
+      "nosotros": "compartimos",
+      "vosotros": "compartís",
+      "ellos": "comparten"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🎬",
+     "es": "en el cine",
+     "glosa_pont": "at the cinema"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🛋️",
+     "es": "en el sofá",
+     "glosa_pont": "on the sofa"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🎬",
+     "es": "la película es interesante",
+     "glosa_pont": "the film is interesting"
+    },
+    {
+     "emoji": "🌙",
+     "es": "es viernes por la noche",
+     "glosa_pont": "it is Friday night"
+    },
+    {
+     "emoji": "👫",
+     "es": "es un plan en pareja",
+     "glosa_pont": "it is a plan as a couple"
+    }
+   ]
+  },
+  "mar": {
+   "nombre": "Mar",
+   "glosa_pont": "Sea",
+   "objetos": [
+    {
+     "emoji": "🌊",
+     "es": "el mar",
+     "indefinido": "el mar",
+     "plural": "las olas",
+     "glosa_pont": "the sea",
+     "glosa_plural": "waves",
+     "genere": "m",
+     "genero": "m",
+     "lema": "mar"
+    },
+    {
+     "emoji": "🏖️",
+     "es": "la playa",
+     "indefinido": "una playa",
+     "plural": "las playas",
+     "glosa_pont": "the beach",
+     "glosa_plural": "beaches",
+     "genere": "f",
+     "genero": "f",
+     "lema": "playa"
+    },
+    {
+     "emoji": "🏄",
+     "es": "la tabla de surf",
+     "indefinido": "una tabla de surf",
+     "plural": "las tablas de surf",
+     "glosa_pont": "the surfboard",
+     "glosa_plural": "surfboards",
+     "genere": "f",
+     "genero": "f",
+     "lema": "surf"
+    },
+    {
+     "emoji": "⛵",
+     "es": "el barco",
+     "indefinido": "un barco",
+     "plural": "los barcos",
+     "glosa_pont": "the boat",
+     "glosa_plural": "boats",
+     "genere": "m",
+     "genero": "m",
+     "lema": "barco"
+    },
+    {
+     "emoji": "🐟",
+     "es": "el pescado",
+     "indefinido": "pescado",
+     "plural": "los pescados",
+     "glosa_pont": "fish",
+     "glosa_plural": "fish",
+     "genere": "m",
+     "genero": "m",
+     "lema": "pescado"
+    },
+    {
+     "emoji": "🌅",
+     "es": "el amanecer",
+     "indefinido": "un amanecer",
+     "plural": "los amaneceres",
+     "glosa_pont": "the sunrise",
+     "glosa_plural": "sunrises",
+     "genere": "m",
+     "genero": "m",
+     "lema": "amanecer"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "look at",
+     "objetos": [
+      0,
+      5
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "disfrutar",
+     "emoji": "😊",
+     "glosa_pont": "enjoy",
+     "objetos": [
+      1,
+      0
+     ],
+     "formas": {
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preparar",
+     "emoji": "🎒",
+     "glosa_pont": "prepare",
+     "objetos": [
+      2,
+      3
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "comprar",
+     "emoji": "🛒",
+     "glosa_pont": "buy",
+     "objetos": [
+      4,
+      2
+     ],
+     "formas": {
+      "yo": "compro",
+      "tu": "compras",
+      "el": "compra",
+      "nosotros": "compramos",
+      "vosotros": "compráis",
+      "ellos": "compran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏖️",
+     "es": "en la playa",
+     "glosa_pont": "at the beach"
+    },
+    {
+     "emoji": "🌊",
+     "es": "cerca del mar",
+     "glosa_pont": "near the sea"
+    },
+    {
+     "emoji": "⛵",
+     "es": "en el puerto",
+     "glosa_pont": "at the harbour"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "☀️",
+     "es": "hace sol",
+     "glosa_pont": "it is sunny"
+    },
+    {
+     "emoji": "🌊",
+     "es": "el mar está tranquilo",
+     "glosa_pont": "the sea is calm"
+    },
+    {
+     "emoji": "🌅",
+     "es": "es temprano",
+     "glosa_pont": "it is early"
+    }
+   ]
+  },
+  "montana": {
+   "nombre": "Montaña",
+   "glosa_pont": "Mountain",
+   "objetos": [
+    {
+     "emoji": "⛰️",
+     "es": "la montaña",
+     "indefinido": "una montaña",
+     "plural": "las montañas",
+     "glosa_pont": "the mountain",
+     "glosa_plural": "mountains",
+     "genere": "f",
+     "genero": "f",
+     "lema": "montaña"
+    },
+    {
+     "emoji": "🥾",
+     "es": "la ruta",
+     "indefinido": "una ruta",
+     "plural": "las rutas",
+     "glosa_pont": "the route",
+     "glosa_plural": "routes",
+     "genere": "f",
+     "genero": "f",
+     "lema": "ruta"
+    },
+    {
+     "emoji": "🌲",
+     "es": "el bosque",
+     "indefinido": "un bosque",
+     "plural": "los bosques",
+     "glosa_pont": "the forest",
+     "glosa_plural": "forests",
+     "genere": "m",
+     "genero": "m",
+     "lema": "bosque"
+    },
+    {
+     "emoji": "🏞️",
+     "es": "el río",
+     "indefinido": "un río",
+     "plural": "los ríos",
+     "glosa_pont": "the river",
+     "glosa_plural": "rivers",
+     "genere": "m",
+     "genero": "m",
+     "lema": "río"
+    },
+    {
+     "emoji": "🎒",
+     "es": "la mochila",
+     "indefinido": "una mochila",
+     "plural": "las mochilas",
+     "glosa_pont": "the backpack",
+     "glosa_plural": "backpacks",
+     "genere": "f",
+     "genero": "f",
+     "lema": "mochila"
+    },
+    {
+     "emoji": "🏕️",
+     "es": "la tienda de campaña",
+     "indefinido": "una tienda de campaña",
+     "plural": "las tiendas de campaña",
+     "glosa_pont": "the tent",
+     "glosa_plural": "tents",
+     "genere": "f",
+     "genero": "f",
+     "lema": "campaña"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "preparar",
+     "emoji": "🎒",
+     "glosa_pont": "prepare",
+     "objetos": [
+      1,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "preparo",
+      "tu": "preparas",
+      "el": "prepara",
+      "nosotros": "preparamos",
+      "vosotros": "preparáis",
+      "ellos": "preparan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "look at",
+     "objetos": [
+      0,
+      3
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      2,
+      3
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "disfrutar",
+     "emoji": "😊",
+     "glosa_pont": "enjoy",
+     "objetos": [
+      0,
+      1,
+      2
+     ],
+     "formas": {
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "⛰️",
+     "es": "en la montaña",
+     "glosa_pont": "in the mountains"
+    },
+    {
+     "emoji": "🌲",
+     "es": "en el bosque",
+     "glosa_pont": "in the forest"
+    },
+    {
+     "emoji": "🏞️",
+     "es": "cerca del río",
+     "glosa_pont": "near the river"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🌤️",
+     "es": "hace buen tiempo",
+     "glosa_pont": "the weather is good"
+    },
+    {
+     "emoji": "🌲",
+     "es": "el aire es limpio",
+     "glosa_pont": "the air is clean"
+    },
+    {
+     "emoji": "🥾",
+     "es": "la ruta es fácil",
+     "glosa_pont": "the route is easy"
+    }
+   ]
+  },
+  "animales": {
+   "nombre": "Animales",
+   "glosa_pont": "Animals",
+   "objetos": [
+    {
+     "emoji": "🐶",
+     "es": "el perro",
+     "indefinido": "un perro",
+     "plural": "los perros",
+     "glosa_pont": "the dog",
+     "glosa_plural": "dogs",
+     "genere": "m",
+     "genero": "m",
+     "lema": "perro"
+    },
+    {
+     "emoji": "🐱",
+     "es": "el gato",
+     "indefinido": "un gato",
+     "plural": "los gatos",
+     "glosa_pont": "the cat",
+     "glosa_plural": "cats",
+     "genere": "m",
+     "genero": "m",
+     "lema": "gato"
+    },
+    {
+     "emoji": "🐦",
+     "es": "el pájaro",
+     "indefinido": "un pájaro",
+     "plural": "los pájaros",
+     "glosa_pont": "the bird",
+     "glosa_plural": "birds",
+     "genere": "m",
+     "genero": "m",
+     "lema": "pájaro"
+    },
+    {
+     "emoji": "🐴",
+     "es": "el caballo",
+     "indefinido": "un caballo",
+     "plural": "los caballos",
+     "glosa_pont": "the horse",
+     "glosa_plural": "horses",
+     "genere": "m",
+     "genero": "m",
+     "lema": "caballo"
+    },
+    {
+     "emoji": "🐠",
+     "es": "el pez",
+     "indefinido": "un pez",
+     "plural": "los peces",
+     "glosa_pont": "the fish",
+     "glosa_plural": "fish",
+     "genere": "m",
+     "genero": "m",
+     "lema": "pez"
+    },
+    {
+     "emoji": "🦋",
+     "es": "la mariposa",
+     "indefinido": "una mariposa",
+     "plural": "las mariposas",
+     "glosa_pont": "the butterfly",
+     "glosa_plural": "butterflies",
+     "genere": "f",
+     "genero": "f",
+     "lema": "mariposa"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      0,
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "look at",
+     "objetos": [
+      2,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "buscar",
+     "emoji": "🔎",
+     "glosa_pont": "look for",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "busco",
+      "tu": "buscas",
+      "el": "busca",
+      "nosotros": "buscamos",
+      "vosotros": "buscáis",
+      "ellos": "buscan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "proteger",
+     "emoji": "🛡️",
+     "glosa_pont": "protect",
+     "objetos": [
+      2,
+      5,
+      3
+     ],
+     "formas": {
+      "yo": "protejo",
+      "tu": "proteges",
+      "el": "protege",
+      "nosotros": "protegemos",
+      "vosotros": "protegéis",
+      "ellos": "protegen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🌳",
+     "es": "en el parque",
+     "glosa_pont": "in the park"
+    },
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "🌿",
+     "es": "en el campo",
+     "glosa_pont": "in the countryside"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🐶",
+     "es": "el perro necesita paseo",
+     "glosa_pont": "the dog needs a walk"
+    },
+    {
+     "emoji": "🌳",
+     "es": "el parque está cerca",
+     "glosa_pont": "the park is near"
+    },
+    {
+     "emoji": "🦋",
+     "es": "es primavera",
+     "glosa_pont": "it is spring"
+    }
+   ]
+  },
+  "direcciones_horas": {
+   "nombre": "Direcciones y horas",
+   "glosa_pont": "Directions and time",
+   "objetos": [
+    {
+     "emoji": "⬅️",
+     "es": "la izquierda",
+     "indefinido": "la izquierda",
+     "plural": "las indicaciones",
+     "glosa_pont": "the left",
+     "glosa_plural": "directions",
+     "genere": "f",
+     "genero": "f",
+     "lema": "izquierda"
+    },
+    {
+     "emoji": "➡️",
+     "es": "la derecha",
+     "indefinido": "la derecha",
+     "plural": "las indicaciones",
+     "glosa_pont": "the right",
+     "glosa_plural": "directions",
+     "genere": "f",
+     "genero": "f",
+     "lema": "derecha"
+    },
+    {
+     "emoji": "🕐",
+     "es": "la hora",
+     "indefinido": "una hora",
+     "plural": "las horas",
+     "glosa_pont": "the time",
+     "glosa_plural": "times",
+     "genere": "f",
+     "genero": "f",
+     "lema": "hora"
+    },
+    {
+     "emoji": "🚉",
+     "es": "la estación",
+     "indefinido": "una estación",
+     "plural": "las estaciones",
+     "glosa_pont": "the station",
+     "glosa_plural": "stations",
+     "genere": "f",
+     "genero": "f",
+     "lema": "estación"
+    },
+    {
+     "emoji": "🏥",
+     "es": "el hospital",
+     "indefinido": "un hospital",
+     "plural": "los hospitales",
+     "glosa_pont": "the hospital",
+     "glosa_plural": "hospitals",
+     "genere": "m",
+     "genero": "m",
+     "lema": "hospital"
+    },
+    {
+     "emoji": "💶",
+     "es": "el precio",
+     "indefinido": "un precio",
+     "plural": "los precios",
+     "glosa_pont": "the price",
+     "glosa_plural": "prices",
+     "genere": "m",
+     "genero": "m",
+     "lema": "precio"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "buscar",
+     "emoji": "🔎",
+     "glosa_pont": "look for",
+     "objetos": [
+      3,
+      4
+     ],
+     "formas": {
+      "yo": "busco",
+      "tu": "buscas",
+      "el": "busca",
+      "nosotros": "buscamos",
+      "vosotros": "buscáis",
+      "ellos": "buscan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "mirar",
+     "emoji": "👀",
+     "glosa_pont": "look at",
+     "objetos": [
+      5,
+      2
+     ],
+     "formas": {
+      "yo": "miro",
+      "tu": "miras",
+      "el": "mira",
+      "nosotros": "miramos",
+      "vosotros": "miráis",
+      "ellos": "miran"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "preguntar",
+     "emoji": "❓",
+     "glosa_pont": "ask about",
+     "objetos": [
+      2,
+      5
+     ],
+     "formas": {
+      "yo": "pregunto",
+      "tu": "preguntas",
+      "el": "pregunta",
+      "nosotros": "preguntamos",
+      "vosotros": "preguntáis",
+      "ellos": "preguntan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "seguir",
+     "emoji": "🧭",
+     "glosa_pont": "follow",
+     "objetos": [
+      0,
+      1
+     ],
+     "formas": {
+      "yo": "sigo",
+      "tu": "sigues",
+      "el": "sigue",
+      "nosotros": "seguimos",
+      "vosotros": "seguís",
+      "ellos": "siguen"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏙️",
+     "es": "en la calle",
+     "glosa_pont": "in the street"
+    },
+    {
+     "emoji": "🚉",
+     "es": "en la estación",
+     "glosa_pont": "at the station"
+    },
+    {
+     "emoji": "🏘️",
+     "es": "en el barrio",
+     "glosa_pont": "in the neighbourhood"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "🧭",
+     "es": "la ciudad es nueva para mí",
+     "glosa_pont": "the city is new to me"
+    },
+    {
+     "emoji": "⏰",
+     "es": "es temprano",
+     "glosa_pont": "it is early"
+    },
+    {
+     "emoji": "🗺️",
+     "es": "el mapa ayuda",
+     "glosa_pont": "the map helps"
+    }
+   ]
+  },
+  "emociones_relaciones": {
+   "nombre": "Emociones y relaciones",
+   "glosa_pont": "Emotions and relationships",
+   "objetos": [
+    {
+     "emoji": "🤝",
+     "es": "la confianza",
+     "indefinido": "confianza",
+     "plural": "los acuerdos",
+     "glosa_pont": "trust",
+     "glosa_plural": "agreements",
+     "genere": "f",
+     "genero": "f",
+     "lema": "confianza"
+    },
+    {
+     "emoji": "👂",
+     "es": "la escucha",
+     "indefinido": "escucha",
+     "plural": "las conversaciones",
+     "glosa_pont": "listening",
+     "glosa_plural": "conversations",
+     "genere": "f",
+     "genero": "f",
+     "lema": "escucha"
+    },
+    {
+     "emoji": "🧱",
+     "es": "los límites",
+     "indefinido": "límites",
+     "plural": "los límites",
+     "glosa_pont": "boundaries",
+     "glosa_plural": "boundaries",
+     "genere": "m",
+     "genero": "m",
+     "lema": "límites"
+    },
+    {
+     "emoji": "💛",
+     "es": "la paciencia",
+     "indefinido": "paciencia",
+     "plural": "los momentos de paciencia",
+     "glosa_pont": "patience",
+     "glosa_plural": "patient moments",
+     "genere": "f",
+     "genero": "f",
+     "lema": "paciencia"
+    },
+    {
+     "emoji": "👨‍👩‍👧",
+     "es": "la familia",
+     "indefinido": "una familia",
+     "plural": "las familias",
+     "glosa_pont": "the family",
+     "glosa_plural": "families",
+     "genere": "f",
+     "genero": "f",
+     "lema": "familia"
+    },
+    {
+     "emoji": "👯",
+     "es": "las amistades",
+     "indefinido": "amistades",
+     "plural": "las amistades",
+     "glosa_pont": "friendships",
+     "glosa_plural": "friendships",
+     "genere": "f",
+     "genero": "f",
+     "lema": "amistades"
+    }
+   ],
+   "acciones": [
+    {
+     "infinitivo": "cuidar",
+     "emoji": "🌿",
+     "glosa_pont": "look after",
+     "objetos": [
+      0,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "cuido",
+      "tu": "cuidas",
+      "el": "cuida",
+      "nosotros": "cuidamos",
+      "vosotros": "cuidáis",
+      "ellos": "cuidan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "respetar",
+     "emoji": "🤝",
+     "glosa_pont": "respect",
+     "objetos": [
+      2,
+      4,
+      5
+     ],
+     "formas": {
+      "yo": "respeto",
+      "tu": "respetas",
+      "el": "respeta",
+      "nosotros": "respetamos",
+      "vosotros": "respetáis",
+      "ellos": "respetan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "practicar",
+     "emoji": "💪",
+     "glosa_pont": "practise",
+     "objetos": [
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "practico",
+      "tu": "practicas",
+      "el": "practica",
+      "nosotros": "practicamos",
+      "vosotros": "practicáis",
+      "ellos": "practican"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    },
+    {
+     "infinitivo": "buscar",
+     "emoji": "🔎",
+     "glosa_pont": "look for",
+     "objetos": [
+      0,
+      1,
+      3
+     ],
+     "formas": {
+      "yo": "busco",
+      "tu": "buscas",
+      "el": "busca",
+      "nosotros": "buscamos",
+      "vosotros": "buscáis",
+      "ellos": "buscan"
+     },
+     "contrast_pont": "subject often dropped in Spanish"
+    }
+   ],
+   "lugares": [
+    {
+     "emoji": "🏠",
+     "es": "en casa",
+     "glosa_pont": "at home"
+    },
+    {
+     "emoji": "☕",
+     "es": "en una cafetería",
+     "glosa_pont": "in a café"
+    },
+    {
+     "emoji": "🌳",
+     "es": "en la plaza",
+     "glosa_pont": "in the square"
+    }
+   ],
+   "motivos": [
+    {
+     "emoji": "💛",
+     "es": "la relación importa",
+     "glosa_pont": "the relationship matters"
+    },
+    {
+     "emoji": "👂",
+     "es": "escuchar ayuda",
+     "glosa_pont": "listening helps"
+    },
+    {
+     "emoji": "😌",
+     "es": "hay calma hoy",
+     "glosa_pont": "there is calm today"
+    }
+   ]
+  }
+ },
+ "supervivencia": {
+  "direccion": [
+   {
+    "texto": "Gira a la izquierda en la plaza.",
+    "glosa_pont": "Turn left at the square.",
+    "emojis": "⬅️🌳"
+   },
+   {
+    "texto": "Gira a la derecha en la estación.",
+    "glosa_pont": "Turn right at the station.",
+    "emojis": "➡️🚉"
+   },
+   {
+    "texto": "Sigue recto hasta el hospital.",
+    "glosa_pont": "Go straight on to the hospital.",
+    "emojis": "⬆️🏥"
+   },
+   {
+    "texto": "La farmacia está a la izquierda.",
+    "glosa_pont": "The pharmacy is on the left.",
+    "emojis": "💊⬅️"
+   },
+   {
+    "texto": "El mercado está a la derecha.",
+    "glosa_pont": "The market is on the right.",
+    "emojis": "🛒➡️"
+   },
+   {
+    "texto": "Cruza la calle con cuidado.",
+    "glosa_pont": "Cross the street carefully.",
+    "emojis": "🚶⚠️"
+   }
+  ],
+  "hora": [
+   {
+    "texto": "Son las nueve de la mañana.",
+    "glosa_pont": "It's nine in the morning.",
+    "emojis": "🕘🌅"
+   },
+   {
+    "texto": "Es la una de la tarde.",
+    "glosa_pont": "It's one in the afternoon.",
+    "emojis": "🕐☀️"
+   },
+   {
+    "texto": "Son las siete y media.",
+    "glosa_pont": "It's half past seven.",
+    "emojis": "🕢⏰"
+   },
+   {
+    "texto": "La clase empieza a las diez.",
+    "glosa_pont": "The class starts at ten.",
+    "emojis": "🎓🕙"
+   },
+   {
+    "texto": "El tren sale a las ocho.",
+    "glosa_pont": "The train leaves at eight.",
+    "emojis": "🚆🕗"
+   },
+   {
+    "texto": "Comemos a las dos.",
+    "glosa_pont": "We eat at two.",
+    "emojis": "🍽️🕑"
+   }
+  ],
+  "extra": [
+   {
+    "texto": "¿Cuánto cuesta este libro?",
+    "glosa_pont": "How much does this book cost?",
+    "emojis": "💶📚"
+   },
+   {
+    "texto": "¿Dónde está la estación?",
+    "glosa_pont": "Where is the station?",
+    "emojis": "❓🚉"
+   },
+   {
+    "texto": "Este piso es pequeño, pero tranquilo.",
+    "glosa_pont": "This flat is small, but quiet.",
+    "emojis": "🏠😌"
+   },
+   {
+    "texto": "Aquella plaza está cerca del río.",
+    "glosa_pont": "That square is near the river.",
+    "emojis": "🌳🏞️"
+   },
+   {
+    "texto": "Tengo dos billetes para mañana.",
+    "glosa_pont": "I have two tickets for tomorrow.",
+    "emojis": "🎫🎫📅"
+   },
+   {
+    "texto": "¿Cuánto es en total?",
+    "glosa_pont": "How much is it in total?",
+    "emojis": "💶🧾"
+   },
+   {
+    "texto": "Hoy es lunes y mañana es martes.",
+    "glosa_pont": "Today is Monday and tomorrow is Tuesday.",
+    "emojis": "📅🌅"
+   },
+   {
+    "texto": "El banco abre a las nueve.",
+    "glosa_pont": "The bank opens at nine.",
+    "emojis": "🏦🕘"
+   }
+  ]
+ },
+ "vosotros_frases_hechas": [
+  {
+   "texto": "¿Venís mañana a casa?",
+   "glosa_pont": "Are you all coming home tomorrow? (vosotros, Spain)",
+   "emojis": "👥🏠📅",
+   "nota": "reconocimiento A1; producción guiada A2 (reversible)"
+  },
+  {
+   "texto": "Tenéis tiempo para un café.",
+   "glosa_pont": "You all have time for a coffee. (vosotros)",
+   "emojis": "👥☕",
+   "nota": "reconocimiento A1; producción guiada A2 (reversible)"
+  },
+  {
+   "texto": "¿Queréis agua o zumo?",
+   "glosa_pont": "Do you all want water or juice? (vosotros)",
+   "emojis": "👥💧🧃",
+   "nota": "reconocimiento A1; producción guiada A2 (reversible)"
+  },
+  {
+   "texto": "Estáis cerca de la plaza.",
+   "glosa_pont": "You all are near the square. (vosotros)",
+   "emojis": "👥🌳",
+   "nota": "reconocimiento A1; producción guiada A2 (reversible)"
+  },
+  {
+   "texto": "Habláis español muy bien.",
+   "glosa_pont": "You all speak Spanish very well. (vosotros)",
+   "emojis": "👥🇪🇸",
+   "nota": "reconocimiento A1; producción guiada A2 (reversible)"
+  }
+ ],
+ "esquema": "parlem-dades-v2"
+}

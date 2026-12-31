@@ -1,0 +1,223 @@
+{
+ "a1": [
+  {
+   "titulo_en": "Five pure vowels",
+   "explicacion_en": "Spanish a e i o u stay short and clean. Do not turn no into English 'nou'.",
+   "ejemplo_es": "No, gracias.",
+   "glosa_pont": "No, thank you."
+  },
+  {
+   "titulo_en": "Ser, estar, hay",
+   "explicacion_en": "English be splits three ways: ser identity, estar place/state, hay existence.",
+   "ejemplo_es": "Soy nuevo, estoy en casa y hay un parque.",
+   "glosa_pont": "I'm new, I'm at home and there is a park."
+  },
+  {
+   "titulo_en": "Gender travels with the noun",
+   "explicacion_en": "Learn la casa and el problema as one chunk, article included.",
+   "ejemplo_es": "La casa nueva es tranquila.",
+   "glosa_pont": "The new house is quiet."
+  },
+  {
+   "titulo_en": "Adjective after noun",
+   "explicacion_en": "Normal order is noun + adjective, unlike English.",
+   "ejemplo_es": "Un equipo pequeño trabaja hoy.",
+   "glosa_pont": "A small team is working today."
+  },
+  {
+   "titulo_en": "Drop the subject",
+   "explicacion_en": "The verb ending already says who. Hablo is complete.",
+   "ejemplo_es": "Hablo español cada día.",
+   "glosa_pont": "I speak Spanish every day."
+  },
+  {
+   "titulo_en": "Me gusta flips",
+   "explicacion_en": "Literally 'coffee pleases me': me gusta el café; plural me gustan los libros.",
+   "ejemplo_es": "Me gustan los libros.",
+   "glosa_pont": "I like books."
+  },
+  {
+   "titulo_en": "Vosotros in Spain",
+   "explicacion_en": "Vosotros is informal you-all in Spain; much of Latin America uses ustedes.",
+   "ejemplo_es": "¿Venís mañana?",
+   "glosa_pont": "Are you all coming tomorrow?"
+  },
+  {
+   "titulo_en": "Silent h",
+   "explicacion_en": "H is written but not pronounced: hola, hotel, hoy.",
+   "ejemplo_es": "Hola, hoy estoy en el hotel.",
+   "glosa_pont": "Hello, today I'm at the hotel."
+  },
+  {
+   "titulo_en": "B and V sound alike",
+   "explicacion_en": "Spelling must be learned with the word: viaje, trabajo, nuevo.",
+   "ejemplo_es": "El viaje es nuevo para mí.",
+   "glosa_pont": "The trip is new for me."
+  },
+  {
+   "titulo_en": "Strong J",
+   "explicacion_en": "J and g before e/i are strong and throaty: joven, gente.",
+   "ejemplo_es": "La gente joven habla despacio.",
+   "glosa_pont": "Young people speak slowly."
+  },
+  {
+   "titulo_en": "Ñ is its own letter",
+   "explicacion_en": "Año means year; do not replace ñ with n.",
+   "ejemplo_es": "Este año estudio español.",
+   "glosa_pont": "This year I'm learning Spanish."
+  },
+  {
+   "titulo_en": "Pero and perro",
+   "explicacion_en": "Single r taps, double rr rolls: pero = but, perro = dog.",
+   "ejemplo_es": "Quiero un perro, pero vivo en un piso.",
+   "glosa_pont": "I want a dog, but I live in a flat."
+  },
+  {
+   "titulo_en": "Cena with distinction",
+   "explicacion_en": "In most of Spain cena and zapato use a th-like sound; in Latin America they sound like s.",
+   "ejemplo_es": "La cena está en la mesa.",
+   "glosa_pont": "Dinner is on the table."
+  },
+  {
+   "titulo_en": "Days are lowercase",
+   "explicacion_en": "lunes, enero, español: no capitals for days, months or languages.",
+   "ejemplo_es": "El lunes estudio español.",
+   "glosa_pont": "On Monday I study Spanish."
+  },
+  {
+   "titulo_en": "Opening ¿ ¡",
+   "explicacion_en": "Questions and exclamations open with ¿ and ¡.",
+   "ejemplo_es": "¿Dónde está la estación?",
+   "glosa_pont": "Where is the station?"
+  },
+  {
+   "titulo_en": "Al and del only",
+   "explicacion_en": "a + el = al; de + el = del. Other combinations stay separate.",
+   "ejemplo_es": "Voy al mercado y vengo del trabajo.",
+   "glosa_pont": "I go to the market and come from work."
+  },
+  {
+   "titulo_en": "Por versus para, first taste",
+   "explicacion_en": "Para points to purpose/destination; por often gives cause or exchange.",
+   "ejemplo_es": "Estudio para trabajar. Gracias por venir.",
+   "glosa_pont": "I study in order to work. Thanks for coming."
+  },
+  {
+   "titulo_en": "Ir a + infinitive",
+   "explicacion_en": "Near plans: voy a viajar, vamos a cenar.",
+   "ejemplo_es": "Mañana vamos a cenar fuera.",
+   "glosa_pont": "Tomorrow we're going to eat out."
+  },
+  {
+   "titulo_en": "Tener que",
+   "explicacion_en": "Personal obligation: tengo que estudiar. Hay que is general.",
+   "ejemplo_es": "Tengo que practicar hoy.",
+   "glosa_pont": "I have to practise today."
+  },
+  {
+   "titulo_en": "Saber versus conocer",
+   "explicacion_en": "Saber facts/skills; conocer people and places.",
+   "ejemplo_es": "Sé cocinar y conozco Girona.",
+   "glosa_pont": "I can cook and I know Girona."
+  },
+  {
+   "titulo_en": "False friend: actual",
+   "explicacion_en": "Actual means current, not English actual.",
+   "ejemplo_es": "El tema actual es la vivienda.",
+   "glosa_pont": "The current topic is housing."
+  },
+  {
+   "titulo_en": "False friend: constipado",
+   "explicacion_en": "Constipado means having a cold, not constipated.",
+   "ejemplo_es": "Estoy constipado hoy.",
+   "glosa_pont": "I have a cold today."
+  },
+  {
+   "titulo_en": "Cuánto cuesta",
+   "explicacion_en": "Ask price with cuánto cuesta / cuánto es.",
+   "ejemplo_es": "¿Cuánto cuesta este libro?",
+   "glosa_pont": "How much does this book cost?"
+  },
+  {
+   "titulo_en": "Left and right chunks",
+   "explicacion_en": "A la izquierda, a la derecha, sigue recto: learn as survival chunks.",
+   "ejemplo_es": "Gira a la izquierda y sigue recto.",
+   "glosa_pont": "Turn left and go straight on."
+  },
+  {
+   "titulo_en": "Time with ser",
+   "explicacion_en": "Es la una; son las dos. Time uses ser, not estar.",
+   "ejemplo_es": "Son las nueve de la mañana.",
+   "glosa_pont": "It's nine in the morning."
+  },
+  {
+   "titulo_en": "Hace calor",
+   "explicacion_en": "Weather uses hacer: hace calor, hace frío, hace sol.",
+   "ejemplo_es": "Hoy hace sol en la costa.",
+   "glosa_pont": "Today it's sunny on the coast."
+  },
+  {
+   "titulo_en": "Me duele",
+   "explicacion_en": "Body pain flips like gustar: me duele la cabeza.",
+   "ejemplo_es": "Me duele la cabeza hoy.",
+   "glosa_pont": "My head hurts today."
+  },
+  {
+   "titulo_en": "Personal a",
+   "explicacion_en": "People as direct objects take a: veo a Ana.",
+   "ejemplo_es": "Veo a Ana mañana.",
+   "glosa_pont": "I see Ana tomorrow."
+  },
+  {
+   "titulo_en": "En tren, a casa",
+   "explicacion_en": "Transport with en; direction with a: en tren, a casa.",
+   "ejemplo_es": "Voy en tren a casa.",
+   "glosa_pont": "I go home by train."
+  },
+  {
+   "titulo_en": "También and tampoco",
+   "explicacion_en": "También = also/too in positives; tampoco in negatives.",
+   "ejemplo_es": "Yo también quiero café.",
+   "glosa_pont": "I want coffee too."
+  },
+  {
+   "titulo_en": "Accent marks guide stress",
+   "explicacion_en": "A written accent shows the strong syllable: teléfono, camión, médico.",
+   "ejemplo_es": "El teléfono está en la mesa.",
+   "glosa_pont": "The phone is on the table."
+  },
+  {
+   "titulo_en": "Solo without accent",
+   "explicacion_en": "In this app solo and demonstratives never take an accent: solo, este, ese.",
+   "ejemplo_es": "Solo quiero un café.",
+   "glosa_pont": "I only want a coffee."
+  },
+  {
+   "titulo_en": "Question words carry accents",
+   "explicacion_en": "Qué, dónde, cuándo, cuánto, cómo, por qué.",
+   "ejemplo_es": "¿Cómo estás hoy?",
+   "glosa_pont": "How are you today?"
+  },
+  {
+   "titulo_en": "Porque answers por qué",
+   "explicacion_en": "Por qué asks why; porque answers because.",
+   "ejemplo_es": "Estudio porque quiero viajar.",
+   "glosa_pont": "I study because I want to travel."
+  },
+  {
+   "titulo_en": "Usted for polite distance",
+   "explicacion_en": "Use usted with officials and older strangers until invited to tú.",
+   "ejemplo_es": "Perdone, ¿dónde está el banco?",
+   "glosa_pont": "Excuse me, where is the bank?"
+  },
+  {
+   "titulo_en": "Study order",
+   "explicacion_en": "Reading → Vocabulary → Grammar → Prepositions → Production, then build sentences daily.",
+   "ejemplo_es": "Leo, practico y hablo cada día.",
+   "glosa_pont": "I read, practise and speak every day."
+  }
+ ],
+ "a2": [],
+ "b1": [],
+ "estado": "A1 fase 1; A2/B1 pendientes"
+}

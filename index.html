@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Let's Talk Spanish — Hablemos - Learn Spanish, step by step</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta name="apple-mobile-web-app-title" content="Let's Talk Spanish">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="Learn Spanish, step by step. Spain Spanish for English speakers.">
+<meta name="theme-color" content="#1c0e0e">
+<style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#221010,#120a0a);color:#fff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding-bottom:92px}
+header{position:sticky;top:0;z-index:20;background:#1c0e0e;border-bottom:2px solid #b91c1c;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+header h1{font-size:21px;margin:0}.subtitle{color:#fbbf24;font-size:12px;font-weight:700}.stats{display:flex;gap:10px;align-items:center;font-weight:800}
+#progress-wrap{width:76px}#progress-track{height:7px;background:#333;border-radius:99px;overflow:hidden}#progress-bar{height:100%;background:#22c55e;width:0}#progress-label{font-size:11px;color:#ccc}
+main{max-width:1100px;margin:0 auto;padding:16px}.tab-content{display:none}.tab-content.active{display:block}
+.card{background:#1e1414;border:1px solid #3a2525;border-radius:18px;padding:18px;margin:0 0 16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.btn{border:1px solid #444;border-radius:12px;padding:10px 16px;min-height:44px;font-weight:800;cursor:pointer;background:#262626;color:#fff}.btn-primary{background:#22c55e;color:#04150a;border-color:#22c55e}.btn-sec{background:#262626}.btn-danger{background:#7f1d1d}.btn.big{width:100%;margin:8px 0;font-size:17px}.btn:focus-visible,.tile:focus-visible,.level-card:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.muted{color:#c9c9c9}.eyebrow{color:#fbbf24;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+.levels-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:22px}.level-card{min-height:104px;border:2px solid #3a2525;background:#211616;color:#fff;border-radius:14px;padding:10px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:4px}.level-card b{font-size:22px}.level-card.done{border-color:#22c55e;background:#12351f}
+.bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#1c0e0e;border-top:2px solid #b91c1c;display:flex;justify-content:space-around;padding:6px 2px}.nav-item{background:none;border:none;color:#aaa;min-width:48px;min-height:52px;border-radius:12px;font-size:11px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.nav-item span:first-child{font-size:22px}.nav-item.active{color:#22c55e;background:rgba(34,197,94,.14)}
+.sentence{font-size:clamp(24px,5vw,38px);font-weight:900;line-height:1.25}.gloss{color:#fde68a;font-size:18px}.emoji-solution{display:flex;gap:10px;flex-wrap:wrap;font-size:44px;margin:18px 0}.emoji-solution span{background:#2a1b1b;border:1px solid #4a3030;border-radius:16px;padding:10px 14px}.emoji-solution small{display:block;font-size:13px;color:#aaa;text-align:center}
+.phase-row{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.phase{border:1px solid #444;background:#262626;color:#fff;border-radius:99px;padding:9px 13px;min-height:44px;font-weight:800;cursor:pointer}.phase.active{background:#7c3aed;border-color:#a78bfa}
+.tile-grid,.emoji-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin-top:14px}.tile{font-size:34px;min-height:72px;border-radius:16px;border:1px solid #444;background:#262626;cursor:pointer}.chosen{min-height:54px;border:2px dashed #555;border-radius:14px;padding:12px;font-size:24px;margin:12px 0}
+.emoji-item{background:#241818;border:1px solid #3a2525;border-radius:14px;padding:12px;text-align:center;color:#fff}.emoji-large{font-size:34px}.vocab-grid,.stats-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.vocab-card{background:#262626;border:1px solid #444;border-radius:14px;padding:14px;color:#fff;text-align:center}.stats-grid div{background:#262626;border-radius:14px;padding:14px;display:flex;flex-direction:column}.stats-grid b{font-size:26px}.stats-grid span{color:#ccc}
+.subtabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.sub-tab-btn{border:1px solid #444;background:#262626;color:#fff;border-radius:99px;padding:10px 15px;min-height:44px;font-weight:800;cursor:pointer}.sub-tab-btn.active{background:#22c55e;color:#04150a}
+.reading-text{font-size:20px;line-height:1.65}.question{border:1px solid #444;border-radius:14px;margin:12px 0;padding:14px}.question label{display:block;margin:9px 0}
+input[type=search],input[type=text],textarea{width:100%;background:#171010;color:#fff;border:1px solid #555;border-radius:12px;padding:13px;font-size:16px;margin:10px 0}
+.ok{color:#86efac;font-weight:800}.bad{color:#fca5a5;font-weight:800}.notice{background:#3b2f0b;border:1px solid #f59e0b;border-radius:12px;padding:12px}.speech-result{background:#14251a;border:1px solid #22c55e;border-radius:14px;padding:14px;margin-top:12px}
+.tips-card{background:#0f2a1a;border:1px solid #22c55e;border-radius:20px;padding:24px;text-align:center}.word-grid{display:flex;gap:9px;flex-wrap:wrap}
+#welcome{position:fixed;inset:0;z-index:50;background:linear-gradient(180deg,#2a1212,#120a0a);display:flex;align-items:center;justify-content:center;padding:24px}.welcome-card{max-width:560px;text-align:center}.welcome-card .lion{font-size:82px}.welcome-card h2{font-size:44px;margin:8px 0}
+#toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%) translateY(20px);background:#fff;color:#111;padding:12px 18px;border-radius:99px;font-weight:800;opacity:0;pointer-events:none;transition:.25s;z-index:60}#toast.show{opacity:1;transform:translateX(-50%)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:560px){.levels-grid{grid-template-columns:repeat(2,1fr)}header h1{font-size:18px}.stats{gap:6px;font-size:13px}#progress-wrap{display:none}}
+</style>
+</head>
+<body>
+<div id="welcome" role="dialog" aria-labelledby="welcome-title">
+ <div class="welcome-card"><div class="lion" aria-hidden="true">🦁</div><h2 id="welcome-title">Let's Talk Spanish — Hablemos</h2>
+ <p><b>Learn Spanish, step by step.</b><br>Spanish content, English support that fades away.<br><span class="muted">A1 phase 1 playable</span></p>
+ <label for="player-name">What is your name? <span lang="es">(¿Cómo te llamas?)</span></label>
+ <input id="player-name" type="text" autocomplete="name" placeholder="Optional name">
+ <button class="btn btn-primary big" onclick="Hablemos.enter()">Tap to enter ➡</button></div>
+</div>
+<header><div><h1>🦁 Let's Talk Spanish — Hablemos</h1><div class="subtitle">Learn Spanish, step by step</div></div>
+<div class="stats"><span>🪙 <span id="coins">120</span></span><span id="avatar-head" aria-label="Avatar">🦁</span><span>⚡ <span id="energy">∞</span></span><div id="progress-wrap"><div id="progress-track"><div id="progress-bar"></div></div><div id="progress-label">0/100</div></div></div></header>
+<main>
+ <section id="tab-map" class="tab-content active" aria-label="Map"><h2>🗺️ Level map</h2><p class="muted">A1 levels 1-33 are playable in phase 1. A2/B1 keep the spine structure and can be opened in free testing as review previews.</p><div id="map">Loading…</div></section>
+ <section id="tab-missions" class="tab-content" aria-label="Missions"><h2>🎯 Missions</h2><div id="missions"></div></section>
+ <section id="tab-club" class="tab-content" aria-label="Club"><h2>🎯 Mini-game</h2><div id="game"></div><div id="library"></div></section>
+ <section id="tab-reading" class="tab-content" aria-label="Reading"><h2>📚 Reading, vocabulary and grammar</h2><div id="reading"></div></section>
+ <section id="tab-tips" class="tab-content" aria-label="Tips"><h2>💡 Tips</h2><div id="tips"></div></section>
+ <section id="tab-product" class="tab-content" aria-label="Product"><h2>🦁 Product</h2><div id="product"></div></section>
+ <section id="tab-shop" class="tab-content" aria-label="Shop"><h2>🛒 Shop</h2><div id="shop"></div></section>
+</main>
+<nav class="bottom-nav" aria-label="Main">
+ <button class="nav-item active" data-tab="map" aria-pressed="true" onclick="Hablemos.showTab('map')"><span>🗺️</span>Map</button>
+ <button class="nav-item" data-tab="missions" aria-pressed="false" onclick="Hablemos.showTab('missions');Hablemos.renderMissions()"><span>🎯</span>Missions</button>
+ <button class="nav-item" data-tab="club" aria-pressed="false" onclick="Hablemos.showTab('club')"><span>👥</span>Club</button>
+ <button class="nav-item" data-tab="reading" aria-pressed="false" onclick="Hablemos.showTab('reading')"><span>📚</span>Reading</button>
+ <button class="nav-item" data-tab="tips" aria-pressed="false" onclick="Hablemos.showTab('tips')"><span>💡</span>Tips</button>
+ <button class="nav-item" data-tab="product" aria-pressed="false" onclick="Hablemos.showTab('product')"><span>🏠</span>Product</button>
+ <button class="nav-item" data-tab="shop" aria-pressed="false" onclick="Hablemos.showTab('shop')"><span>🛒</span>Shop</button>
+</nav>
+<div id="toast" role="status"></div><div id="aria-live" class="sr-only" aria-live="polite"></div>
+<script src="./js/01-estado-config.js?v=0.1"></script>
+<script src="./js/02-motor-frases.js?v=0.1"></script>
+<script src="./js/06-plantilla-accesibilidad.js?v=0.1"></script>
+<script src="./js/05-metricas-produccion.js?v=0.1"></script>
+<script src="./js/03-minijoc-voz.js?v=0.1"></script>
+<script src="./js/04-lectura-biblioteca.js?v=0.1"></script>
+<script src="./main.js?v=0.1"></script>
+</body>
+</html>
