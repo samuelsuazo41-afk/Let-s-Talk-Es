@@ -1,0 +1,2970 @@
+{
+ "version": "Hablemos fase 1 A1 v0.1; espina 100 temas",
+ "estructura": "33 A1 + 33 A2 + 34 B1",
+ "regla": "1 nivel = 1 tema; 25 frases = 8 marco + 8 huecos + 5 contraste + 4 repaso; 22 mundos rotando 8",
+ "juegos": [
+  "See",
+  "Cover",
+  "Build",
+  "Listen",
+  "Order"
+ ],
+ "niveles": [
+  {
+   "nivel": 1,
+   "bloque": "A1",
+   "tema": "Hola, soy nuevo en la ciudad",
+   "glosa_puente": "Hello, I'm new in the city",
+   "foco_gramatical": "ser/estar/hay, presente básico, artículos",
+   "contraste_puente": "be → ser/estar/hay; género",
+   "ya_se_decir_en": "I can introduce myself and say where I live and work",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "salud",
+    "planeta"
+   ],
+   "lectura_relacionada": "L1. Nuevo en la ciudad (niveles 1-2)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1",
+   "frases_guia": [
+    {
+     "texto": "Hola, soy nuevo en la ciudad.",
+     "glosa_puente": "Hello, I'm new in the city.",
+     "emojis": "👋🏙️🆕"
+    },
+    {
+     "texto": "Soy Samuel y estudio español.",
+     "glosa_puente": "I'm Samuel and I'm learning Spanish.",
+     "emojis": "🙋🇪🇸📚"
+    },
+    {
+     "texto": "Vivo cerca del mar.",
+     "glosa_puente": "I live near the sea.",
+     "emojis": "🏠🌊"
+    },
+    {
+     "texto": "Trabajo en una oficina pequeña.",
+     "glosa_puente": "I work in a small office.",
+     "emojis": "💼🏢"
+    },
+    {
+     "texto": "Por la mañana tomo café y reviso el correo.",
+     "glosa_puente": "In the morning I have coffee and check my email.",
+     "emojis": "☕🌅📧"
+    },
+    {
+     "texto": "Hoy compro pan y queso en el mercado.",
+     "glosa_puente": "Today I'm buying bread and cheese at the market.",
+     "emojis": "🛒🥖🧀"
+    },
+    {
+     "texto": "Ella dirige un equipo pequeño.",
+     "glosa_puente": "She leads a small team.",
+     "emojis": "👩‍💼👥"
+    },
+    {
+     "texto": "Uso una aplicación para aprender español.",
+     "glosa_puente": "I use an app to learn Spanish.",
+     "emojis": "🤖📱🎓"
+    },
+    {
+     "texto": "En el barrio hay una plaza tranquila.",
+     "glosa_puente": "In the neighbourhood there's a quiet square.",
+     "emojis": "🏘️🌳"
+    },
+    {
+     "texto": "Invierto en formación porque quiero crecer.",
+     "glosa_puente": "I invest in training because I want to grow.",
+     "emojis": "💰📚🌱"
+    },
+    {
+     "texto": "¿Quién dirige el equipo hoy?",
+     "glosa_puente": "Who's leading the team today?",
+     "emojis": "❓👩‍💼📅"
+    },
+    {
+     "texto": "Ellos estudian el planeta en la escuela.",
+     "glosa_puente": "They study the planet at school.",
+     "emojis": "🌍🔬🏫"
+    },
+    {
+     "texto": "En la playa, ella hace surf con amigas.",
+     "glosa_puente": "At the beach, she surfs with friends.",
+     "emojis": "🏄🏖️👯"
+    },
+    {
+     "texto": "Creo que la música ayuda a aprender.",
+     "glosa_puente": "I think music helps you learn.",
+     "emojis": "🎵🧠"
+    },
+    {
+     "texto": "Voy en tren al trabajo.",
+     "glosa_puente": "I go to work by train.",
+     "emojis": "🚆💼"
+    },
+    {
+     "texto": "Los domingos comemos en casa de mis padres.",
+     "glosa_puente": "On Sundays we eat at my parents' house.",
+     "emojis": "🍽️👨‍👩‍👧🏠"
+    },
+    {
+     "texto": "Por la noche leo un libro tranquilo.",
+     "glosa_puente": "At night I read a calm book.",
+     "emojis": "📖☕🌙"
+    },
+    {
+     "texto": "Corro temprano cerca del río.",
+     "glosa_puente": "I run early near the river.",
+     "emojis": "🏃🌅🏞️"
+    },
+    {
+     "texto": "Con amigos hablo español sin miedo.",
+     "glosa_puente": "With friends I speak Spanish without fear.",
+     "emojis": "🧑‍🤝‍🧑🗣️"
+    },
+    {
+     "texto": "¿Dónde está el hospital, por favor?",
+     "glosa_puente": "Where is the hospital, please?",
+     "emojis": "🏥❓"
+    },
+    {
+     "texto": "A la una comemos juntos.",
+     "glosa_puente": "At one o'clock we eat together.",
+     "emojis": "🕐🍽️👥"
+    },
+    {
+     "texto": "¿Cuánto cuesta esta camisa?",
+     "glosa_puente": "How much does this shirt cost?",
+     "emojis": "💶👕"
+    },
+    {
+     "texto": "Hoy llueve y me quedo en casa.",
+     "glosa_puente": "Today it's raining and I'm staying home.",
+     "emojis": "🌦️☔🏠"
+    },
+    {
+     "texto": "El viernes vemos una película en casa.",
+     "glosa_puente": "On Friday we're watching a film at home.",
+     "emojis": "🎬🍿🏠"
+    },
+    {
+     "texto": "Cada día hablo un poco más de español.",
+     "glosa_puente": "Every day I speak a little more Spanish.",
+     "emojis": "🌱🗣️🇪🇸"
+    }
+   ]
+  },
+  {
+   "nivel": 2,
+   "bloque": "A1",
+   "tema": "Mi rutina y mis planes",
+   "glosa_puente": "My routine and my plans",
+   "foco_gramatical": "presente, reflexivos, ir a + infinitivo (chunk)",
+   "contraste_puente": "sujeto omitido; gustar",
+   "ya_se_decir_en": "I can talk about my routine and near plans",
+   "mundos": [
+    "emociones_relaciones",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L1. Nuevo en la ciudad (niveles 1-2)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1",
+   "frases_guia": [
+    {
+     "texto": "Me levanto temprano y salgo a correr.",
+     "glosa_puente": "I get up early and go for a run.",
+     "emojis": "⏰🌅🏃"
+    },
+    {
+     "texto": "Después de la ducha, desayuno y leo las noticias.",
+     "glosa_puente": "After my shower, I have breakfast and read the news.",
+     "emojis": "🚿☕📰"
+    },
+    {
+     "texto": "Hoy trabajo desde casa y tengo dos llamadas.",
+     "glosa_puente": "Today I'm working from home and I have two calls.",
+     "emojis": "💻🏠📞"
+    },
+    {
+     "texto": "Me encanta tocar la guitarra por la tarde.",
+     "glosa_puente": "I love playing the guitar in the afternoon.",
+     "emojis": "❤️🎸🎵"
+    },
+    {
+     "texto": "En el mercado compro aguacates y tomates.",
+     "glosa_puente": "At the market I buy avocados and tomatoes.",
+     "emojis": "🛒🥑🍅"
+    },
+    {
+     "texto": "Mi padre cocina muy bien los domingos.",
+     "glosa_puente": "My father cooks very well on Sundays.",
+     "emojis": "👨‍🍳🍳"
+    },
+    {
+     "texto": "Voy en bici al centro porque hace buen tiempo.",
+     "glosa_puente": "I cycle into the centre because the weather is good.",
+     "emojis": "🚲🏙️🌳"
+    },
+    {
+     "texto": "El mes que viene voy a viajar a Mallorca.",
+     "glosa_puente": "Next month I'm going to travel to Mallorca.",
+     "emojis": "📅✈️🏝️"
+    },
+    {
+     "texto": "Quiero pensar en español, no traducir.",
+     "glosa_puente": "I want to think in Spanish, not translate.",
+     "emojis": "🧠🇪🇸🗣️"
+    },
+    {
+     "texto": "La profesora explica la gramática con ejemplos.",
+     "glosa_puente": "The teacher explains grammar with examples.",
+     "emojis": "👩‍🏫📚"
+    },
+    {
+     "texto": "Este mes gasto menos y ahorro un poco.",
+     "glosa_puente": "This month I spend less and save a little.",
+     "emojis": "💰🏦"
+    },
+    {
+     "texto": "Entreno tres veces por semana.",
+     "glosa_puente": "I train three times a week.",
+     "emojis": "🏋️💪📅"
+    },
+    {
+     "texto": "Llamo a mi abuela los domingos por la tarde.",
+     "glosa_puente": "I call my grandmother on Sunday afternoons.",
+     "emojis": "📱👵"
+    },
+    {
+     "texto": "Si llueve, camino con paraguas.",
+     "glosa_puente": "If it rains, I walk with an umbrella.",
+     "emojis": "🌧️☂️🚶"
+    },
+    {
+     "texto": "Con amigos tomamos vino y queso en una terraza.",
+     "glosa_puente": "With friends we have wine and cheese on a terrace.",
+     "emojis": "🍷🧀👯"
+    },
+    {
+     "texto": "Antes de dormir dejo el móvil fuera.",
+     "glosa_puente": "Before sleeping I leave my phone outside.",
+     "emojis": "🛏️🌙📵"
+    },
+    {
+     "texto": "En el trabajo uso herramientas de inteligencia artificial.",
+     "glosa_puente": "At work I use artificial-intelligence tools.",
+     "emojis": "🧑‍💻🤖"
+    },
+    {
+     "texto": "¿A qué hora sale el próximo tren?",
+     "glosa_puente": "What time does the next train leave?",
+     "emojis": "❓🕐🚆"
+    },
+    {
+     "texto": "Los sábados limpio la casa con música.",
+     "glosa_puente": "On Saturdays I clean the house with music.",
+     "emojis": "🏠🧹🎵"
+    },
+    {
+     "texto": "Leo sobre ciencia porque me interesa el futuro.",
+     "glosa_puente": "I read about science because the future interests me.",
+     "emojis": "📖🌍"
+    },
+    {
+     "texto": "Mañana cenamos con vecinos en el patio.",
+     "glosa_puente": "Tomorrow we're having dinner with neighbours in the courtyard.",
+     "emojis": "👥🍽️"
+    },
+    {
+     "texto": "El fin de semana vamos a conducir hasta la montaña.",
+     "glosa_puente": "At the weekend we're going to drive to the mountains.",
+     "emojis": "🚗⛰️"
+    },
+    {
+     "texto": "El yoga me ayuda a dormir mejor.",
+     "glosa_puente": "Yoga helps me sleep better.",
+     "emojis": "🧘🌿"
+    },
+    {
+     "texto": "Escucho pódcast en español cuando cocino.",
+     "glosa_puente": "I listen to podcasts in Spanish when I cook.",
+     "emojis": "🎧🇪🇸🍳"
+    },
+    {
+     "texto": "Mi objetivo es hablar con confianza este año.",
+     "glosa_puente": "My goal is to speak with confidence this year.",
+     "emojis": "🎯🗣️📈"
+    }
+   ]
+  },
+  {
+   "nivel": 3,
+   "bloque": "A1",
+   "tema": "En el barrio",
+   "glosa_puente": "In the neighbourhood",
+   "foco_gramatical": "hay/está, demostrativos este/ese",
+   "contraste_puente": "there is/are → hay; this/that",
+   "ya_se_decir_en": "I can say what there is near my home",
+   "mundos": [
+    "empresa",
+    "emociones_relaciones",
+    "tecnologia_ia",
+    "ciencia",
+    "salud",
+    "planeta",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L2. Mi rutina en España (niveles 3-4)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 4,
+   "bloque": "A1",
+   "tema": "La familia y la casa",
+   "glosa_puente": "Family and home",
+   "foco_gramatical": "posesivos, ser de, concordancia",
+   "contraste_puente": "my/your + género del nombre",
+   "ya_se_decir_en": "I can describe my family and my home",
+   "mundos": [
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L2. Mi rutina en España (niveles 3-4)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 5,
+   "bloque": "A1",
+   "tema": "El trabajo y la profesión",
+   "glosa_puente": "Work and jobs",
+   "foco_gramatical": "ser + profesión sin artículo, presente -ar",
+   "contraste_puente": "I am a teacher → soy profesor",
+   "ya_se_decir_en": "I can say what I do and where I work",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L3. El barrio de Marta (niveles 5-6)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 6,
+   "bloque": "A1",
+   "tema": "Comida y mercado",
+   "glosa_puente": "Food and the market",
+   "foco_gramatical": "presente -er/-ir, cuánto cuesta, números",
+   "contraste_puente": "how much; uncountables",
+   "ya_se_decir_en": "I can buy food and ask prices",
+   "mundos": [
+    "ciencia",
+    "viaje",
+    "emociones_relaciones",
+    "salud",
+    "planeta",
+    "educacion",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L3. El barrio de Marta (niveles 5-6)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 7,
+   "bloque": "A1",
+   "tema": "La hora y el día",
+   "glosa_puente": "Time and the day",
+   "foco_gramatical": "hora, días/meses en minúscula, a las…",
+   "contraste_puente": "Monday/January con mayúscula en inglés",
+   "ya_se_decir_en": "I can say the time and plan my week",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "etica_ia",
+    "ciudad",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L4. Una casa con luz (niveles 7-8)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 8,
+   "bloque": "A1",
+   "tema": "Gustos y aficiones",
+   "glosa_puente": "Likes and hobbies",
+   "foco_gramatical": "gustar/encantar, también/tampoco",
+   "contraste_puente": "I like → me gusta",
+   "ya_se_decir_en": "I can say what I like and don't like",
+   "mundos": [
+    "viaje",
+    "bienestar",
+    "emociones_relaciones",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L4. Una casa con luz (niveles 7-8)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 9,
+   "bloque": "A1",
+   "tema": "La ciudad y el transporte",
+   "glosa_puente": "The city and transport",
+   "foco_gramatical": "ir en/a, preposiciones a/en/de",
+   "contraste_puente": "by train → en tren; to → a",
+   "ya_se_decir_en": "I can get around the city",
+   "mundos": [
+    "empresa",
+    "salud",
+    "planeta",
+    "emociones_relaciones",
+    "ciudad",
+    "montana",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L5. Trabajar en Girona (niveles 9-10)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 10,
+   "bloque": "A1",
+   "tema": "Salud básica",
+   "glosa_puente": "Basic health",
+   "foco_gramatical": "estar + estado, me duele, tener que",
+   "contraste_puente": "I am tired → estoy cansado",
+   "ya_se_decir_en": "I can say how I feel and ask for help",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "educacion",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L5. Trabajar en Girona (niveles 9-10)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 11,
+   "bloque": "A1",
+   "tema": "Dinero y compras",
+   "glosa_puente": "Money and shopping",
+   "foco_gramatical": "querer/poder, comparativos más…que",
+   "contraste_puente": "more than; cheaper",
+   "ya_se_decir_en": "I can compare prices and pay",
+   "mundos": [
+    "empresa",
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L6. El mercado del sábado (niveles 11-12)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 12,
+   "bloque": "A1",
+   "tema": "Tecnología de cada día",
+   "glosa_puente": "Everyday technology",
+   "foco_gramatical": "presente irregular: hacer, decir, salir",
+   "contraste_puente": "I do/make → hago",
+   "ya_se_decir_en": "I can talk about my phone and apps",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "bienestar",
+    "salud",
+    "emociones_relaciones",
+    "mar",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L6. El mercado del sábado (niveles 11-12)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 13,
+   "bloque": "A1",
+   "tema": "El tiempo que hace",
+   "glosa_puente": "The weather",
+   "foco_gramatical": "hace calor/frío, hay sol, está nublado",
+   "contraste_puente": "it is hot → hace calor",
+   "ya_se_decir_en": "I can talk about the weather",
+   "mundos": [
+    "empresa",
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L7. Una semana tranquila (niveles 13-14)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 14,
+   "bloque": "A1",
+   "tema": "Planes del fin de semana",
+   "glosa_puente": "Weekend plans",
+   "foco_gramatical": "ir a + infinitivo, querer + infinitivo",
+   "contraste_puente": "going to; want to",
+   "ya_se_decir_en": "I can make weekend plans",
+   "mundos": [
+    "bienestar",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "emociones_relaciones",
+    "musica",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L7. Una semana tranquila (niveles 13-14)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 15,
+   "bloque": "A1",
+   "tema": "En el restaurante",
+   "glosa_puente": "At the restaurant",
+   "foco_gramatical": "pedir, para mí, la cuenta, por favor",
+   "contraste_puente": "for me → para mí",
+   "ya_se_decir_en": "I can order food and ask for the bill",
+   "mundos": [
+    "emociones_relaciones",
+    "deporte",
+    "viaje",
+    "salud",
+    "cine",
+    "mar",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L8. Lo que me gusta (niveles 15-16)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 16,
+   "bloque": "A1",
+   "tema": "Viajar por España",
+   "glosa_puente": "Travelling in Spain",
+   "foco_gramatical": "ir/venir, llegar a/salir de",
+   "contraste_puente": "arrive at → llegar a",
+   "ya_se_decir_en": "I can book and ask about transport",
+   "mundos": [
+    "bienestar",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L8. Lo que me gusta (niveles 15-16)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 17,
+   "bloque": "A1",
+   "tema": "La casa y el alquiler",
+   "glosa_puente": "Home and renting",
+   "foco_gramatical": "hay/está, comparativos, cuánto",
+   "contraste_puente": "there is vs it is located",
+   "ya_se_decir_en": "I can describe a flat and ask the rent",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "cine",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L9. En tren al centro (niveles 17-18)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 18,
+   "bloque": "A1",
+   "tema": "Deporte y cuerpo",
+   "glosa_puente": "Sport and the body",
+   "foco_gramatical": "jugar a, reflexivos, doler",
+   "contraste_puente": "play football → jugar al fútbol",
+   "ya_se_decir_en": "I can talk about sport and my body",
+   "mundos": [
+    "sociedad",
+    "emociones_relaciones",
+    "viaje",
+    "gastronomia",
+    "musica",
+    "mar",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L9. En tren al centro (niveles 17-18)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 19,
+   "bloque": "A1",
+   "tema": "Cultura y ocio",
+   "glosa_puente": "Culture and leisure",
+   "foco_gramatical": "gustar con infinitivo, preferir",
+   "contraste_puente": "I prefer → prefiero",
+   "ya_se_decir_en": "I can talk about films, music and books",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "bienestar",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L10. Un día de descanso (niveles 19-20)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 20,
+   "bloque": "A1",
+   "tema": "Trabajo en equipo",
+   "glosa_puente": "Working in a team",
+   "foco_gramatical": "tener que/hay que, poder, saber/conocer",
+   "contraste_puente": "must/have to; know saber/conocer",
+   "ya_se_decir_en": "I can talk about tasks and skills",
+   "mundos": [
+    "emociones_relaciones",
+    "deporte",
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L10. Un día de descanso (niveles 19-20)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 21,
+   "bloque": "A1",
+   "tema": "Naturaleza y mar",
+   "glosa_puente": "Nature and the sea",
+   "foco_gramatical": "estar + lugar, preposiciones de lugar",
+   "contraste_puente": "in/on/at → en",
+   "ya_se_decir_en": "I can describe places in nature",
+   "mundos": [
+    "emociones_relaciones",
+    "cultura",
+    "viaje",
+    "bienestar",
+    "gastronomia",
+    "musica",
+    "cine",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L11. Comparar y ahorrar (niveles 21-22)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 22,
+   "bloque": "A1",
+   "tema": "Compras y ropa",
+   "glosa_puente": "Shopping and clothes",
+   "foco_gramatical": "demostrativos, concordancia adjetivo",
+   "contraste_puente": "adjetivo tras el nombre",
+   "ya_se_decir_en": "I can buy clothes and describe them",
+   "mundos": [
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "mar",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L11. Comparar y ahorrar (niveles 21-22)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 23,
+   "bloque": "A1",
+   "tema": "Direcciones en la calle",
+   "glosa_puente": "Directions in the street",
+   "foco_gramatical": "imperativo chunk: gira, sigue, mira",
+   "contraste_puente": "turn left/right; formal usted",
+   "ya_se_decir_en": "I can ask for and follow directions",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "gastronomia",
+    "musica",
+    "cine",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L12. Mi móvil y yo (niveles 23-24)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 24,
+   "bloque": "A1",
+   "tema": "Preguntas y respuestas",
+   "glosa_puente": "Questions and answers",
+   "foco_gramatical": "qué/dónde/cuándo/cuánto/cómo/por qué, ¿?",
+   "contraste_puente": "orden de pregunta sin do",
+   "ya_se_decir_en": "I can ask everyday questions",
+   "mundos": [
+    "emociones_relaciones",
+    "cultura",
+    "sociedad",
+    "etica_ia",
+    "ciudad",
+    "mar",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L12. Mi móvil y yo (niveles 23-24)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 25,
+   "bloque": "A1",
+   "tema": "La familia y las celebraciones",
+   "glosa_puente": "Family celebrations",
+   "foco_gramatical": "presente, fechas, para + destinatario",
+   "contraste_puente": "for → para (destinatario)",
+   "ya_se_decir_en": "I can talk about birthdays and gifts",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L13. Lluvia en la costa (niveles 25-26)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 26,
+   "bloque": "A1",
+   "tema": "Dinero y banco básico",
+   "glosa_puente": "Money and basic banking",
+   "foco_gramatical": "números grandes, por teléfono, para mañana",
+   "contraste_puente": "for tomorrow → para mañana",
+   "ya_se_decir_en": "I can handle basic money matters",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "emociones_relaciones",
+    "salud",
+    "planeta",
+    "educacion",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L13. Lluvia en la costa (niveles 25-26)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 27,
+   "bloque": "A1",
+   "tema": "Salud y farmacia",
+   "glosa_puente": "Health and pharmacy",
+   "foco_gramatical": "necesitar, tener fiebre/dolor, hay que",
+   "contraste_puente": "I have a headache → me duele la cabeza",
+   "ya_se_decir_en": "I can explain symptoms simply",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "deporte",
+    "emociones_relaciones",
+    "bienestar",
+    "etica_ia",
+    "ciudad",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L14. Planes con amigos (niveles 27-28)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 28,
+   "bloque": "A1",
+   "tema": "Estudiar español",
+   "glosa_puente": "Learning Spanish",
+   "foco_gramatical": "aprender a, practicar, porque/pero",
+   "contraste_puente": "learn to → aprender a",
+   "ya_se_decir_en": "I can talk about how I learn",
+   "mundos": [
+    "salud",
+    "planeta",
+    "educacion",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L14. Planes con amigos (niveles 27-28)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 29,
+   "bloque": "A1",
+   "tema": "La ciudad ideal",
+   "glosa_puente": "The ideal city",
+   "foco_gramatical": "comparativos y superlativos básicos",
+   "contraste_puente": "bigger/the biggest",
+   "ya_se_decir_en": "I can compare cities and neighbourhoods",
+   "mundos": [
+    "empresa",
+    "viaje",
+    "bienestar",
+    "etica_ia",
+    "ciudad",
+    "montana",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L15. Cena en una terraza (niveles 29-30)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 30,
+   "bloque": "A1",
+   "tema": "Comida de España",
+   "glosa_puente": "Food from Spain",
+   "foco_gramatical": "gustar, ingredientes, sin/con",
+   "contraste_puente": "with/without; false friend actual",
+   "ya_se_decir_en": "I can talk about Spanish food",
+   "mundos": [
+    "dinero",
+    "planeta",
+    "educacion",
+    "gastronomia",
+    "emociones_relaciones",
+    "cine",
+    "mar",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L15. Cena en una terraza (niveles 29-30)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 31,
+   "bloque": "A1",
+   "tema": "Trabajo y horarios",
+   "glosa_puente": "Work and schedules",
+   "foco_gramatical": "desde/hasta, empezar a, terminar de",
+   "contraste_puente": "from…to…; start to",
+   "ya_se_decir_en": "I can talk about my working day",
+   "mundos": [
+    "empresa",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L16. Viaje a Mallorca (niveles 31-32)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 32,
+   "bloque": "A1",
+   "tema": "Planes y deseos",
+   "glosa_puente": "Plans and wishes",
+   "foco_gramatical": "quiero + infinitivo, me gustaría (chunk)",
+   "contraste_puente": "I would like → me gustaría",
+   "ya_se_decir_en": "I can express wishes politely",
+   "mundos": [
+    "emociones_relaciones",
+    "viaje",
+    "bienestar",
+    "salud",
+    "cine",
+    "mar",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L16. Viaje a Mallorca (niveles 31-32)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 33,
+   "bloque": "A1",
+   "tema": "Repaso A1: mi vida en España",
+   "glosa_puente": "A1 review: my life in Spain",
+   "foco_gramatical": "repaso presente, ser/estar/hay, ir a",
+   "contraste_puente": "errores de transferencia A1",
+   "ya_se_decir_en": "I can handle everyday life in simple Spanish",
+   "mundos": [
+    "empresa",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "emociones_relaciones",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L17. Buscar piso (niveles 33-34)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "A1 completo fase 1"
+  },
+  {
+   "nivel": 34,
+   "bloque": "A2",
+   "tema": "Esta semana he hecho mucho",
+   "glosa_puente": "This week I've done a lot",
+   "foco_gramatical": "pretérito perfecto: he hecho",
+   "contraste_puente": "present perfect vs past simple",
+   "ya_se_decir_en": "I can say what I've done this week",
+   "mundos": [
+    "viaje",
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica"
+   ],
+   "lectura_relacionada": "L17. Buscar piso (niveles 33-34)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 35,
+   "bloque": "A2",
+   "tema": "¿Has estado en Girona?",
+   "glosa_puente": "Have you been to Girona?",
+   "foco_gramatical": "perfecto con ya/todavía no, participios irregulares",
+   "contraste_puente": "already/yet → ya/todavía no",
+   "ya_se_decir_en": "I can talk about experiences up to now",
+   "mundos": [
+    "empresa",
+    "sociedad",
+    "deporte",
+    "bienestar",
+    "cine",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L18. Correr junto al río (niveles 35-36)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 36,
+   "bloque": "A2",
+   "tema": "Compras y devoluciones",
+   "glosa_puente": "Shopping and returns",
+   "foco_gramatical": "perfecto, lo/la básico, por eso",
+   "contraste_puente": "it → lo/la con género",
+   "ya_se_decir_en": "I can return something in a shop",
+   "mundos": [
+    "emociones_relaciones",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L18. Correr junto al río (niveles 35-36)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 37,
+   "bloque": "A2",
+   "tema": "Viajes recientes",
+   "glosa_puente": "Recent trips",
+   "foco_gramatical": "perfecto + marcadores hoy/esta semana",
+   "contraste_puente": "today I have… (es-ES)",
+   "ya_se_decir_en": "I can talk about a recent trip",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "cine",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L19. Una película en casa (niveles 37-38)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 38,
+   "bloque": "A2",
+   "tema": "Salud: ya estoy mejor",
+   "glosa_puente": "Health: I'm better now",
+   "foco_gramatical": "perfecto, estar mejor, acabar de",
+   "contraste_puente": "just → acabar de + infinitivo",
+   "ya_se_decir_en": "I can say what has just happened",
+   "mundos": [
+    "empresa",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "salud",
+    "gastronomia",
+    "musica"
+   ],
+   "lectura_relacionada": "L19. Una película en casa (niveles 37-38)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 39,
+   "bloque": "A2",
+   "tema": "Trabajo: proyectos terminados",
+   "glosa_puente": "Work: finished projects",
+   "foco_gramatical": "perfecto, participios hecho/visto/puesto",
+   "contraste_puente": "done/seen/put irregulares",
+   "ya_se_decir_en": "I can report finished work",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "planeta",
+    "educacion",
+    "emociones_relaciones",
+    "ciudad"
+   ],
+   "lectura_relacionada": "L20. El equipo de Laura (niveles 39-40)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 40,
+   "bloque": "A2",
+   "tema": "Cultura: libros y películas",
+   "glosa_puente": "Culture: books and films",
+   "foco_gramatical": "perfecto de experiencia, gustar en pasado chunk",
+   "contraste_puente": "I have read/seen",
+   "ya_se_decir_en": "I can talk about culture I've enjoyed",
+   "mundos": [
+    "empresa",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "salud",
+    "gastronomia",
+    "musica"
+   ],
+   "lectura_relacionada": "L20. El equipo de Laura (niveles 39-40)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 41,
+   "bloque": "A2",
+   "tema": "Dinero: gastos del mes",
+   "glosa_puente": "Money: this month's spending",
+   "foco_gramatical": "perfecto, gastar/ahorrar, por/para básico",
+   "contraste_puente": "for → por/para según función",
+   "ya_se_decir_en": "I can talk about recent spending",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "cine",
+    "mar"
+   ],
+   "lectura_relacionada": "L21. El mar en invierno (niveles 41-42)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 42,
+   "bloque": "A2",
+   "tema": "Tecnología: cambios recientes",
+   "glosa_puente": "Technology: recent changes",
+   "foco_gramatical": "perfecto, seguir + gerundio",
+   "contraste_puente": "still → seguir + gerundio",
+   "ya_se_decir_en": "I can talk about recent tech changes",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "deporte",
+    "viaje",
+    "emociones_relaciones",
+    "montana",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L21. El mar en invierno (niveles 41-42)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 43,
+   "bloque": "A2",
+   "tema": "Ayer fue un día largo",
+   "glosa_puente": "Yesterday was a long day",
+   "foco_gramatical": "indefinido regular + ayer/anoche",
+   "contraste_puente": "past simple con marcador cerrado",
+   "ya_se_decir_en": "I can tell what happened yesterday",
+   "mundos": [
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine"
+   ],
+   "lectura_relacionada": "L22. Ropa para la primavera (niveles 43-44)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 44,
+   "bloque": "A2",
+   "tema": "Un viaje el año pasado",
+   "glosa_puente": "A trip last year",
+   "foco_gramatical": "indefinido: fui, estuve, tuve",
+   "contraste_puente": "was/went irregulares",
+   "ya_se_decir_en": "I can narrate a past trip",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L22. Ropa para la primavera (niveles 43-44)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 45,
+   "bloque": "A2",
+   "tema": "Historias del trabajo",
+   "glosa_puente": "Work stories",
+   "foco_gramatical": "indefinido: hice, dije, pude",
+   "contraste_puente": "did/said/could",
+   "ya_se_decir_en": "I can tell a work anecdote",
+   "mundos": [
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "salud",
+    "planeta",
+    "musica",
+    "emociones_relaciones"
+   ],
+   "lectura_relacionada": "L23. Perdido en el barrio viejo (niveles 45-46)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 46,
+   "bloque": "A2",
+   "tema": "La infancia y el barrio",
+   "glosa_puente": "Childhood and the neighbourhood",
+   "foco_gramatical": "imperfecto: era, estaba, iba",
+   "contraste_puente": "used to → imperfecto",
+   "ya_se_decir_en": "I can describe my childhood",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "educacion",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L23. Perdido en el barrio viejo (niveles 45-46)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 47,
+   "bloque": "A2",
+   "tema": "Antes vivía en otro país",
+   "glosa_puente": "I used to live in another country",
+   "foco_gramatical": "imperfecto de hábitos: solía",
+   "contraste_puente": "used to; soler",
+   "ya_se_decir_en": "I can talk about past habits",
+   "mundos": [
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "mar"
+   ],
+   "lectura_relacionada": "L24. Preguntas en la oficina (niveles 47-48)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 48,
+   "bloque": "A2",
+   "tema": "El mercado de antes y de ahora",
+   "glosa_puente": "The market then and now",
+   "foco_gramatical": "imperfecto vs presente",
+   "contraste_puente": "then/now contraste",
+   "ya_se_decir_en": "I can compare past and present",
+   "mundos": [
+    "cultura",
+    "salud",
+    "planeta",
+    "educacion",
+    "emociones_relaciones",
+    "cine",
+    "montana",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L24. Preguntas en la oficina (niveles 47-48)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 49,
+   "bloque": "A2",
+   "tema": "Un día de lluvia",
+   "glosa_puente": "A rainy day",
+   "foco_gramatical": "indefinido + imperfecto fondo",
+   "contraste_puente": "mientras + imperfecto",
+   "ya_se_decir_en": "I can tell a short story with background",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "mar",
+    "animales"
+   ],
+   "lectura_relacionada": "L25. El cumpleaños de Ana (niveles 49-50)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 50,
+   "bloque": "A2",
+   "tema": "Deporte: el partido del sábado",
+   "glosa_puente": "Sport: Saturday's match",
+   "foco_gramatical": "indefinido narrativo, marcadores",
+   "contraste_puente": "first/then/finally",
+   "ya_se_decir_en": "I can recount an event in order",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "planeta",
+    "educacion",
+    "musica",
+    "cine",
+    "montana"
+   ],
+   "lectura_relacionada": "L25. El cumpleaños de Ana (niveles 49-50)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 51,
+   "bloque": "A2",
+   "tema": "Salud: la visita al médico",
+   "glosa_puente": "Health: the doctor's visit",
+   "foco_gramatical": "indefinido, me dolía, tuve que",
+   "contraste_puente": "I had to → tuve que",
+   "ya_se_decir_en": "I can explain a past health problem",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "emociones_relaciones",
+    "deporte",
+    "ciudad",
+    "gastronomia",
+    "mar",
+    "animales"
+   ],
+   "lectura_relacionada": "L26. El banco y la tarjeta (niveles 51-52)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 52,
+   "bloque": "A2",
+   "tema": "Dinero: una compra importante",
+   "glosa_puente": "Money: a big purchase",
+   "foco_gramatical": "indefinido, por + precio/intercambio",
+   "contraste_puente": "for €X → por",
+   "ya_se_decir_en": "I can explain a big purchase",
+   "mundos": [
+    "ciencia",
+    "sociedad",
+    "viaje",
+    "bienestar",
+    "salud",
+    "etica_ia",
+    "cine",
+    "montana"
+   ],
+   "lectura_relacionada": "L26. El banco y la tarjeta (niveles 51-52)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 53,
+   "bloque": "A2",
+   "tema": "Empresa: cómo empezó todo",
+   "glosa_puente": "Business: how it all began",
+   "foco_gramatical": "imperfecto + indefinido en relato",
+   "contraste_puente": "background vs event",
+   "ya_se_decir_en": "I can tell how a project started",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "cultura",
+    "deporte",
+    "planeta",
+    "educacion",
+    "animales"
+   ],
+   "lectura_relacionada": "L27. En la farmacia (niveles 53-54)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 54,
+   "bloque": "A2",
+   "tema": "Cine y música de otra época",
+   "glosa_puente": "Film and music of another era",
+   "foco_gramatical": "imperfecto descriptivo",
+   "contraste_puente": "was/were descripción",
+   "ya_se_decir_en": "I can describe past culture",
+   "mundos": [
+    "emociones_relaciones",
+    "sociedad",
+    "viaje",
+    "bienestar",
+    "salud",
+    "etica_ia",
+    "ciudad",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L27. En la farmacia (niveles 53-54)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 55,
+   "bloque": "A2",
+   "tema": "Viaje con imprevistos",
+   "glosa_puente": "A trip with surprises",
+   "foco_gramatical": "contraste pasados, de repente",
+   "contraste_puente": "suddenly + indefinido",
+   "ya_se_decir_en": "I can narrate problems on a trip",
+   "mundos": [
+    "deporte",
+    "planeta",
+    "educacion",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L28. Aprender sin traducir (niveles 55-56)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 56,
+   "bloque": "A2",
+   "tema": "Lo compro, te lo doy",
+   "glosa_puente": "I'll buy it, I'll give it to you",
+   "foco_gramatical": "clíticos lo/la/le, se lo",
+   "contraste_puente": "it/them antes del verbo",
+   "ya_se_decir_en": "I can use object pronouns naturally",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "bienestar",
+    "salud",
+    "etica_ia",
+    "ciudad",
+    "animales"
+   ],
+   "lectura_relacionada": "L28. Aprender sin traducir (niveles 55-56)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 57,
+   "bloque": "A2",
+   "tema": "¿Me lo puedes repetir?",
+   "glosa_puente": "Can you repeat it for me?",
+   "foco_gramatical": "clíticos con infinitivo: repetirlo",
+   "contraste_puente": "to repeat it → repetirlo",
+   "ya_se_decir_en": "I can ask for repetition and help",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "viaje",
+    "educacion",
+    "emociones_relaciones",
+    "musica",
+    "mar"
+   ],
+   "lectura_relacionada": "L29. Dos ciudades (niveles 57-58)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 58,
+   "bloque": "A2",
+   "tema": "Por y para sin miedo",
+   "glosa_puente": "Por and para without fear",
+   "foco_gramatical": "por/para en contraste completo",
+   "contraste_puente": "for dividido en dos",
+   "ya_se_decir_en": "I can choose por or para with reasons",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "deporte",
+    "bienestar",
+    "cine",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L29. Dos ciudades (niveles 57-58)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 59,
+   "bloque": "A2",
+   "tema": "Imperativo con pronombres",
+   "glosa_puente": "Commands with pronouns",
+   "foco_gramatical": "dímelo, siéntate, levántate",
+   "contraste_puente": "tell me it → dímelo",
+   "ya_se_decir_en": "I can give friendly instructions",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "viaje",
+    "salud",
+    "planeta",
+    "etica_ia",
+    "mar"
+   ],
+   "lectura_relacionada": "L30. La comida de la abuela (niveles 59-60)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 60,
+   "bloque": "A2",
+   "tema": "Consejos de barrio",
+   "glosa_puente": "Neighbourhood advice",
+   "foco_gramatical": "imperativo afirmativo, hay que",
+   "contraste_puente": "you should chunk: tienes que",
+   "ya_se_decir_en": "I can give simple advice",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "emociones_relaciones",
+    "deporte",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L30. La comida de la abuela (niveles 59-60)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 61,
+   "bloque": "A2",
+   "tema": "Estoy trabajando en ello",
+   "glosa_puente": "I'm working on it",
+   "foco_gramatical": "estar + gerundio, seguir + gerundio",
+   "contraste_puente": "-ing → gerundio; still working",
+   "ya_se_decir_en": "I can say what I'm doing right now",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "viaje",
+    "bienestar",
+    "salud",
+    "planeta",
+    "educacion"
+   ],
+   "lectura_relacionada": "L31. Horarios de trabajo (niveles 61-62)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 62,
+   "bloque": "A2",
+   "tema": "Comparar antes y ahora",
+   "glosa_puente": "Comparing then and now",
+   "foco_gramatical": "comparativos con pasados, más/menos que",
+   "contraste_puente": "more/less than en pasado",
+   "ya_se_decir_en": "I can compare life then and now",
+   "mundos": [
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L31. Horarios de trabajo (niveles 61-62)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 63,
+   "bloque": "A2",
+   "tema": "Falsos amigos sin trampa",
+   "glosa_puente": "False friends without the trap",
+   "foco_gramatical": "actual/éxito/carpeta/constipado en contexto",
+   "contraste_puente": "false friends EN→ES",
+   "ya_se_decir_en": "I can avoid classic false-friend mistakes",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "emociones_relaciones",
+    "planeta",
+    "educacion"
+   ],
+   "lectura_relacionada": "L32. Deseos de año nuevo (niveles 63-64)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 64,
+   "bloque": "A2",
+   "tema": "En casa de amigos",
+   "glosa_puente": "At friends' house",
+   "foco_gramatical": "clíticos + imperativo suave, traer/llevar",
+   "contraste_puente": "bring/take → traer/llevar",
+   "ya_se_decir_en": "I can be a good guest in Spanish",
+   "mundos": [
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L32. Deseos de año nuevo (niveles 63-64)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 65,
+   "bloque": "A2",
+   "tema": "Trámites y papeles",
+   "glosa_puente": "Paperwork and admin",
+   "foco_gramatical": "tener que, hay que, por/para en trámites",
+   "contraste_puente": "for the appointment → para; by phone → por",
+   "ya_se_decir_en": "I can handle basic paperwork",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar"
+   ],
+   "lectura_relacionada": "L33. Mi primer año en España (niveles 65-66)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 66,
+   "bloque": "A2",
+   "tema": "Repaso A2: contar mi año",
+   "glosa_puente": "A2 review: telling my year",
+   "foco_gramatical": "repaso pasados, clíticos, por/para",
+   "contraste_puente": "errores de transferencia A2",
+   "ya_se_decir_en": "I can narrate my year in Spanish",
+   "mundos": [
+    "cultura",
+    "salud",
+    "emociones_relaciones",
+    "educacion",
+    "etica_ia",
+    "montana",
+    "animales",
+    "direcciones_horas"
+   ],
+   "lectura_relacionada": "L33. Mi primer año en España (niveles 65-66)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 67,
+   "bloque": "B1",
+   "tema": "Mañana será otro día",
+   "glosa_puente": "Tomorrow will be another day",
+   "foco_gramatical": "futuro simple regular",
+   "contraste_puente": "will → futuro",
+   "ya_se_decir_en": "I can talk about tomorrow and predictions",
+   "mundos": [
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine"
+   ],
+   "lectura_relacionada": "L34. Una semana intensa (niveles 67-68)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 68,
+   "bloque": "B1",
+   "tema": "Viajes futuros",
+   "glosa_puente": "Future trips",
+   "foco_gramatical": "futuro irregular: iré, tendré, haré",
+   "contraste_puente": "will go/have/do",
+   "ya_se_decir_en": "I can plan future travel",
+   "mundos": [
+    "cultura",
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L34. Una semana intensa (niveles 67-68)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 69,
+   "bloque": "B1",
+   "tema": "Trabajo y futuro",
+   "glosa_puente": "Work and the future",
+   "foco_gramatical": "futuro, dentro de, el año que viene",
+   "contraste_puente": "in a year → dentro de un año",
+   "ya_se_decir_en": "I can talk about career plans",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "emociones_relaciones",
+    "bienestar",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine"
+   ],
+   "lectura_relacionada": "L35. ¿Has estado en…? (niveles 69-70)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 70,
+   "bloque": "B1",
+   "tema": "Me gustaría vivir cerca del mar",
+   "glosa_puente": "I'd like to live near the sea",
+   "foco_gramatical": "condicional de cortesía: me gustaría",
+   "contraste_puente": "I would like",
+   "ya_se_decir_en": "I can express wishes and preferences",
+   "mundos": [
+    "tecnologia_ia",
+    "ciencia",
+    "sociedad",
+    "deporte",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "mar"
+   ],
+   "lectura_relacionada": "L35. ¿Has estado en…? (niveles 69-70)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 71,
+   "bloque": "B1",
+   "tema": "Deberías descansar",
+   "glosa_puente": "You should rest",
+   "foco_gramatical": "condicional de consejo: deberías/podrías",
+   "contraste_puente": "should/could",
+   "ya_se_decir_en": "I can give advice politely",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L36. La devolución (niveles 71-72)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 72,
+   "bloque": "B1",
+   "tema": "Dinero e inversión",
+   "glosa_puente": "Money and investing",
+   "foco_gramatical": "condicional, si + presente (chunk)",
+   "contraste_puente": "if I had… solo chunk, sin imperfecto subjuntivo",
+   "ya_se_decir_en": "I can talk about money choices",
+   "mundos": [
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "emociones_relaciones",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "mar"
+   ],
+   "lectura_relacionada": "L36. La devolución (niveles 71-72)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 73,
+   "bloque": "B1",
+   "tema": "Tecnología e IA en el futuro",
+   "glosa_puente": "Technology and AI in the future",
+   "foco_gramatical": "futuro de predicción, creo que",
+   "contraste_puente": "I think that…",
+   "ya_se_decir_en": "I can predict tech changes",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "animales"
+   ],
+   "lectura_relacionada": "L37. Un viaje reciente (niveles 73-74)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 74,
+   "bloque": "B1",
+   "tema": "El planeta en 2050",
+   "glosa_puente": "The planet in 2050",
+   "foco_gramatical": "futuro, habrá, hará falta",
+   "contraste_puente": "there will be → habrá",
+   "ya_se_decir_en": "I can talk about the planet's future",
+   "mundos": [
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "gastronomia"
+   ],
+   "lectura_relacionada": "L37. Un viaje reciente (niveles 73-74)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 75,
+   "bloque": "B1",
+   "tema": "Quiero que vengas",
+   "glosa_puente": "I want you to come",
+   "foco_gramatical": "subjuntivo tras quiero que + cambio de sujeto",
+   "contraste_puente": "I want you to → quiero que + subjuntivo",
+   "ya_se_decir_en": "I can express wishes about others",
+   "mundos": [
+    "salud",
+    "emociones_relaciones",
+    "educacion",
+    "etica_ia",
+    "musica",
+    "cine",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L38. Ya estoy mejor (niveles 75-76)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 76,
+   "bloque": "B1",
+   "tema": "Es importante que lo sepas",
+   "glosa_puente": "It's important that you know",
+   "foco_gramatical": "subjuntivo tras valoración",
+   "contraste_puente": "it's important that…",
+   "ya_se_decir_en": "I can give strong recommendations",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "bienestar",
+    "ciudad",
+    "gastronomia",
+    "animales"
+   ],
+   "lectura_relacionada": "L38. Ya estoy mejor (niveles 75-76)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 77,
+   "bloque": "B1",
+   "tema": "Me alegra que estés aquí",
+   "glosa_puente": "I'm glad you're here",
+   "foco_gramatical": "subjuntivo tras emoción",
+   "contraste_puente": "I'm glad that…",
+   "ya_se_decir_en": "I can react with emotion",
+   "mundos": [
+    "cultura",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "musica",
+    "cine",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L39. El proyecto terminado (niveles 77-78)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 78,
+   "bloque": "B1",
+   "tema": "Cuando llegue, te llamo",
+   "glosa_puente": "When I arrive, I'll call you",
+   "foco_gramatical": "cuando + subjuntivo futuro",
+   "contraste_puente": "when I arrive (no will)",
+   "ya_se_decir_en": "I can talk about future timing",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "bienestar",
+    "emociones_relaciones",
+    "gastronomia",
+    "animales"
+   ],
+   "lectura_relacionada": "L39. El proyecto terminado (niveles 77-78)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 79,
+   "bloque": "B1",
+   "tema": "Para que aprendas más",
+   "glosa_puente": "So that you learn more",
+   "foco_gramatical": "para que + subjuntivo",
+   "contraste_puente": "so that → para que",
+   "ya_se_decir_en": "I can explain purpose with others",
+   "mundos": [
+    "cultura",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "planeta",
+    "educacion",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L40. Libros que he leído (niveles 79-80)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 80,
+   "bloque": "B1",
+   "tema": "Busco un piso que tenga luz",
+   "glosa_puente": "I'm looking for a flat with light",
+   "foco_gramatical": "subjuntivo en relativa indefinida",
+   "contraste_puente": "a flat that has…",
+   "ya_se_decir_en": "I can describe what I'm looking for",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "salud",
+    "etica_ia",
+    "ciudad",
+    "musica",
+    "cine"
+   ],
+   "lectura_relacionada": "L40. Libros que he leído (niveles 79-80)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 81,
+   "bloque": "B1",
+   "tema": "Quizá venga mañana",
+   "glosa_puente": "Maybe he'll come tomorrow",
+   "foco_gramatical": "quizá/tal vez + subjuntivo",
+   "contraste_puente": "maybe + subjuntivo",
+   "ya_se_decir_en": "I can express doubt",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "emociones_relaciones",
+    "viaje",
+    "bienestar",
+    "planeta",
+    "educacion"
+   ],
+   "lectura_relacionada": "L41. Gastos y ahorros (niveles 81-82)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 82,
+   "bloque": "B1",
+   "tema": "No creo que sea verdad",
+   "glosa_puente": "I don't think it's true",
+   "foco_gramatical": "no creo que + subjuntivo",
+   "contraste_puente": "I don't think…",
+   "ya_se_decir_en": "I can disagree with nuance",
+   "mundos": [
+    "salud",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L41. Gastos y ahorros (niveles 81-82)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 83,
+   "bloque": "B1",
+   "tema": "Empresa: equipos y decisiones",
+   "glosa_puente": "Business: teams and decisions",
+   "foco_gramatical": "subjuntivo en reunión: es necesario que",
+   "contraste_puente": "we need you to…",
+   "ya_se_decir_en": "I can take part in a simple meeting",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "cultura",
+    "planeta",
+    "educacion",
+    "animales"
+   ],
+   "lectura_relacionada": "L42. Cambios en la oficina (niveles 83-84)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 84,
+   "bloque": "B1",
+   "tema": "Salud y bienestar adulto",
+   "glosa_puente": "Adult health and wellbeing",
+   "foco_gramatical": "subjuntivo tras recomendar que",
+   "contraste_puente": "recommend that…",
+   "ya_se_decir_en": "I can talk about health advice",
+   "mundos": [
+    "sociedad",
+    "etica_ia",
+    "ciudad",
+    "gastronomia",
+    "emociones_relaciones",
+    "cine",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L42. Cambios en la oficina (niveles 83-84)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 85,
+   "bloque": "B1",
+   "tema": "Había hecho las maletas",
+   "glosa_puente": "I had packed my bags",
+   "foco_gramatical": "pluscuamperfecto",
+   "contraste_puente": "had done → había hecho",
+   "ya_se_decir_en": "I can order past events clearly",
+   "mundos": [
+    "empresa",
+    "dinero",
+    "tecnologia_ia",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "salud",
+    "animales"
+   ],
+   "lectura_relacionada": "L43. Ayer, un día largo (niveles 85-86)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 86,
+   "bloque": "B1",
+   "tema": "Dijo que venía",
+   "glosa_puente": "He said he was coming",
+   "foco_gramatical": "estilo indirecto básico",
+   "contraste_puente": "reported speech sin backshift inglés",
+   "ya_se_decir_en": "I can report what someone said",
+   "mundos": [
+    "ciencia",
+    "cultura",
+    "sociedad",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "montana"
+   ],
+   "lectura_relacionada": "L43. Ayer, un día largo (niveles 85-86)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 87,
+   "bloque": "B1",
+   "tema": "La casa donde vivo",
+   "glosa_puente": "The house where I live",
+   "foco_gramatical": "relativas con que/donde",
+   "contraste_puente": "that/where",
+   "ya_se_decir_en": "I can describe people and places",
+   "mundos": [
+    "deporte",
+    "emociones_relaciones",
+    "bienestar",
+    "salud",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar"
+   ],
+   "lectura_relacionada": "L44. El año pasado en el norte (niveles 87-88)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 88,
+   "bloque": "B1",
+   "tema": "Se vende, se dice, se vive bien",
+   "glosa_puente": "For sale, they say, life is good",
+   "foco_gramatical": "se impersonal y pasiva refleja",
+   "contraste_puente": "passive sin be + participle",
+   "ya_se_decir_en": "I can understand signs and general statements",
+   "mundos": [
+    "cultura",
+    "sociedad",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L44. El año pasado en el norte (niveles 87-88)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 89,
+   "bloque": "B1",
+   "tema": "Cultura y sociedad hoy",
+   "glosa_puente": "Culture and society today",
+   "foco_gramatical": "se impersonal, conectores básicos",
+   "contraste_puente": "people say → se dice",
+   "ya_se_decir_en": "I can talk about society in general",
+   "mundos": [
+    "empresa",
+    "viaje",
+    "bienestar",
+    "salud",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar"
+   ],
+   "lectura_relacionada": "L45. Una historia de trabajo (niveles 89-90)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 90,
+   "bloque": "B1",
+   "tema": "Ciencia para adultos",
+   "glosa_puente": "Science for adults",
+   "foco_gramatical": "relativas, por eso, sin embargo",
+   "contraste_puente": "however/therefore",
+   "ya_se_decir_en": "I can explain a science topic simply",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "emociones_relaciones",
+    "deporte",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "animales"
+   ],
+   "lectura_relacionada": "L45. Una historia de trabajo (niveles 89-90)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 91,
+   "bloque": "B1",
+   "tema": "Ética e IA: decisiones",
+   "glosa_puente": "Ethics and AI: decisions",
+   "foco_gramatical": "subjuntivo tras es justo que, conectores",
+   "contraste_puente": "it's fair that…",
+   "ya_se_decir_en": "I can discuss AI ethics practically",
+   "mundos": [
+    "empresa",
+    "cultura",
+    "ciudad",
+    "gastronomia",
+    "musica",
+    "cine",
+    "mar",
+    "montana"
+   ],
+   "lectura_relacionada": "L46. Cuando era niño (niveles 91-92)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 92,
+   "bloque": "B1",
+   "tema": "No te preocupes",
+   "glosa_puente": "Don't worry",
+   "foco_gramatical": "imperativo negativo",
+   "contraste_puente": "don't + subjuntivo",
+   "ya_se_decir_en": "I can give negative instructions",
+   "mundos": [
+    "dinero",
+    "tecnologia_ia",
+    "ciencia",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "animales"
+   ],
+   "lectura_relacionada": "L46. Cuando era niño (niveles 91-92)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 93,
+   "bloque": "B1",
+   "tema": "No lo hagas así",
+   "glosa_puente": "Don't do it like that",
+   "foco_gramatical": "imperativo negativo con clíticos",
+   "contraste_puente": "don't do it → no lo hagas",
+   "ya_se_decir_en": "I can correct and advise",
+   "mundos": [
+    "empresa",
+    "cultura",
+    "salud",
+    "emociones_relaciones",
+    "educacion",
+    "etica_ia",
+    "ciudad",
+    "gastronomia"
+   ],
+   "lectura_relacionada": "L47. Antes vivía lejos (niveles 93-94)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 94,
+   "bloque": "B1",
+   "tema": "Opinión: ciudad y vivienda",
+   "glosa_puente": "Opinion: city and housing",
+   "foco_gramatical": "conectores argumentación, subjuntivo",
+   "contraste_puente": "in my opinion; however",
+   "ya_se_decir_en": "I can argue a point about housing",
+   "mundos": [
+    "tecnologia_ia",
+    "ciencia",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "bienestar",
+    "musica",
+    "cine"
+   ],
+   "lectura_relacionada": "L47. Antes vivía lejos (niveles 93-94)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 95,
+   "bloque": "B1",
+   "tema": "Opinión: trabajo y dinero",
+   "glosa_puente": "Opinion: work and money",
+   "foco_gramatical": "sin embargo, en cambio, además",
+   "contraste_puente": "on the other hand",
+   "ya_se_decir_en": "I can debate work and money simply",
+   "mundos": [
+    "dinero",
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L48. El mercado de antes (niveles 95-96)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 96,
+   "bloque": "B1",
+   "tema": "Opinión: tecnología y sociedad",
+   "glosa_puente": "Opinion: technology and society",
+   "foco_gramatical": "subjuntivo de valoración, creo que + indicativo",
+   "contraste_puente": "I think vs I don't think",
+   "ya_se_decir_en": "I can give a reasoned opinion",
+   "mundos": [
+    "empresa",
+    "tecnologia_ia",
+    "ciencia",
+    "bienestar",
+    "ciudad",
+    "emociones_relaciones",
+    "musica",
+    "cine"
+   ],
+   "lectura_relacionada": "L48. El mercado de antes (niveles 95-96)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 97,
+   "bloque": "B1",
+   "tema": "Viaje largo por España",
+   "glosa_puente": "A long trip around Spain",
+   "foco_gramatical": "repaso futuro, cuando + subjuntivo",
+   "contraste_puente": "when/if planes",
+   "ya_se_decir_en": "I can plan a long trip in detail",
+   "mundos": [
+    "dinero",
+    "cultura",
+    "sociedad",
+    "deporte",
+    "viaje",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L49. Lluvia y paraguas (niveles 97-98)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 98,
+   "bloque": "B1",
+   "tema": "Familia, amigos y futuro",
+   "glosa_puente": "Family, friends and the future",
+   "foco_gramatical": "condicional + subjuntivo deseo",
+   "contraste_puente": "I hope that → espero que",
+   "ya_se_decir_en": "I can talk about hopes for others",
+   "mundos": [
+    "empresa",
+    "tecnologia_ia",
+    "ciencia",
+    "bienestar",
+    "salud",
+    "gastronomia",
+    "musica",
+    "cine"
+   ],
+   "lectura_relacionada": "L49. Lluvia y paraguas (niveles 97-98)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 99,
+   "bloque": "B1",
+   "tema": "Entrevista y proyecto personal",
+   "glosa_puente": "Interview and personal project",
+   "foco_gramatical": "subjuntivo + condicional en entrevista",
+   "contraste_puente": "I would like to…; it's important that…",
+   "ya_se_decir_en": "I can present a project and my goals",
+   "mundos": [
+    "dinero",
+    "cultura",
+    "sociedad",
+    "emociones_relaciones",
+    "viaje",
+    "mar",
+    "montana",
+    "animales"
+   ],
+   "lectura_relacionada": "L50. El partido del sábado (niveles 99-100)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  },
+  {
+   "nivel": 100,
+   "bloque": "B1",
+   "tema": "Examen interno B1",
+   "glosa_puente": "B1 internal exam",
+   "foco_gramatical": "repaso B1 completo",
+   "contraste_puente": "errores de transferencia B1",
+   "ya_se_decir_en": "I can handle B1-entry Spanish with confidence",
+   "mundos": [
+    "empresa",
+    "tecnologia_ia",
+    "ciencia",
+    "salud",
+    "planeta",
+    "educacion",
+    "etica_ia",
+    "ciudad"
+   ],
+   "lectura_relacionada": "L50. El partido del sábado (niveles 99-100)",
+   "distribucion_25": {
+    "marco_principal": 8,
+    "huecos_controlados": 8,
+    "contraste": 5,
+    "repaso": 4
+   },
+   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+  }
+ ],
+ "formula": "8+8+5+4",
+ "esquema": "hablemos-datos-v2"
+}

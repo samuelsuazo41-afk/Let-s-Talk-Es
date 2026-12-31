@@ -1,26 +1,23 @@
 {
- "esquema": "parlem-idioma-v2",
- "versio": "0.1",
+ "esquema": "hablemos-idioma-v2",
  "version": "0.1",
- "codi": "es",
  "codigo": "es",
- "idiomaPont": "en",
+ "idiomaPuente": "en",
  "idioma_puente": "en",
  "marca": "Let's Talk Spanish — Hablemos",
  "marca_estado": "confirmado por Samuel el 31 de diciembre de 2026",
  "repo_propuesta": "hablemos-es (aún sin crear)",
- "subtitol": "Learn Spanish, step by step",
- "localeVeu": "es-ES",
- "ritmeVeu": 0.9,
+ "subtitulo": "Learn Spanish, step by step",
+ "localeVoz": "es-ES",
  "ritmoVoz": 0.9,
- "toVeu": 1.0,
+ "tonoVoz": 1.0,
  "cache": "hablemos-v0.1",
- "prefixClaus": "hablemos_",
- "testeoLliure": true,
+ "prefijoClaves": "hablemos_",
+ "testeoLibre": true,
  "testeo_libre": true,
- "progressio": {
-  "nivells": 100,
-  "blocs": {
+ "progresion": {
+  "niveles": 100,
+  "bloques": {
    "a1": [
     1,
     33
@@ -34,27 +31,27 @@
     100
    ]
   },
-  "frasesPerNivell": 25,
+  "frasesPorNivel": 25,
   "formula": {
-   "marc": 8,
-   "buits": 8,
+   "marco": 8,
+   "huecos": 8,
    "contrast": 5,
-   "repas": 4
+   "repaso": 4
   },
-  "sostreEmojis": 7,
-  "sostreEmojisA1": 5,
+  "techoEmojis": 7,
+  "techoEmojisA1": 5,
   "peaje": {
-   "inici": 25,
+   "inicio": 25,
    "final": 47,
    "total": 3600
   },
-  "repasFalladesIntervals": [
+  "repasoFallosIntervalos": [
    1,
    3,
    7
   ]
  },
- "mons": [
+ "mundos": [
   "empresa",
   "dinero",
   "tecnologia_ia",
@@ -79,9 +76,9 @@
   "emociones_relaciones"
  ],
  "supervivencia": {
-  "mon": "direcciones_horas",
+  "mundo": "direcciones_horas",
   "a1": "3-33",
-  "repasA2": [
+  "repasoA2": [
    36,
    42,
    48,
@@ -92,27 +89,27 @@
  },
  "nota": "Fase 1 A1 jugable; A2/B1 estructura pendiente. Nombre confirmado: Let's Talk Spanish — Hablemos. Repo propuesta hablemos-es, aún sin crear. Voz es-ES 0.90 inicial a nivelar de oído. TESTEO_LIBRE=true para probar.",
  "textosUi": "data/textos_ui.json",
- "paquetIdioma": "data/paquet_idioma.json",
- "moduls": [
+ "paqueteIdioma": "data/paquete_idioma.json",
+ "modulos": [
   "js/01-estado-config.js",
   "js/02-motor-frases.js",
-  "js/03-minijoc-voz.js",
+  "js/03-minijuego-voz.js",
   "js/04-lectura-biblioteca.js",
   "js/05-metricas-produccion.js",
   "js/06-plantilla-accesibilidad.js"
  ],
- "reconeixementVeu": {
+ "reconocimientoVoz": {
   "api": "SpeechRecognition/webkitSpeechRecognition",
   "locale": "es-ES",
   "servidor": false,
   "guardaAudio": false
  },
- "veuNeuronal": {
+ "vozNeuronal": {
   "activa": false,
-  "proveidor": null,
+  "proveedor": null,
   "nota": "Interfaz enchufable heredada; sin proveedor, voz del dispositivo es-ES 0.90."
  },
- "gloses": {
+ "glosas": {
   "retirada": {
    "a1": "siempre",
    "a2": "a toque",

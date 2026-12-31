@@ -1,0 +1,178 @@
+[
+ {
+  "id": "empresa",
+  "nombre": "Empresa",
+  "glosa_puente": "Business",
+  "emoji": "👥",
+  "precio": 50,
+  "pack": "empresa"
+ },
+ {
+  "id": "dinero",
+  "nombre": "Dinero",
+  "glosa_puente": "Money",
+  "emoji": "💰",
+  "precio": 60,
+  "pack": "dinero"
+ },
+ {
+  "id": "tecnologia_ia",
+  "nombre": "Tecnología e IA",
+  "glosa_puente": "Technology and AI",
+  "emoji": "🤖",
+  "precio": 70,
+  "pack": "tecnologia_ia"
+ },
+ {
+  "id": "ciencia",
+  "nombre": "Ciencia",
+  "glosa_puente": "Science",
+  "emoji": "🔬",
+  "precio": 80,
+  "pack": "ciencia"
+ },
+ {
+  "id": "cultura",
+  "nombre": "Cultura",
+  "glosa_puente": "Culture",
+  "emoji": "📚",
+  "precio": 90,
+  "pack": "cultura"
+ },
+ {
+  "id": "sociedad",
+  "nombre": "Sociedad",
+  "glosa_puente": "Society",
+  "emoji": "🏘️",
+  "precio": 100,
+  "pack": "sociedad"
+ },
+ {
+  "id": "deporte",
+  "nombre": "Deporte",
+  "glosa_puente": "Sport",
+  "emoji": "⚽",
+  "precio": 110,
+  "pack": "deporte"
+ },
+ {
+  "id": "viaje",
+  "nombre": "Viaje",
+  "glosa_puente": "Travel",
+  "emoji": "🚆",
+  "precio": 120,
+  "pack": "viaje"
+ },
+ {
+  "id": "bienestar",
+  "nombre": "Bienestar",
+  "glosa_puente": "Wellbeing",
+  "emoji": "😴",
+  "precio": 130,
+  "pack": "bienestar"
+ },
+ {
+  "id": "salud",
+  "nombre": "Salud",
+  "glosa_puente": "Health",
+  "emoji": "🏥",
+  "precio": 140,
+  "pack": "salud"
+ },
+ {
+  "id": "planeta",
+  "nombre": "Planeta",
+  "glosa_puente": "Planet",
+  "emoji": "🌍",
+  "precio": 150,
+  "pack": "planeta"
+ },
+ {
+  "id": "educacion",
+  "nombre": "Educación",
+  "glosa_puente": "Education",
+  "emoji": "🇪🇸",
+  "precio": 160,
+  "pack": "educacion"
+ },
+ {
+  "id": "etica_ia",
+  "nombre": "Ética e IA",
+  "glosa_puente": "Ethics and AI",
+  "emoji": "🤖",
+  "precio": 170,
+  "pack": "etica_ia"
+ },
+ {
+  "id": "ciudad",
+  "nombre": "Ciudad",
+  "glosa_puente": "City",
+  "emoji": "🏙️",
+  "precio": 180,
+  "pack": "ciudad"
+ },
+ {
+  "id": "gastronomia",
+  "nombre": "Gastronomía",
+  "glosa_puente": "Food",
+  "emoji": "🥖",
+  "precio": 190,
+  "pack": "gastronomia"
+ },
+ {
+  "id": "musica",
+  "nombre": "Música",
+  "glosa_puente": "Music",
+  "emoji": "🎵",
+  "precio": 200,
+  "pack": "musica"
+ },
+ {
+  "id": "cine",
+  "nombre": "Cine",
+  "glosa_puente": "Cinema",
+  "emoji": "🎬",
+  "precio": 210,
+  "pack": "cine"
+ },
+ {
+  "id": "mar",
+  "nombre": "Mar",
+  "glosa_puente": "Sea",
+  "emoji": "🌊",
+  "precio": 220,
+  "pack": "mar"
+ },
+ {
+  "id": "montana",
+  "nombre": "Montaña",
+  "glosa_puente": "Mountain",
+  "emoji": "⛰️",
+  "precio": 230,
+  "pack": "montana"
+ },
+ {
+  "id": "animales",
+  "nombre": "Animales",
+  "glosa_puente": "Animals",
+  "emoji": "🐶",
+  "precio": 240,
+  "pack": "animales"
+ },
+ {
+  "id": "direcciones_horas",
+  "nombre": "Direcciones y horas",
+  "glosa_puente": "Directions and time",
+  "emoji": "⬅️",
+  "precio": 250,
+  "pack": "direcciones_horas"
+ },
+ {
+  "id": "emociones_relaciones",
+  "nombre": "Emociones y relaciones",
+  "glosa_puente": "Emotions and relationships",
+  "emoji": "🤝",
+  "precio": 260,
+  "pack": "emociones_relaciones"
+ }
+]

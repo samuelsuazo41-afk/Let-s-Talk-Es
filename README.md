@@ -22,7 +22,7 @@ repository: `hablemos-es` (not yet created); nothing has been uploaded.
   grammar in English, prepositions and rule-based production feedback.
 - **36 A1 tips** for English speakers, **132 library words** with article,
   gender and English gloss, shop/avatar cosmetics, missions.
-- Voice: es-ES text-to-speech at initial rate **0.90**, to be levelled by ear.
+- Voice: es-ES texto-to-speech at initial rate **0.90**, to be levelled by ear.
   “Say it” speech recognition in es-ES where the browser supports it, with
   alternatives and tolerances for English speakers (accents in A1, b/v,
   silent h, ll/y, c/z/s). Audio is processed by the browser/device and is
@@ -64,7 +64,7 @@ python3 -m http.server 8000
 Then open `http://localhost:8000/`.
 
 ```bash
-node tests/hablemos-audit.test.js
+node tests/hablemos-auditoriaoria.test.js
 node tools/auditoria-idioma.js --root .
 ```
 

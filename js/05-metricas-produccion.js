@@ -43,8 +43,8 @@ function comparePronunciation(target,alternatives,block){
  const alts=Array.isArray(alternatives)?alternatives:[alternatives];
  return alts.map(a=>compareOne(target,a,block)).sort((a,b)=>b.score-a.score)[0]||{score:0,heard:'',marks:[]};
 }
-function checkProduction(text){
- const s=' '+String(text||'').trim().toLowerCase()+' ',issues=[],good=[];
+function checkProduction(texto){
+ const s=' '+String(texto||'').trim().toLowerCase()+' ',issues=[],good=[];
  const add=(ok,msg)=>{if(ok)good.push(msg);else issues.push(msg)};
  if(/\byo gusto\b/.test(s))issues.push('Use me gusta, not yo gusto: literally “it pleases me”.');
  else if(/\bme gusta\b|\bme gustan\b/.test(s))good.push('Gustar pattern looks right.');
@@ -65,7 +65,7 @@ function checkProduction(text){
  if(/\bpero\b/.test(s))good.push('Pero contrasts ideas.');
  if(!issues.length&&s.trim().split(/\s+/).length>=3)good.push('No rule-based EN→ES error detected in the checked patterns.');
  const score=Math.max(0,100-issues.length*18);
- return{score,good,issues,scope:'Rule-based check only: ser/estar/hay, gender, adjective order, por/para, gustar, clitics, common accents. It does not judge free conversation.'};
+ return{score,good,issues,scope:'Rule-based check only: ser/estar/hay, gender, adjective order, por/para, gustar, cliticos, common accents. It does not judge free conversation.'};
 }
 const api={comparePronunciation,checkProduction,normWords,phonetic};
 global.HablemosProduccion=api;
@@ -77,8 +77,8 @@ H.metrics=function(){try{return JSON.parse(localStorage.getItem(H.metricsKey)||'
 H.saveMetrics=function(m){try{localStorage.setItem(H.metricsKey,JSON.stringify(m))}catch(e){}};
 H.recordMetric=function(kind,data){
  const m=H.metrics(),today=new Date().toISOString().slice(0,10);
- m.sessions=m.sessions||0;m.days=m.days||{};m.attempts=m.attempts||0;m.correct=m.correct||0;m.levels=m.levels||{};m.production=m.production||0;m.pronunciation=m.pronunciation||[];m.started=m.started||Date.now();
- if(kind==='session'){m.sessions++;m.days[today]=1}
+ m.sesiones=m.sesiones||0;m.days=m.days||{};m.attempts=m.attempts||0;m.correct=m.correct||0;m.levels=m.levels||{};m.production=m.production||0;m.pronunciation=m.pronunciation||[];m.started=m.started||Date.now();
+ if(kind==='session'){m.sesiones++;m.days[today]=1}
  if(kind==='attempt'){m.attempts++;if(data&&data.ok)m.correct++;if(data&&data.level)m.levels[data.level]=1}
  if(kind==='production')m.production++;
  if(kind==='pronunciation'&&data)m.pronunciation.push(data.score);
@@ -88,15 +88,15 @@ H.renderMetrics=function(){
  const m=H.metrics(),days=Object.keys(m.days||{}).length,acc=m.attempts?Math.round(100*(m.correct||0)/m.attempts):0;
  const pron=(m.pronunciation||[]).length?Math.round(m.pronunciation.reduce((a,b)=>a+b,0)/m.pronunciation.length):'—';
  const el=H.$('#metrics-panel');if(!el)return;
- el.innerHTML=`<h3>${H.esc(H.t('metriques_titol'))}</h3><p class="muted">${H.esc(H.t('metriques_privadesa'))}</p>
- <div class="stats-grid"><div><b>${m.sessions||0}</b><span>${H.esc(H.t('metriques_sessions'))}</span></div><div><b>${days}</b><span>${H.esc(H.t('metriques_dies'))}</span></div><div><b>${acc}%</b><span>${H.esc(H.t('metriques_encerts'))}</span></div><div><b>${Object.keys(m.levels||{}).length}</b><span>${H.esc(H.t('metriques_nivells'))}</span></div><div><b>${m.production||0}</b><span>${H.esc(H.t('metriques_produccio'))}</span></div><div><b>${pron}</b><span>${H.esc(H.t('metriques_parla'))}</span></div></div>
- <div class="row"><button class="btn btn-sec" onclick="Hablemos.exportMetrics('json')">${H.esc(H.t('metriques_exportar_json'))}</button><button class="btn btn-sec" onclick="Hablemos.exportMetrics('csv')">${H.esc(H.t('metriques_exportar_csv'))}</button><button class="btn btn-danger" onclick="Hablemos.deleteMetrics()">${H.esc(H.t('metriques_esborrar'))}</button></div>`;
+ el.innerHTML=`<h3>${H.esc(H.t('metricas_titulo'))}</h3><p class="muted">${H.esc(H.t('metricas_privacidad'))}</p>
+ <div class="stats-grid"><div><b>${m.sesiones||0}</b><span>${H.esc(H.t('metricas_sesiones'))}</span></div><div><b>${days}</b><span>${H.esc(H.t('metricas_dias'))}</span></div><div><b>${acc}%</b><span>${H.esc(H.t('metricas_aciertos'))}</span></div><div><b>${Object.keys(m.levels||{}).length}</b><span>${H.esc(H.t('metricas_niveles'))}</span></div><div><b>${m.production||0}</b><span>${H.esc(H.t('metricas_produccion'))}</span></div><div><b>${pron}</b><span>${H.esc(H.t('metricas_voz'))}</span></div></div>
+ <div class="row"><button class="btn btn-sec" onclick="Hablemos.exportMetrics('json')">${H.esc(H.t('metricas_exportar_json'))}</button><button class="btn btn-sec" onclick="Hablemos.exportMetrics('csv')">${H.esc(H.t('metricas_exportar_csv'))}</button><button class="btn btn-danger" onclick="Hablemos.deleteMetrics()">${H.esc(H.t('metricas_borrar'))}</button></div>`;
 };
 H.exportMetrics=function(kind){
  const m=H.metrics();let blob,name;
- if(kind==='csv'){const rows=[['metric','value'],['sessions',m.sessions||0],['attempts',m.attempts||0],['correct',m.correct||0],['production',m.production||0]];blob=new Blob([rows.map(r=>r.join(',')).join('\n')],{type:'text/csv'});name='hablemos-metrics.csv'}
+ if(kind==='csv'){const rows=[['metric','value'],['sesiones',m.sesiones||0],['attempts',m.attempts||0],['correct',m.correct||0],['production',m.production||0]];blob=new Blob([rows.map(r=>r.join(',')).join('\n')],{type:'texto/csv'});name='hablemos-metrics.csv'}
  else{blob=new Blob([JSON.stringify(m,null,2)],{type:'application/json'});name='hablemos-metrics.json'}
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500);
 };
-H.deleteMetrics=function(){if(confirm(H.t('metriques_confirmar_esborrar'))){localStorage.removeItem(H.metricsKey);H.renderMetrics()}};
+H.deleteMetrics=function(){if(confirm(H.t('metricas_confirmar_borrar'))){localStorage.removeItem(H.metricsKey);H.renderMetrics()}};
 })(typeof window!=='undefined'?window:globalThis);

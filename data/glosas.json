@@ -1,0 +1,279 @@
+{
+ "esquema": "hablemos-glosas-ejemplo-v1",
+ "idiomaMeta": "es-ES",
+ "idiomaPuente": "en",
+ "nota": "Glosa de sentido, no palabra por palabra. A1 siempre, A2 a toque, B1 oculta.",
+ "frases": [
+  {
+   "nivel": 1,
+   "texto": "Hola, soy nuevo en la ciudad.",
+   "glosa_puente": "Hello, I'm new in the city."
+  },
+  {
+   "nivel": 1,
+   "texto": "Soy Samuel y estudio español.",
+   "glosa_puente": "I'm Samuel and I'm learning Spanish."
+  },
+  {
+   "nivel": 1,
+   "texto": "Vivo cerca del mar.",
+   "glosa_puente": "I live near the sea."
+  },
+  {
+   "nivel": 1,
+   "texto": "Trabajo en una oficina pequeña.",
+   "glosa_puente": "I work in a small office."
+  },
+  {
+   "nivel": 1,
+   "texto": "Por la mañana tomo café y reviso el correo.",
+   "glosa_puente": "In the morning I have coffee and check my email."
+  },
+  {
+   "nivel": 1,
+   "texto": "Hoy compro pan y queso en el mercado.",
+   "glosa_puente": "Today I'm buying bread and cheese at the market."
+  },
+  {
+   "nivel": 1,
+   "texto": "Ella dirige un equipo pequeño.",
+   "glosa_puente": "She leads a small team."
+  },
+  {
+   "nivel": 1,
+   "texto": "Uso una aplicación para aprender español.",
+   "glosa_puente": "I use an app to learn Spanish."
+  },
+  {
+   "nivel": 1,
+   "texto": "En el barrio hay una plaza tranquila.",
+   "glosa_puente": "In the neighbourhood there's a quiet square."
+  },
+  {
+   "nivel": 1,
+   "texto": "Invierto en formación porque quiero crecer.",
+   "glosa_puente": "I invest in training because I want to grow."
+  },
+  {
+   "nivel": 1,
+   "texto": "¿Quién dirige el equipo hoy?",
+   "glosa_puente": "Who's leading the team today?"
+  },
+  {
+   "nivel": 1,
+   "texto": "Ellos estudian el planeta en la escuela.",
+   "glosa_puente": "They study the planet at school."
+  },
+  {
+   "nivel": 1,
+   "texto": "En la playa, ella hace surf con amigas.",
+   "glosa_puente": "At the beach, she surfs with friends."
+  },
+  {
+   "nivel": 1,
+   "texto": "Creo que la música ayuda a aprender.",
+   "glosa_puente": "I think music helps you learn."
+  },
+  {
+   "nivel": 1,
+   "texto": "Voy en tren al trabajo.",
+   "glosa_puente": "I go to work by train."
+  },
+  {
+   "nivel": 1,
+   "texto": "Los domingos comemos en casa de mis padres.",
+   "glosa_puente": "On Sundays we eat at my parents' house."
+  },
+  {
+   "nivel": 1,
+   "texto": "Por la noche leo un libro tranquilo.",
+   "glosa_puente": "At night I read a calm book."
+  },
+  {
+   "nivel": 1,
+   "texto": "Corro temprano cerca del río.",
+   "glosa_puente": "I run early near the river."
+  },
+  {
+   "nivel": 1,
+   "texto": "Con amigos hablo español sin miedo.",
+   "glosa_puente": "With friends I speak Spanish without fear."
+  },
+  {
+   "nivel": 1,
+   "texto": "¿Dónde está el hospital, por favor?",
+   "glosa_puente": "Where is the hospital, please?"
+  },
+  {
+   "nivel": 1,
+   "texto": "A la una comemos juntos.",
+   "glosa_puente": "At one o'clock we eat together."
+  },
+  {
+   "nivel": 1,
+   "texto": "¿Cuánto cuesta esta camisa?",
+   "glosa_puente": "How much does this shirt cost?"
+  },
+  {
+   "nivel": 1,
+   "texto": "Hoy llueve y me quedo en casa.",
+   "glosa_puente": "Today it's raining and I'm staying home."
+  },
+  {
+   "nivel": 1,
+   "texto": "El viernes vemos una película en casa.",
+   "glosa_puente": "On Friday we're watching a film at home."
+  },
+  {
+   "nivel": 1,
+   "texto": "Cada día hablo un poco más de español.",
+   "glosa_puente": "Every day I speak a little more Spanish."
+  },
+  {
+   "nivel": 2,
+   "texto": "Me levanto temprano y salgo a correr.",
+   "glosa_puente": "I get up early and go for a run."
+  },
+  {
+   "nivel": 2,
+   "texto": "Después de la ducha, desayuno y leo las noticias.",
+   "glosa_puente": "After my shower, I have breakfast and read the news."
+  },
+  {
+   "nivel": 2,
+   "texto": "Hoy trabajo desde casa y tengo dos llamadas.",
+   "glosa_puente": "Today I'm working from home and I have two calls."
+  },
+  {
+   "nivel": 2,
+   "texto": "Me encanta tocar la guitarra por la tarde.",
+   "glosa_puente": "I love playing the guitar in the afternoon."
+  },
+  {
+   "nivel": 2,
+   "texto": "En el mercado compro aguacates y tomates.",
+   "glosa_puente": "At the market I buy avocados and tomatoes."
+  },
+  {
+   "nivel": 2,
+   "texto": "Mi padre cocina muy bien los domingos.",
+   "glosa_puente": "My father cooks very well on Sundays."
+  },
+  {
+   "nivel": 2,
+   "texto": "Voy en bici al centro porque hace buen tiempo.",
+   "glosa_puente": "I cycle into the centre because the weather is good."
+  },
+  {
+   "nivel": 2,
+   "texto": "El mes que viene voy a viajar a Mallorca.",
+   "glosa_puente": "Next month I'm going to travel to Mallorca."
+  },
+  {
+   "nivel": 2,
+   "texto": "Quiero pensar en español, no traducir.",
+   "glosa_puente": "I want to think in Spanish, not translate."
+  },
+  {
+   "nivel": 2,
+   "texto": "La profesora explica la gramática con ejemplos.",
+   "glosa_puente": "The teacher explains grammar with examples."
+  },
+  {
+   "nivel": 2,
+   "texto": "Este mes gasto menos y ahorro un poco.",
+   "glosa_puente": "This month I spend less and save a little."
+  },
+  {
+   "nivel": 2,
+   "texto": "Entreno tres veces por semana.",
+   "glosa_puente": "I train three times a week."
+  },
+  {
+   "nivel": 2,
+   "texto": "Llamo a mi abuela los domingos por la tarde.",
+   "glosa_puente": "I call my grandmother on Sunday afternoons."
+  },
+  {
+   "nivel": 2,
+   "texto": "Si llueve, camino con paraguas.",
+   "glosa_puente": "If it rains, I walk with an umbrella."
+  },
+  {
+   "nivel": 2,
+   "texto": "Con amigos tomamos vino y queso en una terraza.",
+   "glosa_puente": "With friends we have wine and cheese on a terrace."
+  },
+  {
+   "nivel": 2,
+   "texto": "Antes de dormir dejo el móvil fuera.",
+   "glosa_puente": "Before sleeping I leave my phone outside."
+  },
+  {
+   "nivel": 2,
+   "texto": "En el trabajo uso herramientas de inteligencia artificial.",
+   "glosa_puente": "At work I use artificial-intelligence tools."
+  },
+  {
+   "nivel": 2,
+   "texto": "¿A qué hora sale el próximo tren?",
+   "glosa_puente": "What time does the next train leave?"
+  },
+  {
+   "nivel": 2,
+   "texto": "Los sábados limpio la casa con música.",
+   "glosa_puente": "On Saturdays I clean the house with music."
+  },
+  {
+   "nivel": 2,
+   "texto": "Leo sobre ciencia porque me interesa el futuro.",
+   "glosa_puente": "I read about science because the future interests me."
+  },
+  {
+   "nivel": 2,
+   "texto": "Mañana cenamos con vecinos en el patio.",
+   "glosa_puente": "Tomorrow we're having dinner with neighbours in the courtyard."
+  },
+  {
+   "nivel": 2,
+   "texto": "El fin de semana vamos a conducir hasta la montaña.",
+   "glosa_puente": "At the weekend we're going to drive to the mountains."
+  },
+  {
+   "nivel": 2,
+   "texto": "El yoga me ayuda a dormir mejor.",
+   "glosa_puente": "Yoga helps me sleep better."
+  },
+  {
+   "nivel": 2,
+   "texto": "Escucho pódcast en español cuando cocino.",
+   "glosa_puente": "I listen to podcasts in Spanish when I cook."
+  },
+  {
+   "nivel": 2,
+   "texto": "Mi objetivo es hablar con confianza este año.",
+   "glosa_puente": "My goal is to speak with confidence this year."
+  }
+ ],
+ "formas": {
+  "barrio": "neighbourhood",
+  "casa": "house/home",
+  "cerca": "near",
+  "ciudad": "city",
+  "equipo": "team",
+  "hola": "hello",
+  "mercado": "market",
+  "quiero": "I want",
+  "soy": "I am",
+  "estoy": "I am (place/state)",
+  "hay": "there is/are",
+  "me gusta": "I like"
+ },
+ "marcos": [
+  {
+   "marco": "gustar",
+   "glosa_puente": "me gusta + singular / me gustan + plural",
+   "contraste_puente": "I like flips in Spanish"
+  }
+ ]
+}

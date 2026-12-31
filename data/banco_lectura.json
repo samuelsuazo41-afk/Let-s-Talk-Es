@@ -11,7 +11,7 @@
    {
     "id": "L1",
     "titulo": "Nuevo en la ciudad",
-    "glosa_pont": "New in the city",
+    "glosa_puente": "New in the city",
     "niveles": [
      1,
      2
@@ -20,17 +20,17 @@
     "vocabulario": [
      {
       "es": "el barrio",
-      "glosa_pont": "neighbourhood",
+      "glosa_puente": "neighbourhood",
       "emoji": "🏘️"
      },
      {
       "es": "cerca de",
-      "glosa_pont": "near",
+      "glosa_puente": "near",
       "emoji": "📍"
      },
      {
       "es": "contento",
-      "glosa_pont": "happy (m)",
+      "glosa_puente": "happy (m)",
       "emoji": "😊"
      }
     ],
@@ -43,7 +43,7 @@
        "En un hotel"
       ],
       "correcta": 0,
-      "glosa_pont": "Where does Samuel live?"
+      "glosa_puente": "Where does Samuel live?"
      },
      {
       "pregunta": "¿Qué compra hoy?",
@@ -53,7 +53,7 @@
        "Un libro"
       ],
       "correcta": 1,
-      "glosa_pont": "What does he buy today?"
+      "glosa_puente": "What does he buy today?"
      },
      {
       "pregunta": "¿Por qué estudia español?",
@@ -63,14 +63,14 @@
        "Para ver la tele"
       ],
       "correcta": 0,
-      "glosa_pont": "Why does he study Spanish?"
+      "glosa_puente": "Why does he study Spanish?"
      }
     ]
    },
    {
     "id": "L2",
     "titulo": "Mi rutina en España",
-    "glosa_pont": "My routine in Spain",
+    "glosa_puente": "My routine in Spain",
     "niveles": [
      3,
      4
@@ -79,17 +79,17 @@
     "vocabulario": [
      {
       "es": "temprano",
-      "glosa_pont": "early",
+      "glosa_puente": "early",
       "emoji": "🌅"
      },
      {
       "es": "desayunar",
-      "glosa_pont": "to have breakfast",
+      "glosa_puente": "to have breakfast",
       "emoji": "☕"
      },
      {
       "es": "sencillo",
-      "glosa_pont": "simple",
+      "glosa_puente": "simple",
       "emoji": "🌿"
      }
     ],
@@ -102,7 +102,7 @@
        "Viaja en avión"
       ],
       "correcta": 0,
-      "glosa_pont": "What does Marta do in the morning?"
+      "glosa_puente": "What does Marta do in the morning?"
      },
      {
       "pregunta": "¿Dónde trabaja hoy?",
@@ -112,7 +112,7 @@
        "En un hospital"
       ],
       "correcta": 1,
-      "glosa_pont": "Where does she work today?"
+      "glosa_puente": "Where does she work today?"
      },
      {
       "pregunta": "¿Qué quiere Marta?",
@@ -122,14 +122,14 @@
        "Cambiar de ciudad"
       ],
       "correcta": 1,
-      "glosa_pont": "What does Marta want?"
+      "glosa_puente": "What does Marta want?"
      }
     ]
    },
    {
     "id": "L3",
     "titulo": "El barrio de Marta",
-    "glosa_pont": "Marta's neighbourhood",
+    "glosa_puente": "Marta's neighbourhood",
     "niveles": [
      5,
      6
@@ -138,17 +138,17 @@
     "vocabulario": [
      {
       "es": "la parada",
-      "glosa_pont": "stop",
+      "glosa_puente": "stop",
       "emoji": "🚏"
      },
      {
       "es": "saludar",
-      "glosa_pont": "to greet",
+      "glosa_puente": "to greet",
       "emoji": "👋"
      },
      {
       "es": "práctico",
-      "glosa_pont": "practical",
+      "glosa_puente": "practical",
       "emoji": "🧭"
      }
     ],
@@ -161,7 +161,7 @@
        "Una playa grande"
       ],
       "correcta": 0,
-      "glosa_pont": "What is in the neighbourhood?"
+      "glosa_puente": "What is in the neighbourhood?"
      },
      {
       "pregunta": "¿Dónde está la farmacia?",
@@ -171,7 +171,7 @@
        "En el mercado"
       ],
       "correcta": 1,
-      "glosa_pont": "Where is the pharmacy?"
+      "glosa_puente": "Where is the pharmacy?"
      },
      {
       "pregunta": "¿Cómo es el piso?",
@@ -181,14 +181,14 @@
        "Nuevo y caro"
       ],
       "correcta": 1,
-      "glosa_pont": "What is the flat like?"
+      "glosa_puente": "What is the flat like?"
      }
     ]
    },
    {
     "id": "L4",
     "titulo": "Una casa con luz",
-    "glosa_pont": "A house with light",
+    "glosa_puente": "A house with light",
     "niveles": [
      7,
      8
@@ -197,17 +197,17 @@
     "vocabulario": [
      {
       "es": "el alquiler",
-      "glosa_pont": "rent",
+      "glosa_puente": "rent",
       "emoji": "🏠"
      },
      {
       "es": "el balcón",
-      "glosa_pont": "balcony",
+      "glosa_puente": "balcony",
       "emoji": "🌤️"
      },
      {
       "es": "los gastos",
-      "glosa_pont": "expenses",
+      "glosa_puente": "expenses",
       "emoji": "🧾"
      }
     ],
@@ -220,7 +220,7 @@
        "Un hotel"
       ],
       "correcta": 0,
-      "glosa_pont": "What is Luis looking for?"
+      "glosa_puente": "What is Luis looking for?"
      },
      {
       "pregunta": "¿Cómo es la cocina?",
@@ -230,7 +230,7 @@
        "Oscura"
       ],
       "correcta": 1,
-      "glosa_pont": "What is the kitchen like?"
+      "glosa_puente": "What is the kitchen like?"
      },
      {
       "pregunta": "¿Cómo está Luis?",
@@ -240,14 +240,14 @@
        "Enfermo"
       ],
       "correcta": 1,
-      "glosa_pont": "How does Luis feel?"
+      "glosa_puente": "How does Luis feel?"
      }
     ]
    },
    {
     "id": "L5",
     "titulo": "Trabajar en Girona",
-    "glosa_pont": "Working in Girona",
+    "glosa_puente": "Working in Girona",
     "niveles": [
      9,
      10
@@ -256,17 +256,17 @@
     "vocabulario": [
      {
       "es": "el cliente",
-      "glosa_pont": "client",
+      "glosa_puente": "client",
       "emoji": "👤"
      },
      {
       "es": "organizado",
-      "glosa_pont": "organised",
+      "glosa_puente": "organised",
       "emoji": "📋"
      },
      {
       "es": "la confianza",
-      "glosa_pont": "confidence/trust",
+      "glosa_puente": "confidence/trust",
       "emoji": "🤝"
      }
     ],
@@ -279,7 +279,7 @@
        "En casa siempre"
       ],
       "correcta": 0,
-      "glosa_pont": "Where does Ana work?"
+      "glosa_puente": "Where does Ana work?"
      },
      {
       "pregunta": "¿Cuántas personas hay en su equipo?",
@@ -289,7 +289,7 @@
        "Diez"
       ],
       "correcta": 1,
-      "glosa_pont": "How many people are in her team?"
+      "glosa_puente": "How many people are in her team?"
      },
      {
       "pregunta": "¿A qué hora come?",
@@ -299,14 +299,14 @@
        "A las tres"
       ],
       "correcta": 1,
-      "glosa_pont": "What time does she eat?"
+      "glosa_puente": "What time does she eat?"
      }
     ]
    },
    {
     "id": "L6",
     "titulo": "El mercado del sábado",
-    "glosa_pont": "Saturday market",
+    "glosa_puente": "Saturday market",
     "niveles": [
      11,
      12
@@ -315,17 +315,17 @@
     "vocabulario": [
      {
       "es": "lleno",
-      "glosa_pont": "full",
+      "glosa_puente": "full",
       "emoji": "👥"
      },
      {
       "es": "despacio",
-      "glosa_pont": "slowly",
+      "glosa_puente": "slowly",
       "emoji": "🐢"
      },
      {
       "es": "la bolsa",
-      "glosa_pont": "bag",
+      "glosa_puente": "bag",
       "emoji": "🛍️"
      }
     ],
@@ -338,7 +338,7 @@
        "El viernes"
       ],
       "correcta": 0,
-      "glosa_pont": "When does Samuel go to the market?"
+      "glosa_puente": "When does Samuel go to the market?"
      },
      {
       "pregunta": "¿Cómo habla la vendedora?",
@@ -348,7 +348,7 @@
        "En inglés"
       ],
       "correcta": 1,
-      "glosa_pont": "How does the seller speak?"
+      "glosa_puente": "How does the seller speak?"
      },
      {
       "pregunta": "¿Qué cocina en casa?",
@@ -358,14 +358,14 @@
        "Pasta"
       ],
       "correcta": 1,
-      "glosa_pont": "What does he cook at home?"
+      "glosa_puente": "What does he cook at home?"
      }
     ]
    },
    {
     "id": "L7",
     "titulo": "Una semana tranquila",
-    "glosa_pont": "A quiet week",
+    "glosa_puente": "A quiet week",
     "niveles": [
      13,
      14
@@ -374,17 +374,17 @@
     "vocabulario": [
      {
       "es": "el cuaderno",
-      "glosa_pont": "notebook",
+      "glosa_puente": "notebook",
       "emoji": "📓"
      },
      {
       "es": "descansar",
-      "glosa_pont": "to rest",
+      "glosa_puente": "to rest",
       "emoji": "😴"
      },
      {
       "es": "perfecto",
-      "glosa_pont": "perfect",
+      "glosa_puente": "perfect",
       "emoji": "✨"
      }
     ],
@@ -397,7 +397,7 @@
        "Cena con amigos"
       ],
       "correcta": 0,
-      "glosa_pont": "What does she do on Tuesday?"
+      "glosa_puente": "What does she do on Tuesday?"
      },
      {
       "pregunta": "¿Qué hace el fin de semana?",
@@ -407,7 +407,7 @@
        "Viaja sola"
       ],
       "correcta": 1,
-      "glosa_pont": "What does she do at the weekend?"
+      "glosa_puente": "What does she do at the weekend?"
      },
      {
       "pregunta": "¿Cuántas frases escribe cada día?",
@@ -417,14 +417,14 @@
        "Diez"
       ],
       "correcta": 1,
-      "glosa_pont": "How many sentences does she write each day?"
+      "glosa_puente": "How many sentences does she write each day?"
      }
     ]
    },
    {
     "id": "L8",
     "titulo": "Lo que me gusta",
-    "glosa_pont": "What I like",
+    "glosa_puente": "What I like",
     "niveles": [
      15,
      16
@@ -433,17 +433,17 @@
     "vocabulario": [
      {
       "es": "encantar",
-      "glosa_pont": "to love (gustar type)",
+      "glosa_puente": "to love (gustar type)",
       "emoji": "❤️"
      },
      {
       "es": "juntos",
-      "glosa_pont": "together",
+      "glosa_puente": "together",
       "emoji": "👥"
      },
      {
       "es": "mejor",
-      "glosa_pont": "better",
+      "glosa_puente": "better",
       "emoji": "📈"
      }
     ],
@@ -456,7 +456,7 @@
        "El frío"
       ],
       "correcta": 0,
-      "glosa_pont": "What does Luis like?"
+      "glosa_puente": "What does Luis like?"
      },
      {
       "pregunta": "¿Qué le gusta a su hermana?",
@@ -466,7 +466,7 @@
        "La guitarra"
       ],
       "correcta": 1,
-      "glosa_pont": "What does his sister like?"
+      "glosa_puente": "What does his sister like?"
      },
      {
       "pregunta": "¿Por qué quiere aprender surf?",
@@ -476,14 +476,14 @@
        "No le gusta el mar"
       ],
       "correcta": 0,
-      "glosa_pont": "Why does he want to learn surfing?"
+      "glosa_puente": "Why does he want to learn surfing?"
      }
     ]
    },
    {
     "id": "L9",
     "titulo": "En tren al centro",
-    "glosa_pont": "By train into the centre",
+    "glosa_puente": "By train into the centre",
     "niveles": [
      17,
      18
@@ -492,17 +492,17 @@
     "vocabulario": [
      {
       "es": "conducir",
-      "glosa_pont": "to drive",
+      "glosa_puente": "to drive",
       "emoji": "🚗"
      },
      {
       "es": "llegar",
-      "glosa_pont": "to arrive",
+      "glosa_puente": "to arrive",
       "emoji": "📍"
      },
      {
       "es": "volver",
-      "glosa_pont": "to return",
+      "glosa_puente": "to return",
       "emoji": "↩️"
      }
     ],
@@ -515,7 +515,7 @@
        "Es gratis"
       ],
       "correcta": 0,
-      "glosa_pont": "Why does Ana go by train?"
+      "glosa_puente": "Why does Ana go by train?"
      },
      {
       "pregunta": "¿A qué hora sale el tren?",
@@ -525,7 +525,7 @@
        "A las nueve"
       ],
       "correcta": 1,
-      "glosa_pont": "What time does the train leave?"
+      "glosa_puente": "What time does the train leave?"
      },
      {
       "pregunta": "¿Qué visita en el centro?",
@@ -535,14 +535,14 @@
        "Un mercado"
       ],
       "correcta": 0,
-      "glosa_pont": "What does she visit in the centre?"
+      "glosa_puente": "What does she visit in the centre?"
      }
     ]
    },
    {
     "id": "L10",
     "titulo": "Un día de descanso",
-    "glosa_pont": "A day of rest",
+    "glosa_puente": "A day of rest",
     "niveles": [
      19,
      20
@@ -551,17 +551,17 @@
     "vocabulario": [
      {
       "es": "decidir",
-      "glosa_pont": "to decide",
+      "glosa_puente": "to decide",
       "emoji": "💭"
      },
      {
       "es": "la siesta",
-      "glosa_pont": "nap",
+      "glosa_puente": "nap",
       "emoji": "😴"
      },
      {
       "es": "también",
-      "glosa_pont": "also",
+      "glosa_puente": "also",
       "emoji": "➕"
      }
     ],
@@ -574,7 +574,7 @@
        "Nervioso"
       ],
       "correcta": 0,
-      "glosa_pont": "How is Samuel today?"
+      "glosa_puente": "How is Samuel today?"
      },
      {
       "pregunta": "¿Dónde deja el móvil?",
@@ -584,7 +584,7 @@
        "En el coche"
       ],
       "correcta": 1,
-      "glosa_pont": "Where does he leave his phone?"
+      "glosa_puente": "Where does he leave his phone?"
      },
      {
       "pregunta": "¿Qué aprende?",
@@ -594,14 +594,14 @@
        "No leer"
       ],
       "correcta": 0,
-      "glosa_pont": "What does he learn?"
+      "glosa_puente": "What does he learn?"
      }
     ]
    },
    {
     "id": "L11",
     "titulo": "Comparar y ahorrar",
-    "glosa_pont": "Comparing and saving",
+    "glosa_puente": "Comparing and saving",
     "niveles": [
      21,
      22
@@ -610,17 +610,17 @@
     "vocabulario": [
      {
       "es": "suficiente",
-      "glosa_pont": "enough",
+      "glosa_puente": "enough",
       "emoji": "✅"
      },
      {
       "es": "llevar",
-      "glosa_pont": "to take/carry",
+      "glosa_puente": "to take/carry",
       "emoji": "🎒"
      },
      {
       "es": "la primavera",
-      "glosa_pont": "spring",
+      "glosa_puente": "spring",
       "emoji": "🌸"
      }
     ],
@@ -633,7 +633,7 @@
        "Cambiar de trabajo"
       ],
       "correcta": 0,
-      "glosa_pont": "What does Marta want this month?"
+      "glosa_puente": "What does Marta want this month?"
      },
      {
       "pregunta": "¿Por qué no compra ropa nueva?",
@@ -643,7 +643,7 @@
        "La tienda está cerrada"
       ],
       "correcta": 1,
-      "glosa_pont": "Why doesn't she buy new clothes?"
+      "glosa_puente": "Why doesn't she buy new clothes?"
      },
      {
       "pregunta": "¿Cuál es su objetivo?",
@@ -653,14 +653,14 @@
        "Vivir en un hotel"
       ],
       "correcta": 0,
-      "glosa_pont": "What is her goal?"
+      "glosa_puente": "What is her goal?"
      }
     ]
    },
    {
     "id": "L12",
     "titulo": "Mi móvil y yo",
-    "glosa_pont": "My phone and me",
+    "glosa_puente": "My phone and me",
     "niveles": [
      23,
      24
@@ -669,17 +669,17 @@
     "vocabulario": [
      {
       "es": "fuera de",
-      "glosa_pont": "outside",
+      "glosa_puente": "outside",
       "emoji": "🚪"
      },
      {
       "es": "elegir",
-      "glosa_pont": "to choose",
+      "glosa_puente": "to choose",
       "emoji": "👆"
      },
      {
       "es": "favorito",
-      "glosa_pont": "favourite",
+      "glosa_puente": "favourite",
       "emoji": "⭐"
      }
     ],
@@ -692,7 +692,7 @@
        "Para trabajar en un banco"
       ],
       "correcta": 1,
-      "glosa_pont": "What does Luis use his phone for?"
+      "glosa_puente": "What does Luis use his phone for?"
      },
      {
       "pregunta": "¿Dónde deja el móvil por la noche?",
@@ -702,7 +702,7 @@
        "En el coche"
       ],
       "correcta": 1,
-      "glosa_pont": "Where does he leave his phone at night?"
+      "glosa_puente": "Where does he leave his phone at night?"
      },
      {
       "pregunta": "¿Qué elige el domingo?",
@@ -712,14 +712,14 @@
        "Una aplicación"
       ],
       "correcta": 0,
-      "glosa_pont": "What does he choose on Sunday?"
+      "glosa_puente": "What does he choose on Sunday?"
      }
     ]
    },
    {
     "id": "L13",
     "titulo": "Lluvia en la costa",
-    "glosa_pont": "Rain on the coast",
+    "glosa_puente": "Rain on the coast",
     "niveles": [
      25,
      26
@@ -728,17 +728,17 @@
     "vocabulario": [
      {
       "es": "el viento",
-      "glosa_pont": "wind",
+      "glosa_puente": "wind",
       "emoji": "🌬️"
      },
      {
       "es": "la ventana",
-      "glosa_pont": "window",
+      "glosa_puente": "window",
       "emoji": "🪟"
      },
      {
       "es": "según",
-      "glosa_pont": "according to",
+      "glosa_puente": "according to",
       "emoji": "📰"
      }
     ],
@@ -751,7 +751,7 @@
        "Nieve"
       ],
       "correcta": 1,
-      "glosa_pont": "What is the weather like today?"
+      "glosa_puente": "What is the weather like today?"
      },
      {
       "pregunta": "¿Qué hace Ana en casa?",
@@ -761,7 +761,7 @@
        "Corre"
       ],
       "correcta": 0,
-      "glosa_pont": "What does Ana do at home?"
+      "glosa_puente": "What does Ana do at home?"
      },
      {
       "pregunta": "¿Qué tiempo va a hacer mañana?",
@@ -771,14 +771,14 @@
        "Frío"
       ],
       "correcta": 1,
-      "glosa_pont": "What will the weather be tomorrow?"
+      "glosa_puente": "What will the weather be tomorrow?"
      }
     ]
    },
    {
     "id": "L14",
     "titulo": "Planes con amigos",
-    "glosa_pont": "Plans with friends",
+    "glosa_puente": "Plans with friends",
     "niveles": [
      27,
      28
@@ -787,17 +787,17 @@
     "vocabulario": [
      {
       "es": "la terraza",
-      "glosa_pont": "terrace",
+      "glosa_puente": "terrace",
       "emoji": "🍷"
      },
      {
       "es": "reservar",
-      "glosa_pont": "to book",
+      "glosa_puente": "to book",
       "emoji": "📅"
      },
      {
       "es": "feliz",
-      "glosa_pont": "happy",
+      "glosa_puente": "happy",
       "emoji": "😊"
      }
     ],
@@ -810,7 +810,7 @@
        "En el tren"
       ],
       "correcta": 0,
-      "glosa_pont": "Where do they want to have dinner?"
+      "glosa_puente": "Where do they want to have dinner?"
      },
      {
       "pregunta": "¿Qué lleva cada persona?",
@@ -820,7 +820,7 @@
        "Un mapa"
       ],
       "correcta": 1,
-      "glosa_pont": "What does each person bring?"
+      "glosa_puente": "What does each person bring?"
      },
      {
       "pregunta": "¿Cómo ayudan los amigos?",
@@ -830,14 +830,14 @@
        "En silencio"
       ],
       "correcta": 0,
-      "glosa_pont": "How do the friends help?"
+      "glosa_puente": "How do the friends help?"
      }
     ]
    },
    {
     "id": "L15",
     "titulo": "Cena en una terraza",
-    "glosa_pont": "Dinner on a terrace",
+    "glosa_puente": "Dinner on a terrace",
     "niveles": [
      29,
      30
@@ -846,17 +846,17 @@
     "vocabulario": [
      {
       "es": "pedir",
-      "glosa_pont": "to order/ask for",
+      "glosa_puente": "to order/ask for",
       "emoji": "🙋"
      },
      {
       "es": "rico",
-      "glosa_pont": "delicious",
+      "glosa_puente": "delicious",
       "emoji": "😋"
      },
      {
       "es": "la cuenta",
-      "glosa_pont": "the bill",
+      "glosa_puente": "the bill",
       "emoji": "🧾"
      }
     ],
@@ -869,7 +869,7 @@
        "Solo café"
       ],
       "correcta": 0,
-      "glosa_pont": "What does Marta order?"
+      "glosa_puente": "What does Marta order?"
      },
      {
       "pregunta": "¿Qué piden para compartir?",
@@ -879,7 +879,7 @@
        "Fruta"
       ],
       "correcta": 1,
-      "glosa_pont": "What do they order to share?"
+      "glosa_puente": "What do they order to share?"
      },
      {
       "pregunta": "¿Cómo paga Samuel?",
@@ -889,14 +889,14 @@
        "No paga"
       ],
       "correcta": 1,
-      "glosa_pont": "How does Samuel pay?"
+      "glosa_puente": "How does Samuel pay?"
      }
     ]
    },
    {
     "id": "L16",
     "titulo": "Viaje a Mallorca",
-    "glosa_pont": "Trip to Mallorca",
+    "glosa_puente": "Trip to Mallorca",
     "niveles": [
      31,
      32
@@ -905,17 +905,17 @@
     "vocabulario": [
      {
       "es": "ligero",
-      "glosa_pont": "light",
+      "glosa_puente": "light",
       "emoji": "🪶"
      },
      {
       "es": "nadar",
-      "glosa_pont": "to swim",
+      "glosa_puente": "to swim",
       "emoji": "🏊"
      },
      {
       "es": "las gafas de sol",
-      "glosa_pont": "sunglasses",
+      "glosa_puente": "sunglasses",
       "emoji": "🕶️"
      }
     ],
@@ -928,7 +928,7 @@
        "Con su equipo"
       ],
       "correcta": 0,
-      "glosa_pont": "Who does Ana travel with?"
+      "glosa_puente": "Who does Ana travel with?"
      },
      {
       "pregunta": "¿Dónde está el hotel?",
@@ -938,7 +938,7 @@
        "En el centro de Madrid"
       ],
       "correcta": 1,
-      "glosa_pont": "Where is the hotel?"
+      "glosa_puente": "Where is the hotel?"
      },
      {
       "pregunta": "¿Qué practica Ana?",
@@ -948,14 +948,14 @@
        "Deporte"
       ],
       "correcta": 0,
-      "glosa_pont": "What does Ana practise?"
+      "glosa_puente": "What does Ana practise?"
      }
     ]
    },
    {
     "id": "L17",
     "titulo": "Buscar piso",
-    "glosa_pont": "Looking for a flat",
+    "glosa_puente": "Looking for a flat",
     "niveles": [
      33,
      34
@@ -964,17 +964,17 @@
     "vocabulario": [
      {
       "es": "oscuro",
-      "glosa_pont": "dark",
+      "glosa_puente": "dark",
       "emoji": "🌑"
      },
      {
       "es": "lejos de",
-      "glosa_pont": "far from",
+      "glosa_puente": "far from",
       "emoji": "📍"
      },
      {
       "es": "la agencia",
-      "glosa_pont": "agency",
+      "glosa_puente": "agency",
       "emoji": "🏢"
      }
     ],
@@ -987,7 +987,7 @@
        "Cinco"
       ],
       "correcta": 1,
-      "glosa_pont": "How many flats do they visit?"
+      "glosa_puente": "How many flats do they visit?"
      },
      {
       "pregunta": "¿Cómo es el primer piso?",
@@ -997,7 +997,7 @@
        "Con balcón"
       ],
       "correcta": 0,
-      "glosa_pont": "What is the first flat like?"
+      "glosa_puente": "What is the first flat like?"
      },
      {
       "pregunta": "¿Con quién deciden hablar mañana?",
@@ -1007,7 +1007,7 @@
        "Con amigos"
       ],
       "correcta": 0,
-      "glosa_pont": "Who do they decide to talk to tomorrow?"
+      "glosa_puente": "Who do they decide to talk to tomorrow?"
      }
     ]
    }
