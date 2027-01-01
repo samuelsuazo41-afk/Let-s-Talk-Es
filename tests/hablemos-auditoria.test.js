@@ -298,4 +298,21 @@ ok('missions like Parlem, auto phase advance, repetition and coherence v0.4',()=
  console.log('repetition vs prev5: '+rep+', survival distinct '+new Set(surv.map(x=>x.texto)).size+'/'+surv.length+', distinct '+new Set(all.map(x=>x.texto)).size+'/825');
 });
 
+
+ok('avatar in Club like Parlem: person avatars, saved, header/missions, not in Shop',()=>{
+ const index=fs.readFileSync(path.join(root,'index.html'),'utf8');
+ const cfg=fs.readFileSync(path.join(root,'js/01-estado-config.js'),'utf8');
+ const ui=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ assert.ok(index.includes('id="club-btn-avatar"')&&index.includes("showClubView('avatar')"),'avatar subtab in Club');
+ assert.ok(index.includes('id="club-view-avatar" hidden'),'avatar view hidden by default');
+ for(const e of ['👨','👩','👦','👧','👨‍🦰','👩‍🦰'])assert.ok(cfg.includes(e),'person avatar '+e);
+ for(const e of ['🦉','🐱','🚀','🌻'])assert.ok(!ui.includes(e),'no animal/object avatar '+e);
+ const shop=ui.slice(ui.indexOf('H.renderShop'),ui.indexOf('H.buyPack'));
+ assert.ok(!shop.includes('Avatar')&&!shop.includes('setAvatar'),'Shop has no avatar block');
+ assert.ok(ui.includes('H.renderAvatar')&&ui.includes('¿Cómo te llamas?'),'avatar view with name like Parlem');
+ assert.ok(ui.includes('H.save();H.updateHeader();H.renderAvatar()'),'choosing avatar saves and updates header');
+ assert.ok(cfg.includes("if(!H.AVATARES.some(a=>a.emoji===H.state.avatar))H.state.avatar='👨'"),'old animal avatar migrates to person');
+ assert.ok(ui.includes('${H.state.avatar}'),'missions show avatar');
+});
+
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);

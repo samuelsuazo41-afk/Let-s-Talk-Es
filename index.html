@@ -46,14 +46,15 @@ input[type=search],input[type=texto],textarea{width:100%;background:#171010;colo
  <button class="btn btn-primary big" onclick="Hablemos.enter()">Tap to enter ➡</button></div>
 </div>
 <header><div><h1>🦁 Let's Talk Spanish — Hablemos</h1><div class="subtitle">Learn Spanish, step by step</div></div>
-<div class="stats"><span>🪙 <span id="coins">120</span></span><span id="avatar-head" aria-label="Avatar">🦁</span><span>⚡ <span id="energy">∞</span></span><div id="progress-wrap"><div id="progress-track"><div id="progress-bar"></div></div><div id="progress-label">0/100</div></div></div></header>
+<div class="stats"><span>🪙 <span id="coins">120</span></span><span id="avatar-head" aria-label="Avatar">👨</span><span>⚡ <span id="energy">∞</span></span><div id="progress-wrap"><div id="progress-track"><div id="progress-bar"></div></div><div id="progress-label">0/100</div></div></div></header>
 <main>
  <section id="tab-map" class="tab-content active" aria-label="Map"><h2>🗺️ Level map</h2><p class="muted">A1 levels 1-33 are playable in phase 1. A2/B1 keep the spine structure and can be opened in free testing as review previews.</p><div id="map">Loading…</div></section>
  <section id="tab-missions" class="tab-content" aria-label="Missions"><h2>🎯 Missions</h2><div id="missions"></div></section>
  <section id="tab-club" class="tab-content" aria-label="Club"><h2>👥 Club</h2>
- <div class="subtabs" role="group" aria-label="Club views"><button id="club-btn-game" class="sub-tab-btn active" aria-pressed="true" onclick="Hablemos.showClubView('game')">🎯 Mini-game</button><button id="club-btn-library" class="sub-tab-btn" aria-pressed="false" onclick="Hablemos.showClubView('library')">📚 Emoji library</button></div>
+ <div class="subtabs" role="group" aria-label="Club views"><button id="club-btn-game" class="sub-tab-btn active" aria-pressed="true" onclick="Hablemos.showClubView('game')">🎯 Mini-game</button><button id="club-btn-library" class="sub-tab-btn" aria-pressed="false" onclick="Hablemos.showClubView('library')">📚 Emoji library</button><button id="club-btn-avatar" class="sub-tab-btn" aria-pressed="false" onclick="Hablemos.showClubView('avatar')">👤 Avatar</button></div>
  <div id="club-view-game"><div id="game"></div></div>
- <div id="club-view-library" hidden><div id="library"></div></div></section>
+ <div id="club-view-library" hidden><div id="library"></div></div>
+ <div id="club-view-avatar" hidden><div id="avatar"></div></div></section>
  <section id="tab-reading" class="tab-content" aria-label="Reading"><h2>📚 Reading, vocabulary and grammar</h2><div id="reading"></div></section>
  <section id="tab-tips" class="tab-content" aria-label="Tips"><h2>💡 Tips</h2><div id="tips"></div></section>
  <section id="tab-product" class="tab-content" aria-label="Product"><h2>🦁 Product</h2><div id="product"></div></section>

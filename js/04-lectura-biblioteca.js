@@ -12,6 +12,7 @@ H.goMission=function(kind){
  if(kind==='grammar'){H.showTab('reading');H.renderGrammar(H.state.level||1);return}
  if(kind==='vocab'){H.showTab('reading');H.renderVocab();return}
  if(kind==='library'){H.showTab('club');H.showClubView('library');return}
+ if(kind==='avatar'){H.showTab('club');H.showClubView('avatar');return}
  if(kind==='shop'){H.showTab('shop');H.renderShop();return}
  if(kind==='tips'){H.showTab('tips');H.renderTips();return}
  if(kind==='map'){H.showTab('map');H.renderMap();return}
@@ -25,7 +26,7 @@ H.renderMissions=function(){
  const owned=(H.data.tienda||[]).filter(p=>H.isPackOwned(p.id)).length;
  const item=(kind,title,detail)=>`<button class="mission-item" onclick="Hablemos.goMission('${kind}')"><b>${title}</b><span>${detail}</span></button>`;
  H.$('#missions').innerHTML=`<div class="card"><h3 style="text-align:center">🎯 Missions ${H.TESTEO_LIBRE?'· 🧪 FREE TESTING':''}</h3>
- <p class="muted" style="text-align:center">Level ${tema.nivel} · ${tema.bloque} · <span lang="es">${H.esc(tema.tema)}</span> · ${H.state.coins} 🪙 · ⚡ ∞ · 🔥 Streak ${H.state.streak}/5 · ${done}/100 levels done</p>
+ <p class="muted" style="text-align:center">${H.state.avatar}${H.state.name?' '+H.esc(H.state.name):''} · Level ${tema.nivel} · ${tema.bloque} · <span lang="es">${H.esc(tema.tema)}</span> · ${H.state.coins} 🪙 · ⚡ ∞ · 🔥 Streak ${H.state.streak}/5 · ${done}/100 levels done</p>
  <p class="muted">Tap a mission to go straight to where you do it, like Parlem.</p>
  ${item('level','🎯 1. Play your level','Level '+tema.nivel+' · '+H.esc(tema.glosa_puente)+' · 25 sentences, 5 phases')}
  ${item('review','🔁 2. Spaced review',due+' due now'+(next?' · next at level '+next:' · nothing scheduled')+' · failures return at +1, +3 and +7')}
@@ -170,8 +171,7 @@ H.renderProduct=function(){
 H.renderShop=function(){
  const prog=H.libraryProgress();
  const owned=(H.data.tienda||[]).filter(p=>H.isPackOwned(p.id)).length;
- H.$('#shop').innerHTML=`<div class="card"><h3>🛒 Shop</h3><p class="muted">Coins: ${H.state.coins}. ${H.data.tienda.length} packs unlock the emoji library (${prog.unlocked}/${prog.total} words, ${prog.pct}%; ${owned}/${H.data.tienda.length} packs owned). The People basics starter pack is free; skin-tone packs are cosmetic variants of words you may already own.</p><div class="emoji-grid">${H.data.tienda.map(p=>{const own=H.isPackOwned(p.id),afford=H.TESTEO_LIBRE||H.state.coins>=p.precio;return `<div class="emoji-item"><div class="emoji-large">${p.emoji}</div><b lang="es">${H.esc(p.nombre)}</b><div class="muted" lang="en">${H.esc(p.glosa_puente)}</div><div class="muted" lang="en">${H.esc(p.descripcion_en||'')}</div><div>${(p.emojis||[]).map(e=>e.emoji).join(' ')}</div><small>${(p.emojis||[]).length} emojis</small><button class="btn ${own?'btn-sec':'btn-primary'}" ${own?'disabled':''} onclick="Hablemos.buyPack('${p.id}')">${own?(p.gratis?'✅ Free starter pack':'✅ Unlocked'):(afford?p.precio+' 🪙 · Buy':'🔒 '+p.precio+' 🪙')}</button></div>`}).join('')}</div>
- <h4>Avatar</h4><div class="row">${['🦁','🦉','🐱','🚀','🌻'].map(a=>`<button class="btn btn-sec avatar-btn" aria-pressed="${H.state.avatar===a}" onclick="Hablemos.setAvatar('${a}')">${a}</button>`).join('')}</div></div>`;
+ H.$('#shop').innerHTML=`<div class="card"><h3>🛒 Shop</h3><p class="muted">Coins: ${H.state.coins}. ${H.data.tienda.length} packs unlock the emoji library (${prog.unlocked}/${prog.total} words, ${prog.pct}%; ${owned}/${H.data.tienda.length} packs owned). The People basics starter pack is free; skin-tone packs are cosmetic variants of words you may already own.</p><div class="emoji-grid">${H.data.tienda.map(p=>{const own=H.isPackOwned(p.id),afford=H.TESTEO_LIBRE||H.state.coins>=p.precio;return `<div class="emoji-item"><div class="emoji-large">${p.emoji}</div><b lang="es">${H.esc(p.nombre)}</b><div class="muted" lang="en">${H.esc(p.glosa_puente)}</div><div class="muted" lang="en">${H.esc(p.descripcion_en||'')}</div><div>${(p.emojis||[]).map(e=>e.emoji).join(' ')}</div><small>${(p.emojis||[]).length} emojis</small><button class="btn ${own?'btn-sec':'btn-primary'}" ${own?'disabled':''} onclick="Hablemos.buyPack('${p.id}')">${own?(p.gratis?'✅ Free starter pack':'✅ Unlocked'):(afford?p.precio+' 🪙 · Buy':'🔒 '+p.precio+' 🪙')}</button></div>`}).join('')}</div></div>`;
 };
 H.buyPack=function(id){
  const pack=H.packById(id);if(!pack)return false;
@@ -182,18 +182,28 @@ H.buyPack=function(id){
  H.toast(H.TESTEO_LIBRE?'🧪 Free testing: pack unlocked for 0 coins. See it in the library.':'Pack unlocked! 🎉');try{H.renderMissions()}catch(e){}
  return true;
 };
-H.setAvatar=function(a){H.state.avatar=a;H.save();H.updateHeader();H.renderShop()};
+H.renderAvatar=function(){
+ const el=H.$('#avatar');if(!el)return;
+ const cur=H.AVATARES.find(a=>a.emoji===H.state.avatar)||H.AVATARES[0];
+ el.innerHTML=`<div class="card" style="text-align:center"><div style="font-size:80px" aria-hidden="true">${cur.emoji}</div>
+ <h3>${H.state.name?H.esc(H.state.name):'Avatar: <span lang="es">'+H.esc(cur.es)+'</span> · '+H.esc(cur.en)}</h3>
+ <p><label>What is your name? <span lang="es">¿Cómo te llamas?</span> <input id="avatar-name" type="text" maxlength="20" value="${H.esc(H.state.name||'')}" placeholder="Your name (optional)" oninput="Hablemos.setName(this.value)" style="max-width:280px"></label></p>
+ <div class="emoji-grid">${H.AVATARES.map(a=>{const on=a.emoji===H.state.avatar;return `<button class="emoji-item avatar-btn" aria-pressed="${on}" style="border:${on?'2px solid #22c55e':'1px solid #3a2525'};cursor:pointer" onclick="Hablemos.setAvatar('${a.emoji}')"><div class="emoji-large">${a.emoji}</div><b lang="es">${H.esc(a.es)}</b><div class="muted" lang="en">${H.esc(a.en)}</div></button>`}).join('')}</div></div>`;
+};
+H.setName=function(name){H.state.name=String(name||'').trim().slice(0,20);H.save();H.updateHeader()};
+H.setAvatar=function(a){if(!H.AVATARES.some(x=>x.emoji===a))return false;H.state.avatar=a;H.save();H.updateHeader();H.renderAvatar();try{H.renderMissions()}catch(e){}return true};
 H.clubView='game';
 H.showClubView=function(view,scroll){
- H.clubView=view==='library'?'library':'game';
- const gameView=H.$('#club-view-game'),libraryView=H.$('#club-view-library');
+ H.clubView=['game','library','avatar'].includes(view)?view:'game';
+ const gameView=H.$('#club-view-game'),libraryView=H.$('#club-view-library'),avatarView=H.$('#club-view-avatar');
  if(gameView)gameView.hidden=H.clubView!=='game';
  if(libraryView)libraryView.hidden=H.clubView!=='library';
- [['#club-btn-game','game'],['#club-btn-library','library']].forEach(([sel,name])=>{
+ if(avatarView)avatarView.hidden=H.clubView!=='avatar';
+ [['#club-btn-game','game'],['#club-btn-library','library'],['#club-btn-avatar','avatar']].forEach(([sel,name])=>{
   const btn=H.$(sel);if(!btn)return;
   const on=H.clubView===name;btn.classList.toggle('active',on);btn.setAttribute('aria-pressed',on);
  });
- if(H.clubView==='library')H.renderLibrary();else H.renderGame();
+ if(H.clubView==='library')H.renderLibrary();else if(H.clubView==='avatar')H.renderAvatar();else H.renderGame();
  if(scroll!==false)window.scrollTo({top:0,behavior:'smooth'});
 };
 H.renderClub=function(){H.showClubView(H.clubView||'game')};
