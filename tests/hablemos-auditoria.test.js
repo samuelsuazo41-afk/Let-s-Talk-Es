@@ -1,4 +1,4 @@
-// Hablemos phase 1 audit tests. Run: node tests/hablemos-auditoria.test.js
+// Hablemos v0.5 audit tests: A1-A2-B1 playable. Run: node tests/hablemos-auditoria.test.js
 'use strict';
 const fs=require('fs'),path=require('path'),assert=require('assert');
 const root=path.join(__dirname,'..');
@@ -10,7 +10,7 @@ let checks=0;const ok=(name,fn)=>{fn();checks++;console.log('ok -',name)};
 ok('100-topic spine and A2/B1 structure present',()=>{
  assert.strictEqual(data.temas.niveles.length,100);
  assert.strictEqual(data.temas.niveles[33].bloque,'A2');assert.strictEqual(data.temas.niveles[99].bloque,'B1');
- assert.ok(data.temas.niveles.slice(33).every(n=>/pendiente/.test(n.contenido_estado)));
+ assert.ok(data.temas.niveles.every(n=>/completo jugable/.test(n.contenido_estado)),'all 100 levels playable, none pending');
 });
 ok('22 worlds rotating 8, survival A1 3-33 and A2 review',()=>{
  assert.strictEqual(Object.keys(data.minijuego.mundos).length,22);
@@ -87,8 +87,18 @@ ok('production checker catches EN->ES errors',()=>{
  assert.ok(prod.checkProduction('Gracias para venir').issues.length>=1);
  assert.strictEqual(prod.checkProduction('Me gustan los libros porque son interesantes.').issues.length,0);
 });
-ok('A2/B1 preview generation does not break',()=>{
- for(const n of [34,66,67,100]){const s=motor.generateLevel(data,n);assert.strictEqual(s.length,25);assert.strictEqual(new Set(s.map(x=>x.texto)).size,25)}
+let all100=[];
+ok('A2/B1 playable: 34-100 x25 unique, gloss, emoji ceilings 6/7, formula',()=>{
+ for(let n=34;n<=100;n++){
+  const s=motor.generateLevel(data,n);all100.push(...s);
+  assert.strictEqual(s.length,25);assert.strictEqual(new Set(s.map(x=>x.texto)).size,25,'unique '+n);
+  assert.ok(s.every(x=>x.glosa_puente&&x.glosa_puente.length>2),'gloss '+n);
+  const ceiling=n<=66?6:7;
+  assert.ok(s.every(x=>x.emojis.length>=2&&x.emojis.length<=ceiling),'emoji ceiling '+n);
+  const slots={};s.forEach(x=>slots[x.slot]=(slots[x.slot]||0)+1);
+  assert.deepStrictEqual(slots,{marco:8,hueco:8,contraste:5,repaso:4},'formula '+n);
+ }
+ assert.strictEqual(all100.length,1675);
 });
 ok('polish: natural glosses, plural agreement, openings variety',()=>{
  assert.ok(!all.some(x=>/\bwant (look|try|protect|improve|ask|share|visit|buy|prepare|check|use|study|practise|listen|watch|read|write|organise|keep|count|download|switch|measure|discover|recommend|greet|win|train|carry|breathe|rest|recycle|save|ask|repeat|explain|cross|cook|dance|sing|film|swim|climb|follow|feed|observe|reach|thank)\b/.test(x.glosa_puente)),'modal to gloss');
@@ -315,4 +325,102 @@ ok('avatar in Club like Parlem: person avatars, saved, header/missions, not in S
  assert.ok(ui.includes('${H.state.avatar}'),'missions show avatar');
 });
 
-console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);
+ok('full simulation 1-100: distinct, repetition, complexity grows by block and third',()=>{
+ const per=[];for(let n=1;n<=100;n++)per.push(motor.generateLevel(data,n));
+ const todo=per.flat();assert.strictEqual(todo.length,2500);
+ const distinct=new Set(todo.map(x=>x.texto)).size;
+ assert.ok(distinct>=2380,'distinct 1-100 '+distinct+'/2500');
+ let rep=0;for(let n=1;n<100;n++){const prev=new Set(per.slice(Math.max(0,n-5),n).flat().map(x=>x.texto));rep+=per[n].filter(x=>prev.has(x.texto)).length}
+ assert.ok(rep<=5,'repetition vs previous 5 levels: '+rep);
+ const words=x=>x.texto.replace(/[¿?¡!.,]/g,'').split(/\s+/).length;
+ const avg=(arr,f)=>arr.reduce((a,x)=>a+f(x),0)/arr.length;
+ const blocks=[['A1',0,33],['A2',33,66],['B1',66,100]].map(([b,a,z])=>{
+  const lv=per.slice(a,z),x=lv.flat(),t=Math.ceil(lv.length/3);
+  const thirds=[0,1,2].map(i=>avg(lv.slice(i*t,(i+1)*t).flat(),words));
+  return{b,words:avg(x,words),emojis:avg(x,x2=>x2.emojis.length),thirds,distinct:new Set(x.map(y=>y.texto)).size,total:x.length};
+ });
+ assert.ok(blocks[1].words>blocks[0].words+0.8,'A2 longer than A1 '+blocks.map(b=>b.words.toFixed(2)));
+ assert.ok(blocks[2].words>blocks[1].words+0.8,'B1 longer than A2 '+blocks.map(b=>b.words.toFixed(2)));
+ for(const b of blocks)assert.ok(b.thirds[2]>b.thirds[0]+0.3,b.b+' complexity grows within block '+b.thirds.map(x=>x.toFixed(2)));
+ assert.ok(blocks[2].emojis>blocks[0].emojis,'emoji complexity grows');
+ assert.ok(todo.every(x=>x.contraste_en&&x.contraste_en.length>10),'contrast note every sentence 1-100');
+ console.log('simulation 1-100: distinct '+distinct+'/2500, rep vs prev5 '+rep+', words '+blocks.map(b=>b.b+' '+b.words.toFixed(2)+' ('+b.thirds.map(x=>x.toFixed(2)).join('/')+')').join(' · ')+', emojis '+blocks.map(b=>b.emojis.toFixed(2)).join('/'));
+});
+ok('A2 grammar: pasts with markers, clitics, por/para, vosotros production, survival review',()=>{
+ const a2=all100.filter(x=>x.nivel<=66);
+ const count=g=>a2.filter(x=>x.gramatica.includes(g)).length;
+ assert.ok(count('perfecto')>=150,'perfecto '+count('perfecto'));
+ assert.ok(count('indefinido')>=150,'indefinido '+count('indefinido'));
+ assert.ok(count('imperfecto')>=40,'imperfecto '+count('imperfecto'));
+ assert.ok(count('cliticos')>=80,'cliticos '+count('cliticos'));
+ assert.ok(count('por_para')>=40,'por_para '+count('por_para'));
+ assert.ok(count('vosotros')>=33,'vosotros production '+count('vosotros'));
+ for(let n=34;n<=66;n++)assert.ok(a2.some(x=>x.nivel===n&&x.gramatica.includes('vosotros')),'vosotros every A2 level '+n);
+ const surv=a2.filter(x=>x.tipo.startsWith('supervivencia'));
+ assert.strictEqual(surv.length,18);
+ assert.deepStrictEqual([...new Set(surv.map(x=>x.nivel))],[36,42,48,54,60,66]);
+ assert.ok(a2.filter(x=>x.gramatica.includes('perfecto')).every(x=>/hoy|esta|este|ya|todavía|últimamente|alguna vez|mañana|ayer|semana|mes/i.test(x.texto)),'perfecto with marker/context');
+ assert.ok(!a2.some(x=>x.gramatica.includes('subjuntivo')),'no subjunctive in A2');
+ console.log('A2 grammar: perfecto '+count('perfecto')+', indefinido '+count('indefinido')+', imperfecto '+count('imperfecto')+', cliticos '+count('cliticos')+', por/para '+count('por_para')+', vosotros '+count('vosotros'));
+});
+ok('B1 grammar: future, conditional, subjunctive only after trigger 75-84 stretch',()=>{
+ const b1=all100.filter(x=>x.nivel>=67);
+ const count=g=>b1.filter(x=>x.gramatica.includes(g)).length;
+ assert.ok(count('futuro')>=200,'futuro '+count('futuro'));
+ assert.ok(count('condicional')>=80,'condicional '+count('condicional'));
+ assert.ok(count('subjuntivo')>=100,'subjuntivo '+count('subjuntivo'));
+ assert.ok(!all100.concat(all).some(x=>x.nivel<75&&x.gramatica.includes('subjuntivo')),'no subjunctive before 75');
+ assert.ok(!b1.some(x=>x.nivel<70&&x.gramatica.includes('condicional')),'no conditional before 70');
+ for(let n=75;n<=84;n++)assert.ok(b1.filter(x=>x.nivel===n&&x.gramatica.includes('subjuntivo')).length>=5,'subjunctive focus '+n);
+ assert.ok(count('hipotesis')>=8&&count('estilo_indirecto')>=8&&count('se_impersonal')>=8&&count('conectores')>=8,'B1 late structures');
+ console.log('B1 grammar: futuro '+count('futuro')+', condicional '+count('condicional')+', subjuntivo '+count('subjuntivo')+', hipotesis '+count('hipotesis')+', indirecto '+count('estilo_indirecto'));
+});
+ok('placement test and mastery gates: free testing never blocks',()=>{
+ const vm=require('vm');
+ const H={};const sandbox={window:{Hablemos:H},localStorage:{getItem:()=>'{}',setItem(){}},document:{querySelector:()=>null,querySelectorAll:()=>[]},console};
+ vm.createContext(sandbox);
+ vm.runInContext(fs.readFileSync(path.join(root,'js/01-estado-config.js'),'utf8'),sandbox);
+ H.data={temas:data.temas,lectura:readJson('data/banco_lectura.json'),consejos:readJson('data/consejos.json'),categorias:{},biblioteca:[],tienda:[],diccionario:{palabras:{}}};
+ vm.runInContext(fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8'),sandbox);
+ assert.strictEqual(H.PLACEMENT_QUESTIONS.length,12);
+ assert.strictEqual(H.placementLevelForScore(0),1);assert.strictEqual(H.placementLevelForScore(12),84);
+ assert.ok(H.placementLevelForScore(6)>=34&&H.placementLevelForScore(10)>=67);
+ for(const b of ['A1','A2','B1']){assert.strictEqual(H.GATE_QUESTIONS[b].length,8);assert.ok(H.GATE_QUESTIONS[b].every(q=>q.opciones.length===3&&q.correcta>=0&&q.correcta<3))}
+ H.TESTEO_LIBRE=true;H.state.completed={};H.state.gates={};
+ assert.strictEqual(H.canStartLevel(67).ok,true,'free testing never blocks');
+ H.TESTEO_LIBRE=false;
+ assert.strictEqual(H.canStartLevel(34).ok,false,'A1 gate blocks A2 when testing off');
+ assert.strictEqual(H.canStartLevel(67).gate,'A2');
+ H.state.gates={A1:true};assert.strictEqual(H.canStartLevel(34).ok,true,'passed gate opens');
+ H.state.gates={};for(let n=1;n<=20;n++)H.state.completed[n]=true;
+ assert.strictEqual(H.canStartLevel(34).ok,true,'completion also opens gate');
+ const game=fs.readFileSync(path.join(root,'js/03-minijuego-voz.js'),'utf8');
+ assert.ok(game.includes('canStartLevel')&&!game.includes('nivel_pendiente'),'startLevel enforces gate, no pending notice');
+});
+ok('reading paragraph audio and interactive tips quick check',()=>{
+ const ui=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ const game=fs.readFileSync(path.join(root,'js/03-minijuego-voz.js'),'utf8');
+ assert.ok(ui.includes('readingParagraphs')&&ui.includes('speakParagraph')&&ui.includes('speakReading'),'paragraph audio UI');
+ assert.ok(game.includes('speakQueue'),'queued paragraph audio');
+ assert.ok(ui.includes('tipCheckOptions')&&ui.includes('answerTipCheck')&&ui.includes('Quick check'),'interactive tips');
+ const vm=require('vm');
+ const H={};const sandbox={window:{Hablemos:H},localStorage:{getItem:()=>'{}',setItem(){}},document:{querySelector:()=>null,querySelectorAll:()=>[]},console};
+ vm.createContext(sandbox);
+ vm.runInContext(fs.readFileSync(path.join(root,'js/01-estado-config.js'),'utf8'),sandbox);
+ H.data={temas:data.temas,lectura:readJson('data/banco_lectura.json'),consejos:readJson('data/consejos.json'),categorias:{},biblioteca:[],tienda:[],diccionario:{palabras:{}}};
+ vm.runInContext(fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8'),sandbox);
+ const lecturas=['a1','a2','b1'].flatMap(b=>H.data.lectura[b].lecturas);
+ assert.ok(lecturas.every(r=>H.readingParagraphs(r.texto).length>=3),'every reading splits into paragraphs');
+ const tips=['a1','a2','b1'].flatMap(b=>H.data.consejos[b]);
+ for(const i of [0,50,120,240]){const c=H.tipCheckOptions(tips,i);assert.strictEqual(c.options.length,3);assert.strictEqual(c.options[c.correcta],tips[i].ejemplo_es)}
+});
+ok('no pending A2/B1 anywhere in UI or data',()=>{
+ for(const f of ['index.html','js/03-minijuego-voz.js','js/04-lectura-biblioteca.js','data/temas.json','data/textos_ui.json','data/idioma.json','manifest.json']){
+  const txt=fs.readFileSync(path.join(root,f),'utf8');
+  assert.ok(!/pendiente|content pending|A2\/B1 structure ready|phase 1 playable/i.test(txt),'no pending in '+f);
+ }
+ const ui=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ assert.ok(ui.includes('A1, A2 and B1 levels 1-100 playable'),'product real figures');
+});
+
+console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size+', A2/B1 simulated: '+all100.length);

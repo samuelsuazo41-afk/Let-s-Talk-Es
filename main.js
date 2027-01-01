@@ -1,4 +1,4 @@
-// Let's Talk Spanish — Hablemos v0.1 bootstrap.
+// Let's Talk Spanish — Hablemos v0.5 bootstrap.
 'use strict';
 (function(H){
 H.enter=function(){

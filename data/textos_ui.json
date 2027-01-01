@@ -33,7 +33,7 @@
  "tips_titulo": "💡 Tip of the day",
  "btn_siguiente_tip": "Next tip ➡",
  "producto_titulo": "🦁 Let's Talk Spanish — Hablemos - The Product",
- "producto_text_html": "Spanish for English speakers: build real sentences with emojis, Spain Spanish, grammar explained in English. Phase 1: A1 playable. No account, no ads, no backend.",
+ "producto_text_html": "Spanish for English speakers: build real sentences with emojis, Spain Spanish, grammar explained in English. A1, A2 and B1 playable. No account, no ads, no backend.",
  "producto_orden_html": "<b>Study order:</b> Reading → Vocabulary → Grammar → Prepositions → Production.",
  "producto_contenido_titulo": "📊 Real content",
  "producto_minijuegos_titulo": "🎯 The 5 phases",
@@ -136,6 +136,5 @@
  "produccion_revisa": "Check:",
  "glosa_mostrar": "Show English gloss",
  "glosa_ocultar": "Hide English gloss",
- "nivel_pendiente": "A2/B1 content pending: structure preview with A1 review sentences.",
  "testeo": "Free testing on"
 }

@@ -8,7 +8,16 @@ H.speak=function(texto){
  const voices=speechSynthesis.getVoices();const v=voices.find(x=>x.lang&&x.lang.toLowerCase().startsWith('es-es'))||voices.find(x=>x.lang&&x.lang.toLowerCase().startsWith('es'));
  if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){H.toast('Voice is not available in this browser.')}
 };
+H.speakQueue=function(texts){
+ const list=(texts||[]).filter(Boolean);if(!list.length)return;
+ try{speechSynthesis.cancel();
+  list.forEach(texto=>{const u=new SpeechSynthesisUtterance(String(texto).replace(/,/g,', '));u.lang='es-ES';u.rate=0.9;u.pitch=1.0;
+   const voices=speechSynthesis.getVoices();const v=voices.find(x=>x.lang&&x.lang.toLowerCase().startsWith('es-es'))||voices.find(x=>x.lang&&x.lang.toLowerCase().startsWith('es'));
+   if(v)u.voice=v;speechSynthesis.speak(u)});
+ }catch(e){H.toast('Voice is not available in this browser.')}
+};
 H.startLevel=function(level){
+ if(H.canStartLevel){const gate=H.canStartLevel(level);if(!gate.ok){H.toast('🚪 Open the '+gate.gate+' mastery gate first (6/8).');H.startQuiz('gate',gate.gate);return}}
  const tema=H.data.temas.niveles.find(n=>n.nivel===level);if(!tema)return;
  const sentences=window.HablemosMotor.generateLevel(H.data,level,{dueSentences:H.dueSentences(level)});
  H.game={level,tema,sentences,index:0,phase:1,chosen:[],feedback:'',correct:0,startedAt:Date.now()};
@@ -23,7 +32,7 @@ H.tileChoices=function(sentence){
 H.renderGame=function(){
  const el=H.$('#game');if(!el)return;
  if(!H.game){el.innerHTML='<p class="muted">Choose a level on the map.</p>';return}
- const g=H.game,s=H.current(),tema=g.tema,pending=g.level>33;
+ const g=H.game,s=H.current(),tema=g.tema;
  const phaseNames=['See','Cover','Build','Listen','Order'];
  let body='';
  if(g.phase===1)body=`<p class="sentence" lang="es">${H.esc(s.texto)}</p>${H.glossHtml(s,g.level)}<div class="emoji-solution">${s.emojis.map(e=>`<span>${e}</span>`).join('')}</div><button class="btn btn-primary" onclick="Hablemos.nextPhase()">${H.esc(H.t('btn_ya_lo_he_visto'))}</button>`;
@@ -44,7 +53,6 @@ H.renderGame=function(){
  el.innerHTML=`<div class="card game-card">
   <p class="eyebrow">Level ${g.level} · ${H.esc(tema.bloque)} · Sentence ${g.index+1}/25 · ${H.esc(s.slot)}${s.tipo==='repaso_espaciado'?' · spaced review':''}</p>
   <h3 lang="es">${H.esc(tema.tema)}</h3><p class="muted" lang="en">${H.esc(tema.glosa_puente)} · ${H.esc(tema.ya_se_decir_en)}</p>
-  ${pending?`<p class="notice">${H.esc(H.t('nivel_pendiente'))}</p>`:''}
   <div class="phase-row" role="group" aria-label="Phases">${phaseNames.map((p,i)=>`<button class="phase ${g.phase===i+1?'active':''}" aria-pressed="${g.phase===i+1}" onclick="Hablemos.setPhase(${i+1})">${i+1} ${p}</button>`).join('')}</div>
   <h4>Phase ${g.phase}/5 · ${phaseNames[g.phase-1]}</h4>${body}
   <div id="feedback" aria-live="polite">${g.feedback||''}</div>

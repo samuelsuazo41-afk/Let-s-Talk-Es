@@ -1,5 +1,5 @@
 {
- "version": "Hablemos fase 1 A1 v0.1; espina 100 temas",
+ "version": "Hablemos v0.5 A1-A2-B1 jugable; espina 100 temas",
  "estructura": "33 A1 + 33 A2 + 34 B1",
  "regla": "1 nivel = 1 tema; 25 frases = 8 marco + 8 huecos + 5 contraste + 4 repaso; 22 mundos rotando 8",
  "juegos": [
@@ -35,7 +35,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1",
+   "contenido_estado": "A1 completo jugable",
    "frases_guia": [
     {
      "texto": "Hola, soy nuevo en la ciudad.",
@@ -189,7 +189,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1",
+   "contenido_estado": "A1 completo jugable",
    "frases_guia": [
     {
      "texto": "Me levanto temprano y salgo a correr.",
@@ -343,7 +343,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 4,
@@ -370,7 +370,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 5,
@@ -397,7 +397,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 6,
@@ -424,7 +424,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 7,
@@ -451,7 +451,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 8,
@@ -478,7 +478,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 9,
@@ -505,7 +505,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 10,
@@ -532,7 +532,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 11,
@@ -559,7 +559,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 12,
@@ -586,7 +586,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 13,
@@ -613,7 +613,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 14,
@@ -640,7 +640,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 15,
@@ -667,7 +667,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 16,
@@ -694,7 +694,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 17,
@@ -721,7 +721,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 18,
@@ -748,7 +748,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 19,
@@ -775,7 +775,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 20,
@@ -802,7 +802,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 21,
@@ -829,7 +829,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 22,
@@ -856,7 +856,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 23,
@@ -883,7 +883,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 24,
@@ -910,7 +910,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 25,
@@ -937,7 +937,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 26,
@@ -964,7 +964,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 27,
@@ -991,7 +991,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 28,
@@ -1018,7 +1018,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 29,
@@ -1045,7 +1045,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 30,
@@ -1072,7 +1072,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 31,
@@ -1099,7 +1099,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 32,
@@ -1126,7 +1126,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 33,
@@ -1153,7 +1153,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "A1 completo fase 1"
+   "contenido_estado": "A1 completo jugable"
   },
   {
    "nivel": 34,
@@ -1180,7 +1180,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 35,
@@ -1207,7 +1207,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 36,
@@ -1234,7 +1234,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 37,
@@ -1261,7 +1261,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 38,
@@ -1288,7 +1288,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 39,
@@ -1315,7 +1315,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 40,
@@ -1342,7 +1342,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 41,
@@ -1369,7 +1369,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 42,
@@ -1396,7 +1396,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 43,
@@ -1423,7 +1423,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 44,
@@ -1450,7 +1450,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 45,
@@ -1477,7 +1477,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 46,
@@ -1504,7 +1504,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 47,
@@ -1531,7 +1531,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 48,
@@ -1558,7 +1558,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 49,
@@ -1585,7 +1585,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 50,
@@ -1612,7 +1612,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 51,
@@ -1639,7 +1639,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 52,
@@ -1666,7 +1666,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 53,
@@ -1693,7 +1693,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 54,
@@ -1720,7 +1720,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 55,
@@ -1747,7 +1747,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 56,
@@ -1774,7 +1774,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 57,
@@ -1801,7 +1801,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 58,
@@ -1828,7 +1828,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 59,
@@ -1855,7 +1855,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 60,
@@ -1882,7 +1882,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 61,
@@ -1909,7 +1909,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 62,
@@ -1936,7 +1936,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 63,
@@ -1963,7 +1963,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 64,
@@ -1990,7 +1990,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 65,
@@ -2017,7 +2017,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 66,
@@ -2044,7 +2044,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "A2 completo jugable"
   },
   {
    "nivel": 67,
@@ -2071,7 +2071,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 68,
@@ -2098,7 +2098,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 69,
@@ -2125,7 +2125,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 70,
@@ -2152,7 +2152,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 71,
@@ -2179,7 +2179,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 72,
@@ -2206,7 +2206,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 73,
@@ -2233,7 +2233,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 74,
@@ -2260,7 +2260,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 75,
@@ -2287,7 +2287,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 76,
@@ -2314,7 +2314,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 77,
@@ -2341,7 +2341,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 78,
@@ -2368,7 +2368,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 79,
@@ -2395,7 +2395,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 80,
@@ -2422,7 +2422,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 81,
@@ -2449,7 +2449,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 82,
@@ -2476,7 +2476,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 83,
@@ -2503,7 +2503,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 84,
@@ -2530,7 +2530,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 85,
@@ -2557,7 +2557,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 86,
@@ -2584,7 +2584,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 87,
@@ -2611,7 +2611,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 88,
@@ -2638,7 +2638,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 89,
@@ -2665,7 +2665,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 90,
@@ -2692,7 +2692,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 91,
@@ -2719,7 +2719,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 92,
@@ -2746,7 +2746,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 93,
@@ -2773,7 +2773,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 94,
@@ -2800,7 +2800,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 95,
@@ -2827,7 +2827,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 96,
@@ -2854,7 +2854,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 97,
@@ -2881,7 +2881,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 98,
@@ -2908,7 +2908,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 99,
@@ -2935,7 +2935,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   },
   {
    "nivel": 100,
@@ -2962,7 +2962,7 @@
     "contraste": 5,
     "repaso": 4
    },
-   "contenido_estado": "estructura espina; contenido A2/B1 pendiente"
+   "contenido_estado": "B1 completo jugable"
   }
  ],
  "formula": "8+8+5+4",

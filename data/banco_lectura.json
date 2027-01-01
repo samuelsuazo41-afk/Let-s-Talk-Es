@@ -1605,7 +1605,7 @@
     "error_tipico_en": "Typical error: one English “be” for everything. Split it: ser identity, estar place/state, hay existence."
    }
   ],
-  "estado": "jugable"
+  "estado": "lecturas enlazadas a niveles jugables"
  },
  "a2": {
   "lecturas": [
@@ -3191,7 +3191,7 @@
     "error_tipico_en": "Typical error: simple future for every plan. Near plans: voy a + infinitive."
    }
   ],
-  "estado": "lecturas enlazadas; frases A2 pendientes"
+  "estado": "lecturas enlazadas a niveles jugables"
  },
  "b1": {
   "lecturas": [
@@ -4684,6 +4684,6 @@
     "error_tipico_en": "Typical error: perfect with ayer. Finished markers take indefinido; esta semana takes he hecho."
    }
   ],
-  "estado": "lecturas enlazadas; frases B1 pendientes"
+  "estado": "lecturas enlazadas a niveles jugables"
  }
 }

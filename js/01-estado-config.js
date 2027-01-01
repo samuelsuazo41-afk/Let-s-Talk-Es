@@ -1,8 +1,8 @@
-// Let's Talk Spanish — Hablemos v0.1 - state/config. TESTEO_LIBRE=true for phase 1 testing.
+// Let's Talk Spanish — Hablemos v0.5 - state/config. TESTEO_LIBRE=true for testing.
 'use strict';
 window.Hablemos=window.Hablemos||{};
 (function(H){
-H.VERSION='0.1';H.TESTEO_LIBRE=true;H.data={};H.state={coins:120,energy:'∞',level:1,completed:{},name:'',avatar:'👨',packs:{pack_personas_base:true},queue:[],streak:0,bestStreak:0};
+H.VERSION='0.5';H.TESTEO_LIBRE=true;H.data={};H.state={coins:120,energy:'∞',level:1,completed:{},name:'',avatar:'👨',packs:{pack_personas_base:true},queue:[],streak:0,bestStreak:0,placement:null,gates:{}};
 H.AVATARES=[{id:'joven',emoji:'👨',es:'el joven',en:'young man'},{id:'joven-f',emoji:'👩',es:'la joven',en:'young woman'},{id:'nino',emoji:'👦',es:'el niño',en:'boy'},{id:'nina',emoji:'👧',es:'la niña',en:'girl'},{id:'hombre',emoji:'👨‍🦰',es:'el hombre',en:'man'},{id:'mujer',emoji:'👩‍🦰',es:'la mujer',en:'woman'}];
 try{Object.assign(H.state,JSON.parse(localStorage.getItem('hablemos_estado_v1')||'{}'))}catch(e){}
 if(!H.AVATARES.some(a=>a.emoji===H.state.avatar))H.state.avatar='👨';

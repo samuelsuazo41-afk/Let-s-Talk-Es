@@ -4,7 +4,7 @@
 H.renderMap=function(){
  const el=H.$('#map');if(!el)return;
  const blocks=[['A1',1,33],['A2',34,66],['B1',67,100]];
- el.innerHTML=blocks.map(([b,a,z])=>`<h3>${b} · levels ${a}-${z}${b!=='A1'?' · structure, content pending':''}</h3><div class="levels-grid">${H.data.temas.niveles.slice(a-1,z).map(n=>`<button class="level-card ${H.state.completed[n.nivel]?'done':''}" aria-label="Level ${n.nivel} ${H.esc(n.tema)}" onclick="Hablemos.startLevel(${n.nivel})"><b>${n.nivel}</b><small>${H.esc(n.tema)}</small><small lang="en">${H.esc(n.glosa_puente)}</small></button>`).join('')}</div>`).join('');
+ el.innerHTML=`<div class="card"><h3>🧭 Placement and mastery gates</h3><p class="muted">A1, A2 and B1 are playable: 100 levels, 25 sentences each. Take the placement test to start where you are, and open each block with its mastery gate${H.TESTEO_LIBRE?' (free testing never blocks you)':''}.</p><div class="row"><button class="btn btn-primary" onclick="Hablemos.startQuiz('placement')">🧭 Placement test</button><button class="btn btn-sec" onclick="Hablemos.startQuiz('gate','A1')">🚪 A1 gate ${H.gatePassed('A1')?'✅':''}</button><button class="btn btn-sec" onclick="Hablemos.startQuiz('gate','A2')">🚪 A2 gate ${H.gatePassed('A2')?'✅':''}</button></div><div id="quiz-panel"></div></div>`+blocks.map(([b,a,z])=>`<h3>${b} · levels ${a}-${z}</h3><div class="levels-grid">${H.data.temas.niveles.slice(a-1,z).map(n=>`<button class="level-card ${H.state.completed[n.nivel]?'done':''}" aria-label="Level ${n.nivel} ${H.esc(n.tema)}" onclick="Hablemos.startLevel(${n.nivel})"><b>${n.nivel}</b><small>${H.esc(n.tema)}</small><small lang="en">${H.esc(n.glosa_puente)}</small></button>`).join('')}</div>`).join('');
 };
 H.goMission=function(kind){
  if(kind==='level'||kind==='review'||kind==='sayit'||kind==='streak'){H.startLevel(Math.min(33,Math.max(1,H.state.level||1)));if(kind==='sayit')setTimeout(()=>H.setPhase(4),50);return}
@@ -16,6 +16,9 @@ H.goMission=function(kind){
  if(kind==='shop'){H.showTab('shop');H.renderShop();return}
  if(kind==='tips'){H.showTab('tips');H.renderTips();return}
  if(kind==='map'){H.showTab('map');H.renderMap();return}
+ if(kind==='placement'){H.startQuiz('placement');return}
+ if(kind==='gateA1'){H.startQuiz('gate','A1');return}
+ if(kind==='gateA2'){H.startQuiz('gate','A2');return}
 };
 H.renderMissions=function(){
  const due=H.state.queue.filter(q=>q.due<=H.state.level).length;
@@ -31,27 +34,38 @@ H.renderMissions=function(){
  ${item('level','🎯 1. Play your level','Level '+tema.nivel+' · '+H.esc(tema.glosa_puente)+' · 25 sentences, 5 phases')}
  ${item('review','🔁 2. Spaced review',due+' due now'+(next?' · next at level '+next:' · nothing scheduled')+' · failures return at +1, +3 and +7')}
  ${item('sayit','🎙️ 3. Say it aloud','Pronunciation with es-ES recognition and phonetic guide')}
- ${item('reading','📚 4. Reading','50 readings in learning order, 3 questions each')}
+ ${item('reading','📚 4. Reading','50 readings in learning order, 3 questions and paragraph audio each')}
  ${item('grammar','📝 5. Grammar of your level','Formula, typical error and future grammar for level '+tema.nivel)}
  ${item('vocab','🃏 6. Vocabulary with gender','Learn el/la + noun as one chunk')}
  ${item('streak','🔥 7. Keep the streak','You are at '+H.state.streak+'/5 · best '+H.state.bestStreak)}
  ${item('shop','🛍️ 8. Unlock a pack',owned+'/'+H.data.tienda.length+' packs · library '+prog.unlocked+'/'+prog.total+' words ('+prog.pct+'%)')}
  ${item('library','📚 9. Emoji library','Word of the day, search and your unlocked words')}
- ${item('tips','💡 10. Tip of the route','241 tips in learning order with typical errors')}
- ${item('map','🗺️ 11. Choose any level','A1 1-33 playable · A2/B1 structure ready')}
- </div><div class="card" id="metrics-panel"></div>`;
+ ${item('tips','💡 10. Tip of the route','241 tips in learning order with typical errors and a quick check each')}
+ ${item('map','🗺️ 11. Choose any level','A1 1-33 · A2 34-66 · B1 67-100, all playable')}
+ ${item('placement','🧭 12. Placement test',H.state.placement?('Last result '+H.state.placement.score+'/'+H.state.placement.total+' · start level '+H.state.placement.level):'12 questions across A1, A2 and B1')}
+ ${item('gateA1','🚪 13. A1 mastery gate',(H.gatePassed('A1')?'✅ Open':'8 questions, 6 to open A2')+(H.TESTEO_LIBRE?' · free testing never blocks':''))}
+ ${item('gateA2','🚪 14. A2 mastery gate',(H.gatePassed('A2')?'✅ Open':'8 questions, 6 to open B1')+(H.TESTEO_LIBRE?' · free testing never blocks':''))}
+ </div><div id="quiz-panel"></div><div class="card" id="metrics-panel"></div>`;
  H.renderMetrics();
 };
 let readingIndex=0,readingStartedAt=Date.now();
+H.readingParagraphs=function(texto){
+ const sentences=String(texto).match(/[^.!?]+[.!?]+/g)||[texto];
+ const out=[];for(let i=0;i<sentences.length;i+=2)out.push(sentences.slice(i,i+2).join(' ').trim());
+ return out;
+};
+H.speakParagraph=function(i){const t=(H.currentParagraphs||[])[i];if(t)H.speak(t)};
+H.speakReading=function(){if(H.speakQueue&&H.currentParagraphs)H.speakQueue(H.currentParagraphs);else H.speak((H.currentParagraphs||[]).join(' '))};
+
 H.renderReading=function(){
  readingStartedAt=Date.now();
- const lecturas=['a1','a2','b1'].flatMap(b=>(H.data.lectura[b].lecturas||[]).map(r=>({...r,bloque:b.toUpperCase()}))),r=lecturas[readingIndex%lecturas.length];
+ const lecturas=['a1','a2','b1'].flatMap(b=>(H.data.lectura[b].lecturas||[]).map(r=>({...r,bloque:b.toUpperCase()}))),r=lecturas[readingIndex%lecturas.length];H.currentParagraphs=H.readingParagraphs(r.texto);
  H.$('#reading').innerHTML=`<div class="subtabs"><button class="sub-tab-btn active" aria-pressed="true">📚 Reading</button><button class="sub-tab-btn" onclick="Hablemos.renderVocab()">🃏 Vocabulary</button><button class="sub-tab-btn" onclick="Hablemos.renderGrammar()">📝 Grammar</button></div>
  <article class="card"><p class="eyebrow">${r.id} · levels ${r.niveles.join('-')} · ${r.bloque}</p><h3 lang="es">${H.esc(r.titulo)}</h3><p class="muted" lang="en">${H.esc(r.glosa_puente)}</p>
- <p class="reading-texto" lang="es">${H.esc(r.texto)}</p>
+ ${H.currentParagraphs.map((par,i)=>`<p class="reading-texto" lang="es">${H.esc(par)} <button class="btn btn-sec" aria-label="Listen to paragraph ${i+1}" onclick="Hablemos.speakParagraph(${i})">🔊 ${i+1}</button></p>`).join('')} 
  ${r.nota_en?`<p class="notice" lang="en">💡 ${H.esc(r.nota_en)}${r.error_tipico_en?'<br>⚠️ '+H.esc(r.error_tipico_en):''}</p>`:''}${r.gramatica_futura?`<p class="muted" lang="en">➡️ ${H.esc(r.gramatica_futura.texto_en)}</p>`:''}<h4>Key vocabulary</h4><div class="vocab-grid">${r.vocabulario.map(v=>`<div class="vocab-card"><div class="emoji-large">${v.emoji}</div><b lang="es">${H.esc(v.es)}</b><br><span lang="en">${H.esc(v.glosa_puente)}</span></div>`).join('')}</div>
  <h4>Check understanding</h4>${r.preguntas.map((q,i)=>`<fieldset class="question"><legend lang="es">${H.esc(q.pregunta)} <small lang="en">(${H.esc(q.glosa_puente)})</small></legend>${q.opciones.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> <span lang="es">${H.esc(o)}</span></label>`).join('')}</fieldset>`).join('')}
- <div class="row"><button class="btn btn-primary" onclick="Hablemos.checkReading()">Check answers</button><button class="btn btn-sec" onclick="Hablemos.nextReading()">🔄 New reading</button><button class="btn btn-sec" onclick="Hablemos.speak(document.querySelector('.reading-texto').textContent)">🔊 Listen</button></div><div id="reading-feedback" aria-live="polite"></div></article>`;
+ <div class="row"><button class="btn btn-primary" onclick="Hablemos.checkReading()">Check answers</button><button class="btn btn-sec" onclick="Hablemos.nextReading()">🔄 New reading</button><button class="btn btn-sec" onclick="Hablemos.speakReading()">🔊 Listen all</button></div><div id="reading-feedback" aria-live="polite"></div></article>`;
 };
 H.nextReading=function(){readingIndex++;H.renderReading()};
 H.checkReading=function(){
@@ -157,16 +171,33 @@ H.renderLibrary=function(filter,cat){
  const input=H.$('#library-search');if(filter&&input){input.focus();input.setSelectionRange(input.value.length,input.value.length)}
 };
 let tipIndex=0;
+H.tipCheckOptions=function(tips,index){
+ const t=tips[index%tips.length];
+ const others=[tips[(index+37)%tips.length],tips[(index+113)%tips.length]].filter(x=>x.ejemplo_es!==t.ejemplo_es);
+ const options=[t.ejemplo_es].concat(others.map(x=>x.ejemplo_es));
+ const rot=index%options.length;
+ return{options:options.slice(rot).concat(options.slice(0,rot)),correcta:(options.length-rot)%options.length};
+};
 H.renderTips=function(){
  const tips=['a1','a2','b1'].flatMap(b=>(H.data.consejos[b]||[]).map(t=>({...t,bloque:b.toUpperCase()}))),t=tips[tipIndex%tips.length];
- H.$('#tips').innerHTML=`<div class="tips-card"><p class="eyebrow">${t.bloque} tip ${tipIndex%tips.length+1}/${tips.length}</p><h3 lang="en">${H.esc(t.titulo_en)}</h3><p lang="en">${H.esc(t.explicacion_en)}</p><p class="sentence" lang="es">${H.esc(t.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(t.glosa_puente)}</p>${t.error_tipico_en?`<p class="notice" lang="en">⚠️ ${H.esc(t.error_tipico_en)}</p>`:''}<div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(t.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button><button class="btn btn-primary" onclick="Hablemos.nextTip()">Next tip ➡</button></div></div>`;
+ const check=H.tipCheckOptions(tips,tipIndex);H.currentTipCheck=check;
+ H.$('#tips').innerHTML=`<div class="tips-card"><p class="eyebrow">${t.bloque} tip ${tipIndex%tips.length+1}/${tips.length} · level ${t.nivel}</p><h3 lang="en">${H.esc(t.titulo_en)}</h3><p lang="en">${H.esc(t.explicacion_en)}</p><p class="sentence" lang="es">${H.esc(t.ejemplo_es)}</p><p class="gloss" lang="en">${H.esc(t.glosa_puente)}</p>${t.error_tipico_en?`<p class="notice" lang="en">⚠️ ${H.esc(t.error_tipico_en)}</p>`:''}
+ <h4>Quick check</h4><p class="muted" lang="en">Which Spanish sentence matches this tip?</p><div class="word-grid">${check.options.map((o,i)=>`<button class="btn btn-sec" lang="es" onclick="Hablemos.answerTipCheck(${i})">${H.esc(o)}</button>`).join('')}</div><div id="tip-feedback" aria-live="polite"></div>
+ <div class="row"><button class="btn btn-sec" onclick="Hablemos.speak('${H.esc(t.ejemplo_es).replace(/'/g,"\\'")}')">🔊 Listen</button><button class="btn btn-primary" onclick="Hablemos.nextTip()">Next tip ➡</button></div></div>`;
+};
+H.answerTipCheck=function(choice){
+ const check=H.currentTipCheck;if(!check)return;
+ const ok=choice===check.correcta;
+ const tips=['a1','a2','b1'].flatMap(b=>H.data.consejos[b]||[]),t=tips[tipIndex%tips.length];
+ H.recordMetric('attempt',{level:t.nivel,ok});
+ H.$('#tip-feedback').innerHTML=`<p class="${ok?'ok':'bad'}">${ok?'✅ Correct. That is the pattern.':'❌ Not that one. Correct: <span lang="es">'+H.esc(check.options[check.correcta])+'</span>'}${t.error_tipico_en?'<br>⚠️ '+H.esc(t.error_tipico_en):''}</p>`;
 };
 H.nextTip=function(){tipIndex++;H.renderTips()};
 H.renderProduct=function(){
  H.$('#product').innerHTML=`<div class="card"><h3>🦁 Let's Talk Spanish — Hablemos</h3><p>Learn Spanish, step by step. Spanish content, English support that fades: gloss always in A1, tap in A2, hidden by default in B1.</p>
- <p><b>Phase 1 real content:</b> A1 levels 1-33 playable, 25 sentences per level, 22 worlds rotating 8, ${['a1','a2','b1'].reduce((a,b)=>a+H.data.lectura[b].lecturas.length,0)} readings (A1 ${H.data.lectura.a1.lecturas.length} · A2 ${H.data.lectura.a2.lecturas.length} · B1 ${H.data.lectura.b1.lecturas.length}) with 3 questions each; A1 sentences playable now, A2/B1 readings linked to their levels while their sentence content is pending, ${['a1','a2','b1'].reduce((a,b)=>a+(H.data.consejos[b]||[]).length,0)} tips (A1 ${H.data.consejos.a1.length} · A2 ${H.data.consejos.a2.length} · B1 ${H.data.consejos.b1.length}), ${H.data.biblioteca.length} library words in ${Object.keys(H.data.categorias).length} categories (${Object.values(H.data.categorias).reduce((a,v)=>a+v.length,0)} category entries), ${H.data.tienda.length} shop packs and a ${Object.keys(H.data.diccionario.palabras).length}-word emoji dictionary aligned with the library. Levels 34-100 keep the 100-topic spine structure; A2/B1 content is pending, not promised as finished.</p>
- <p>Spain Spanish: vosotros recognition in A1 fixed phrases, guided production planned in A2; subjunctive stays in spine levels 75-84.</p>
- <p>🛡️ No account, no backend, no external analytics. Progress and metrics stay on this device unless exported. Free testing is on in phase 1.</p></div>`;
+ <p><b>Real content:</b> A1, A2 and B1 levels 1-100 playable, 25 sentences per level (2,500 generated sentences), 22 worlds rotating 8, ${['a1','a2','b1'].reduce((a,b)=>a+H.data.lectura[b].lecturas.length,0)} readings (A1 ${H.data.lectura.a1.lecturas.length} · A2 ${H.data.lectura.a2.lecturas.length} · B1 ${H.data.lectura.b1.lecturas.length}) with 3 questions each and guided audio by paragraph, ${['a1','a2','b1'].reduce((a,b)=>a+(H.data.consejos[b]||[]).length,0)} tips (A1 ${H.data.consejos.a1.length} · A2 ${H.data.consejos.a2.length} · B1 ${H.data.consejos.b1.length}), ${H.data.biblioteca.length} library words in ${Object.keys(H.data.categorias).length} categories (${Object.values(H.data.categorias).reduce((a,v)=>a+v.length,0)} category entries), ${H.data.tienda.length} shop packs and a ${Object.keys(H.data.diccionario.palabras).length}-word emoji dictionary aligned with the library. Placement test and A1/A2 mastery gates guard the route; free testing never blocks.</p>
+ <p>Spain Spanish: vosotros recognition in A1 fixed phrases and guided production in A2/B1; subjunctive only after a trigger in spine levels 75-84.</p>
+ <p>🛡️ No account, no backend, no external analytics. Progress and metrics stay on this device unless exported. Free testing is on.</p></div>`;
 };
 H.renderShop=function(){
  const prog=H.libraryProgress();
@@ -208,4 +239,101 @@ H.showClubView=function(view,scroll){
 };
 H.renderClub=function(){H.showClubView(H.clubView||'game')};
 H.renderAll=function(){H.renderMap();H.renderMissions();H.renderReading();H.renderTips();H.renderProduct();H.renderShop();H.renderLibrary();H.renderGame();H.showClubView(H.clubView||'game',false);H.updateHeader()};
+
+// ---- Placement test and mastery gates between blocks.
+// Free testing never blocks: gates are visible and playable, but
+// canStartLevel only enforces them when TESTEO_LIBRE is off.
+H.PLACEMENT_QUESTIONS=[
+ {bloque:'A1',q:'“I am new in the city” in Spanish?',opciones:['Soy nuevo en la ciudad','Estoy nuevo en la ciudad','Hay nuevo en la ciudad'],correcta:0},
+ {bloque:'A1',q:'“I like books” in Spanish?',opciones:['Yo gusto libros','Me gustan los libros','Me gusta los libros'],correcta:1},
+ {bloque:'A1',q:'“The pharmacy is on the left” in Spanish?',opciones:['La farmacia es a la izquierda','Hay farmacia izquierda','La farmacia está a la izquierda'],correcta:2},
+ {bloque:'A1',q:'“We are going to travel tomorrow” in Spanish?',opciones:['Vamos a viajar mañana','Somos viajar mañana','Hay viajar mañana'],correcta:0},
+ {bloque:'A2',q:'“I have already read the book” in Spanish?',opciones:['Ya leo el libro','Ya he leído el libro','Ya leía el libro mañana'],correcta:1},
+ {bloque:'A2',q:'“Yesterday we went to the market” in Spanish?',opciones:['Ayer íbamos al mercado','Ayer vamos al mercado','Ayer fuimos al mercado'],correcta:2},
+ {bloque:'A2',q:'“The ticket? I bought it yesterday” in Spanish?',opciones:['¿El billete? Lo compré ayer','¿El billete? La compré ayer','¿El billete? Le compré ayer'],correcta:0},
+ {bloque:'A2',q:'“I study in order to travel” in Spanish?',opciones:['Estudio por viajar','Estudio para viajar','Estudio a viajar'],correcta:1},
+ {bloque:'B1',q:'“Tomorrow I will call you” in Spanish?',opciones:['Mañana te llamo ayer','Mañana te llamaría ayer','Mañana te llamaré'],correcta:2},
+ {bloque:'B1',q:'“I would like to live in Spain” in Spanish?',opciones:['Me gustaría vivir en España','Me gusta viviría en España','Quiero que vivo en España'],correcta:0},
+ {bloque:'B1',q:'“I want you to come tomorrow” in Spanish?',opciones:['Quiero tú vienes mañana','Quiero que vengas mañana','Quiero que vienes mañana'],correcta:1},
+ {bloque:'B1',q:'“If I had time, I would travel more” in Spanish?',opciones:['Si tengo tiempo, viajaría más','Si tuviera tiempo, viajo más ayer','Si tuviera tiempo, viajaría más'],correcta:2}];
+H.placementLevelForScore=function(score){
+ if(score<=3)return 1;if(score<=5)return 17;if(score<=7)return 34;
+ if(score<=9)return 50;if(score<=10)return 67;return 84;
+};
+H.GATE_QUESTIONS={
+ A1:[
+  {q:'“There is a park near my house” in Spanish?',opciones:['Hay un parque cerca de mi casa','Es un parque cerca de mi casa','Está un parque cerca de mi casa'],correcta:0},
+  {q:'“She is tired today” in Spanish?',opciones:['Ella es cansada hoy','Ella está cansada hoy','Ella hay cansada hoy'],correcta:1},
+  {q:'“Do you like coffee?” in Spanish?',opciones:['¿Gusta tú café?','¿Te gustan el café?','¿Te gusta el café?'],correcta:2},
+  {q:'“I cannot go today” in Spanish?',opciones:['No puedo ir hoy','Puedo no ir hoy','No ir puedo hoy'],correcta:0},
+  {q:'“Turn right at the station” in Spanish?',opciones:['Gira la derecha en la estación','Gira a la derecha en la estación','Gira en derecha la estación'],correcta:1},
+  {q:'“We want to learn Spanish” in Spanish?',opciones:['Queremos aprender español','Somos aprender español','Hay aprender español'],correcta:0},
+  {q:'“How much does the ticket cost?” in Spanish?',opciones:['¿Cuánto cuesta el billete?','¿Cuántos cuesta el billete?','¿Cómo cuesta el billete?'],correcta:0},
+  {q:'“I speak Spanish every day” (drop the subject) in Spanish?',opciones:['Yo hablo español cada día es obligatorio','Hablo español cada día','Español hablo yo día cada'],correcta:1}],
+ A2:[
+  {q:'“I have just arrived home” in Spanish?',opciones:['Acabo de llegar a casa','Acabo llegar a casa','He acabo de llegar casa'],correcta:0},
+  {q:'“Last week they visited the museum” in Spanish?',opciones:['La semana pasada visitan el museo','La semana pasada visitaron el museo','La semana pasada visitaban mañana el museo'],correcta:1},
+  {q:'“When I was a child, I played in the square” in Spanish?',opciones:['Cuando era niño, jugué siempre mañana','Cuando fui niño, juego en la plaza','Cuando era niño, jugaba en la plaza'],correcta:2},
+  {q:'“The keys? I have them” in Spanish?',opciones:['¿Las llaves? Las tengo','¿Las llaves? Los tengo','¿Las llaves? Le tengo'],correcta:0},
+  {q:'“Thank you for your help” in Spanish?',opciones:['Gracias para tu ayuda','Gracias por tu ayuda','Gracias a tu ayuda es'],correcta:1},
+  {q:'“Have you all eaten already?” (vosotros) in Spanish?',opciones:['¿Habéis comido ya?','¿Han comido ya vosotros?','¿Coméis ya ayer?'],correcta:0},
+  {q:'“I am reading right now” in Spanish?',opciones:['Estoy leer ahora','Estoy leyendo ahora','Soy leyendo ahora'],correcta:1},
+  {q:'“While I was cooking, the phone rang” in Spanish?',opciones:['Mientras cociné, sonaba el teléfono mañana','Mientras cocinaba, sonó el teléfono','Mientras cocino ayer, suena el teléfono'],correcta:1}],
+ B1:[
+  {q:'“Next year we will travel to Italy” in Spanish?',opciones:['El año que viene viajaremos a Italia','El año que viene viajamos ayer a Italia','El año que viene viajaríamos ayer a Italia'],correcta:0},
+  {q:'“You should rest more” in Spanish?',opciones:['Deberías descansar más','Debes descansarías más','Debería tú descansar más es'],correcta:0},
+  {q:'“It is important that you know it” in Spanish?',opciones:['Es importante que lo sabes','Es importante que lo sepas','Es importante tú saberlo es'],correcta:1},
+  {q:'“When you arrive, I will call you” in Spanish?',opciones:['Cuando llegas mañana, te llamaré','Cuando llegues, te llamaré','Cuando llegarás, te llamo ayer'],correcta:1},
+  {q:'“Ana said that she would come” in Spanish?',opciones:['Ana dijo que vendría','Ana dijo que vendrá ayer','Ana dice que vino mañana'],correcta:0},
+  {q:'“Spanish is spoken here” in Spanish?',opciones:['Se habla español aquí','Es habla español aquí','Habla se español aquí'],correcta:0},
+  {q:'“Do not buy it yet” in Spanish?',opciones:['No cómpralo todavía','No lo compras todavía','No lo compres todavía'],correcta:2},
+  {q:'“I do not think that he will come” in Spanish?',opciones:['No creo que venga','No creo que viene seguro','Creo que no venga ayer'],correcta:0}]};
+H.gateForLevel=function(level){return level>=67?'A2':level>=34?'A1':null};
+H.gatePassed=function(block){return !!(H.state.gates&&H.state.gates[block])};
+H.canStartLevel=function(level){
+ if(H.TESTEO_LIBRE)return{ok:true,gate:null,freeTesting:true};
+ const gate=H.gateForLevel(level);
+ if(!gate||H.gatePassed(gate))return{ok:true,gate};
+ const doneInBlock=Object.keys(H.state.completed||{}).map(Number).filter(n=>gate==='A1'?n<=33:n>=34&&n<=66).length;
+ if(doneInBlock>=20)return{ok:true,gate,byCompletion:true};
+ return{ok:false,gate,doneInBlock};
+};
+let quizRun=null;
+H.startQuiz=function(kind,block){
+ const questions=kind==='placement'?H.PLACEMENT_QUESTIONS:H.GATE_QUESTIONS[block];
+ quizRun={kind,block:kind==='placement'?null:block,questions,index:0,score:0};
+ H.showTab('missions');H.renderMissions();H.renderQuiz();
+};
+H.renderQuiz=function(){
+ const el=H.$('#quiz-panel');if(!el||!quizRun)return;
+ const q=quizRun.questions[quizRun.index];
+ if(!q){
+  const total=quizRun.questions.length,score=quizRun.score;
+  if(quizRun.kind==='placement'){
+   const level=H.placementLevelForScore(score);
+   H.state.placement={score,total,level,date:new Date().toISOString().slice(0,10)};H.state.level=level;H.save();H.updateHeader();
+   el.innerHTML=`<div class="card"><h3>🧭 Placement result: ${score}/${total}</h3><p>Start at <b>level ${level}</b>. You can still open any level on the map${H.TESTEO_LIBRE?' in free testing':''}.</p><div class="row"><button class="btn btn-primary" onclick="Hablemos.startLevel(${level})">▶ Start level ${level}</button><button class="btn btn-sec" onclick="Hablemos.showTab('map');Hablemos.renderMap()">🗺️ Map</button></div></div>`;
+  }else{
+   const pass=score>=6;
+   if(pass){H.state.gates=H.state.gates||{};H.state.gates[quizRun.block]=true;H.save()}
+   el.innerHTML=`<div class="card"><h3>${pass?'✅':'🔒'} ${quizRun.block} mastery gate: ${score}/${total}</h3><p>${pass?'Gate open. The next block is yours.':'You need 6/'+total+'. Review the grammar of the block and try again.'}${H.TESTEO_LIBRE?' Free testing never blocks you meanwhile.':''}</p><div class="row">${pass?`<button class="btn btn-primary" onclick="Hablemos.startLevel(${quizRun.block==='A1'?34:quizRun.block==='A2'?67:100})">▶ Continue</button>`:`<button class="btn btn-primary" onclick="Hablemos.startQuiz('gate','${quizRun.block}')">🔁 Try again</button>`}</div></div>`;
+  }
+  quizRun=null;try{H.renderMissions()}catch(e){}
+  const panel=H.$('#quiz-panel');if(panel&&el.innerHTML)panel.innerHTML=el.innerHTML;
+  return;
+ }
+ el.innerHTML=`<div class="card"><p class="eyebrow">${quizRun.kind==='placement'?'🧭 Placement test':('🚪 '+quizRun.block+' mastery gate')} · ${quizRun.index+1}/${quizRun.questions.length}</p>
+ <h3 lang="en">${H.esc(q.q)}</h3><div class="word-grid">${q.opciones.map((o,i)=>`<button class="btn btn-sec" lang="es" onclick="Hablemos.answerQuiz(${i})">${H.esc(o)}</button>`).join('')}</div>
+ <div id="quiz-feedback" aria-live="polite"></div></div>`;
+};
+H.answerQuiz=function(choice){
+ if(!quizRun)return;
+ const q=quizRun.questions[quizRun.index],ok=choice===q.correcta;
+ if(ok)quizRun.score++;
+ const fb=H.$('#quiz-feedback');
+ if(fb)fb.innerHTML=`<p class="${ok?'ok':'bad'}">${ok?'✅ Correct.':'❌ Correct: <span lang="es">'+H.esc(q.opciones[q.correcta])+'</span>'}</p>`;
+ quizRun.index++;
+ setTimeout(()=>H.renderQuiz(),ok?450:1100);
+};
+
 })(window.Hablemos);

@@ -1,6 +1,6 @@
 {
  "esquema": "hablemos-diccionario-emoji-v1",
- "version": "0.1",
+ "version": "0.5",
  "nota": "emoji por palabra/forma; marcas gramaticales incluidas; alineado con las 726 palabras de la biblioteca",
  "palabras": {
   "equipo": "👥",

@@ -1,6 +1,6 @@
 {
  "esquema": "hablemos-idioma-v2",
- "version": "0.1",
+ "version": "0.5",
  "codigo": "es",
  "idiomaPuente": "en",
  "idioma_puente": "en",
@@ -11,7 +11,7 @@
  "localeVoz": "es-ES",
  "ritmoVoz": 0.9,
  "tonoVoz": 1.0,
- "cache": "hablemos-v0.1",
+ "cache": "hablemos-v0.5",
  "prefijoClaves": "hablemos_",
  "testeoLibre": true,
  "testeo_libre": true,
@@ -87,7 +87,7 @@
    66
   ]
  },
- "nota": "Fase 1 A1 jugable; A2/B1 estructura pendiente. Nombre confirmado: Let's Talk Spanish — Hablemos. Repo propuesta hablemos-es, aún sin crear. Voz es-ES 0.90 inicial a nivelar de oído. TESTEO_LIBRE=true para probar.",
+ "nota": "A1, A2 y B1 jugables (100 niveles, 2.500 frases generadas). Nombre confirmado: Let's Talk Spanish — Hablemos. Voz es-ES 0.90 inicial a nivelar de oído. TESTEO_LIBRE=true para probar.",
  "textosUi": "data/textos_ui.json",
  "paqueteIdioma": "data/paquete_idioma.json",
  "modulos": [

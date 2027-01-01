@@ -40,7 +40,7 @@ input[type=search],input[type=texto],textarea{width:100%;background:#171010;colo
 <body>
 <div id="welcome" role="dialog" aria-labelledby="welcome-title">
  <div class="welcome-card"><div class="lion" aria-hidden="true">🦁</div><h2 id="welcome-title">Let's Talk Spanish — Hablemos</h2>
- <p><b>Learn Spanish, step by step.</b><br>Spanish content, English support that fades away.<br><span class="muted">A1 phase 1 playable</span></p>
+ <p><b>Learn Spanish, step by step.</b><br>Spanish content, English support that fades away.<br><span class="muted">A1 · A2 · B1 playable</span></p>
  <label for="player-name">What is your name? <span lang="es">(¿Cómo te llamas?)</span></label>
  <input id="player-name" type="texto" autocomplete="name" placeholder="Optional name">
  <button class="btn btn-primary big" onclick="Hablemos.enter()">Tap to enter ➡</button></div>
@@ -48,7 +48,7 @@ input[type=search],input[type=texto],textarea{width:100%;background:#171010;colo
 <header><div><h1>🦁 Let's Talk Spanish — Hablemos</h1><div class="subtitle">Learn Spanish, step by step</div></div>
 <div class="stats"><span>🪙 <span id="coins">120</span></span><span id="avatar-head" aria-label="Avatar">👨</span><span>⚡ <span id="energy">∞</span></span><div id="progress-wrap"><div id="progress-track"><div id="progress-bar"></div></div><div id="progress-label">0/100</div></div></div></header>
 <main>
- <section id="tab-map" class="tab-content active" aria-label="Map"><h2>🗺️ Level map</h2><p class="muted">A1 levels 1-33 are playable in phase 1. A2/B1 keep the spine structure and can be opened in free testing as review previews.</p><div id="map">Loading…</div></section>
+ <section id="tab-map" class="tab-content active" aria-label="Map"><h2>🗺️ Level map</h2><p class="muted">A1, A2 and B1 levels 1-100 are playable, 25 sentences per level. Placement test and mastery gates guard the route; free testing never blocks.</p><div id="map">Loading…</div></section>
  <section id="tab-missions" class="tab-content" aria-label="Missions"><h2>🎯 Missions</h2><div id="missions"></div></section>
  <section id="tab-club" class="tab-content" aria-label="Club"><h2>👥 Club</h2>
  <div class="subtabs" role="group" aria-label="Club views"><button id="club-btn-game" class="sub-tab-btn active" aria-pressed="true" onclick="Hablemos.showClubView('game')">🎯 Mini-game</button><button id="club-btn-library" class="sub-tab-btn" aria-pressed="false" onclick="Hablemos.showClubView('library')">📚 Emoji library</button><button id="club-btn-avatar" class="sub-tab-btn" aria-pressed="false" onclick="Hablemos.showClubView('avatar')">👤 Avatar</button></div>
@@ -70,12 +70,12 @@ input[type=search],input[type=texto],textarea{width:100%;background:#171010;colo
  <button class="nav-item" data-tab="shop" aria-pressed="false" onclick="Hablemos.showTab('shop')"><span>🛒</span>Shop</button>
 </nav>
 <div id="toast" role="status"></div><div id="aria-live" class="sr-only" aria-live="polite"></div>
-<script src="./js/01-estado-config.js?v=0.1"></script>
-<script src="./js/02-motor-frases.js?v=0.1"></script>
-<script src="./js/06-plantilla-accesibilidad.js?v=0.1"></script>
-<script src="./js/05-metricas-produccion.js?v=0.1"></script>
-<script src="./js/03-minijuego-voz.js?v=0.1"></script>
-<script src="./js/04-lectura-biblioteca.js?v=0.1"></script>
-<script src="./main.js?v=0.1"></script>
+<script src="./js/01-estado-config.js?v=0.5"></script>
+<script src="./js/02-motor-frases.js?v=0.5"></script>
+<script src="./js/06-plantilla-accesibilidad.js?v=0.5"></script>
+<script src="./js/05-metricas-produccion.js?v=0.5"></script>
+<script src="./js/03-minijuego-voz.js?v=0.5"></script>
+<script src="./js/04-lectura-biblioteca.js?v=0.5"></script>
+<script src="./main.js?v=0.5"></script>
 </body>
 </html>

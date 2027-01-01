@@ -1,6 +1,6 @@
 {
  "esquema": "hablemos-paquete-idioma-v1",
- "version": "0.1",
+ "version": "0.5",
  "codigo": "es",
  "idiomaPuente": "en",
  "nota": "Paquete español es-ES para angloparlantes. Vosotros reconocimiento/frases hechas A1, producción guiada A2 (reversible). Subjuntivo en espina 75-84 sin adelantar.",

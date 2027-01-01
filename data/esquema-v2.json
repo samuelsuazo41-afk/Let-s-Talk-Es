@@ -1,6 +1,6 @@
 {
  "esquema": "hablemos-datos-v2",
- "version": "0.1",
+ "version": "0.5",
  "camposOpcionales": {
   "glosa_puente": "English gloss, filled in A1",
   "lema": "dictionary form",
