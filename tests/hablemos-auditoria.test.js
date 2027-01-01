@@ -208,11 +208,14 @@ ok('library unlocks by shop packs like Parlem, free starter pack, tested with fr
  const poor=bib.find(w=>w.pack==='pack_frutas');
  assert.strictEqual(H.buyPack('pack_frutas'),false);
  assert.ok(!H.isWordUnlocked(poor));
- // Free testing on: everything visible, buying is free like Parlem.
+ // Free testing on: library stays locked by packs (Samuel wants to see the
+ // lock like Parlem); buying is free but still needs tapping Buy.
  H.TESTEO_LIBRE=true;H.state.coins=0;
- assert.strictEqual(H.unlockedWords().length,726,'free testing opens all');
+ assert.ok(H.unlockedWords().length<726,'free testing does not unlock library by itself');
+ assert.ok(!H.isWordUnlocked(poor),'locked until bought even in free testing');
  assert.strictEqual(H.buyPack('pack_frutas'),true);
  assert.strictEqual(H.state.coins,0,'free testing buy costs nothing');
+ assert.ok(H.isWordUnlocked(poor),'buying in free testing unlocks visibly');
  console.log('library packs: 65 packs, 726 words assigned, free starter pack_personas_base (7 words)');
 });
 
@@ -275,4 +278,24 @@ ok('live grammar by level: formula, example, typical error, future grammar, revi
 });
 
 console.log('emoji structure: categories 36/685, library 726, shop 65, dictionary aligned');
+ok('missions like Parlem, auto phase advance, repetition and coherence v0.4',()=>{
+ const ui=fs.readFileSync(path.join(root,'js/04-lectura-biblioteca.js'),'utf8');
+ assert.ok(ui.includes('goMission')&&ui.includes('mission-item')&&ui.includes('Spaced review')&&ui.includes('Say it aloud'),'missions selectable and linked');
+ const game=fs.readFileSync(path.join(root,'js/03-minijuego-voz.js'),'utf8');
+ assert.ok(game.includes('Moving to the next phase')&&game.includes('setTimeout')&&game.includes('Next phase'),'auto advance on correct, button on wrong');
+ assert.ok(game.includes('chosen.length>=H.current().emojis.length'),'emoji phase auto-checks when complete');
+ // repetition across levels: almost nothing repeats within previous 5 levels
+ const per=[];for(let n=1;n<=33;n++)per.push(motor.generateLevel(data,n));
+ let rep=0;for(let n=5;n<33;n++){const prev=new Set(per.slice(n-5,n).flat().map(x=>x.texto));rep+=per[n].filter(x=>prev.has(x.texto)).length}
+ assert.ok(rep<=5,'repetition vs previous 5 levels: '+rep);
+ const surv=all.filter(x=>x.tipo.startsWith('supervivencia'));
+ assert.ok(new Set(surv.map(x=>x.texto)).size>=88,'survival distinct '+new Set(surv.map(x=>x.texto)).size+'/'+surv.length);
+ assert.ok(new Set(all.map(x=>x.texto)).size>=790,'distinct '+new Set(all.map(x=>x.texto)).size);
+ assert.ok(!all.some(x=>/(^| )(marco|ana) /.test(x.texto)),'no lowercase proper names mid-sentence');
+ assert.ok(!all.some(x=>/\bgira (la|el) /.test(x.texto)),'girar a la izquierda with preposition');
+ assert.ok(!all.some(x=>/\b(de de|a a|en en|de el|a el)\b/.test(x.texto)),'no double particles or missing contractions');
+ assert.ok(!all.some(x=>/turn the (left|right)/.test(x.glosa_puente)),'gloss turn left/right');
+ console.log('repetition vs prev5: '+rep+', survival distinct '+new Set(surv.map(x=>x.texto)).size+'/'+surv.length+', distinct '+new Set(all.map(x=>x.texto)).size+'/825');
+});
+
 console.log('\n'+checks+' checks passed. A1 sentences simulated: '+all.length+', distinct: '+new Set(all.map(x=>x.texto)).size);

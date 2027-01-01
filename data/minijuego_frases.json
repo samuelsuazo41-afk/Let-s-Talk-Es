@@ -1742,12 +1742,12 @@
       5
      ],
      "formas": {
-      "yo": "disfruto de",
-      "tu": "disfrutas de",
-      "el": "disfruta de",
-      "nosotros": "disfrutamos de",
-      "vosotros": "disfrutáis de",
-      "ellos": "disfrutan de"
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -2227,12 +2227,12 @@
       5
      ],
      "formas": {
-      "yo": "disfruto de",
-      "tu": "disfrutas de",
-      "el": "disfruta de",
-      "nosotros": "disfrutamos de",
-      "vosotros": "disfrutáis de",
-      "ellos": "disfrutan de"
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -4563,12 +4563,12 @@
       0
      ],
      "formas": {
-      "yo": "disfruto de",
-      "tu": "disfrutas de",
-      "el": "disfruta de",
-      "nosotros": "disfrutamos de",
-      "vosotros": "disfrutáis de",
-      "ellos": "disfrutan de"
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -4616,12 +4616,12 @@
       1
      ],
      "formas": {
-      "yo": "nado en",
-      "tu": "nadas en",
-      "el": "nada en",
-      "nosotros": "nadamos en",
-      "vosotros": "nadáis en",
-      "ellos": "nadan en"
+      "yo": "nado",
+      "tu": "nadas",
+      "el": "nada",
+      "nosotros": "nadamos",
+      "vosotros": "nadáis",
+      "ellos": "nadan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     }
@@ -4842,12 +4842,12 @@
       2
      ],
      "formas": {
-      "yo": "disfruto de",
-      "tu": "disfrutas de",
-      "el": "disfruta de",
-      "nosotros": "disfrutamos de",
-      "vosotros": "disfrutáis de",
-      "ellos": "disfrutan de"
+      "yo": "disfruto",
+      "tu": "disfrutas",
+      "el": "disfruta",
+      "nosotros": "disfrutamos",
+      "vosotros": "disfrutáis",
+      "ellos": "disfrutan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     },
@@ -5402,12 +5402,12 @@
       9
      ],
      "formas": {
-      "yo": "llego a",
-      "tu": "llegas a",
-      "el": "llega a",
-      "nosotros": "llegamos a",
-      "vosotros": "llegáis a",
-      "ellos": "llegan a"
+      "yo": "llego",
+      "tu": "llegas",
+      "el": "llega",
+      "nosotros": "llegamos",
+      "vosotros": "llegáis",
+      "ellos": "llegan"
      },
      "contraste_puente": "subject often dropped in Spanish"
     }
@@ -5781,6 +5781,101 @@
     "texto": "Baja por esta calle hasta el río.",
     "glosa_puente": "Go down this street to the river.",
     "emojis": "⬇️🏞️"
+   },
+   {
+    "texto": "El museo está a la derecha del parque.",
+    "glosa_puente": "The museum is to the right of the park.",
+    "emojis": "🏛️➡️"
+   },
+   {
+    "texto": "Gira a la izquierda después del semáforo.",
+    "glosa_puente": "Turn left after the traffic light.",
+    "emojis": "⬅️🚦"
+   },
+   {
+    "texto": "La playa está al final de esta calle.",
+    "glosa_puente": "The beach is at the end of this street.",
+    "emojis": "🏖️🛣️"
+   },
+   {
+    "texto": "Perdona, ¿dónde está el mercado?",
+    "glosa_puente": "Excuse me, where is the market?",
+    "emojis": "🙏🧺"
+   },
+   {
+    "texto": "Sigue recto hasta la esquina.",
+    "glosa_puente": "Go straight on to the corner.",
+    "emojis": "⬆️📐"
+   },
+   {
+    "texto": "El hotel está cerca de la estación.",
+    "glosa_puente": "The hotel is near the station.",
+    "emojis": "🏨🚉"
+   },
+   {
+    "texto": "Cruza el puente y gira a la izquierda.",
+    "glosa_puente": "Cross the bridge and turn left.",
+    "emojis": "🌉⬅️"
+   },
+   {
+    "texto": "¿Está lejos el centro?",
+    "glosa_puente": "Is the centre far?",
+    "emojis": "❓🏙️"
+   },
+   {
+    "texto": "La biblioteca está enfrente del cine.",
+    "glosa_puente": "The library is opposite the cinema.",
+    "emojis": "📚🎬"
+   },
+   {
+    "texto": "Baja por esta calle y sigue recto.",
+    "glosa_puente": "Go down this street and keep straight on.",
+    "emojis": "⬇️⬆️"
+   },
+   {
+    "texto": "El banco está a la izquierda de la farmacia.",
+    "glosa_puente": "The bank is to the left of the pharmacy.",
+    "emojis": "🏦⬅️"
+   },
+   {
+    "texto": "Perdona, ¿hay un cajero por aquí?",
+    "glosa_puente": "Excuse me, is there a cash machine near here?",
+    "emojis": "🙏🏧"
+   },
+   {
+    "texto": "Está a diez minutos a pie.",
+    "glosa_puente": "It is ten minutes away on foot.",
+    "emojis": "🚶⏱️"
+   },
+   {
+    "texto": "La parada está después de la plaza.",
+    "glosa_puente": "The stop is after the square.",
+    "emojis": "🚏🌳"
+   },
+   {
+    "texto": "Gira a la derecha en el semáforo.",
+    "glosa_puente": "Turn right at the traffic light.",
+    "emojis": "➡️🚦"
+   },
+   {
+    "texto": "El restaurante está en la esquina.",
+    "glosa_puente": "The restaurant is on the corner.",
+    "emojis": "🍽️📐"
+   },
+   {
+    "texto": "Sigue por el río hasta el puente.",
+    "glosa_puente": "Follow the river as far as the bridge.",
+    "emojis": "🏞️🌉"
+   },
+   {
+    "texto": "¿Dónde está la salida?",
+    "glosa_puente": "Where is the exit?",
+    "emojis": "❓🚪"
+   },
+   {
+    "texto": "La tienda está entre el bar y la panadería.",
+    "glosa_puente": "The shop is between the bar and the bakery.",
+    "emojis": "🏪🥖"
    }
   ],
   "hora": [
@@ -5843,6 +5938,101 @@
     "texto": "Llego en diez minutos.",
     "glosa_puente": "I'll be there in ten minutes.",
     "emojis": "🚶⏰"
+   },
+   {
+    "texto": "Son las tres y cuarto.",
+    "glosa_puente": "It is quarter past three.",
+    "emojis": "🕒"
+   },
+   {
+    "texto": "La reunión es a las once.",
+    "glosa_puente": "The meeting is at eleven.",
+    "emojis": "🤝🕚"
+   },
+   {
+    "texto": "El mercado abre a las ocho.",
+    "glosa_puente": "The market opens at eight.",
+    "emojis": "🧺🕗"
+   },
+   {
+    "texto": "Son las seis de la tarde.",
+    "glosa_puente": "It is six in the evening.",
+    "emojis": "🌇🕕"
+   },
+   {
+    "texto": "La clase termina a las cinco.",
+    "glosa_puente": "The class finishes at five.",
+    "emojis": "🏫🕔"
+   },
+   {
+    "texto": "Quedamos mañana a las diez.",
+    "glosa_puente": "We are meeting tomorrow at ten.",
+    "emojis": "📅🕙"
+   },
+   {
+    "texto": "El autobús llega a las siete y media.",
+    "glosa_puente": "The bus arrives at half past seven.",
+    "emojis": "🚌🕢"
+   },
+   {
+    "texto": "Son las doce del mediodía.",
+    "glosa_puente": "It is twelve noon.",
+    "emojis": "☀️🕛"
+   },
+   {
+    "texto": "La farmacia cierra a las diez.",
+    "glosa_puente": "The pharmacy closes at ten.",
+    "emojis": "💊🕙"
+   },
+   {
+    "texto": "Desayuno a las ocho y media.",
+    "glosa_puente": "I have breakfast at half past eight.",
+    "emojis": "🥐🕣"
+   },
+   {
+    "texto": "¿A qué hora abre el museo?",
+    "glosa_puente": "What time does the museum open?",
+    "emojis": "❓🏛️"
+   },
+   {
+    "texto": "El tren llega en cinco minutos.",
+    "glosa_puente": "The train arrives in five minutes.",
+    "emojis": "🚆⏱️"
+   },
+   {
+    "texto": "Son las cuatro menos cuarto.",
+    "glosa_puente": "It is quarter to four.",
+    "emojis": "🕓"
+   },
+   {
+    "texto": "Trabajo de nueve a cinco.",
+    "glosa_puente": "I work from nine to five.",
+    "emojis": "💼🕘"
+   },
+   {
+    "texto": "La película empieza a las nueve y media.",
+    "glosa_puente": "The film starts at half past nine.",
+    "emojis": "🎬🕤"
+   },
+   {
+    "texto": "Cenamos a las nueve, como en España.",
+    "glosa_puente": "We have dinner at nine, as in Spain.",
+    "emojis": "🍽️🕘"
+   },
+   {
+    "texto": "Son las dos de la madrugada.",
+    "glosa_puente": "It is two in the morning.",
+    "emojis": "🌙🕑"
+   },
+   {
+    "texto": "El vuelo sale a las seis.",
+    "glosa_puente": "The flight leaves at six.",
+    "emojis": "✈️🕕"
+   },
+   {
+    "texto": "¿Qué hora es, por favor?",
+    "glosa_puente": "What time is it, please?",
+    "emojis": "❓⌚"
    }
   ],
   "extra": [
@@ -5925,6 +6115,81 @@
     "texto": "¿Qué me recomiendas?",
     "glosa_puente": "What do you recommend?",
     "emojis": "⭐❓"
+   },
+   {
+    "texto": "¿Puedo probarme esta camiseta?",
+    "glosa_puente": "Can I try on this T-shirt?",
+    "emojis": "👕❓"
+   },
+   {
+    "texto": "Busco un piso cerca del centro.",
+    "glosa_puente": "I am looking for a flat near the centre.",
+    "emojis": "🏠🏙️"
+   },
+   {
+    "texto": "¿Hay wifi en el hotel?",
+    "glosa_puente": "Is there wifi in the hotel?",
+    "emojis": "📶🏨"
+   },
+   {
+    "texto": "Quiero reservar una mesa para esta noche.",
+    "glosa_puente": "I want to book a table for tonight.",
+    "emojis": "🍽️🌙"
+   },
+   {
+    "texto": "¿Aceptan tarjeta o solo efectivo?",
+    "glosa_puente": "Do you take card or only cash?",
+    "emojis": "💳💶"
+   },
+   {
+    "texto": "Me duele la cabeza.",
+    "glosa_puente": "My head hurts.",
+    "emojis": "🤕"
+   },
+   {
+    "texto": "¿Dónde puedo comprar billetes?",
+    "glosa_puente": "Where can I buy tickets?",
+    "emojis": "🎟️❓"
+   },
+   {
+    "texto": "Estoy de vacaciones con mi familia.",
+    "glosa_puente": "I am on holiday with my family.",
+    "emojis": "🏖️👨‍👩‍👧"
+   },
+   {
+    "texto": "¿Puedes repetirlo, por favor?",
+    "glosa_puente": "Can you repeat that, please?",
+    "emojis": "🔁🙏"
+   },
+   {
+    "texto": "No entiendo, ¿puedes escribirlo?",
+    "glosa_puente": "I do not understand, can you write it down?",
+    "emojis": "✍️❓"
+   },
+   {
+    "texto": "¿Cuánto cuesta el alquiler al mes?",
+    "glosa_puente": "How much is the rent per month?",
+    "emojis": "🏠💶"
+   },
+   {
+    "texto": "Quiero un billete de ida y vuelta.",
+    "glosa_puente": "I want a return ticket.",
+    "emojis": "🎟️🔁"
+   },
+   {
+    "texto": "¿A qué hora es el desayuno?",
+    "glosa_puente": "What time is breakfast?",
+    "emojis": "🥐❓"
+   },
+   {
+    "texto": "La comida está riquísima.",
+    "glosa_puente": "The food is delicious.",
+    "emojis": "🍽️😋"
+   },
+   {
+    "texto": "¿Tienes algo sin gluten?",
+    "glosa_puente": "Do you have anything gluten-free?",
+    "emojis": "🌾🚫"
    }
   ]
  },

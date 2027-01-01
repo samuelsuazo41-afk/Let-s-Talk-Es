@@ -6,12 +6,39 @@ H.renderMap=function(){
  const blocks=[['A1',1,33],['A2',34,66],['B1',67,100]];
  el.innerHTML=blocks.map(([b,a,z])=>`<h3>${b} · levels ${a}-${z}${b!=='A1'?' · structure, content pending':''}</h3><div class="levels-grid">${H.data.temas.niveles.slice(a-1,z).map(n=>`<button class="level-card ${H.state.completed[n.nivel]?'done':''}" aria-label="Level ${n.nivel} ${H.esc(n.tema)}" onclick="Hablemos.startLevel(${n.nivel})"><b>${n.nivel}</b><small>${H.esc(n.tema)}</small><small lang="en">${H.esc(n.glosa_puente)}</small></button>`).join('')}</div>`).join('');
 };
+H.goMission=function(kind){
+ if(kind==='level'||kind==='review'||kind==='sayit'||kind==='streak'){H.startLevel(Math.min(33,Math.max(1,H.state.level||1)));if(kind==='sayit')setTimeout(()=>H.setPhase(4),50);return}
+ if(kind==='reading'){H.showTab('reading');H.renderReading();return}
+ if(kind==='grammar'){H.showTab('reading');H.renderGrammar(H.state.level||1);return}
+ if(kind==='vocab'){H.showTab('reading');H.renderVocab();return}
+ if(kind==='library'){H.showTab('club');H.showClubView('library');return}
+ if(kind==='shop'){H.showTab('shop');H.renderShop();return}
+ if(kind==='tips'){H.showTab('tips');H.renderTips();return}
+ if(kind==='map'){H.showTab('map');H.renderMap();return}
+};
 H.renderMissions=function(){
  const due=H.state.queue.filter(q=>q.due<=H.state.level).length;
  const next=H.state.queue.map(q=>q.due).filter(d=>d>H.state.level).sort((a,b)=>a-b)[0];
- H.$('#missions').innerHTML=`<div class="card"><h3>🎯 Missions</h3><p>Complete A1 levels, say sentences aloud, and review failures at +1, +3 and +7 levels.</p>
- <p><b>${H.esc(H.t('misiones_repaso'))}:</b> ${due} ${H.esc(H.t('misiones_repaso_detalle')).toLowerCase()} · ${next?H.esc(H.t('misiones_repaso_proximo'))+': level '+next:H.esc(H.t('misiones_repaso_sin_proximo'))}</p>
- <p>🔥 Streak: ${H.state.streak} · Best: ${H.state.bestStreak} · ⚡ Energy: ∞ (free testing)</p></div><div class="card" id="metrics-panel"></div>`;
+ const tema=H.data.temas.niveles[Math.min(100,Math.max(1,H.state.level||1))-1];
+ const done=Object.keys(H.state.completed||{}).length;
+ const prog=H.libraryProgress();
+ const owned=(H.data.tienda||[]).filter(p=>H.isPackOwned(p.id)).length;
+ const item=(kind,title,detail)=>`<button class="mission-item" onclick="Hablemos.goMission('${kind}')"><b>${title}</b><span>${detail}</span></button>`;
+ H.$('#missions').innerHTML=`<div class="card"><h3 style="text-align:center">🎯 Missions ${H.TESTEO_LIBRE?'· 🧪 FREE TESTING':''}</h3>
+ <p class="muted" style="text-align:center">Level ${tema.nivel} · ${tema.bloque} · <span lang="es">${H.esc(tema.tema)}</span> · ${H.state.coins} 🪙 · ⚡ ∞ · 🔥 Streak ${H.state.streak}/5 · ${done}/100 levels done</p>
+ <p class="muted">Tap a mission to go straight to where you do it, like Parlem.</p>
+ ${item('level','🎯 1. Play your level','Level '+tema.nivel+' · '+H.esc(tema.glosa_puente)+' · 25 sentences, 5 phases')}
+ ${item('review','🔁 2. Spaced review',due+' due now'+(next?' · next at level '+next:' · nothing scheduled')+' · failures return at +1, +3 and +7')}
+ ${item('sayit','🎙️ 3. Say it aloud','Pronunciation with es-ES recognition and phonetic guide')}
+ ${item('reading','📚 4. Reading','50 readings in learning order, 3 questions each')}
+ ${item('grammar','📝 5. Grammar of your level','Formula, typical error and future grammar for level '+tema.nivel)}
+ ${item('vocab','🃏 6. Vocabulary with gender','Learn el/la + noun as one chunk')}
+ ${item('streak','🔥 7. Keep the streak','You are at '+H.state.streak+'/5 · best '+H.state.bestStreak)}
+ ${item('shop','🛍️ 8. Unlock a pack',owned+'/'+H.data.tienda.length+' packs · library '+prog.unlocked+'/'+prog.total+' words ('+prog.pct+'%)')}
+ ${item('library','📚 9. Emoji library','Word of the day, search and your unlocked words')}
+ ${item('tips','💡 10. Tip of the route','241 tips in learning order with typical errors')}
+ ${item('map','🗺️ 11. Choose any level','A1 1-33 playable · A2/B1 structure ready')}
+ </div><div class="card" id="metrics-panel"></div>`;
  H.renderMetrics();
 };
 let readingIndex=0,readingStartedAt=Date.now();
@@ -91,12 +118,13 @@ H.checkProductionUi=function(){
 };
 
 // Library unlocks follow Parlem: one free starter pack, the rest open by
-// buying shop packs with coins. Free testing shows everything, but the
-// pack logic below is the real one and is tested with testing switched off.
+// buying shop packs with coins. Free testing opens levels and energy and
+// makes buying free, but it does NOT unlock the library by itself: Samuel
+// wants to see the real lock, like Parlem. You still tap Buy in the Shop.
 H.FREE_PACK_ID='pack_personas_base';
 H.packById=function(id){return (H.data.tienda||[]).find(p=>p.id===id)||null};
 H.isPackOwned=function(id){const pack=H.packById(id);return !!(pack&&(pack.gratis||id===H.FREE_PACK_ID))||!!(H.state.packs&&H.state.packs[id])};
-H.isWordUnlocked=function(w){return H.TESTEO_LIBRE||H.isPackOwned(w.pack)};
+H.isWordUnlocked=function(w){return H.isPackOwned(w.pack)};
 H.unlockedWords=function(){return (H.data.biblioteca||[]).filter(w=>H.isWordUnlocked(w))};
 H.libraryProgress=function(){const total=(H.data.biblioteca||[]).length,unlocked=H.unlockedWords().length;return{unlocked,total,pct:total?Math.round(unlocked/total*100):0}};
 H.wordOfDay=function(date){const pool=H.unlockedWords();if(!pool.length)return null;const day=Math.floor((date||new Date()).getTime()/86400000);return pool[day%pool.length]};
@@ -120,10 +148,10 @@ H.renderLibrary=function(filter,cat){
  H.$('#library').innerHTML=`<div class="card"><h3>📚 Emoji library</h3><p class="muted">${H.data.biblioteca.length} words in ${Object.keys(H.data.categorias).length} categories, with article, gender, plural and English gloss. Gender always travels with the word: el problema, la mano, el agua. Words unlock by buying packs in the Shop; the People basics starter pack is free.</p>
  ${day?`<p><b>Word of the day:</b> ${day.emoji} <span lang="es">${H.esc(day.es)}</span> — <span lang="en">${H.esc(day.glosa_puente)}</span> <small>(${day.genero==='f'?'feminine':'masculine'})</small></p>`:''}
  <p class="library-progress"><b>${prog.unlocked} of ${prog.total} · ${prog.pct}%</b></p><div class="library-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${prog.pct}"><div style="width:${prog.pct}%"></div></div>
- ${nearest?`<p class="muted">🔒 Nearest pack in the Shop: ${(nearest.emojis||[]).length} emojis · ${nearest.precio} 🪙${H.TESTEO_LIBRE?' · free testing: you can unlock it now':(H.state.coins>=nearest.precio?' · you can buy it now':' · you need '+(nearest.precio-H.state.coins)+' more 🪙')}</p>`:''}
+ ${nearest?`<p class="muted">🔒 Nearest pack in the Shop: ${(nearest.emojis||[]).length} emojis · ${nearest.precio} 🪙${H.TESTEO_LIBRE?' · free testing: buying is free, tap Buy in the Shop':(H.state.coins>=nearest.precio?' · you can buy it now':' · you need '+(nearest.precio-H.state.coins)+' more 🪙')}</p>`:''}
  <div class="row"><input id="library-search" type="search" placeholder="${H.esc(H.t('biblioteca_buscar'))}" value="${H.esc(filter||'')}" oninput="Hablemos.renderLibrary(this.value,document.querySelector('#library-cat').value)" aria-label="Search library">
  <select id="library-cat" aria-label="Category" onchange="Hablemos.renderLibrary(document.querySelector('#library-search').value,this.value)"><option value="">All categories</option>${catOpts}</select></div>
- <p class="muted">${items.length} shown${H.TESTEO_LIBRE?' · free testing: everything unlocked':''}</p>
+ <p class="muted">${items.length} shown · locked words stay as silhouettes until you buy their pack${H.TESTEO_LIBRE?' · free testing: buying costs 0 🪙':''}</p>
  <div class="emoji-grid">${items.map(w=>H.isWordUnlocked(w)?`<button class="emoji-item" onclick="Hablemos.speak('${H.esc(w.es)}')"><div class="emoji-large">${w.emoji}</div><b lang="es">${H.esc(w.es)}</b><div class="muted" lang="en">${H.esc(w.glosa_puente)}</div><small>${w.genero==='f'?'feminine':'masculine'} · <span lang="es">${H.esc(w.plural)}</span> · ${H.esc(w.categoria_glosa)}</small></button>`:`<div class="emoji-item locked" aria-label="Locked word"><div class="emoji-large silhouette" aria-hidden="true">${w.emoji}</div><b><span class="lock">🔒</span> ???</b><div class="muted">Buy its pack in the Shop</div></div>`).join('')}</div></div>`;
  const input=H.$('#library-search');if(filter&&input){input.focus();input.setSelectionRange(input.value.length,input.value.length)}
 };
@@ -151,7 +179,7 @@ H.buyPack=function(id){
  if(!H.TESTEO_LIBRE&&H.state.coins<pack.precio){H.toast('Not enough coins yet.');return false}
  if(!H.TESTEO_LIBRE)H.state.coins-=pack.precio;
  H.state.packs=H.state.packs||{};H.state.packs[id]=true;H.save();H.updateHeader();H.renderShop();H.renderLibrary();
- H.toast(H.TESTEO_LIBRE?'🧪 Free testing: pack unlocked.':'Pack unlocked! 🎉');
+ H.toast(H.TESTEO_LIBRE?'🧪 Free testing: pack unlocked for 0 coins. See it in the library.':'Pack unlocked! 🎉');try{H.renderMissions()}catch(e){}
  return true;
 };
 H.setAvatar=function(a){H.state.avatar=a;H.save();H.updateHeader();H.renderShop()};

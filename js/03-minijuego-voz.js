@@ -53,8 +53,8 @@ H.renderGame=function(){
 };
 H.setPhase=function(p){H.game.phase=p;H.game.chosen=[];H.game.feedback='';H.renderGame();if(p===4)setTimeout(()=>H.speak(H.current().texto),150)};
 H.nextPhase=function(){if(H.game.phase<5)H.setPhase(H.game.phase+1);else H.nextSentence()};
-H.chooseEmoji=function(e){H.game.chosen.push(e);H.renderGame()};
-H.chooseWord=function(w){H.game.chosen.push(w);H.renderGame()};
+H.chooseEmoji=function(e){H.game.chosen.push(e);if(H.game.chosen.length>=H.current().emojis.length){H.checkEmoji();return}H.renderGame()};
+H.chooseWord=function(w){H.game.chosen.push(w);const total=H.current().texto.replace(/[¿?¡!.,]/g,'').split(/\s+/).length;if(H.game.chosen.length>=total){H.checkOrder();return}H.renderGame()};
 H.undoEmoji=function(){H.game.chosen.pop();H.renderGame()};
 function contrastNote(s){
  if(s.contraste_en)return`<br><span lang="en">💡 ${H.esc(s.contraste_en)}</span>`;
@@ -81,7 +81,9 @@ function verdict(ok){
  const toneHtml=tone.texto_en?`<br><span lang="en">${H.esc(tone.texto_en)}</span>`:'';
  if(ok)g.feedback=`<p class="ok">✅ Correct. <span lang="es">${H.esc(s.texto)}</span>${toneHtml}${tone.mode==='explicacion'?contrastNote(s):''}</p>`;
  else g.feedback=`<p class="bad">${tone.mode==='estricto'?'🎯':'❌'} ${tone.mode==='estricto'?'Fix this point:':'Not yet. Correct:'} <span lang="es">${H.esc(s.texto)}</span><br><span lang="en">${H.esc(s.glosa_puente)}</span>${toneHtml}${contrastNote(s)}</p>`;
+ if(ok)g.feedback+='<p class="muted">⏭ Moving to the next phase…</p>';else g.feedback+='<div class="row"><button class="btn btn-primary" onclick="Hablemos.nextPhase()">⏭ Next phase</button></div>';
  H.save();H.updateHeader();H.renderGame();
+ if(ok){const lvl=g.level,idx=g.index,ph=g.phase;setTimeout(()=>{if(H.game&&H.game.level===lvl&&H.game.index===idx&&H.game.phase===ph)H.nextPhase()},1100)}
 }
 H.checkEmoji=function(){const s=H.current();verdict(JSON.stringify(H.game.chosen)===JSON.stringify(s.emojis))};
 H.checkOrder=function(){const s=H.current(),words=s.texto.replace(/[¿?¡!.,]/g,'').split(/\s+/);verdict(JSON.stringify(H.game.chosen)===JSON.stringify(words))};
